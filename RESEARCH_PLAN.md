@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69K.** Screen whether an alternative conserved quantity can reproduce every allowed optical circuit without a sharp energy calibration.
+**Current assignment — Note 69L.** Screen whether a finite capacity for one high note plus arbitrarily fine coherent frequency division eliminates the ambiguity.
 
 ## Current assessment
 
@@ -178,14 +178,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69J |
+| Criterion | Assessment after 69K |
 |---|---|
-| Proof | [69J](LocalExchange/octaveswap.md) The octave and exchange signs together bound scatter without independence within the low pair. Two fair matched energy labels give a minus in one quarter of exchange trials. |
-| Simplicity | The swap converts a comparison inside a pair into a comparison between copies. |
-| Measurable distinction | [Design](LocalExchange/octaveswap-protocol.md) and [simulations](LocalExchange/octaveswap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69K](LocalExchange/hiddenbill.md) All clock-preserving circuits on commensurate labels admit both a sharp and a fluctuating local charge model with the same means. The second model passes coherent conversion and exchange tests. |
+| Simplicity | Compression to a scalar on each clock sector is the full finite-dimensional condition. |
+| Measurable distinction | [Design](LocalExchange/hiddenbill-protocol.md) and [simulations](LocalExchange/hiddenbill-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Independence moved to separate repetitions. A common draw across them defeats both tests.
+**Current limit.** The extra charge is not identified as physical energy. Its realization requires hidden states and tailored controls.
 
 ## Progress
 
@@ -1322,8 +1322,9 @@
 | [69H](LocalExchange/commonclock.md) | Does reading each route as accurately as possible force a pattern of shared errors? | One two-level reference permits 75% individual accuracy. At that accuracy every joint reader gets all four right 49.22% of the time versus 31.64% with independent errors. |
 | [69I](LocalExchange/octavesign.md) | How strongly does a readable octave phase constrain the energy of one mark? | A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge. |
 | [69J](LocalExchange/octaveswap.md) | Can a swap expose a shared fluctuating price within the low pair? | The octave and exchange signs together bound scatter without independence within the low pair. Two fair matched energy labels give a minus in one quarter of exchange trials. |
-| [69K](#from-a-wave-to-a-detector-record) | Screen whether an alternative conserved quantity can reproduce every allowed optical circuit without a sharp energy calibration. | Next |
-| [69L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69K](LocalExchange/hiddenbill.md) | Can every clock-preserving circuit miss fluctuations in a separately conserved quantity? | All clock-preserving circuits on commensurate labels admit both a sharp and a fluctuating local charge model with the same means. The second model passes coherent conversion and exchange tests. |
+| [69L](#from-a-wave-to-a-detector-record) | Screen whether a finite capacity for one high note plus arbitrarily fine coherent frequency division eliminates the ambiguity. | Next |
+| [69M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5595,7 +5596,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69J.** The swap converts a comparison inside a pair into a comparison between copies.
 
-**Next assignment, 69K.** Screen whether an alternative conserved quantity can reproduce every allowed optical circuit without a sharp energy calibration.
+**Decision 1082, 31 December 2026.** [69K](LocalExchange/hiddenbill.md) All clock-preserving circuits on commensurate labels admit both a sharp and a fluctuating local charge model with the same means. The second model passes coherent conversion and exchange tests. The extra charge is not identified as physical energy. Its realization requires hidden states and tailored controls.
+
+**Simplicity check after 69K.** Compression to a scalar on each clock sector is the full finite-dimensional condition.
+
+**Next assignment, 69L.** Screen whether a finite capacity for one high note plus arbitrarily fine coherent frequency division eliminates the ambiguity.
 
 ## Define what light could minimize
 
@@ -7962,6 +7967,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69I · Can an octave tell us what a mark weighs?](LocalExchange/octavesign.md)** A readable relative sign bounds fluctuations of a bounded energy score given independence, an octave calibration and strict conservation. Raw energy variance can still diverge.
 
 **[69J · An exchange that catches shared fluctuations](LocalExchange/octaveswap.md)** The octave and exchange signs together bound scatter without independence within the low pair. Two fair matched energy labels give a minus in one quarter of exchange trials.
+
+**[69K · Two conserved readings behind the same optical circuits](LocalExchange/hiddenbill.md)** All clock-preserving circuits on commensurate labels admit both a sharp and a fluctuating local charge model with the same means. The second model passes coherent conversion and exchange tests.
 
 ## Decide what survives
 
