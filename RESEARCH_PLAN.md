@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 68Z.** Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it.
+**Current assignment — Note 69A.** Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval.
 
 ## Current assessment
 
@@ -176,14 +176,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 68Y |
+| Criterion | Assessment after 68Z |
 |---|---|
-| Proof | [68Y](LocalExchange/firstfour.md) In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. |
-| Simplicity | Two endpoint eigenbases explain why shorter experiments fail. One inequality on the middle pair supplies the test. |
-| Measurable distinction | [Design](LocalExchange/firstfour-protocol.md) and [simulations](LocalExchange/firstfour-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [68Z](LocalExchange/onecorrelation.md) A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. |
+| Simplicity | Equal splitting and a pair of anticommuting reflections follow from one sign product. The hidden dimension need not be guessed. |
+| Measurable distinction | [Design](LocalExchange/onecorrelation-protocol.md) and [simulations](LocalExchange/onecorrelation-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** These limits use route-preserving contacts and trusted qubit analyzers. Bias in the memory can expose entanglement earlier.
+**Current limit.** The local quarter-turn reverses under a reflection. Exact factorization need not follow from arbitrarily good finite precision.
 
 ## Progress
 
@@ -1309,8 +1309,9 @@
 | [68W](LocalExchange/trainpurity.md) | How long can a reused memory look like a fresh dephaser? | A fully mixed ring of k two-level cells can mimic fresh dephasing through exactly 2k balanced pulses. A joint purity measurement detects the limit without reading the memory. |
 | [68X](LocalExchange/oddlevels.md) | Can the outgoing pair reveal degeneracy in an equilibrium memory? | For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths. |
 | [68Y](LocalExchange/firstfour.md) | How many outgoing pulses are needed to exclude fluctuating phases or arbitrary mixtures of product states? | In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations. |
-| [68Z](#from-a-wave-to-a-detector-record) | Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it. | Next |
-| [69A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [68Z](LocalExchange/onecorrelation.md) | Can one perfect correlation force the visible part of a hidden interaction? | A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. |
+| [69A](#from-a-wave-to-a-detector-record) | Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval. | Next |
+| [69B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5537,7 +5538,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 68Y.** Two endpoint eigenbases explain why shorter experiments fail. One inequality on the middle pair supplies the test.
 
-**Next assignment, 68Z.** Screen whether a perfect three-pulse correlation forces a two-component wave inside any stationary memory or whether a larger hidden geometry can imitate it.
+**Decision 1071, 31 December 2026.** [68Z](LocalExchange/onecorrelation.md) A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train. The local quarter-turn reverses under a reflection. Exact factorization need not follow from arbitrarily good finite precision.
+
+**Simplicity check after 68Z.** Equal splitting and a pair of anticommuting reflections follow from one sign product. The hidden dimension need not be guessed.
+
+**Next assignment, 69A.** Screen whether the hidden pair of axes is still forced with fresh unobserved outputs and whether a local sign error bounds the state of an entire interior interval.
 
 ## Define what light could minimize
 
@@ -7882,6 +7887,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[68X · An odd number of states limits an exchange signal](LocalExchange/oddlevels.md)** For a stationary energy-conserving interaction a doublet can give an antisymmetric pair half the time. A triplet is limited to three eighths.
 
 **[68Y · The third pulse tests the phase story and the fourth tests entanglement](LocalExchange/firstfour.md)** In a sector-uniform controlled memory the first two pulses admit correlated phases and the first three admit product mixtures. A single cell reaches both shortest separations.
+
+**[68Z · One perfect triple fixes a hidden pair of axes](LocalExchange/onecorrelation.md)** A faithful start and a fixed binary isometry with no other outlet force a two-dimensional factor and a common residual unitary if XZX is always positive. A stationary start then fixes every outgoing train.
 
 ## Decide what survives
 
