@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 69T.** Screen whether rotational symmetry can select the response without minimizing a maximum. Seek a measurable bound on departures and compare higher angular momenta.
+**Current assignment — Note 69U.** Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff.
 
 ## Current assessment
 
@@ -180,14 +180,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69S |
+| Criterion | Assessment after 69T |
 |---|---|
-| Proof | [69S](LocalExchange/slowbend.md) With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. |
-| Simplicity | A fixed amount of twist forces constant curvature at the least peak. The conventional circular-vector overlap remains shorter. |
-| Measurable distinction | [Design](LocalExchange/slowbend-protocol.md) and [simulations](LocalExchange/slowbend-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [69T](LocalExchange/rightsign.md) An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
+| Simplicity | Random orientation replaces device symmetry and the sign separates equal intensity predictions. |
+| Measurable distinction | [Design](LocalExchange/rightsign-protocol.md) and [simulations](LocalExchange/rightsign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The minimization premise, total gain and readout still need physical explanations.
+**Current limit.** One exact angle is demanding to calibrate. The estimate is for mean squared amplitude, not individual outcomes.
 
 ## Progress
 
@@ -1333,8 +1333,9 @@
 | [69Q](LocalExchange/skyturn.md) | Does the twist of circular polarization fix how much action passes? | The known helicity twist gives the phase of a bent wave. It survives arbitrary changes in amplitude and therefore cannot fix a mechanical impulse. |
 | [69R](LocalExchange/skyport.md) | How many amplitudes must feed one all-sky indication? | A receiver with gain everywhere on one helicity must produce some orthogonal success responses. For two fixed electric dipole outputs the least gain is at most half the largest, sharply. |
 | [69S](LocalExchange/slowbend.md) | Which receiver changes least as the ray turns? | With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails. |
-| [69T](#from-a-wave-to-a-detector-record) | Screen whether rotational symmetry can select the response without minimizing a maximum. Seek a measurable bound on departures and compare higher angular momenta. | Next |
-| [69U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [69T](LocalExchange/rightsign.md) | Can a signed right-angle fringe replace minimization? | An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. |
+| [69U](#from-a-wave-to-a-detector-record) | Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff. | Next |
+| [69V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5643,7 +5644,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69S.** A fixed amount of twist forces constant curvature at the least peak. The conventional circular-vector overlap remains shorter.
 
-**Next assignment, 69T.** Screen whether rotational symmetry can select the response without minimizing a maximum. Seek a measurable bound on departures and compare higher angular momenta.
+**Decision 1091, 31 December 2026.** [69T](LocalExchange/rightsign.md) An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain. One exact angle is demanding to calibrate. The estimate is for mean squared amplitude, not individual outcomes.
+
+**Simplicity check after 69T.** Random orientation replaces device symmetry and the sign separates equal intensity predictions.
+
+**Next assignment, 69U.** Screen whether random separation as well as orientation gives a direct measurement of the first angular weight with fewer trials and no assumed angular cutoff.
 
 ## Define what light could minimize
 
@@ -8028,6 +8033,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69R · One lamp and the directions it can see](LocalExchange/skyport.md)** A receiver with gain everywhere on one helicity must produce some orthogonal success responses. For two fixed electric dipole outputs the least gain is at most half the largest, sharply.
 
 **[69S · The least angular change a receiver can make](LocalExchange/slowbend.md)** With one helicity and no blind direction, minimizing peak ray speed fixes the three-dimensional spin-one response. Minimizing mean squared speed fails.
+
+**[69T · One right angle with the sign retained](LocalExchange/rightsign.md)** An orientation-averaged signed fringe at 90° sharply limits the squared response outside the first angular sector. Saturation forces the ordinary response for uniform gain.
 
 ## Decide what survives
 
