@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65Z.** Screen how many actual display switches can occur between readings. Check both a continuous record and an independent quarter-interval comparison.
+**Current assignment — Note 66A.** Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber.
 
 ## Current assessment
 
@@ -152,14 +152,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65Y |
+| Criterion | Assessment after 65Z |
 |---|---|
-| Proof | [65Y](LocalExchange/laterbit.md) For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed. |
-| Simplicity | Two early endpoint comparisons bound any later one. A single family realizes the full interval at each fixed later delay. |
-| Measurable distinction | [Design](LocalExchange/laterbit-protocol.md) and [simulations](LocalExchange/laterbit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. |
+| Simplicity | A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading. |
+| Measurable distinction | [Design](LocalExchange/insidebit-protocol.md) and [simulations](LocalExchange/insidebit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A difference of readings misses any even number of switches. The bounds do not specify a unique history.
+**Current limit.** Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
 
 ## Progress
 
@@ -1207,8 +1207,9 @@
 | [65W](LocalExchange/continuousbit.md) | How much extra cost follows from a thermal memory running continuously? | The same four readings force hidden free energy above .42284 thermal units for continuous reversible rates. The discrete minimum was .35688. Four connected states approach the higher limit. |
 | [65X](LocalExchange/threebits.md) | Can three readings rule out every reversible thermal rate model? | Three inequalities characterize every stationary binary triple compatible with continuous detailed balance. A connected model needs at most four states, and the exact minimum follows from two variances for positive flow. |
 | [65Y](LocalExchange/laterbit.md) | What can the first three readings predict at any later delay? | For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed. |
-| [65Z](#from-a-wave-to-a-detector-record) | Screen how many actual display switches can occur between readings. Check both a continuous record and an independent quarter-interval comparison. | Next |
-| [66A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65Z](LocalExchange/insidebit.md) | How many times did the bit actually switch between readings? | Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. |
+| [66A](#from-a-wave-to-a-detector-record) | Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber. | Next |
+| [66B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5111,7 +5112,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65Y.** Two early endpoint comparisons bound any later one. A single family realizes the full interval at each fixed later delay.
 
-**Next assignment, 65Z.** Screen how many actual display switches can occur between readings. Check both a continuous record and an independent quarter-interval comparison.
+**Decision 993, 31 December 2026.** [65Z](LocalExchange/insidebit.md) Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average. Endpoint agreement can mask erasure followed by restoration. No heat per switch or cause of a first mark follows.
+
+**Simplicity check after 65Z.** A quarter-interval test avoids counting every switch. It exposes a gate that preserves every whole-tick reading.
+
+**Next assignment, 66A.** Return to formation of the record. Screen whether a local thermal activation mechanism driven by a wave history can force both squared port weights and a fixed transfer. Keep dark events and reverse transitions and compare a conventional absorber.
 
 ## Define what light could minimize
 
@@ -7300,6 +7305,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65X · A triangle for three consecutive readings](LocalExchange/threebits.md)** Three inequalities characterize every stationary binary triple compatible with continuous detailed balance. A connected model needs at most four states, and the exact minimum follows from two variances for positive flow.
 
 **[65Y · How much can a later reading differ?](LocalExchange/laterbit.md)** For the worked early triple, the sharp endpoint change range after twelve delays runs from .28571 to .44245. Connected models approach both limits with all eight frequencies fixed.
+
+**[65Z · What happens between the readings?](LocalExchange/insidebit.md)** Three equilibrium readings give a sharp lower bound on the mean number of display changes. Except for a single relaxation rate, the same full table permits arbitrarily many changes on average.
 
 ## Decide what survives
 
