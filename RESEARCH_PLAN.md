@@ -2,11 +2,13 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62S.** Screen whether matching the two contact spectra also forces equal local meter payments. Separate energy stored in the bit from energy carried away, and test what a boundary observer alone can identify.
+**Current assignment — Note 62S.** Use the compensating potential counterexample from 62L and 62Q. Screen which calibrated intervention can separate the bit energy from the line energy when boundary propagation is identical. Test a phase change first.
 
 ## Current assessment
 
 **A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 59Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+
+[Can a passing wave leave a lasting record?](LocalExchange/what-stays-behind.md) One junction implements a prescribed measurement with no sweep or timed reset. A dark exit tests the other two contacts. The hardware still sets the payment. [Proofs and replay](LocalExchange/README.md).
 
 [What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).
 
@@ -1082,7 +1084,7 @@
 | [62P](LocalExchange/junction.md) | Can the same static junction give the output weights and a common energy payment? | Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. |
 | [62Q](LocalExchange/unlit.md) | Do silent directions force identical receiver spectra? | For the trine, all perpendicular inputs staying dark at all times forces equal energy laws at the contacts. Four directions from two bases can evade the conclusion. |
 | [62R](LocalExchange/listen.md) | Can a single dark port compare the spectra of the other two? | The randomized dark rate equals a positive weighted spectral difference between the other two trine arms. Moving only the monitor changes sensitivity and cannot create an ideal mismatch signal. |
-| [62S](#from-a-wave-to-a-detector-record) | Screen whether matching the two contact spectra also forces equal local meter payments. Separate energy stored in the bit from energy carried away, and test what a boundary observer alone can identify. | Next |
+| [62S](#from-a-wave-to-a-detector-record) | Use the compensating potential counterexample from 62L and 62Q. Screen which calibrated intervention can separate the bit energy from the line energy when boundary propagation is identical. Test a phase change first. | Next |
 | [62T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -1170,6 +1172,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Does one visible mark mean one physical state?** | [61P–61R](LocalExchange/what-one-mark-hides.md) separate the complete receiver from an accessible output. Nine phase probes can exclude a single accepting state even with an unknown mixed preparation. | Check whether minimal accepting dimension with conserved energy can still admit fluctuations in a measured payment. |
 | **Can a minimum force one amount?** | [61S–61Z](LocalExchange/what-one-payment-needs.md) show when the crossing minimum at fixed capacity exposes all possible energies to the input. A single reference setting bounds the spread. | Test whether a local thermal preparation can select that optimum, and what determines the remaining energy scale. |
 | **Can a static contact choose and keep a gain?** | [62A–62H](LocalExchange/what-leaves-the-source.md) separate equilibrium weights, exact phase matching, coupling strength and two observable limits on the release. A common mean sometimes fixes a payment without optimization. | Test permanent departure into continuous receiving spectra. Separate an empty source from a lasting accessible mark. |
+| **What stays after a wave leaves?** | [62I–62R](LocalExchange/what-stays-behind.md) separate escape, storage, copying and phase recovery. Matched contacts give a common timing law for a prescribed measurement. One dark port compares two other contacts. | Separate the bit energy from the outgoing line energy. Look for a calibrated intervention that supplies the missing information. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.
@@ -4634,7 +4637,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62R.** An orthogonal input and one binary reading replace reconstruction of three separate response curves.
 
-**Next assignment, 62S.** Screen whether matching the two contact spectra also forces equal local meter payments. Separate energy stored in the bit from energy carried away, and test what a boundary observer alone can identify.
+**Next assignment, 62S.** Use the compensating potential counterexample from 62L and 62Q. Screen which calibrated intervention can separate the bit energy from the line energy when boundary propagation is identical. Test a phase change first.
 
 ## Define what light could minimize
 

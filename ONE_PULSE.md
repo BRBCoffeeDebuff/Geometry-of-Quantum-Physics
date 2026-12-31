@@ -1,5 +1,7 @@
 # One pulse, two possible times, one detector record
 
+[Can a passing wave leave a lasting record?](LocalExchange/what-stays-behind.md) One junction implements a prescribed measurement with no sweep or timed reset. A dark exit tests the other two contacts. The hardware still sets the payment. [Proofs and replay](LocalExchange/README.md).
+
 [What can we learn from the part of a wave that leaves?](LocalExchange/what-leaves-the-source.md) A quarter turn and a later energy reading test a receiver of unknown size. A simpler geometric check shows when the first reading is unnecessary. [Proofs, controls and replay](LocalExchange/README.md).
 
 [What would make a meter pay the same amount each time?](LocalExchange/what-one-payment-needs.md) Minimizing the crossing at fixed capacity can force the energy to repeat. A phase test shows how to look for a spread even when the light returns perfectly. [Proofs, controls and replay](LocalExchange/README.md).

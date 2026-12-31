@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can we learn from the part of a wave that leaves?](what-leaves-the-source.md)**
+**[New guide · Can a passing wave leave a lasting record?](what-stays-behind.md)**
+
+Notes 62I–62R connect permanent departure, local memory, the energy of repeated marks and a junction implementing a whole measurement. The guide separates the geometric simplification from the quantum rules still assumed.
+
+**[Previous guide · What can we learn from the part of a wave that leaves?](what-leaves-the-source.md)**
 
 Notes 62A–62H test thermal preparations, count energy changes on unsuccessful trials and derive one-time and two-time bounds that allow arbitrary receiver size.
 
@@ -28,9 +32,11 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 
 [60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md) · [61Q](mixed-ready.md) · [61R](nine-waves.md) · [61S](smallest.md) · [61T](range.md) · [61U](capacity.md) · [61V](one-link.md) · [61W](two-minima.md) · [61X](near-minimum.md) · [61Y](unread.md) · [61Z](half-turn.md) · [62A](shells.md) · [62B](detuned.md) · [62C](failed.md) · [62D](late.md) · [62E](strength.md) · [62F](spectrum.md) · [62G](two-times.md) · [62H](ceiling.md) · [62I](trapped.md) · [62J](release.md) · [62K](marker.md) · [62L](step.md) · [62M](stairs.md) · [62N](prefix.md) · [62O](veil.md) · [62P](junction.md) · [62Q](unlit.md) · [62R](listen.md)
 
-**Next assignment 62S** · Screen whether matching the two contact spectra also forces equal local meter payments. Separate energy stored in the bit from energy carried away, and test what a boundary observer alone can identify.
+**Next assignment 62S** · Use the compensating potential counterexample from 62L and 62Q. Screen which calibrated intervention can separate the bit energy from the line energy when boundary propagation is identical. Test a phase change first.
 
 ## Replay
+
+**31 December 2026 check through 62R.** From [62H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e64231e00d636d64f34b55211ab48c05e2f20be8) through [62R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3cce63e5af27772b96c813dfc06006036078e339), the new programs added 34 tables and ten figures. The complete chapter replay reproduced all 196 tables and 70 figures byte for byte in temporary storage. This checks numerical reproducibility on the recorded stack. No experiment was performed.
 
 Run from the repository root with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. Use an isolated environment. Run each program only in a disposable copy when preserving old tables. The checker uses a private temporary directory.
 
@@ -743,4 +749,4 @@ An orthogonal input and one binary reading replace reconstruction of three separ
 
 [Source 96c5298e](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/96c5298e4574116c7af4bd3868be075d292f2aa5) · [Protocol a971cb20](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a971cb202b3c0021f1eb08981baf792f3fd7a3a2) · [Prior work and test design](listen-protocol.md) · [Program](listen.py) · [Data](listen-data.csv) · [Resolvent checks](listen-tests.csv) · [Refinement](listen-steps.csv) · [Delay scan](listen-series.csv) · [Replay](README.md#replay)
 
-Next step at this checkpoint — Screen whether matching the two contact spectra also forces equal local meter payments. Separate energy stored in the bit from energy carried away, and test what a boundary observer alone can identify.
+Next step at this checkpoint — Use the compensating potential counterexample from 62L and 62Q. Screen which calibrated intervention can separate the bit energy from the line energy when boundary propagation is identical. Test a phase change first.
