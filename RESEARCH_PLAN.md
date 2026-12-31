@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70T.** Screen whether vacuum stability in moving laboratories suffices to remove the slow branch without assuming Maxwell evolution.
+**Current assignment — Note 70U.** Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70S |
+| Criterion | Assessment after 70T |
 |---|---|
-| Proof | [70S](LocalExchange/curlcontact.md) Faraday induction, two divergence constraints and a nonzero first-order local mixed bracket fix the magnetic equal-time weight up to scale. A positive electric contact makes the leading magnetic term stationary. |
-| Simplicity | The squared spatial factor now comes from two curls. The derivative restriction is explicit. |
-| Measurable distinction | [Design](LocalExchange/curlcontact-protocol.md) and [simulations](LocalExchange/curlcontact-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70T](LocalExchange/movingvacuum.md) The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions. |
+| Simplicity | The cone and its dual replace a postulate that the boundary match is maximized. A direct Maxwell calculation remains shorter. |
+| Measurable distinction | [Design](LocalExchange/movingvacuum-protocol.md) and [simulations](LocalExchange/movingvacuum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A superposition of two speeds obeys all these requirements, and the scale stays free.
+**Current limit.** Higher derivative contacts admit a massive counterexample. Field scale, particle occupancy and records remain open.
 
 ## Progress
 
@@ -1368,8 +1368,9 @@
 | [70Q](LocalExchange/fourrays.md) | Can a local transverse response be certified on four lines? | For a positive cone-supported response with squared-curl normalization and stationary leading term, four directions with any three independent suffice to test all visible frequencies at exact saturation. Three can miss a causal slow polarization. |
 | [70R](LocalExchange/skybound.md) | How accurately can a few transverse measurements cover the sky? | For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor. |
 | [70S](LocalExchange/curlcontact.md) | Where does the stationary transverse normalization come from? | Faraday induction, two divergence constraints and a nonzero first-order local mixed bracket fix the magnetic equal-time weight up to scale. A positive electric contact makes the leading magnetic term stationary. |
-| [70T](#from-a-wave-to-a-detector-record) | Screen whether vacuum stability in moving laboratories suffices to remove the slow branch without assuming Maxwell evolution. | Next |
-| [70U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70T](LocalExchange/movingvacuum.md) | Does stability for moving laboratories select the wave law? | The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions. |
+| [70U](#from-a-wave-to-a-detector-record) | Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law. | Next |
+| [70V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5785,7 +5786,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70S.** The squared spatial factor now comes from two curls. The derivative restriction is explicit.
 
-**Next assignment, 70T.** Screen whether vacuum stability in moving laboratories suffices to remove the slow branch without assuming Maxwell evolution.
+**Decision 1117, 31 December 2026.** [70T](LocalExchange/movingvacuum.md) The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions. Higher derivative contacts admit a massive counterexample. Field scale, particle occupancy and records remain open.
+
+**Simplicity check after 70T.** The cone and its dual replace a postulate that the boundary match is maximized. A direct Maxwell calculation remains shorter.
+
+**Next assignment, 70U.** Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law.
 
 ## Define what light could minimize
 
@@ -8222,6 +8227,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70R · Six lines bound the worst hidden direction](LocalExchange/skybound.md)** For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor.
 
 **[70S · What a local curl explains](LocalExchange/curlcontact.md)** Faraday induction, two divergence constraints and a nonzero first-order local mixed bracket fix the magnetic equal-time weight up to scale. A positive electric contact makes the leading magnetic term stationary.
+
+**[70T · How a moving reference rules out slower waves](LocalExchange/movingvacuum.md)** The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions.
 
 ## Decide what survives
 
