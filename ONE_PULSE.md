@@ -3033,6 +3033,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two choices of what to cancel](OpticalStates/twonulls.md) · At the design point the wave overlap is 0.607. Either test alone permits 0.702, while a common classical record permits at most 0.513.
 
+## 685. The price of a perfect dark setting
+
+[The price of a perfect dark setting](OpticalStates/nearzeros.md) · Exact ideal darkness forces a logarithmically divergent cost relative to squared input distance. Two random endpoints match the leading cost and all the click rates.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
