@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56C.** Screen a physical alternative using both quadratures of the field. Test what restrictions on an instantaneous passive reader can force phase blindness without losing relative interference.
+**Current assignment — Note 56D.** Screen the strongest prediction for only the collected ports, using absolute gains and a blank with unknown numbers of hidden modes.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56B](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56C](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -66,14 +66,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 56B |
+| Criterion | Assessment after 56C |
 |---|---|
-| Proof | [Derivation](OpticalStates/beattime-proof.md) and boundary of validity. |
-| Simplicity | Time averaging alone has a measurable cost. A complex intensity reader avoids that cost by supplying a symmetry within the instrument. |
-| Measurable distinction | [Tests](OpticalStates/beattime-check.md) and [results](OpticalStates/beattime-data.csv). |
+| Proof | [Derivation](OpticalStates/blankphase-proof.md) and boundary of validity. |
+| Simplicity | Canonical area plus energy balance explains equal treatment of two quadratures in a passive network. The count prediction adds a quantum vacuum and a calibrated action unit. |
+| Measurable distinction | [Tests](OpticalStates/blankphase-check.md) and [results](OpticalStates/blankphase-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** This is a bound on a common positive timing law. It supplies neither an event nor an action unit.
+**Current limit.** Complete output profiles are essential. An unobserved common arm can hide most of the signal.
 
 ## Progress
 
@@ -864,8 +864,9 @@
 | [55Z](OpticalStates/leastpairs.md) | Can two real components per port follow from the measurement requirements? | Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them. |
 | [56A](OpticalStates/oneanglelaw.md) | Can one fair mixture comparison force quadratic event probabilities? | Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds. |
 | [56B](OpticalStates/beattime.md) | Can a spread of reading times hide common phase and fully retain interference? | For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude. |
-| [56C](#from-a-wave-to-a-detector-record) | Can passivity and energy balance make both quadratures enter on equal terms? | Next |
-| [56D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56C](OpticalStates/blankphase.md) | Can a quarter-turn change the routing of a passive optical device? | Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences. |
+| [56D](#from-a-wave-to-a-detector-record) | How much light must still appear on a blank at the visible outputs when some modes are lost? | Next |
+| [56E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3705,7 +3706,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 56B.** Time averaging alone has a measurable cost. A complex intensity reader avoids that cost by supplying a symmetry within the instrument.
 
-**Next assignment, 56C.** Screen a physical alternative using both quadratures of the field. Test what restrictions on an instantaneous passive reader can force phase blindness without losing relative interference.
+**Seven hundred and thirty-sixth decision, 31 December 2026.** [56C](OpticalStates/blankphase.md) converts a phase-dependent change in routing into an amplifier gain requirement and a conventional quantum noise bound.
+
+**Simplicity check after 56C.** Canonical area plus energy balance explains equal treatment of two quadratures in a passive network. The count prediction adds a quantum vacuum and a calibrated action unit.
+
+**Next assignment, 56D.** Screen the strongest prediction for only the collected ports, using absolute gains and a blank with unknown numbers of hidden modes.
 
 ## Define what light could minimize
 
@@ -5380,6 +5385,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[56A · A fair choice and a balanced mixer](OpticalStates/oneanglelaw.md)** Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds.
 
 **[56B · How much interference does a slow reader lose?](OpticalStates/beattime.md)** For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude.
+
+**[56C · A change of routing predicts light on a blank](OpticalStates/blankphase.md)** Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences.
 
 ## Decide what survives
 

@@ -2917,6 +2917,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [How much interference does a slow reader lose?](OpticalStates/beattime.md) · For adjacent harmonics the shortest positive average that hides a simultaneous turn also keeps the strongest possible beat. At an octave it retains only 57.7% of the amplitude.
 
+## 656. A change of routing predicts light on a blank
+
+[A change of routing predicts light on a blank](OpticalStates/blankphase.md) · Two complete output power profiles bound the required signal gain and, in conventional Gaussian optics, the photon yield on a blank. The bounds are sharp. One missing port can defeat both inferences.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
