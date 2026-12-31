@@ -14,9 +14,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md)
 
-**Next assignment 61N** · Screen whether a paired reference or a randomized probe can estimate the sensitivity fractions and test the order bound efficiently without assuming a known total trace.
+**Next assignment 61O** · Screen both sides of the volume bound, including unexpectedly dark inputs. Check whether delay ordering adds information beyond the determinant on equally spaced pulses.
 
 ## Replay
 
@@ -27,7 +27,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 88 tables and 39 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 91 tables and 40 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -422,3 +422,13 @@ Successive projections explain the loss of coherence and give a shorter proof of
 [Source 0399d79b](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0399d79b65e0a82afa4bd10595defaac085d9a5c) · [Protocol 642eaeee](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/642eaeeefd5a23a2fb276fb55e8efe54c52d27d5) · [Prior work and test design](budget-protocol.md) · [Program](budget.py) · [Data](budget-data.csv) · [Mean-only bound](budget-lag.csv) · [Controls](budget-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a paired reference or a randomized probe can estimate the sensitivity fractions and test the order bound efficiently without assuming a known total trace.
+
+### [61N · A volume bound for a train of flashes](volume.md)
+
+Can a randomized pulse bound every response in a chosen set of modes without a trace calibration? A reference and a random-sign pulse train bound the best response on their selected span without measuring the whole detector trace. A hidden phase defeats the registered upper-only check.
+
+Each new pulse must add a component that the previous pulses cannot cancel. The squared volume is the product of their contributions. The volume bound is sharp for successive distances alone. Extension to an ordered operator on all waveforms is not automatic.
+
+[Source 771002db](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/771002db501e4beffa3c63f10718d7fc362e4c62) · [Protocol 0f4256b2](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0f4256b2deabd95958385571be1d2a4729da7a5e) · [Prior work and test design](volume-protocol.md) · [Program](volume.py) · [Data](volume-data.csv) · [Tests](volume-tests.csv) · [Probes](volume-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen both sides of the volume bound, including unexpectedly dark inputs. Check whether delay ordering adds information beyond the determinant on equally spaced pulses.
