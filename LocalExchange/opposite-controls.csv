@@ -1,0 +1,4 @@
+case,covariance,cross_A,cross_B,mean
+independent,0,0,0,-0.1682509129166
+zero covariance,0,0.05,0.05,-0.1099175795833
+opposite errors,-0.25,0.25,0.25,0.0400824204167
