@@ -3001,6 +3001,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Writing one indicator](OpticalStates/manymarks.md) · Any independent additive writer against Gaussian noise needs at least the Poisson relative entropy in model action units. One occupied coordinate in a bank of indicators attains the leading cost for exact counts at all strengths.
 
+## 677. When the writing stops
+
+[When the writing stops](OpticalStates/lastnoise.md) · Causal feedback reaches the information bound when it runs until the reading. Independent noise after control stops adds a sharp cost for any terminal event, already attained with a single straight threshold.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
