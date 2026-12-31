@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 57S.** Screen the two-turn problem. If both channels receive mean one in every output basis, does the minimum surface fix the two-particle coincidences after a balanced splitter? Compare identical and distinct clocks, electron and photon inputs, and ask which boundary data resolve the difference.
+**Current assignment — Note 57T.** Screen whether the two-turn identity is stable as the surface cost approaches its minimum. Test fast weak phases against conserved winding, energy, measured clock averages and independent counts. Seek a stable alternative if necessary.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57R](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 57S](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can one classical globe explain a qubit?](OpticalStates/what-the-globe-keeps.md) A point on a globe answers every binary question. Three lamps set the sharp contrast limit for arbitrary finite analyzers. [Replay Notes 57H–57P](OpticalStates/README.md#replay).
 
@@ -76,14 +76,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 57R |
+| Criterion | Assessment after 57S |
 |---|---|
-| Proof | [Derivation](OpticalStates/oneturnmatrix-proof.md) and boundary of validity. |
-| Simplicity | A singular point of the filling finds one active row. No Hilbert space of particles is needed for the row bound. |
-| Measurable distinction | [Tests](OpticalStates/oneturnmatrix-check.md) and [results](OpticalStates/oneturnmatrix-data.csv). |
+| Proof | [Derivation](OpticalStates/twoturnmatrix-proof.md) and boundary of validity. |
+| Simplicity | The geometric formula saves reconstructing two overlapping pulses when only the clock integrals are known. |
+| Measurable distinction | [Tests](OpticalStates/twoturnmatrix-check.md) and [results](OpticalStates/twoturnmatrix-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** Winding is imposed. Individual electron counts require a filled reference and quantum statistics. No action conversion factor follows.
+**Current limit.** The filled reference and exchange law are inputs. An ordinary phase ripple spoils the identity.
 
 ## Progress
 
@@ -916,8 +916,9 @@
 | [57P](OpticalStates/blurredglobe.md) | Does imperfect contrast remove the extra cost of a trine? | At the least information needed for all binary directions of contrast γ, the sharp visibility for every finite qubit analyzer is γ√3/2. One fixed trine at γ requires strictly more information, for every positive γ. |
 | [57Q](OpticalStates/twomoments.md) | Can finite precision test the noisy information penalty? | Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical. |
 | [57R](OpticalStates/oneturnmatrix.md) | What does one turn of a mixing surface actually quantize? | One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter. |
-| [57S](#from-a-wave-to-a-detector-record) | Can two turns and every mean determine two-particle interference? | Next |
-| [57T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [57S](OpticalStates/twoturnmatrix.md) | What clock readings determine the two-particle interference? | Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives. |
+| [57T](#from-a-wave-to-a-detector-record) | Can a vanishing extra cost hide a finite error in the clock formula? | Next |
+| [57U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3930,7 +3931,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 57R.** A singular point of the filling finds one active row. No Hilbert space of particles is needed for the row bound.
 
-**Next assignment, 57S.** Screen the two-turn problem. If both channels receive mean one in every output basis, does the minimum surface fix the two-particle coincidences after a balanced splitter? Compare identical and distinct clocks, electron and photon inputs, and ask which boundary data resolve the difference.
+**Seven hundred and seventy-eighth decision, 31 December 2026.** [57S](OpticalStates/twoturnmatrix.md) relates the mean of three electron split probabilities to two clock integrals and the signed mean matrix. A ripple breaks the identity.
+
+**Simplicity check after 57S.** The geometric formula saves reconstructing two overlapping pulses when only the clock integrals are known.
+
+**Next assignment, 57T.** Screen whether the two-turn identity is stable as the surface cost approaches its minimum. Test fast weak phases against conserved winding, energy, measured clock averages and independent counts. Seek a stable alternative if necessary.
 
 ## Define what light could minimize
 
@@ -5689,6 +5694,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[57Q · Two angular averages](OpticalStates/twomoments.md)** Two bounded averages for random orientations detect a strict information excess at every fixed imperfect positive contrast. At 90% contrast a conservative precision budget makes the test impractical.
 
 **[57R · A turn and two receipts](OpticalStates/oneturnmatrix.md)** One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
+
+**[57S · Two turns, two clocks](OpticalStates/twoturnmatrix.md)** Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
 
 ## Decide what survives
 

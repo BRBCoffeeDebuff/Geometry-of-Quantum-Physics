@@ -3085,6 +3085,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A turn and two receipts](OpticalStates/oneturnmatrix.md) · One turn at minimum harmonic cost gives a single output direction. Every signed channel weight is close to those of one direction with a sharp total error bound. A 70/30 split is still simultaneous for the continuous meter.
 
+## 698. Two turns, two clocks
+
+[Two turns, two clocks](OpticalStates/twoturnmatrix.md) · Minimal cost, energy and the mean in every channel basis miss a .32 split-rate difference. A second integral of phase speed gives a three-basis identity for clean two-particle drives.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
