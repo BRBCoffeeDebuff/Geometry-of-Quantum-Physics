@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70A.** Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred.
+**Current assignment — Note 70B.** Screen the infinite-mode limit and construct a stress test for inferring phase symmetry from nearly isotropic data.
 
 ## Current assessment
 
@@ -183,14 +183,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 69Z |
+| Criterion | Assessment after 70A |
 |---|---|
-| Proof | [69Z](LocalExchange/twoshots.md) A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. |
-| Simplicity | One signed count statistic removes the fixed dipole law and gain fit. |
-| Measurable distinction | [Design](LocalExchange/twoshots-protocol.md) and [simulations](LocalExchange/twoshots-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70A](LocalExchange/turnloops.md) For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth. |
+| Simplicity | A finite Fourier argument recovers the rotation action from pair symmetry alone. |
+| Measurable distinction | [Design](LocalExchange/turnloops-protocol.md) and [simulations](LocalExchange/turnloops-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Fresh repetitions and a common visible output mode remain physical requirements.
+**Current limit.** The argument needs exact symmetry on a continuum and a finite span. A dimensionless generator gives no absolute action scale.
 
 ## Progress
 
@@ -1343,8 +1343,9 @@
 | [69X](LocalExchange/compassring.md) | Does the ordinary transverse projection explain the apparent failure? | Ordinary projection permits up to six sevenths reversal. A difference of eight unnormalized counts still vanishes for projected electric dipoles, even with hidden labels. |
 | [69Y](LocalExchange/fivesky.md) | How much hidden space does a nearly uniform reversal require? | Four fixed tensor amplitudes force at least 5.513% relative rms variation in reversed power. Five can give uniform reversal and then encode the spin-two direction sphere. |
 | [69Z](LocalExchange/twoshots.md) | Can two launches reveal hidden dimension without an angular law? | A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. |
-| [70A](#from-a-wave-to-a-detector-record) | Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred. | Next |
-| [70B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70A](LocalExchange/turnloops.md) | Can rotational symmetry of pair intensities alone force a law for loop phases? | For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth. |
+| [70B](#from-a-wave-to-a-detector-record) | Screen the infinite-mode limit and construct a stress test for inferring phase symmetry from nearly isotropic data. | Next |
+| [70C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5682,7 +5683,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 69Z.** One signed count statistic removes the fixed dipole law and gain fit.
 
-**Next assignment, 70A.** Screen what exact rotational symmetry adds to the phase winding. Ask whether it predicts the dimension, hidden overlap law or angular momentum transferred.
+**Decision 1098, 31 December 2026.** [70A](LocalExchange/turnloops.md) For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth. The argument needs exact symmetry on a continuum and a finite span. A dimensionless generator gives no absolute action scale.
+
+**Simplicity check after 70A.** A finite Fourier argument recovers the rotation action from pair symmetry alone.
+
+**Next assignment, 70B.** Screen the infinite-mode limit and construct a stress test for inferring phase symmetry from nearly isotropic data.
 
 ## Define what light could minimize
 
@@ -8081,6 +8086,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[69Y · How flat can four hidden modes look?](LocalExchange/fivesky.md)** Four fixed tensor amplitudes force at least 5.513% relative rms variation in reversed power. Five can give uniform reversal and then encode the spin-two direction sphere.
 
 **[69Z · Two launches can bound a hidden dimension](LocalExchange/twoshots.md)** A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five.
+
+**[70A · When intensity symmetry forces phase symmetry](LocalExchange/turnloops.md)** For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth.
 
 ## Decide what survives
 
