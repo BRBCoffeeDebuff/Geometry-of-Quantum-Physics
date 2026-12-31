@@ -16,6 +16,8 @@ Decompose the coupling into components parallel and perpendicular to the emitted
 
 For an example with nonnegative outgoing energies count center returns, and departures into a band of known minimum energy $\Delta$. Try a conservative joint-rate inequality with no upper bound on hidden energy. Reuse the 62E nominal rates as a comparator with 50,000 launches, two bias tolerances 0.005 and sampling radii 0.01. State the failure when negative detunings are possible. Conventional wave mechanics provides the transfer calculation and quantum mechanics the probability rule.
 
+For the independent continuum check use the known infinite-chain propagator [Eqs. 2.6–2.8 of arXiv 1311.6298](https://arxiv.org/pdf/1311.6298#page=5), with a reflected source of opposite sign to make the boundary node vanish.
+
 ## Search log
 
 ~~~text
@@ -42,4 +44,6 @@ site:arxiv.org energy statistics interaction V Hamiltonian energy change distrib
 "Full statistics of energy conservation in two times" DOI
 "Facchi" "Pascazio" 1110.4216 Zeno time journal article doi
 "Quantum Zeno dynamics: mathematical and physical aspects" DOI
+site:arxiv.org semi-infinite chain tight binding surface site Bessel functions J_n J_{n+2} quantum walk continuous amplitude
+site:arxiv.org continuous-time quantum walks infinite path semi-infinite one-dimensional lattice line Bessel boundary method of images probability amplitudes
 ~~~
