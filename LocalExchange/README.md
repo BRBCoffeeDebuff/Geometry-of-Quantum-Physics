@@ -10,9 +10,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md)
 
-**Next assignment 60Z** · Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
+**Next assignment 61A** · Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.
 
 ## Replay
 
@@ -23,7 +23,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 53 tables and 25 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 55 tables and 26 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -278,3 +278,13 @@ Two axes must accept both full-power choices. Counting the consequences replaces
 [Source 7604955c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7604955cf69301d92519f07bc2e9765ead35658d) · [Protocol b9a97766](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b9a97766e5b1d1b65f446c02c2a60f419260b6ed) · [Prior work and test design](angles-filter-protocol.md) · [Program](angles-filter.py) · [Data](angles-filter-data.csv) · [Checks](angles-filter-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
+
+### [60Z · A gate that remembers a dark instant](profiles.md)
+
+Does the three-rate test survive when the counter reads a time history? The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly.
+
+Convexity extends the geometric proof without discretizing the wave. The alternative classical fit requires added temporal structure and the original occupation distribution. The example has finite mean energy but unbounded peaks. Blocking one required interval tests this particular receiver only.
+
+[Source 71b1118f](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/71b1118fcc42a41fda273686bf7210be4f5c0c72) · [Protocol 29b184b8](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29b184b89429a1b948c36eb0146fe6c762244355) · [Prior work and test design](profiles-protocol.md) · [Program](profiles.py) · [Data](profiles-data.csv) · [Checks](profiles-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.

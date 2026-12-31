@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 60Z.** Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
+**Current assignment — Note 61A.** Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.
 
 ## Current assessment
 
@@ -100,14 +100,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 60Y |
+| Criterion | Assessment after 60Z |
 |---|---|
-| Proof | [60Y](LocalExchange/angles-filter.md) A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
-| Simplicity | Two axes must accept both full-power choices. Counting the consequences replaces thousands of cases. |
-| Measurable distinction | [Design](LocalExchange/angles-filter-protocol.md) and [simulations](LocalExchange/angles-filter-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [60Z](LocalExchange/profiles.md) The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly. |
+| Simplicity | Convexity extends the geometric proof without discretizing the wave. The alternative classical fit requires added temporal structure and the original occupation distribution. |
+| Measurable distinction | [Design](LocalExchange/profiles-protocol.md) and [simulations](LocalExchange/profiles-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A changed temporal response, polarization-sensitive gain or noncomplementary outputs can invalidate the scalar model.
+**Current limit.** The example has finite mean energy but unbounded peaks. Blocking one required interval tests this particular receiver only.
 
 ## Progress
 
@@ -1025,7 +1025,8 @@
 | [60W](LocalExchange/response.md) | Could a classical boundary field pass the two-counter test? | Monotone detectors with nonincreasing probability per intensity obey a classical three-axis bound. A steep response matches every cell of the twelve-setting benchmark. Half power separates this specific fit. |
 | [60X](LocalExchange/filters.md) | Can a finite set of neutral filters defeat every monotone classical counter in 60W? | A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction. |
 | [60Y](LocalExchange/angles-filter.md) | Why can a dimmed field force clicks at other settings? | A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark. |
-| [60Z](#from-a-wave-to-a-detector-record) | Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants. | Next |
+| [60Z](LocalExchange/profiles.md) | Does the three-rate test survive when the counter reads a time history? | The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly. |
+| [61A](#from-a-wave-to-a-detector-record) | Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown. | Next |
 | [60[ onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
@@ -4391,7 +4392,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 60Y.** Two axes must accept both full-power choices. Counting the consequences replaces thousands of cases.
 
-**Next assignment, 60Z.** Screen whether a pulse resolved in time still obeys the geometric inequality. Try receivers requiring light at several different instants.
+**Decision 863, 31 December 2026.** [60Z](LocalExchange/profiles.md) The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly. The example has finite mean energy but unbounded peaks. Blocking one required interval tests this particular receiver only.
+
+**Simplicity check after 60Z.** Convexity extends the geometric proof without discretizing the wave. The alternative classical fit requires added temporal structure and the original occupation distribution.
+
+**Next assignment, 61A.** Screen whether a finite collection of selective shutters can exclude the entire class of monotone temporal receivers when their resolution is unknown.
 
 ## Define what light could minimize
 
@@ -6320,6 +6325,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[60X · Two dimmers expose a limit of the classical imitation](LocalExchange/filters.md)** A classical mixture exactly fits every full and half-power cell on both sides. Quarter power on both sides or unequal filters at 17% and 50% yield certified inequalities violated by the weak quantum prediction.
 
 **[60Y · Why a dim pulse constrains two brighter directions](LocalExchange/angles-filter.md)** A single geometric comparison proves the three-rate inequality for arbitrary monotone scalar detectors and gives tight filter limits. Two million proposed pumps give 99.26% nominal power in the weak benchmark.
+
+**[60Z · A gate that remembers a dark instant](LocalExchange/profiles.md)** The filter inequality survives changing polarization for convex sets of silent profiles. A detector that requires light in three intervals can match every uniform attenuation of the twelve-setting quantum table exactly.
 
 ## Decide what survives
 
