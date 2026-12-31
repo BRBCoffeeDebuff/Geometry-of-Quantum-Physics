@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can interference and full marks come from the same wave?](what-interference-costs.md)**
+**[New guide · How much heat can a wave concentrate?](what-one-receiver-gets.md)**
+
+Notes 67L–67R test what local heat and the full energy budget can reveal. [Full budget](alltheheat.md) · [Reserve bound](reserve.md) · [Two readings](tworeaders.md) · [One reading](opposite.md) · [Many modes](brightest.md) · [Masks](phasemixer.md) · [Random phases](quartermix.md)
+
+**[Previous guide · Can interference and full marks come from the same wave?](what-interference-costs.md)**
 
 Notes 67E–67K compare interference with the energy needed to pay a complete record. [Fluctuations](tiltbudget.md) · [Two marks](twodark.md) · [Two outputs](bothlight.md) · [Failed test](equalfeed.md) · [Refill](refillcap.md) · [Paid records](paidchoice.md) · [Control selection](switchcurve.md)
 
@@ -107,6 +111,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 67S** · Screen whether repeated payments to one randomly chosen output can test arbitrary finite storage and positive absorption in sufficiently many modes.
 
 ## Replay
+
+**31 December 2026 check through 67R.** From [67K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/789245ea7dcf99cdb48fe7610f6aae87d289fedd) through [67R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c949efba524d07f68b1394ae972af777669493b5), seven studies added 30 tables and seven figures. A complete isolated replay through 67O reproduced 661 tables and 197 figures. A second isolated replay of 67P–67R reproduced 14 tables and three figures. Both matched byte for byte. The [guide](what-one-receiver-gets.md) records the meter and phase calibration failures and the combined error budget.
 
 **31 December 2026 check through 67K.** From [67D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/34323687a2349b85da16f23e51756d32e4c0713f) through [67K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1a427ccb1a5386470b81103a170ced4e5e2fea08), seven studies added 40 tables and seven figures. A complete isolated replay through 67G reproduced 619 tables and 189 figures. A second isolated replay of 67H–67K reproduced 26 tables and four figures. Both matched byte for byte. Keep paidpairs.py before tiltbudget.py, which reads paidpairs-records.csv. The [guide](what-interference-costs.md) records the failed meter comparison and the combined error budget.
 

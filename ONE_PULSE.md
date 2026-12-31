@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much heat can a wave concentrate?](LocalExchange/what-one-receiver-gets.md) The hottest receiver gives a test at 50% absorption. A control fools every three-way phase check. [Tests and replay](LocalExchange/README.md).
+
 [Can interference and full marks come from the same wave?](LocalExchange/what-interference-costs.md) One switch and a running count of paid marks give a test even when the pulse energy varies. A clipped-meter version failed. [Tests and replay](LocalExchange/README.md).
 
 [A signal and the energy to write it](LocalExchange/what-a-mark-spends.md) Three full marks cost more than three half payments and one spare unit. A running total catches longer deficits even when every individual launch looks right. [Tests and replay](LocalExchange/README.md).
