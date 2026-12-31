@@ -2909,6 +2909,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Why two real components per path?](OpticalStates/leastpairs.md) · Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them.
 
+## 654. A fair choice and a balanced mixer
+
+[A fair choice and a balanced mixer](OpticalStates/oneanglelaw.md) · Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |

@@ -2,11 +2,11 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 56A.** Screen a comparison of two equal mixtures related by a balanced rotation of real input waves. Test whether it can force quadratic event frequencies before assuming phase planes.
+**Current assignment — Note 56B.** Screen whether a finite distribution of reading times can hide a common phase while preserving interference between two optical frequencies.
 
 ## Current assessment
 
-**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 55Z](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
+**A wave history gives us a useful distance. A detector and a source still need separate physical explanations.** [Read the short guide through 56A](OpticalStates/one-signal.md) or [follow the argument](OpticalStates/chain.md) from a light pulse to two readings. The [holography program](#holography-as-a-core-geometric-question) distinguishes a mathematical filling, physical storage and gravity.
 
 [How far can a surface take us from a wave to one mark?](OpticalStates/what-a-circle-selects.md) A centered real wave of unit length that minimizes the average disk cost on all input circles must respond linearly. Even perfect linearity leaves the physical phase planes open. [Replay Notes 55K–55T](OpticalStates/README.md#replay).
 
@@ -66,14 +66,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 55Z |
+| Criterion | Assessment after 56A |
 |---|---|
-| Proof | [Derivation](OpticalStates/leastpairs-proof.md) and boundary of validity. |
-| Simplicity | The count of pairs follows from dimension economy, a different minimum from surface energy. Extra coordinates are allowed by the wave equation. |
-| Measurable distinction | [Tests](OpticalStates/leastpairs-check.md) and [results](OpticalStates/leastpairs-data.csv). |
+| Proof | [Derivation](OpticalStates/oneanglelaw-proof.md) and boundary of validity. |
+| Simplicity | One mixture rule can replace the power formula. It still assumes the existence of probabilities and access to arbitrary real preparations. |
+| Measurable distinction | [Tests](OpticalStates/oneanglelaw-check.md) and [results](OpticalStates/oneanglelaw-data.csv). |
 | End-to-end explanation | Open. A useful geometry of light histories and a conditional reconstruction of optical probabilities survive. The physical origin of the action unit, individual records, matter interactions and spacetime dynamics remain open. |
 
-**Current limit.** The partner law, quadratic readings and a dimension selection principle remain physical inputs.
+**Current limit.** A small average error can miss a chosen input. Two real dimensions admit an eighth harmonic.
 
 ## Progress
 
@@ -862,8 +862,9 @@
 | [55X](OpticalStates/twotimes.md) | Can two times force a shared phase rule for the entire evolution? | With a fixed real generator and less than a quarter-cycle of maximum rotation, universal power ambiguity at two times forces complex unitary evolution. The limit is sharp. |
 | [55Y](OpticalStates/turntimes.md) | Can randomly timed power tests certify one common turn without a frequency bound? | Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit. |
 | [55Z](OpticalStates/leastpairs.md) | Can two real components per port follow from the measurement requirements? | Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them. |
-| [56A](#from-a-wave-to-a-detector-record) | Can a single mixing angle force the squared law on real preparations? | Next |
-| [56B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [56A](OpticalStates/oneanglelaw.md) | Can one fair mixture comparison force quadratic event probabilities? | Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds. |
+| [56B](#from-a-wave-to-a-detector-record) | Can time averaging alone hide a common phase without a measurable loss of interference? | Next |
+| [56C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -3695,7 +3696,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 55Z.** The count of pairs follows from dimension economy, a different minimum from surface energy. Extra coordinates are allowed by the wave equation.
 
-**Next assignment, 56A.** Screen a comparison of two equal mixtures related by a balanced rotation of real input waves. Test whether it can force quadratic event frequencies before assuming phase planes.
+**Seven hundred and thirty-fourth decision, 31 December 2026.** [56A](OpticalStates/oneanglelaw.md) derives quadratic event probabilities from a single type of preparation comparison, including a pointwise argument for bounded Borel responses.
+
+**Simplicity check after 56A.** One mixture rule can replace the power formula. It still assumes the existence of probabilities and access to arbitrary real preparations.
+
+**Next assignment, 56B.** Screen whether a finite distribution of reading times can hide a common phase while preserving interference between two optical frequencies.
 
 ## Define what light could minimize
 
@@ -5366,6 +5371,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[55Y · What random snapshots tell us about the times between them](OpticalStates/turntimes.md)** Small errors over enough random times constrain a common turn over the whole interval, even if signs were refitted. The instantaneous rate can still disagree without limit.
 
 **[55Z · Why two real components per path?](OpticalStates/leastpairs.md)** Perfectly reachable ports and an indistinguishable partner for every input require at least two real coordinates per port. Equality forces phase planes. One extra coordinate can break them.
+
+**[56A · A fair choice and a balanced mixer](OpticalStates/oneanglelaw.md)** Equal event rates for every perpendicular pair before and after one balanced mixing angle force quadratic probabilities in real dimension at least three. Average errors have sharp dimension-independent bounds.
 
 ## Decide what survives
 
