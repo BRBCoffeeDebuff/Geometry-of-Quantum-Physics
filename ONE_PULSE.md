@@ -3109,6 +3109,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [One fluctuation bounds every full amount](OpticalStates/commonheight.md) · With steady full modes, a conserved total and consistent readings in every basis, twice one output’s standard deviation bounds every full amount from below. Reaching the average fixes all full amounts and the determinant probabilities.
 
+## 704. How much noise can hide unequal amounts?
+
+[How much noise can hide unequal amounts?](OpticalStates/unsteady.md) · The corrected split score can be exactly one with means 1.04 and 0.96. With bounded aligned noise a two-step comparison still forces all means together in the quiet limit.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
