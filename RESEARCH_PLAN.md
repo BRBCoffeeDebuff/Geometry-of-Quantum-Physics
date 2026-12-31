@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70U.** Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law.
+**Current assignment — Note 70V.** Screen which additional assumptions could force the higher correlations of a free field from this two-point result, and isolate what a classical wave ensemble can still reproduce.
 
 ## Current assessment
 
@@ -189,14 +189,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70T |
+| Criterion | Assessment after 70U |
 |---|---|
-| Proof | [70T](LocalExchange/movingvacuum.md) The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions. |
-| Simplicity | The cone and its dual replace a postulate that the boundary match is maximized. A direct Maxwell calculation remains shorter. |
-| Measurable distinction | [Design](LocalExchange/movingvacuum-protocol.md) and [simulations](LocalExchange/movingvacuum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70U](LocalExchange/travelfrequency.md) Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes. |
+| Simplicity | The signed frequency split follows from a linear polynomial and a swap of its indices. |
+| Measurable distinction | [Design](LocalExchange/travelfrequency-protocol.md) and [simulations](LocalExchange/travelfrequency-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Higher derivative contacts admit a massive counterexample. Field scale, particle occupancy and records remain open.
+**Current limit.** This argument starts with quantum correlation functions. It has not derived a universal action or an individual record.
 
 ## Progress
 
@@ -1369,8 +1369,9 @@
 | [70R](LocalExchange/skybound.md) | How accurately can a few transverse measurements cover the sky? | For transverse positive quartic curvature, the peak trace is at most four times the icosahedral six-line mean. Four is optimal and at least six lines are needed for that factor. |
 | [70S](LocalExchange/curlcontact.md) | Where does the stationary transverse normalization come from? | Faraday induction, two divergence constraints and a nonzero first-order local mixed bracket fix the magnetic equal-time weight up to scale. A positive electric contact makes the leading magnetic term stationary. |
 | [70T](LocalExchange/movingvacuum.md) | Does stability for moving laboratories select the wave law? | The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions. |
-| [70U](#from-a-wave-to-a-detector-record) | Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law. | Next |
-| [70V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70U](LocalExchange/travelfrequency.md) | Do the two traveling polarizations have equal vacuum weight? | Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes. |
+| [70V](#from-a-wave-to-a-detector-record) | Screen which additional assumptions could force the higher correlations of a free field from this two-point result, and isolate what a classical wave ensemble can still reproduce. | Next |
+| [70W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5790,7 +5791,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70T.** The cone and its dual replace a postulate that the boundary match is maximized. A direct Maxwell calculation remains shorter.
 
-**Next assignment, 70U.** Screen whether local self response and positivity also fix the signed frequency weights and the phase of each helicity, beyond the cosine law.
+**Decision 1118, 31 December 2026.** [70U](LocalExchange/travelfrequency.md) Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes. This argument starts with quantum correlation functions. It has not derived a universal action or an individual record.
+
+**Simplicity check after 70U.** The signed frequency split follows from a linear polynomial and a swap of its indices.
+
+**Next assignment, 70V.** Screen which additional assumptions could force the higher correlations of a free field from this two-point result, and isolate what a classical wave ensemble can still reproduce.
 
 ## Define what light could minimize
 
@@ -8229,6 +8234,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70S · What a local curl explains](LocalExchange/curlcontact.md)** Faraday induction, two divergence constraints and a nonzero first-order local mixed bracket fix the magnetic equal-time weight up to scale. A positive electric contact makes the leading magnetic term stationary.
 
 **[70T · How a moving reference rules out slower waves](LocalExchange/movingvacuum.md)** The local transverse contacts give an upper frequency moment. Positivity in every subluminal frame gives a matching lower bound, forcing the straight law and the second Maxwell curl on visible transitions.
+
+**[70U · The split between traveling waves](LocalExchange/travelfrequency.md)** Positivity and locality of the magnetic self bracket fix the two traveling weights and the Maxwell two-point matrix up to one common coefficient. A hidden directional bias produces a forbidden response between separated probes.
 
 ## Decide what survives
 
