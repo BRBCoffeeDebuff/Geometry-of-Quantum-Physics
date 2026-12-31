@@ -30,10 +30,12 @@ for a,b,x,y in [(1.,1.,0.,0.),(.8,.75,0.,0.),(.8,.75,.0001,.0001),(.03,.97,0.,0.
             target=np.zeros_like(A)
             if n==m==1:
                 phi=np.array([1.,0.,0.,1.])/np.sqrt(2.)
-                target=a*b*np.outer(phi,phi)
+                target=(1-x)*(1-y)*a*b*(2*np.outer(phi,phi)-np.eye(4))
             h=np.linalg.eigvalsh(A-c*B-target)[-1]
             bad=np.linalg.eigvalsh(A-3*B-target)[-1]
             assert h<1.e-9
+            if n==m==1 and x==y==0:
+                assert abs(h)<1.e-9
             if x==y==0 and (n,m)==((2,1) if a<=b else (1,2)):
                 assert abs(h)<1.e-9 and (c==3 or bad>1.e-7)
             tests.append(dict(method="spectrum",a=a,b=b,x=x,y=y,n=n,m=m,
@@ -75,6 +77,16 @@ for label,cfg in [("primary",(.08,.8,.75,.0001,.0001)),("held",(.37,.54,.93,.002
         rows.append(dict(case=label,mu=u,A=A,B=B,penalty=c,bell=target,
                          bound=max(0.,A-c*B)/(a*b),raw=A-c*B,
                          coarse=max(0.,A-5*B)/(a*b),negativity=max(0.,(A-2*B)/2)))
+# Reproduce the predeclared two-group test, conditional on independent calibration.
+aL,bL,aH,bH=.79,.74,.81,.76
+c=5-2*min(aL,bL)
+A,B=joint(.08,.8,.75,.0001,.0001)
+n=100000
+width2=4+4*c*c
+alpha=np.exp(-2*n*(.040-.003)**2/width2)
+lower=max(0.,A-c*B-.003-np.sqrt(width2*np.log(100)/(2*n)))/(aH*bH)
+print("predicted calibrated score, false rejection cap, illustrative lower",A-c*B,alpha,lower)
+assert alpha<.0061 and lower>.048
 save("two-counters-data",rows)
 save("two-counters-tests",tests)
 fig,(a,b)=figure("two-counters","How much of the emitted Bell component can two counters certify?")
