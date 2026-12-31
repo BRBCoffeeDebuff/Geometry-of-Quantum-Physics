@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70E.** Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests?
+**Current assignment — Note 70F.** Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow.
 
 ## Current assessment
 
@@ -186,14 +186,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70D |
+| Criterion | Assessment after 70E |
 |---|---|
-| Proof | [70D](LocalExchange/sharedtime.md) Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
-| Simplicity | The obstruction is a sum of frequency differences around a loop. |
-| Measurable distinction | [Design](LocalExchange/sharedtime-protocol.md) and [simulations](LocalExchange/sharedtime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70E](LocalExchange/onehistory.md) Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. |
+| Simplicity | Continuity resolves the dynamical question even when the state itself has several possible reconstructions. |
+| Measurable distinction | [Design](LocalExchange/onehistory-protocol.md) and [simulations](LocalExchange/onehistory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A missing cross measurement is different from a verified zero, and long loops can be weak.
+**Current limit.** A weak or omitted mode, mixed preparation or jump can defeat the inference.
 
 ## Progress
 
@@ -1350,8 +1350,9 @@
 | [70B](LocalExchange/cloudloop.md) | What breaks when more and more weak modes carry the response? | Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation. |
 | [70C](LocalExchange/clocklift.md) | Can a time-independent wave equation follow from distances along one history? | Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
 | [70D](LocalExchange/sharedtime.md) | Can every distance look stationary without one common law of time? | Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison. |
-| [70E](#from-a-wave-to-a-detector-record) | Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests? | Next |
-| [70F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70E](LocalExchange/onehistory.md) | Can one moving reference impose the same clock on every preparation? | Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. |
+| [70F](#from-a-wave-to-a-detector-record) | Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow. | Next |
+| [70G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5706,7 +5707,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70D.** The obstruction is a sum of frequency differences around a loop.
 
-**Next assignment, 70E.** Screen a single reference history that spans the states. Can stationary comparisons to it replace all pair and loop tests?
+**Decision 1102, 31 December 2026.** [70E](LocalExchange/onehistory.md) Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat. A weak or omitted mode, mixed preparation or jump can defeat the inference.
+
+**Simplicity check after 70E.** Continuity resolves the dynamical question even when the state itself has several possible reconstructions.
+
+**Next assignment, 70F.** Screen a replacement for finite rank by a finite range of frequencies in the measured matches. Test a continuum of modes and check which spacetime symmetries follow.
 
 ## Define what light could minimize
 
@@ -8113,6 +8118,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70C · A clock law from distances between times](LocalExchange/clocklift.md)** Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels.
 
 **[70D · Can three steady clocks disagree?](LocalExchange/sharedtime.md)** Three histories in three modes can pass every two-time pair check yet have no common generator. One phase rate per independent cycle completes the exact comparison.
+
+**[70E · One moving reference can impose a common clock](LocalExchange/onehistory.md)** Exact stationary matches to one finite spanning reference force every continuous pure probe in its span to follow the same generator. Frequency gaps may repeat.
 
 ## Decide what survives
 
