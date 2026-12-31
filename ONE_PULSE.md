@@ -3257,6 +3257,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Two tests with hidden phases](OpticalStates/mixedport.md) · Full and partial recombination sharply bound the reported movement for small leaks even with arbitrary mixed states. Exact darkness permits only the original wave or one path.
 
+## 741. When a meter needs too many runs
+
+[When a meter needs too many runs](OpticalStates/pricegap.md) · An independent bound rules out the earlier floor in the failed region. The eight-path price lies strictly between 0.069568 and 0.070516 at the selected point.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
