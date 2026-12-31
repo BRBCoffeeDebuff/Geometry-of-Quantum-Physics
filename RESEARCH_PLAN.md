@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 63Q.** Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical.
+**Current assignment — Note 63R.** Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples.
 
 ## Current assessment
 
@@ -118,14 +118,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 63P |
+| Criterion | Assessment after 63Q |
 |---|---|
-| Proof | [63P](LocalExchange/quadrature.md) One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. |
-| Simplicity | Frequency sign recovers the missing quadrature, provided delays act on the optical carrier. |
-| Measurable distinction | [Design](LocalExchange/quadrature-protocol.md) and [simulations](LocalExchange/quadrature-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [63Q](LocalExchange/closest.md) Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. |
+| Simplicity | The minimum loses how the alternatives fit together at each total frequency. The full calculation agrees with conventional quantum mechanics. |
+| Measurable distinction | [Design](LocalExchange/closest-protocol.md) and [simulations](LocalExchange/closest-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An entire ideal scan and a finite precision instrument have different capabilities. No rule for elementary detector payments follows.
+**Current limit.** A weighted family of angles survives, with its spectral probabilities supplied. This resolves neither the origin of the weights nor individual records or action spacing.
 
 ## Progress
 
@@ -1112,8 +1112,9 @@
 | [63N](LocalExchange/twobands.md) | Can a fixed number of returns recover the phase of two separated frequency bands? | With two equal flat bands the first copy count exposing a relative sign exceeds the separation in band widths by the smallest possible positive amount. No fixed number works universally, even for pure positive-frequency pulses. |
 | [63O](LocalExchange/coherence.md) | Do relative timestamps and passive delays exhaust the information in every measurement without a clock? | Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities. |
 | [63P](LocalExchange/quadrature.md) | Can positive frequency replace the second phase plate, and at what delay cost? | One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff. |
-| [63Q](#from-a-wave-to-a-detector-record) | Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical. | Next |
-| [63R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [63Q](LocalExchange/closest.md) | Can the shortest distance between time-shifted waves predict what a receiver can tell? | Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. |
+| [63R](#from-a-wave-to-a-detector-record) | Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples. | Next |
+| [63S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4763,7 +4764,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 63P.** Frequency sign recovers the missing quadrature, provided delays act on the optical carrier.
 
-**Next assignment, 63Q.** Screen whether minimizing waveform distance over unknown time translations predicts the accessible information, keeping both power spectra identical.
+**Decision 932, 31 December 2026.** [63Q](LocalExchange/closest.md) Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%. A weighted family of angles survives, with its spectral probabilities supplied. This resolves neither the origin of the weights nor individual records or action spacing.
+
+**Simplicity check after 63Q.** The minimum loses how the alternatives fit together at each total frequency. The full calculation agrees with conventional quantum mechanics.
+
+**Next assignment, 63R.** Screen whether independent preparation and consistent grouping of spectral intervals fix the weights of total-frequency sectors without assuming a quadratic detection law. Compare the earlier optical reconstruction and retain counterexamples.
 
 ## Define what light could minimize
 
@@ -6830,6 +6835,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[63O · Which frequencies stay coherent?](LocalExchange/coherence.md)** Independent delay scans and relative arrivals separate exactly the states distinguishable by any invariant receiver. Connected coherence differences suffice for three-copy recovery. A filled power spectrum alone permits arbitrarily long ambiguities.
 
 **[63P · One phase setting and the cost of a short scan](LocalExchange/quadrature.md)** One real delay scan per channel suffices at positive frequencies. Finite scans can be arbitrarily insensitive, or exactly blind without an upper cutoff.
+
+**[63Q · Equal shortest distances give unequal decisions](LocalExchange/closest.md)** Two waveform changes have identical power spectra and exactly equal minimum time-and-phase distance. On two pulses without a launch clock the best decisions score 50% and about 71.81%.
 
 ## Decide what survives
 
