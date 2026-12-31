@@ -3049,6 +3049,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [A three-lamp test of the sphere](OpticalStates/sixtrine.md) · Six input directions give a sharp score ceiling of 0.2500 for every reader of the cosine record. The ideal trine gives 0.2887. Counting invalid trials makes high efficiency essential.
 
+## 689. Three disks for three outputs
+
+[Three disks for three outputs](OpticalStates/threecircles.md) · Three disks intersect exactly when the classical hemisphere can reproduce a three-output qubit analyzer. A separating triangle supplies at most six test inputs.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
