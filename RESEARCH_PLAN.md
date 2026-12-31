@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 65J.** Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock?
+**Current assignment — Note 65K.** Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat.
 
 ## Current assessment
 
@@ -146,14 +146,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 65I |
+| Criterion | Assessment after 65J |
 |---|---|
-| Proof | [65I](LocalExchange/relaylimit.md) Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
-| Simplicity | Three group weights tighten the long-run bound. The additional direction improves a task but adds a physical degree of freedom. |
-| Measurable distinction | [Design](LocalExchange/relaylimit-protocol.md) and [simulations](LocalExchange/relaylimit-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [65J](LocalExchange/missingheat.md) The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
+| Simplicity | Separating the two paths with the same spent energy explains which phase can continue to the next pulse. |
+| Measurable distinction | [Design](LocalExchange/missingheat-protocol.md) and [simulations](LocalExchange/missingheat-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact optimum remains open. The registered experiment cannot resolve the small improvement and assumes complete capture.
+**Current limit.** A phase report does not determine an amount of stored energy. Further access to the escaping system or another clock changes the model.
 
 ## Progress
 
@@ -1185,8 +1185,9 @@
 | [65G](LocalExchange/clockreuse.md) | Can an unchanged ladder keep reading phase indefinitely? | With a two-level reference and secret independent signs, the best cumulative contrast grows as the square root of the number of pulses. The clock populations can stay exactly unchanged. |
 | [65H](LocalExchange/nextsign.md) | Can each pulse supply the phase for the next one? | Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs. |
 | [65I](LocalExchange/relaylimit.md) | What can an arbitrarily long train of adjacent comparisons sustain? | Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%. |
-| [65J](#from-a-wave-to-a-detector-record) | Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock? | Next |
-| [65K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [65J](LocalExchange/missingheat.md) | Can phase measurements force an amount of stored energy? | The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. |
+| [65K](#from-a-wave-to-a-detector-record) | Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat. | Next |
+| [65L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5022,7 +5023,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 65I.** Three group weights tighten the long-run bound. The additional direction improves a task but adds a physical degree of freedom.
 
-**Next assignment, 65J.** Screen what remains of the sign limits with arbitrary discarded energy. Can two receivers settle identical signs and store different amounts, even with a calibrated clock?
+**Decision 977, 31 December 2026.** [65J](LocalExchange/missingheat.md) The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units. A phase report does not determine an amount of stored energy. Further access to the escaping system or another clock changes the model.
+
+**Simplicity check after 65J.** Separating the two paths with the same spent energy explains which phase can continue to the next pulse.
+
+**Next assignment, 65K.** Screen whether a measurement of total energy and the final clock can bound the energy retained in a single event without spoiling the phase comparison. Include finite resolution and escaping heat.
 
 ## Define what light could minimize
 
@@ -7179,6 +7184,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[65H · Each pulse can supply the phase for its successor](LocalExchange/nextsign.md)** Two immediate comparisons on three pulses allow 72.00% mean accuracy. A stationary initial memory still permits 69.24% indefinitely on relative signs.
 
 **[65I · An internal direction improves the sustained comparison](LocalExchange/relaylimit.md)** Two directions at each of two energies beat the best repeated angle. An exact example reaches 69.317% accuracy and the long-run ceiling for general memory is 70.20%.
+
+**[65J · Identical phase histories can hide different stored energies](LocalExchange/missingheat.md)** The original and adjacent sign limits survive energy loss with only one persistent gap. The complete observed histories and continuing clock can agree when the stored energies are 1, .25 or zero in gap units.
 
 ## Decide what survives
 
