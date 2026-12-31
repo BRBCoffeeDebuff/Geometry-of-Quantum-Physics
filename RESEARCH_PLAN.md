@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 66F.** Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses.
+**Current assignment — Note 66G.** Screen a passive resonant absorber driven by an actual incoming wave packet. Compare equal-action pulses of different shape, track outgoing energy and test whether the receiver can select and retain one mark without a prescribed timing gate.
 
 ## Current assessment
 
@@ -154,14 +154,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 66E |
+| Criterion | Assessment after 66F |
 |---|---|
-| Proof | [66E](LocalExchange/tiltedblank.md) A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. |
-| Simplicity | Reversing the triangle exposes one imitation. A weighted mean of three readings bounds the cost of imitating both orientations. |
-| Measurable distinction | [Design](LocalExchange/tiltedblank-protocol.md) and [simulations](LocalExchange/tiltedblank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [66F](LocalExchange/samecontact.md) A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. |
+| Simplicity | One repeated command and one final reading suffice to test steady relaxation. A spectral bound prices the additional receiver states. |
+| Measurable distinction | [Design](LocalExchange/samecontact-protocol.md) and [simulations](LocalExchange/samecontact-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A visible blank does not certify equilibrium. The constructed receivers assume arbitrary Gibbs-preserving contacts.
+**Current limit.** Both mechanisms use supplied energy levels and a thermal blank. A bath can raise the symbol even with no light.
 
 ## Progress
 
@@ -1215,8 +1215,9 @@
 | [66C](LocalExchange/secondport.md) | Can a single final port expose coherent geometry in a thermal receiver? | A protected stochastic blank scores at most one third for the second mark in three cyclic orders. An energy-conserving coherent model scores .35902 with a 32-level bath. |
 | [66D](LocalExchange/pricedport.md) | How large a charge can a coherent three-setting receiver raise? | With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875. |
 | [66E](LocalExchange/tiltedblank.md) | How much hidden bias can imitate the three final symbols? | A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp. |
-| [66F](#from-a-wave-to-a-detector-record) | Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses. | Next |
-| [66G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [66F](LocalExchange/samecontact.md) | Can a fixed thermal contact write the same mark as a programmed swap? | A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. |
+| [66G](#from-a-wave-to-a-detector-record) | Screen a passive resonant absorber driven by an actual incoming wave packet. Compare equal-action pulses of different shape, track outgoing energy and test whether the receiver can select and retain one mark without a prescribed timing gate. | Next |
+| [66H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5144,7 +5145,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 66E.** Reversing the triangle exposes one imitation. A weighted mean of three readings bounds the cost of imitating both orientations.
 
-**Next assignment, 66F.** Screen and test the effect of replacing each programmed swap by constant symmetric thermal relaxation. Compare one and two identical pulses.
+**Decision 999, 31 December 2026.** [66F](LocalExchange/samecontact.md) A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states. Both mechanisms use supplied energy levels and a thermal blank. A bath can raise the symbol even with no light.
+
+**Simplicity check after 66F.** One repeated command and one final reading suffice to test steady relaxation. A spectral bound prices the additional receiver states.
+
+**Next assignment, 66G.** Screen a passive resonant absorber driven by an actual incoming wave packet. Compare equal-action pulses of different shape, track outgoing energy and test whether the receiver can select and retain one mark without a prescribed timing gate.
 
 ## Define what light could minimize
 
@@ -7345,6 +7350,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[66D · How many ways can a mark store the same energy?](LocalExchange/pricedport.md)** With a two-dimensional blank the thermal activation cap must exceed .84530 to beat one third. At a gap of kBT log 3, three states per symbol and a growing bath attain .34875.
 
 **[66E · Can a slightly biased blank imitate all six orders?](LocalExchange/tiltedblank.md)** A protected stochastic receiver matches every terminal probability of the .90 trine for just .000954 nats of hidden preparation bias. This cost is sharp.
+
+**[66F · Press the same button twice](LocalExchange/samecontact.md)** A matched exchange drops from 45% marked to 9% on repetition. Under a fixed symmetric thermal generator the rate cannot fall from a thermal blank. The three-setting threshold also costs more states.
 
 ## Decide what survives
 
