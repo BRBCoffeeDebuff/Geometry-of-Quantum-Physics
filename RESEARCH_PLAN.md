@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 64H.** Screen the minimum mean incident energy for two settings when meters may discard arbitrary amounts locally. Use the observed energy distributions and allow the incident wave to fluctuate.
+**Current assignment — Note 64I.** Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch.
 
 ## Current assessment
 
@@ -122,14 +122,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 64G |
+| Criterion | Assessment after 64H |
 |---|---|
-| Proof | [64G](LocalExchange/doublepass.md) For faithfully read continuous wave energies the long minus threshold implies a short coincidence. Ordinary coherent counting exceeds the resulting probability bound by 0.475 in the example. |
-| Simplicity | Factoring the repeated arm removes all assumptions about the source spectrum, its maximum energy and independence of the arms. |
-| Measurable distinction | [Design](LocalExchange/doublepass-protocol.md) and [simulations](LocalExchange/doublepass-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [64H](LocalExchange/minpower.md) Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. |
+| Simplicity | A single square gives the linear test. Sorting the observed distributions gives the best possible bound from those two summaries. |
+| Measurable distinction | [Design](LocalExchange/minpower-protocol.md) and [simulations](LocalExchange/minpower-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Independent Poisson detectors on a classical wave reproduce the coherent counting prediction. The inequality tests the readout premise and the matched arm.
+**Current limit.** This requires independent upper calibration of the incident energy and true retained energy at each port. An avalanche count cannot supply that calibration.
 
 ## Progress
 
@@ -1133,8 +1133,9 @@
 | [64E](LocalExchange/oneprize.md) | Can one launch score check the count law, silent energy and amount together? | Under the joint delay assumptions a single extremal score fixes the Poisson count law, excludes silent energy and fixes the action per mark in the total-record representation. |
 | [64F](LocalExchange/hardcap.md) | Can a fixed energy allowance per launch produce the same joint record? | Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches. |
 | [64G](LocalExchange/doublepass.md) | Can a random continuous wave supply every measured output energy at two settings? | For faithfully read continuous wave energies the long minus threshold implies a short coincidence. Ordinary coherent counting exceeds the resulting probability bound by 0.475 in the example. |
-| [64H](#from-a-wave-to-a-detector-record) | Screen the minimum mean incident energy for two settings when meters may discard arbitrary amounts locally. Use the observed energy distributions and allow the incident wave to fluctuate. | Next |
-| [64I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [64H](LocalExchange/minpower.md) | How much energy must a continuous wave bring if meters can discard arbitrarily? | Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. |
+| [64I](#from-a-wave-to-a-detector-record) | Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch. | Next |
+| [64J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4854,7 +4855,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 64G.** Factoring the repeated arm removes all assumptions about the source spectrum, its maximum energy and independence of the arms.
 
-**Next assignment, 64H.** Screen the minimum mean incident energy for two settings when meters may discard arbitrary amounts locally. Use the observed energy distributions and allow the incident wave to fluctuate.
+**Decision 949, 31 December 2026.** [64H](LocalExchange/minpower.md) Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111. This requires independent upper calibration of the incident energy and true retained energy at each port. An avalanche count cannot supply that calibration.
+
+**Simplicity check after 64H.** A single square gives the linear test. Sorting the observed distributions gives the best possible bound from those two summaries.
+
+**Next assignment, 64I.** Screen whether a finite local store with recharge can evade the two-setting energy cost across many launches. Track quiet periods, discarded energy, work and recovery without assuming a reset after each launch.
 
 ## Define what light could minimize
 
@@ -6955,6 +6960,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[64F · A fixed budget leaves no fluctuating energy](LocalExchange/hardcap.md)** Variance consistency at one delay with a proportional energy cap on every descendant forces deterministic retained energy. The reference coherent law exceeds even a generous fixed cap on 40.22% of launches.
 
 **[64G · A delay test with arbitrary input fluctuations](LocalExchange/doublepass.md)** For faithfully read continuous wave energies the long minus threshold implies a short coincidence. Ordinary coherent counting exceeds the resulting probability bound by 0.475 in the example.
+
+**[64H · How much must reach a meter that can waste energy?](LocalExchange/minpower.md)** Even arbitrary loss in each port leaves a sharp minimum incident mean. At 85% capture the finite-band example requires at least 1.246 from a continuous-wave supply of mean 1.111.
 
 ## Decide what survives
 
