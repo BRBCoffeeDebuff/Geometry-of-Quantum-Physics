@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62N.** Screen whether infinitely many weakening bits can each eventually read correctly at finite total energy. Test the threshold and distinguish local from global completion.
+**Current assignment — Note 62O.** Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits.
 
 ## Current assessment
 
@@ -112,14 +112,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62M |
+| Criterion | Assessment after 62N |
 |---|---|
-| Proof | [62M](LocalExchange/stairs.md) A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count. |
-| Simplicity | Each site owes the sum of the remaining bit energies. A single standing-wave test replaces propagation of all spin configurations. |
-| Measurable distinction | [Design](LocalExchange/stairs-protocol.md) and [simulations](LocalExchange/stairs-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62N](LocalExchange/prefix.md) Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
+| Simplicity | One half-line inequality tests every finite truncation and the infinite limit. |
+| Measurable distinction | [Design](LocalExchange/prefix-protocol.md) and [simulations](LocalExchange/prefix-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result depends on the reversible crossing rule, the bounded band and a ready array. A row of expensive bits cannot be extrapolated to unlimited length.
+**Current limit.** Infinitely many initialized, isolated bits with vanishing gaps cost more in preparation than the model accounts for. The record has no fixed nonzero spacing.
 
 ## Progress
 
@@ -1077,8 +1077,9 @@
 | [62K](LocalExchange/marker.md) | Can a passing wave leave one local bit set? | A standard reversible gate on one bond leaves a readable memory while the nearby sites empty. Reflection can erase the mark. |
 | [62L](LocalExchange/step.md) | How much energy can one lasting mark cost? | For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading. |
 | [62M](LocalExchange/stairs.md) | Can individually affordable copies trap the wave together? | A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count. |
-| [62N](#from-a-wave-to-a-detector-record) | Screen whether infinitely many weakening bits can each eventually read correctly at finite total energy. Test the threshold and distinguish local from global completion. | Next |
-| [62O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62N](LocalExchange/prefix.md) | Can every finite group of bits settle at finite total energy? | Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
+| [62O](#from-a-wave-to-a-detector-record) | Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits. | Next |
+| [62P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4609,7 +4610,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62M.** Each site owes the sum of the remaining bit energies. A single standing-wave test replaces propagation of all spin configurations.
 
-**Next assignment, 62N.** Screen whether infinitely many weakening bits can each eventually read correctly at finite total energy. Test the threshold and distinguish local from global completion.
+**Decision 903, 31 December 2026.** [62N](LocalExchange/prefix.md) Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. Infinitely many initialized, isolated bits with vanishing gaps cost more in preparation than the model accounts for. The record has no fixed nonzero spacing.
+
+**Simplicity check after 62N.** One half-line inequality tests every finite truncation and the infinite limit.
+
+**Next assignment, 62O.** Screen whether the infinite array can hide the coherence of two input alternatives from every fixed finite observer while a reversible experiment can still retrieve it. Compare paid and degenerate bits.
 
 ## Define what light could minimize
 
@@ -6618,6 +6623,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62L · When the energy of a mark traps the wave](LocalExchange/step.md)** For a flip on bond m the sharp gap limit in hopping units is 2 − 2 cos(π/(2m+1)). Equality still permits eventual reliable reading.
 
 **[62M · Two affordable marks can fail together](LocalExchange/stairs.md)** A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count.
+
+**[62N · What an endless row can remember](LocalExchange/prefix.md)** Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4.
 
 ## Decide what survives
 
