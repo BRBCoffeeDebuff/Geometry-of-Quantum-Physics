@@ -6,9 +6,9 @@ We watch an initially empty receiver draw energy from a neighboring source. Whic
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md)
 
-**Next assignment 60H** · Compare the two fastest contacts with a common measured source oscillation and independently calibrated contact response. [Starting literature and earlier failures](what-a-contact-fixes.md#what-is-still-missing).
+**Next assignment 60I** · Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
 
 ## Replay
 
@@ -19,7 +19,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 15 tables and seven figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 17 tables and 8 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. The scripts share only the output conventions in [common.py](common.py). All times use the stated inverse angular frequency, and energies are relative to the initially empty receiver. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -94,3 +94,13 @@ The two-step sine law fails at higher distances. A polynomial approximation repl
 [Source 5171a1bb](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5171a1bbbf0a77991433921173aafe119bfc0186) · [Protocol 93389787](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/93389787e3afd91c024d0f9696a3a3597acfb8b9) · [Prior work and test design](race-protocol.md) · [Program](race.py) · [Data](race-data.csv) · [Controls](race-tests.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen whether a measured source oscillation and a stationary resonant contact can tie the allowed energy step to that oscillation without assuming a quantum of action.
+
+### [60H · One pitch still allows a fork](carrier.md)
+
+Can one resonant carrier remove the fast fork? A single resonant carrier and all common drive and clock controls leave two fastest contacts with different distributions of a separately conserved reading.
+
+One three-dimensional evolution explains every common-control mean. Resolving a pair of hidden levels distinguishes the contacts. The meter is an independent additive charge. Equating it with physical energy already needs an energy–clock relation.
+
+[Source 3f99bac5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f99bac5b94ec55fa89de5e04ed884acff718f5b) · [Protocol 384ce0d5](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/384ce0d54da41c2f885d5b93360d9ca66dc8f671) · [Prior work and test design](carrier-protocol.md) · [Program](carrier.py) · [Data](carrier-data.csv) · [Controls](carrier-tests.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen whether one factorized exchange operator at a carrier forces one meter increment, and how to recognize weaker sufficient conditions.
