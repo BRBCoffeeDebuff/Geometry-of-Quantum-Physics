@@ -16,6 +16,10 @@ Use one charged level per label and an arbitrary blank with at least two levels 
 
 Use 300,000 independent launches, seed 66004, with the same one terminal score as 66C. At the larger gap test the nondegenerate-mark assumption. Set the threshold from the analytic limits before simulation. Require combined adverse bias .005. Quantify separately whether the model exceeds one third under those allowances. No optimization on trial data.
 
+## Fixed decision after the derivation and before trials
+
+At the larger gap and blank dimension at least two, the single physical state per mark null has ceiling $11/72$. Reject it for mean above .20. On the same 300,000 trine launches also test the independently motivated protected stochastic ceiling $1/3$ for mean above $1/3+.0075$. Use a union bound for both decisions and keep failed trials at zero. The separate condition about the size of the blank must be calibrated for the first test. The second admits arbitrary hidden size. The ladder scans, dephasing and numerical optimizations are controls. No claim about the precise gap is possible without calibrated multiplicity.
+
 ## Search log
 
 ~~~text
