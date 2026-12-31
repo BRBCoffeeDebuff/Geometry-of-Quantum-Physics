@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 70C.** Screen a direct application to time and space. Test if clock distances alone imply a unitary generator and whether the same reasoning permits isotropic propagation.
+**Current assignment — Note 70D.** Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test.
 
 ## Current assessment
 
@@ -183,14 +183,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 70B |
+| Criterion | Assessment after 70C |
 |---|---|
-| Proof | [70B](LocalExchange/cloudloop.md) Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation. |
-| Simplicity | The distinction is between a distance and an oriented area of the same three points. |
-| Measurable distinction | [Design](LocalExchange/cloudloop-protocol.md) and [simulations](LocalExchange/cloudloop-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [70C](LocalExchange/clocklift.md) Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
+| Simplicity | Pair geometry supplies the existence of autonomous wave motion under explicit hypotheses, without selecting the spectrum or the shortest path. |
+| Measurable distinction | [Design](LocalExchange/clocklift-protocol.md) and [simulations](LocalExchange/clocklift-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fixed bound on the number of amplitudes is stronger than a bound on mean occupation.
+**Current limit.** One history does not fix a common dynamics for different preparations. Exact isotropic position dependence cannot have nonconstant finite rank in an open region.
 
 ## Progress
 
@@ -1345,8 +1345,9 @@
 | [69Z](LocalExchange/twoshots.md) | Can two launches reveal hidden dimension without an angular law? | A matched-direction fringe and two repeated readings bound both response dimensions despite stable unequal arms. A phase slip can make one amplitude pass for five. |
 | [70A](LocalExchange/turnloops.md) | Can rotational symmetry of pair intensities alone force a law for loop phases? | For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth. |
 | [70B](LocalExchange/cloudloop.md) | What breaks when more and more weak modes carry the response? | Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation. |
-| [70C](#from-a-wave-to-a-detector-record) | Screen a direct application to time and space. Test if clock distances alone imply a unitary generator and whether the same reasoning permits isotropic propagation. | Next |
-| [70D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [70C](LocalExchange/clocklift.md) | Can a time-independent wave equation follow from distances along one history? | Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. |
+| [70D](#from-a-wave-to-a-detector-record) | Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test. | Next |
+| [70E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5692,7 +5693,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 70B.** The distinction is between a distance and an oriented area of the same three points.
 
-**Next assignment, 70C.** Screen a direct application to time and space. Test if clock distances alone imply a unitary generator and whether the same reasoning permits isotropic propagation.
+**Decision 1100, 31 December 2026.** [70C](LocalExchange/clocklift.md) Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels. One history does not fix a common dynamics for different preparations. Exact isotropic position dependence cannot have nonconstant finite rank in an open region.
+
+**Simplicity check after 70C.** Pair geometry supplies the existence of autonomous wave motion under explicit hypotheses, without selecting the spectrum or the shortest path.
+
+**Next assignment, 70D.** Screen whether several stationary histories must share one generator when only a subset of cross comparisons is available. Seek a minimal false positive and a finite tolerance test.
 
 ## Define what light could minimize
 
@@ -8095,6 +8100,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[70A · When intensity symmetry forces phase symmetry](LocalExchange/turnloops.md)** For a continuous finite-dimensional family, exact rotational symmetry of pair probabilities forces unitary rotations on the span. With reversal winding this implies at least five modes and mean squared match at most one fifth.
 
 **[70B · Two oscillators can hide the orientation of a triangle](LocalExchange/cloudloop.md)** Two records can agree on every pair intensity yet differ by .866 radians when a triangle turns. Finite approximations keep this difference with arbitrarily small pair errors at bounded mean excitation.
+
+**[70C · A clock law from distances between times](LocalExchange/clocklift.md)** Exact stationarity of finite-rank pure-state matches implies one fixed frequency generator on a history. Stationarity alone fails for an oscillator with infinitely many levels.
 
 ## Decide what survives
 
