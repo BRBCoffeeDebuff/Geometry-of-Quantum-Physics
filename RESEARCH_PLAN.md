@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 62P.** Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives.
+**Current assignment — Note 62Q.** Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions.
 
 ## Current assessment
 
@@ -112,14 +112,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 62O |
+| Criterion | Assessment after 62P |
 |---|---|
-| Proof | [62O](LocalExchange/veil.md) For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. |
-| Simplicity | A single probability of a missing record replaces an optimization over all final binary measurements. |
-| Measurable distinction | [Design](LocalExchange/veil-protocol.md) and [simulations](LocalExchange/veil-data.csv) with established wave dynamics. No departure from quantum mechanics. |
+| Proof | [62P](LocalExchange/junction.md) Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. |
+| Simplicity | One scalar propagation supplies all time dependence, even with a spectator reference. The hidden race and a timed sweep drop out of this implementation. |
+| Measurable distinction | [Design](LocalExchange/junction-protocol.md) and [simulations](LocalExchange/junction-data.csv) with established wave dynamics. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Discarding position can hide a trapped component. Losing access to phase does not produce one actual outcome.
+**Current limit.** Input maps, discrete memories and the quantum probability rule are assumed. A fixed energy is not a derivation of action spacing.
 
 ## Progress
 
@@ -1079,8 +1079,9 @@
 | [62M](LocalExchange/stairs.md) | Can individually affordable copies trap the wave together? | A finite matrix counts trapped modes for any list of nonnegative costs. Equal consecutive costs have a critical value asymptotic to 7.83735 divided by the cube of the count. |
 | [62N](LocalExchange/prefix.md) | Can every finite group of bits settle at finite total energy? | Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4. |
 | [62O](LocalExchange/veil.md) | Which missing record hides the phase of a superposition? | For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch. |
-| [62P](#from-a-wave-to-a-detector-record) | Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives. | Next |
-| [62Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [62P](LocalExchange/junction.md) | Can the same static junction give the output weights and a common energy payment? | Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. |
+| [62Q](#from-a-wave-to-a-detector-record) | Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions. | Next |
+| [62R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -4619,7 +4620,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 62O.** A single probability of a missing record replaces an optimization over all final binary measurements.
 
-**Next assignment, 62P.** Screen whether a symmetric junction can generate a definite common mark energy and the squared branching weights in one autonomous experiment. Remove the symmetry and test what survives.
+**Decision 905, 31 December 2026.** [62P](LocalExchange/junction.md) Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port. Input maps, discrete memories and the quantum probability rule are assumed. A fixed energy is not a derivation of action spacing.
+
+**Simplicity check after 62P.** One scalar propagation supplies all time dependence, even with a spectator reference. The hidden race and a timed sweep drop out of this implementation.
+
+**Next assignment, 62Q.** Screen whether preserving all the dark preparations forces matched contacts. Seek a converse, a finite test using the trine and a counterexample with redundant directions.
 
 ## Define what light could minimize
 
@@ -6632,6 +6637,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[62N · What an endless row can remember](LocalExchange/prefix.md)** Every fixed group can settle with finite total energy while the entire row has zero completion probability at each finite time. The inverse-square remaining budget has critical coefficient 1/4.
 
 **[62O · The first missing bit bounds recoverable phase](LocalExchange/veil.md)** For equal opposite inputs and coherent access to position, the best probability difference is the square root of the chance the first inaccessible bit is still blank in the writing branch.
+
+**[62P · One junction can implement a whole measurement](LocalExchange/junction.md)** Matched leads and preassigned contact maps give a single no-mark probability for the entire instrument, with one common energy per raised bit. Changing one cost can light a different dark port.
 
 ## Decide what survives
 
