@@ -16,9 +16,9 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[Short guide · Does the quickest wave always pay the same amount?](what-a-contact-fixes.md)**
 
-[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md)
+[60A](fork.md) · [60B](reach.md) · [60C](alignment.md) · [60D](angles.md) · [60E](fastest.md) · [60F](early.md) · [60G](race.md) · [60H](carrier.md) · [60I](cross.md) · [60J](forecast.md) · [60K](scramble.md) · [60L](prism.md) · [60M](bases.md) · [60N](continuous.md) · [60O](idler.md) · [60P](paired.md) · [60Q](fading.md) · [60R](weights.md) · [60S](mismatch.md) · [60T](handed.md) · [60U](octahedron.md) · [60V](two-counters.md) · [60W](response.md) · [60X](filters.md) · [60Y](angles-filter.md) · [60Z](profiles.md) · [61A](shutters.md) · [61B](motion.md) · [61C](leakage.md) · [61D](ordering.md) · [61E](open.md) · [61F](exceptions.md) · [61G](delayed.md) · [61H](memory.md) · [61I](remaining.md) · [61J](coherent.md) · [61K](purity.md) · [61L](two-windows.md) · [61M](budget.md) · [61N](volume.md) · [61O](dark-train.md) · [61P](after-click.md)
 
-**Next assignment 61P** · Screen where phase information must survive when the binary detector response is exactly flat. Separate a reversible description of the whole device from accessible optical outputs, and test which conclusions survive finite precision.
+**Next assignment 61Q** · Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
 
 ## Replay
 
@@ -29,7 +29,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 94 tables and 41 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 97 tables and 42 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 
@@ -444,3 +444,13 @@ For a known cancellation one delay is enough. For an unknown waveform two calibr
 [Source 8d31fdda](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8d31fddad823482c64231396153f3bbee8c46150) · [Protocol 00f38b7c](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/00f38b7ce6f3c632a8832d19ebe85e953cbc99dc) · [Prior work and test design](dark-train-protocol.md) · [Program](dark-train.py) · [Data](dark-train-data.csv) · [Matrix checks](dark-train-tests.csv) · [Probes](dark-train-probes.csv) · [Replay](README.md#replay)
 
 Next step at this checkpoint — Screen where phase information must survive when the binary detector response is exactly flat. Separate a reversible description of the whole device from accessible optical outputs, and test which conclusions survive finite precision.
+
+### [61P · Where did the wave go after a click?](after-click.md)
+
+Where can the wave survive a phase-insensitive click? For a pure ready state and a flat response, each nonempty branch preserves the wave in its complete output. Monitoring leftover light limits the number of possible absorbing directions from below.
+
+A kernel dimension and a joint rate suffice. A flat lamp alone says nothing about recovery from the outgoing light. The bound counts every hidden system. A purification of a mixed preparation could overstate the physical apparatus size.
+
+[Source 38a9fbc3](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/38a9fbc3a2ef67ef4b5f539680f2fcb7e337d5f7) · [Protocol 949f66e7](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/949f66e7d606c78f69dc5bf67ffddd2f135cbc59) · [Prior work and test design](after-click-protocol.md) · [Program](after-click.py) · [Data](after-click-data.csv) · [Tests](after-click-tests.csv) · [Probes](after-click-probes.csv) · [Replay](README.md#replay)
+
+Next step at this checkpoint — Screen the minimum physical dimension behind one mark when the ready state is mixed. Count every dynamical system, exclude an untouched purifier and check whether a single absorbing state can suffice.
