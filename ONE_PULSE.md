@@ -3249,6 +3249,10 @@ Let the two fractions of light wander fairly until one reaches zero. A path that
 
 [Choose an arm from the report](OpticalStates/unusedport.md) · A fixed spectator gives one sixth for both three-path meters. Choosing it from the report gives zero versus one quarter and sharply bounds the saving on aligned waves.
 
+## 739. What a tiny leak can hide
+
+[What a tiny leak can hide](OpticalStates/unequalport.md) · A uniform calibration bounds the possible recording saving on every input by a square root. A fixed three-path example rules out any better exponent in general.
+
 ## What the geometry has earned
 
 | Question | Shortest useful account so far | Physical input still needed |
