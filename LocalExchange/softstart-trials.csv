@@ -1,0 +1,3 @@
+responsive,rate,bias,seed,N,repeats,reject_below,exact_rejection,simulated_rejection
+1,0.168368076977,-0.002,82018,341,30000,0.08418403848852,4.368477611394e-06,0
+0,0,0.002,82018,341,30000,0.08418403848852,1,1

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82R.** Try a first slice without exact cancellation and recompute the best conditional continuation. Seek either a strict improvement or a lower bound.
+**Current assignment — Note 82S.** Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score.
 
 ## Current assessment
 
@@ -411,14 +411,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82Q |
+| Criterion | Assessment after 82R |
 |---|---|
-| Proof | [82Q](LocalExchange/firsthit.md) For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap. |
-| Simplicity | The first click changes which phase to test. Keeping the initial choice is essential when the labels are randomized. |
-| Measurable distinction | [Design](LocalExchange/firsthit-protocol.md) and [simulations](LocalExchange/firsthit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82R](LocalExchange/softstart.md) One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy. |
+| Simplicity | The gain starts at first order in field amplitude while the spent energy is quadratic. |
+| Measurable distinction | [Design](LocalExchange/softstart-protocol.md) and [simulations](LocalExchange/softstart-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Only policies cancelling a candidate exactly are covered. A noiseless limit with unbounded stage count has no automatic laboratory interpretation.
+**Current limit.** The finite advantage can vanish with modest loss and requires extra reference light.
 
 ## Progress
 
@@ -1900,8 +1900,9 @@
 | [82O](LocalExchange/sharedtriple.md) | What is the exact cost of sharing a meter across a symmetric triple? | One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. |
 | [82P](LocalExchange/passivephase.md) | What is the best fixed passive receiver for three equally spaced coherent phases? | For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers. |
 | [82Q](LocalExchange/firsthit.md) | How far can a sequence of exact cancellations go? | For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap. |
-| [82R](#from-a-wave-to-a-detector-record) | Try a first slice without exact cancellation and recompute the best conditional continuation. Seek either a strict improvement or a lower bound. | Next |
-| [82S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82R](LocalExchange/softstart.md) | Can a weak first reading beat every sequence of exact phase cancellations? | One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy. |
+| [82S](#from-a-wave-to-a-detector-record) | Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score. | Next |
+| [82T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7566,7 +7567,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82Q.** The first click changes which phase to test. Keeping the initial choice is essential when the labels are randomized.
 
-**Next assignment, 82R.** Try a first slice without exact cancellation and recompute the best conditional continuation. Seek either a strict improvement or a lower bound.
+**Decision 1427, 1 January 2027.** [82R](LocalExchange/softstart.md) One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy. The finite advantage can vanish with modest loss and requires extra reference light.
+
+**Simplicity check after 82R.** The gain starts at first order in field amplitude while the spent energy is quadratic.
+
+**Next assignment, 82S.** Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score.
 
 ## Define what light could minimize
 
@@ -10623,6 +10628,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82P · The limit of fixed passive optics](LocalExchange/passivephase.md)** For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers.
 
 **[82Q · How the first click changes the meter](LocalExchange/firsthit.md)** For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap.
+
+**[82R · A weak first reading improves the next choice](LocalExchange/softstart.md)** One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy.
 
 ## Decide what survives
 
