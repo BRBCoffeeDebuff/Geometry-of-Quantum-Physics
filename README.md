@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two balanced directions rule out a four-setting test](LocalExchange/rimwords.md) No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How many questions test the stores?](LocalExchange/how-many-questions.md) [Five choices](LocalExchange/smallmenu.md) suffice. [Two balanced directions](LocalExchange/rimwords.md) exclude a large class of four-question proposals.
+
 [Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification. [All directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average.
 
 [What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.

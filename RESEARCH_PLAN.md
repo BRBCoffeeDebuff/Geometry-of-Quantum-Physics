@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81B | What would advance the explanation |
+| Link in the argument | What survived through 81E | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -85,14 +85,17 @@
 | Choosing the last analyzer | [Every later sign](LocalExchange/freeaxis.md) requires more motion than [one fixed pair](LocalExchange/onepair.md) even with full preparation knowledge. | Test ordinary smooth dynamics across the first decision boundary without assuming a turn limit. |
 | Smoothness and stopping | A [square-root change](LocalExchange/midline.md) works. A [finite slope test](LocalExchange/fivetilts.md) excludes gentle changes with specified sensitivity. [Smooth relaxation](LocalExchange/relaxclock.md) needs a state-dependent time with an unlimited tail. | Determine whether the time is recorded and what it predicts for a later sign. |
 | Readiness across planes | [Free directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average. Twelve settings give a test without any hard cap. | Find the smallest experiment. Check the actual supply and setting independence. |
+| A small experiment | [Five choices](LocalExchange/smallmenu.md) force more than one spare pulse on average. [Three never do, nor four with two balanced choices](LocalExchange/rimwords.md). | Test the remaining four-direction case and compare the cost of stricter calibration with larger menus. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81B.** Keep the [planar payment identity](LocalExchange/balanceaxis.md) and [two-setting test](LocalExchange/unequalpads.md). With [free directions](LocalExchange/allpreloads.md) the exact mean reserve rises to 4/3 pulses. Seek the smallest finite test before introducing any further mechanism.
+**Decision after 81E.** Keep the [five-direction test](LocalExchange/smallmenu.md) and the [two-balanced exclusion](LocalExchange/rimwords.md). Use the [pair calculation](LocalExchange/paircuts.md) for fixed menus. Four settings with three or more unequal splits remain unresolved.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How many questions test the stores?](LocalExchange/how-many-questions.md) [Five choices](LocalExchange/smallmenu.md) suffice. [Two balanced directions](LocalExchange/rimwords.md) exclude a large class of four-question proposals.
 
 [Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification. [All directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average.
 
