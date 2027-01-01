@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76S.** Find a finite precision energy transfer bound using the two exchange readings, without assuming a stationary memory or imposing an eigenvalue cutoff.
+**Current assignment — Note 76T.** Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states.
 
 ## Current assessment
 
@@ -263,14 +263,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76R |
+| Criterion | Assessment after 76S |
 |---|---|
-| Proof | [76R](LocalExchange/wheretheenergywent.md) A closed memory of minimum size that hides every quantum input must take its full energy spectrum up to a constant shift. This survives coherent or singular initial states under additive conservation. |
-| Simplicity | Four independent pairs of readings turn charge transport into a zero variance calculation. |
-| Measurable distinction | [Design](LocalExchange/wheretheenergywent-protocol.md) and [simulations](LocalExchange/wheretheenergywent-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76S](LocalExchange/readtheotherport.md) For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. |
+| Simplicity | Two conditional mean balances replace quantum process reconstruction for the binary energy question. |
+| Measurable distinction | [Design](LocalExchange/readtheotherport-protocol.md) and [simulations](LocalExchange/readtheotherport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An extra memory cell defeats the precise shift. Perfect transfer of levels can erase the local phase fringe.
+**Current limit.** Hidden work can reverse the conclusion. A surviving phase can carry a label invisible to this test.
 
 ## Progress
 
@@ -1597,8 +1597,9 @@
 | [76P](LocalExchange/flagbudget.md) | How much energy range is needed to remove an arbitrary hidden sign? | An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. |
 | [76Q](LocalExchange/roomforlabels.md) | How many uses can one closed memory hide? | Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity. |
 | [76R](LocalExchange/wheretheenergywent.md) | Does hiding an input force an exact copy of its energy? | A closed memory of minimum size that hides every quantum input must take its full energy spectrum up to a constant shift. This survives coherent or singular initial states under additive conservation. |
-| [76S](#from-a-wave-to-a-detector-record) | Find a finite precision energy transfer bound using the two exchange readings, without assuming a stationary memory or imposing an eigenvalue cutoff. | Next |
-| [76T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76S](LocalExchange/readtheotherport.md) | How accurately can the returned signal tell us what the memory received? | For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. |
+| [76T](#from-a-wave-to-a-detector-record) | Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states. | Next |
+| [76U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6643,7 +6644,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76R.** Four independent pairs of readings turn charge transport into a zero variance calculation.
 
-**Next assignment, 76S.** Find a finite precision energy transfer bound using the two exchange readings, without assuming a stationary memory or imposing an eigenvalue cutoff.
+**Decision 1272, 1 January 2027.** [76S](LocalExchange/readtheotherport.md) For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. Hidden work can reverse the conclusion. A surviving phase can carry a label invisible to this test.
+
+**Simplicity check after 76S.** Two conditional mean balances replace quantum process reconstruction for the binary energy question.
+
+**Next assignment, 76T.** Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states.
 
 ## Define what light could minimize
 
@@ -9390,6 +9395,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76Q · How many inputs can a closed memory hide?](LocalExchange/roomforlabels.md)** Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity.
 
 **[76R · Where the incident energy goes](LocalExchange/wheretheenergywent.md)** A closed memory of minimum size that hides every quantum input must take its full energy spectrum up to a constant shift. This survives coherent or singular initial states under additive conservation.
+
+**[76S · Read the other port](LocalExchange/readtheotherport.md)** For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input.
 
 ## Decide what survives
 
