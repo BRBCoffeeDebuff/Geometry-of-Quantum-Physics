@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78B.** Derive the full tradeoff between sole marks and multiple marks. Determine what efficiencies can be tested by explicitly counting coincidences.
+**Current assignment — Note 78C.** Test whether unequal physical thresholds can be handled by a common random control, while keeping arbitrary unresolved input fields.
 
 ## Current assessment
 
@@ -293,14 +293,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78A |
+| Criterion | Assessment after 78B |
 |---|---|
-| Proof | [78A](LocalExchange/threeports.md) With a fresh uniform complex mixer and any number of unresolved modes, identical action thresholds yield at most six sole marks per seven trials in probability. A rank-one wave attains the bound. |
-| Simplicity | A stack of clipped triangles covers all incident spectra without an energy cap. |
-| Measurable distinction | [Design](LocalExchange/threeports-protocol.md) and [simulations](LocalExchange/threeports-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78B](LocalExchange/quietpair.md) The exact tradeoff between blanks and multiple marks forces at least 25% blank gates when coincidences vanish. The planned weighted comparison works at nominal 82% photon efficiency. |
+| Simplicity | Two triangle side lengths also recover the six-in-seven limit. |
+| Measurable distinction | [Design](LocalExchange/quietpair-protocol.md) and [simulations](LocalExchange/quietpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unequal thresholds, coordinated readout or an unverified distribution of mixers can defeat the inference.
+**Current limit.** Losing a second report or mismatching thresholds can invalidate the decision. A uniform mixer still needs certification.
 
 ## Progress
 
@@ -1662,8 +1662,9 @@
 | [77Y](LocalExchange/masklocal.md) | Can one extra random sign remove the need to preserve the pulse shape? | A common random reversal hides the target from every one of the eight switches. Arbitrary local wave shapes then allow at most twelve of sixteen checks when one path could pay for a mark. |
 | [77Z](LocalExchange/priceofquiet.md) | What can identical paid counters tell us if we stop measuring the other light? | An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units. |
 | [78A](LocalExchange/threeports.md) | Can one of three counters light every time after a random change of basis? | With a fresh uniform complex mixer and any number of unresolved modes, identical action thresholds yield at most six sole marks per seven trials in probability. A rank-one wave attains the bound. |
-| [78B](#from-a-wave-to-a-detector-record) | Derive the full tradeoff between sole marks and multiple marks. Determine what efficiencies can be tested by explicitly counting coincidences. | Next |
-| [78C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78B](LocalExchange/quietpair.md) | How many multiple marks must accompany a high reporting rate? | The exact tradeoff between blanks and multiple marks forces at least 25% blank gates when coincidences vanish. The planned weighted comparison works at nominal 82% photon efficiency. |
+| [78C](#from-a-wave-to-a-detector-record) | Test whether unequal physical thresholds can be handled by a common random control, while keeping arbitrary unresolved input fields. | Next |
+| [78D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6848,7 +6849,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78A.** A stack of clipped triangles covers all incident spectra without an energy cap.
 
-**Next assignment, 78B.** Derive the full tradeoff between sole marks and multiple marks. Determine what efficiencies can be tested by explicitly counting coincidences.
+**Decision 1307, 1 January 2027.** [78B](LocalExchange/quietpair.md) The exact tradeoff between blanks and multiple marks forces at least 25% blank gates when coincidences vanish. The planned weighted comparison works at nominal 82% photon efficiency. Losing a second report or mismatching thresholds can invalidate the decision. A uniform mixer still needs certification.
+
+**Simplicity check after 78B.** Two triangle side lengths also recover the six-in-seven limit.
+
+**Next assignment, 78C.** Test whether unequal physical thresholds can be handled by a common random control, while keeping arbitrary unresolved input fields.
 
 ## Define what light could minimize
 
@@ -9665,6 +9670,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77Z · The price of seven silent receivers](LocalExchange/priceofquiet.md)** An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units.
 
 **[78A · One mark out of three](LocalExchange/threeports.md)** With a fresh uniform complex mixer and any number of unresolved modes, identical action thresholds yield at most six sole marks per seven trials in probability. A rank-one wave attains the bound.
+
+**[78B · What blank trials tell us](LocalExchange/quietpair.md)** The exact tradeoff between blanks and multiple marks forces at least 25% blank gates when coincidences vanish. The planned weighted comparison works at nominal 82% photon efficiency.
 
 ## Decide what survives
 
