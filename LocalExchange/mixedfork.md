@@ -29,7 +29,7 @@ $$
 
 These are direct population measurements if all four readings are available. It takes additional assumptions to obtain them from small turns of controls.
 
-Let $r,s_L,s_R$ be sines of twice the angular offsets at the first, left and right forks. The derivative of the logarithm of the probability density of a complete **observed** record, at balance, is assumed to be $A,D,E$ respectively. This is the real amplitude relation in [73W](equaltilts.md#why-every-local-angle-and-area-agrees). The change from angular offset to its doubled sine gives a factor of two and differentiating the squared amplitude supplies the opposite factor. It can be imposed without complex amplitudes, or follows from the calibrated tangent relation when phase generators are these readings. A quarter-turn operation alone does not imply it.
+Let $r,s_L,s_R$ be sines of twice the angular offsets at the first, left and right forks. The derivative of the logarithm of the probability density of a complete **observed** record, at balance, is assumed to be $A,D,E$ respectively. This is the real amplitude relation in [73W](equaltilts.md#why-every-local-angle-and-area-agrees). At balance the derivative with respect to the sine coordinate is half the angular derivative. Differentiating the squared amplitude supplies the factor of two. It can be imposed without complex amplitudes, or follows from the calibrated tangent relation when phase generators are these readings. A quarter-turn operation alone does not imply it.
 
 Assume a regular common support, differentiation under the integral through the mixed order, and zero mixed derivative of the log density between $r$ and $s$ where $s_L=s,\ s_R=-s$. For example the probability can factor into a first division depending on $r$ and subsequent kernels depending on the observed incident amounts and the local settings only. Given those complete readings the factors multiply. Differentiating at zero gives
 
@@ -70,18 +70,18 @@ $$
  \end{array} \tag{2}
 $$
 
-Exchange the halves so $A\ge0$, leaving $m$ unchanged. Consider $Q_c=c\,m+T-2A^2/3-4(U+V)/3$. For $cA\le4/3$ both coefficients of $U,V$ are nonpositive. Put $U=Y^2,\ V=Z^2$ for a lower bound,
+Exchange the halves so $A\ge0$, leaving $m$ unchanged. Consider $Q_k=k\,m+T-2A^2/3-4(U+V)/3$. For $kA\le4/3$ both coefficients of $U,V$ are nonpositive. Put $U=Y^2,\ V=Z^2$ for a lower bound,
 
 $$
- Q_c\ge T(1-2T/3)+(cT-4/3)A^2 .
+ Q_k\ge T(1-2T/3)+(kT-4/3)A^2 .
 $$
 
-For $T\le4/3$ take $c=1$ and $A^2\le T^2$. The result is $Q\ge T(T-1)^2$. For $T\ge4/3$ use $c=1$ and $c=15/16$. If $cT\ge4/3$ the expression is nonnegative. Otherwise use $A^2\le T^2$ again to get $T[(T-1)^2-(1-c)T^2]\ge0$, because $(T-1)/T\ge1/4$.
+For $T\le4/3$ take $k=1$ and $A^2\le T^2$. The result is $Q\ge T(T-1)^2$. For $T\ge4/3$ use $k=1$ and $k=15/16$. If $kT\ge4/3$ the expression is nonnegative. Otherwise use $A^2\le T^2$ again to get $T[(T-1)^2-(1-k)T^2]\ge0$, because $(T-1)/T\ge1/4$.
 
-For $cA>4/3$, $U$ has positive coefficient. Use $U\ge0,\ V\le(T-A)^2/4$. Then
+For $kA>4/3$, $U$ has positive coefficient. Use $U\ge0,\ V\le(T-A)^2/4$. Then
 
 $$
- Q_c\ge A(1-2A/3)+(T-A)\left(1-\frac{(cA+4/3)(T-A)}{4}\right)\ge0.
+ Q_k\ge A(1-2A/3)+(T-A)\left(1-\frac{(kA+4/3)(T-A)}{4}\right)\ge0.
 $$
 
 Here $T-A<1/6$. This proves (2) including the second bound on $m$ since $Q_{15/16}=Q-m/16$.

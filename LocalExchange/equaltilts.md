@@ -33,7 +33,7 @@ Here $b$ is a common phase control conjugate to total action. The chosen unit se
 | Local control | Same fractional mixture | At every fork on the path use left fraction $(1+t\sin 2u_v)/2$ and multiply the route probabilities |
 
 The joint prescription is normalized and strictly positive on some neighborhood of balance at each finite depth. It can require coordinated control of different forks. It gives the ordinary mean at **all leaves for every simultaneous nearby tilt**, since
-$\mathbb E[tP_t]=\mathbb E[t]/n+\mathbb E[t^2](P-1/n)=.75P$. The local control has the same mean property for any single tilted fork. It uses only its own setting and the incoming amount. Neither fractional prescription is required to be a physical splitter for arbitrary tilts. Explicitly the local rule needs $|t\sin 2u_v|\le1$.
+$\mathbb E[tP_t]=\mathbb E[t]/n+\mathbb E[t^2]\,(P-1/n)=.75P$. The local control has the same mean property for any single tilted fork. It uses only its own setting and the incoming amount. Neither fractional prescription is required to be a physical splitter for arbitrary tilts. Explicitly the local rule needs $|t\sin 2u_v|\le1$.
 
 ## Why every local angle and area agrees
 

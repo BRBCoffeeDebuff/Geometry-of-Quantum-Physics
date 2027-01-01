@@ -6,6 +6,8 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · How much action is in one flash?](how-much-in-one-flash.md)**
 
+Notes 73V–73X test how much follows from the geometry at one balanced setting. [Continuous score](forkscore.md) · [Matching every tangent](equaltilts.md) · [Two controls and hidden memory](mixedfork.md)
+
 Notes 73R–73U ask how much energy one flash can hide. [Equal records](equalclick.md) · [Four lamps](splitreceipt.md) · [Triangle](threeenergies.md) · [Tree](splitdepth.md)
 
 **[Previous guide · Where does the phase go?](where-the-phase-goes.md)**
@@ -197,6 +199,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73Y** · Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term.
 
 ## Replay
+
+**1 January 2027 check through 73X.** From the [73U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5f17b18e89704e0274df40ac340834bca192a59c) through [73X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f335eec585f9e256270e4da72da13c843a04c9c), an isolated replay of all three added programs reproduced 21 tables and three figures byte for byte. Including prior passes covers 1,402 tables and 362 figures. [Reader guide](how-much-in-one-flash.md#what-two-controls-add) · [Exact family](mixedfork-family.csv) · [Optimizations](mixedfork-checks.csv) · [Trials](mixedfork-trials.csv).
 
 **1 January 2027 check through 73U.** From the [73Q checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7506c066e09462390c30a47d914786177776a436) through [73U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ade4b38a24507afe7a03f12f8169bb2154f550ca), an isolated replay of all four added programs reproduced 21 tables and four figures byte for byte. Including prior passes covers 1,381 tables and 359 figures. [Reader guide](how-much-in-one-flash.md) · [Possible totals](splitdepth-data.csv) · [Exact branching witnesses](splitdepth-branches.csv).
 

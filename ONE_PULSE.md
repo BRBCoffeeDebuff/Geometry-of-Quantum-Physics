@@ -4,7 +4,7 @@
 
 ## Recent questions
 
-[How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) Four energy readings test which totals can occur. A rare bright pulse can escape a test based on lamps alone. [Studies and replay](LocalExchange/README.md).
+[How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) See why [all small turns can agree](LocalExchange/how-much-in-one-flash.md#can-small-changes-in-phase-explain-why-it-comes-in-units) while every deposited amount differs. [Studies and replay](LocalExchange/README.md).
 
 [Where does the phase go?](LocalExchange/where-the-phase-goes.md) Follow [one launch](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job) from a measurable distance to a test of how many excitations share the paths. [Studies and replay](LocalExchange/README.md).
 
