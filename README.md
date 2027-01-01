@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One sign change tests entanglement](LocalExchange/oddprofile.md) The sharp interference bound also holds for arbitrary separable inputs, even with unbounded photon number. A violation witnesses path entanglement with a trusted joint analyzer. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A quarter-turn reveals a shared pair](LocalExchange/pairturn.md) Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can one meter see a split?](LocalExchange/one-meter-two-ports.md) [One analog reading](LocalExchange/singlemeter.md) per trial can reveal genuine sharing. [A binary detector](LocalExchange/blankchoice.md) can be fooled by one interfering photon.
 
@@ -1365,6 +1365,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [77J · Can an unknown drifting detector test two-port sharing with a single bit?](LocalExchange/blankchoice.md) | Two fair switches give exactly 50% correct parity guesses if at most one port is occupied and changing the empty port has no effect. One interfering photon can imitate a split at 62.5%. |
 | [77K · Can one counter compare sharing and interference when both incident waves fluctuate?](LocalExchange/fringeandblank.md) | At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none. |
 | [77L · Does the same two-number boundary hold for every separable quantum input?](LocalExchange/oddprofile.md) | The sharp interference bound also holds for arbitrary separable inputs, even with unbounded photon number. A violation witnesses path entanglement with a trusted joint analyzer. |
+| [77M · Can quarter-turns reveal the shared pair that a single sign reversal misses?](LocalExchange/pairturn.md) | Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
