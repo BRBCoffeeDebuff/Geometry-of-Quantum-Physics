@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72Y.** Screen the thermal correlation inequalities. Can a weak pulse and one calibrated noise measurement replace the reverse exponential moment without assuming additive energies?
+**Current assignment — Note 72Z.** Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption?
 
 ## Current assessment
 
@@ -214,14 +214,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72X |
+| Criterion | Assessment after 72Y |
 |---|---|
-| Proof | [72X](LocalExchange/manycolors.md) Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction. |
-| Simplicity | Clock rotations let one pulse test even incommensurate colors. Closed converters alone need enough independent integer exchanges. |
-| Measurable distinction | [Design](LocalExchange/manycolors-protocol.md) and [simulations](LocalExchange/manycolors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72Y](LocalExchange/atomcheck.md) Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
+| Simplicity | One total work average replaces a reverse exponential average and a separate clock measurement. It adds a thermal reference and a calibrated exchange. |
+| Measurable distinction | [Design](LocalExchange/atomcheck-protocol.md) and [simulations](LocalExchange/atomcheck-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite comparison cannot certify an unobserved mode or derive the value of the action.
+**Current limit.** The work variance needs separate control. The gap of the reference and the oscillator exchange rule are inputs.
 
 ## Progress
 
@@ -1450,8 +1450,9 @@
 | [72V](LocalExchange/onefrequency.md) | Can three delayed correlations and one fringe rate force a whole oscillator ladder? | Three delayed correlations, the zero-delay signal and a limiting visibility rate imply ordinary oscillator transitions for a lower-bounded discrete clock. Hidden base offsets survive, but the allowed kicks cannot change them. |
 | [72W](LocalExchange/onepush.md) | Can a single finite push certify the physical energy per clock step? | Equality in a work and clock comparison for one nonzero displacement fixes the physical energy spacing throughout the visible oscillator, under equilibrium and clock symmetry. An extra register can change the mean cost without changing any visible clock data. |
 | [72X](LocalExchange/manycolors.md) | Can one pulse test a common action across different frequencies? | Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction. |
-| [72Y](#from-a-wave-to-a-detector-record) | Screen the thermal correlation inequalities. Can a weak pulse and one calibrated noise measurement replace the reverse exponential moment without assuming additive energies? | Next |
-| [72Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72Y](LocalExchange/atomcheck.md) | Can one mean work test control an oscillator's entire thermal state, including hidden correlations? | Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
+| [72Z](#from-a-wave-to-a-detector-record) | Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption? | Next |
+| [73A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6104,7 +6105,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72X.** Clock rotations let one pulse test even incommensurate colors. Closed converters alone need enough independent integer exchanges.
 
-**Next assignment, 72Y.** Screen the thermal correlation inequalities. Can a weak pulse and one calibrated noise measurement replace the reverse exponential moment without assuming additive energies?
+**Decision 1174, 1 January 2027.** [72Y](LocalExchange/atomcheck.md) Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. The work variance needs separate control. The gap of the reference and the oscillator exchange rule are inputs.
+
+**Simplicity check after 72Y.** One total work average replaces a reverse exponential average and a separate clock measurement. It adds a thermal reference and a calibrated exchange.
+
+**Next assignment, 72Z.** Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption?
 
 ## Define what light could minimize
 
@@ -8655,6 +8660,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72W · One push and an independent energy meter](LocalExchange/onepush.md)** Equality in a work and clock comparison for one nonzero displacement fixes the physical energy spacing throughout the visible oscillator, under equilibrium and clock symmetry. An extra register can change the mean cost without changing any visible clock data.
 
 **[72X · One pulse at several frequencies](LocalExchange/manycolors.md)** Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction.
+
+**[72Y · How much can a thermal atom miss?](LocalExchange/atomcheck.md)** Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy.
 
 ## Decide what survives
 
