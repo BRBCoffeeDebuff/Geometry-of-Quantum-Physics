@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A test without knowing how the pulse was divided](LocalExchange/unequalpads.md) With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification.
+
 [What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
 
 [Why the last question matters](LocalExchange/one-question-or-many.md) [One pair](LocalExchange/onepair.md) and [arbitrary later axes](LocalExchange/freeaxis.md) demand different changes of a hidden arrow.

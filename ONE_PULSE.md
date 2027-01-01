@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification.
+
 [What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
 
 [Why the last question matters](LocalExchange/one-question-or-many.md) [One pair](LocalExchange/onepair.md) and [arbitrary later axes](LocalExchange/freeaxis.md) demand different changes of a hidden arrow.
