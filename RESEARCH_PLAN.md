@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75D.** Test whether shortest local turns suffice and derive a replacement using measured timing or angular length when they drift apart.
+**Current assignment — Note 75E.** Find the exact range of motion at fixed random-angle disagreement. Compare identical schedules across launches with unobserved jitter.
 
 ## Current assessment
 
@@ -242,14 +242,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75C |
+| Criterion | Assessment after 75D |
 |---|---|
-| Proof | [75C](LocalExchange/turnbound.md) A midpoint disagreement rate of 1% limits the mean number of minimal changes per arm to 0.199 in a matched pulse, even with arbitrary supply phases. Reversals separate that mean from parity. |
-| Simplicity | A capped semicircle gives a sharp bound without reconstructing the supply. |
-| Measurable distinction | [Design](LocalExchange/turnbound-protocol.md) and [simulations](LocalExchange/turnbound-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75D](LocalExchange/turnschedule.md) Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each. |
+| Simplicity | Random stops weighted by angular travel constrain traffic without a full clock reconstruction. |
+| Measurable distinction | [Design](LocalExchange/turnschedule-protocol.md) and [simulations](LocalExchange/turnschedule-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The schedule and minimal current remain essential. A real parity meter changes the intermediate wave.
+**Current limit.** A physical monitor changes the state. These are joint interruption tests, and a bound on hidden counts still assumes minimal currents.
 
 ## Progress
 
@@ -1535,8 +1535,9 @@
 | [75A](LocalExchange/followturn.md) | Can changing the distant drive force a hidden switch while leaving the whole final pair unchanged? | Two local rotation schedules force opposite hidden parities given single-arm jumps. For minimal jumps a full set of schedules rules out passive information about any finite list of local switch times in a nonsignaling report. |
 | [75B](LocalExchange/turnbattery.md) | What changes when each arm switch costs the drive one excitation? | With aligned drive amplitudes the minimal jump law moves exactly the mass forced by shifting the two supply distributions one rung. Better interference can coexist with more hidden changes. |
 | [75C](LocalExchange/turnbound.md) | Can one joint reading bound the whole movement even when phases reverse the current? | A midpoint disagreement rate of 1% limits the mean number of minimal changes per arm to 0.199 in a matched pulse, even with arbitrary supply phases. Reversals separate that mean from parity. |
-| [75D](#from-a-wave-to-a-detector-record) | Test whether shortest local turns suffice and derive a replacement using measured timing or angular length when they drift apart. | Next |
-| [75E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75D](LocalExchange/turnschedule.md) | If both paths have the shortest possible length, how many changes can fit between timing checks? | Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each. |
+| [75E](#from-a-wave-to-a-detector-record) | Find the exact range of motion at fixed random-angle disagreement. Compare identical schedules across launches with unobserved jitter. | Next |
+| [75F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6417,7 +6418,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75C.** A capped semicircle gives a sharp bound without reconstructing the supply.
 
-**Next assignment, 75D.** Test whether shortest local turns suffice and derive a replacement using measured timing or angular length when they drift apart.
+**Decision 1231, 1 January 2027.** [75D](LocalExchange/turnschedule.md) Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each. A physical monitor changes the state. These are joint interruption tests, and a bound on hidden counts still assumes minimal currents.
+
+**Simplicity check after 75D.** Random stops weighted by angular travel constrain traffic without a full clock reconstruction.
+
+**Next assignment, 75E.** Find the exact range of motion at fixed random-angle disagreement. Compare identical schedules across launches with unobserved jitter.
 
 ## Define what light could minimize
 
@@ -9082,6 +9087,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75B · Where the excitation goes during a turn](LocalExchange/turnbattery.md)** With aligned drive amplitudes the minimal jump law moves exactly the mass forced by shifting the two supply distributions one rung. Better interference can coexist with more hidden changes.
 
 **[75C · One joint reading bounds the hidden motion](LocalExchange/turnbound.md)** A midpoint disagreement rate of 1% limits the mean number of minimal changes per arm to 0.199 in a matched pulse, even with arbitrary supply phases. Reversals separate that mean from parity.
+
+**[75D · How much motion can hide between checks?](LocalExchange/turnschedule.md)** Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each.
 
 ## Decide what survives
 
