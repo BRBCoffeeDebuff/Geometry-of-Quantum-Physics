@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71S.** Screen whether a region’s geometric modular flow and excess field energy can test a common conversion across sectors without using the vacuum zero.
+**Current assignment — Note 71T.** Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71R |
+| Criterion | Assessment after 71S |
 |---|---|
-| Proof | [71R](LocalExchange/nullstress.md) The filtered Maxwell background has radiation pressure. In a covariant theory the translation-invariant component of the vacuum stress vector must instead be metric-proportional, even with degenerate vacua. |
-| Simplicity | A boost rescales a lightlike direction while preserving vector norms. This gives a short test of the proposed gravitational source. |
-| Measurable distinction | [Design](LocalExchange/nullstress-protocol.md) and [simulations](LocalExchange/nullstress-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71S](LocalExchange/twokicks.md) For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. |
+| Simplicity | A moving wedge supplies the generator geometrically. The same comparison is shorter in oscillator coordinates. |
+| Measurable distinction | [Design](LocalExchange/twokicks-protocol.md) and [simulations](LocalExchange/twokicks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Mean gravity and null contractions miss different information. No gravitational response to a bare spatial cutoff has been justified.
+**Current limit.** The quantum field algebra, two controllable unitaries and independently calibrated energy are assumptions. The simulation is a thermal oscillator analogue.
 
 ## Progress
 
@@ -1405,8 +1405,9 @@
 | [71P](LocalExchange/vacuumzero.md) | Can a single local energy calibration rule out a fluctuating field scale? | With the Maxwell energy calibration the vacuum-subtracted charge is proportional to the central scale times the clock generator. Finite local variance after scalar subtraction forces a constant scale. A central subtraction defeats the inference. |
 | [71Q](LocalExchange/workzero.md) | Can a work meter detect the field-dependent vacuum subtraction? | A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm. |
 | [71R](LocalExchange/nullstress.md) | Can the vacuum subtraction be identified with a gravitational source? | The filtered Maxwell background has radiation pressure. In a covariant theory the translation-invariant component of the vacuum stress vector must instead be metric-proportional, even with degenerate vacua. |
-| [71S](#from-a-wave-to-a-detector-record) | Screen whether a region’s geometric modular flow and excess field energy can test a common conversion across sectors without using the vacuum zero. | Next |
-| [71T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71S](LocalExchange/twokicks.md) | Do two different local kicks reveal the shared scale using only excess energy? | For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. |
+| [71T](#from-a-wave-to-a-detector-record) | Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling. | Next |
+| [71U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5926,7 +5927,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71R.** A boost rescales a lightlike direction while preserving vector norms. This gives a short test of the proposed gravitational source.
 
-**Next assignment, 71S.** Screen whether a region’s geometric modular flow and excess field energy can test a common conversion across sectors without using the vacuum zero.
+**Decision 1142, 1 January 2027.** [71S](LocalExchange/twokicks.md) For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. The quantum field algebra, two controllable unitaries and independently calibrated energy are assumptions. The simulation is a thermal oscillator analogue.
+
+**Simplicity check after 71S.** A moving wedge supplies the generator geometrically. The same comparison is shorter in oscillator coordinates.
+
+**Next assignment, 71T.** Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling.
 
 ## Define what light could minimize
 
@@ -8413,6 +8418,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71Q · Why a work meter misses the vacuum zero](LocalExchange/workzero.md)** A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm.
 
 **[71R · Pressure rules out a vacuum shortcut](LocalExchange/nullstress.md)** The filtered Maxwell background has radiation pressure. In a covariant theory the translation-invariant component of the vacuum stress vector must instead be metric-proportional, even with degenerate vacua.
+
+**[71S · Two ways to push the same field](LocalExchange/twokicks.md)** For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference.
 
 ## Decide what survives
 
