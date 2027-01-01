@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What a timing clue changes](LocalExchange/targettime.md) At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Passing every check at the wrong frequency](LocalExchange/separateprobes.md) The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What would an early clue tell us?](LocalExchange/an-early-clue.md) The [energy reading](LocalExchange/priceofchoice.md) can be a prediction. [One target and four checks](LocalExchange/oneblind.md) test its accuracy with an arbitrary receiver.
 
@@ -1532,6 +1532,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [81G · Can two settings reveal what the initial stores know?](LocalExchange/priceofchoice.md) | Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. |
 | [81H · Can an untested input direction hide incompatible measurements?](LocalExchange/oneblind.md) | One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. |
 | [81I · How much can an arrival-time clue change the prediction test?](LocalExchange/targettime.md) | At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors. |
+| [81J · How similar can four different checks look to the target?](LocalExchange/separateprobes.md) | The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

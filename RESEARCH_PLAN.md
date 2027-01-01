@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81J.** Allow the four calibration states to carry different timing clues and test what pairwise overlaps suffice.
+**Current assignment — Note 81K.** Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration.
 
 ## Current assessment
 
@@ -378,14 +378,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81I |
+| Criterion | Assessment after 81J |
 |---|---|
-| Proof | [81I](LocalExchange/targettime.md) At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors. |
-| Simplicity | One waveform overlap explains both delayed and frequency-shifted pure pulses. An arrival histogram misses the second. |
-| Measurable distinction | [Design](LocalExchange/targettime-protocol.md) and [simulations](LocalExchange/targettime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81J](LocalExchange/separateprobes.md) The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. |
+| Simplicity | Three angles suffice for a bound without reconstructing four input modes. |
+| Measurable distinction | [Design](LocalExchange/separateprobes-protocol.md) and [simulations](LocalExchange/separateprobes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Tiny calibration errors invalidate the exact support argument. Unmonitored labels remain a loophole.
+**Current limit.** A shared mode cannot attain this threshold. The fixed-rate optimum is not established.
 
 ## Progress
 
@@ -1833,8 +1833,9 @@
 | [81G](LocalExchange/priceofchoice.md) | Can two settings reveal what the initial stores know? | Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. |
 | [81H](LocalExchange/oneblind.md) | Can an untested input direction hide incompatible measurements? | One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. |
 | [81I](LocalExchange/targettime.md) | How much can an arrival-time clue change the prediction test? | At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors. |
-| [81J](#from-a-wave-to-a-detector-record) | Allow the four calibration states to carry different timing clues and test what pairwise overlaps suffice. | Next |
-| [81K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81J](LocalExchange/separateprobes.md) | How similar can four different checks look to the target? | The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. |
+| [81K](#from-a-wave-to-a-detector-record) | Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration. | Next |
+| [81L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7363,7 +7364,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81I.** One waveform overlap explains both delayed and frequency-shifted pure pulses. An arrival histogram misses the second.
 
-**Next assignment, 81J.** Allow the four calibration states to carry different timing clues and test what pairwise overlaps suffice.
+**Decision 1393, 1 January 2027.** [81J](LocalExchange/separateprobes.md) The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. A shared mode cannot attain this threshold. The fixed-rate optimum is not established.
+
+**Simplicity check after 81J.** Three angles suffice for a bound without reconstructing four input modes.
+
+**Next assignment, 81K.** Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration.
 
 ## Define what light could minimize
 
@@ -10352,6 +10357,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81H · When an early record would be too accurate](LocalExchange/oneblind.md)** One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%.
 
 **[81I · What a timing clue changes](LocalExchange/targettime.md)** At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors.
+
+**[81J · Passing every check at the wrong frequency](LocalExchange/separateprobes.md)** The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%.
 
 ## Decide what survives
 
