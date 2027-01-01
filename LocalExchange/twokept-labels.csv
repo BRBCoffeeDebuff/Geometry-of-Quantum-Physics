@@ -1,0 +1,3 @@
+control,R,root,error,max_record_disagreement
+wrong singleton label,64,-1,0.02866542819362,0.3105870593492
+exclude another label,64,-1,0.000376687527689,3.053113317719e-16
