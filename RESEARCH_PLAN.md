@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81S.** Use angular distances between complete observed records to test whether single-launch routing and its independence over time follow from a shorter geometric assumption.
+**Current assignment — Note 81T.** Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law.
 
 ## Current assessment
 
@@ -387,14 +387,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81R |
+| Criterion | Assessment after 81S |
 |---|---|
-| Proof | [81R](LocalExchange/runningmiddle.md) With a finite reused store, squared fluctuations force a predictable part of the next payment. A visible forecast has the optimal worst-case cost at every horizon. |
-| Simplicity | Two running extremes suffice and no stationarity is needed. A single random initial jump defeats equality on every launch. |
-| Measurable distinction | [Design](LocalExchange/runningmiddle-protocol.md) and [simulations](LocalExchange/runningmiddle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81S](LocalExchange/pastangle.md) A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit. |
+| Simplicity | One straight path explains the exact conditional law, while averaging statistical speed across pasts weakens the noisy prediction. |
+| Measurable distinction | [Design](LocalExchange/pastangle-protocol.md) and [simulations](LocalExchange/pastangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The balance presumes known supplies. Neither conservation alone nor an equal average fixes each amount.
+**Current limit.** Correct pooled rates can conceal perfect dependence. A prior tag cannot supply the action scale.
 
 ## Progress
 
@@ -1851,8 +1851,9 @@
 | [81P](LocalExchange/fourtilts.md) | How many additional mixtures would test the middle readings? | At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
 | [81Q](LocalExchange/lightestfirst.md) | If the payment fluctuates, how often can two pads share it? | Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments. |
 | [81R](LocalExchange/runningmiddle.md) | Can we predict a variable payment without looking inside the store? | With a finite reused store, squared fluctuations force a predictable part of the next payment. A visible forecast has the optimal worst-case cost at every horizon. |
-| [81S](#from-a-wave-to-a-detector-record) | Use angular distances between complete observed records to test whether single-launch routing and its independence over time follow from a shorter geometric assumption. | Next |
-| [81T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81S](LocalExchange/pastangle.md) | Does the shortest path through detector records leave room for memory? | A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit. |
+| [81T](#from-a-wave-to-a-detector-record) | Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law. | Next |
+| [81U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7417,7 +7418,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81R.** Two running extremes suffice and no stationarity is needed. A single random initial jump defeats equality on every launch.
 
-**Next assignment, 81S.** Use angular distances between complete observed records to test whether single-launch routing and its independence over time follow from a shorter geometric assumption.
+**Decision 1402, 1 January 2027.** [81S](LocalExchange/pastangle.md) A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit. Correct pooled rates can conceal perfect dependence. A prior tag cannot supply the action scale.
+
+**Simplicity check after 81S.** One straight path explains the exact conditional law, while averaging statistical speed across pasts weakens the noisy prediction.
+
+**Next assignment, 81T.** Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law.
 
 ## Define what light could minimize
 
@@ -10424,6 +10429,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81Q · Sort the smallest payments first](LocalExchange/lightestfirst.md)** Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments.
 
 **[81R · A forecast from the running midpoint](LocalExchange/runningmiddle.md)** With a finite reused store, squared fluctuations force a predictable part of the next payment. A visible forecast has the optimal worst-case cost at every horizon.
+
+**[81S · How much of the next sign can the past predict?](LocalExchange/pastangle.md)** A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit.
 
 ## Decide what survives
 
