@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81H.** Replace the trusted post-meter qubit by a tested input and allow an arbitrary receiver.
+**Current assignment — Note 81I.** Bound how well a side mode can mark the target without giving the entire label.
 
 ## Current assessment
 
@@ -375,14 +375,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81G |
+| Criterion | Assessment after 81H |
 |---|---|
-| Proof | [81G](LocalExchange/priceofchoice.md) Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. |
-| Simplicity | A projection on the prepared direction suffices for the perfect case. |
-| Measurable distinction | [Design](LocalExchange/priceofchoice-protocol.md) and [simulations](LocalExchange/priceofchoice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81H](LocalExchange/oneblind.md) One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. |
+| Simplicity | Two-dimensional geometry replaces the assumption of a trusted final qubit. A third input level can hide incompatible measurements. |
+| Measurable distinction | [Design](LocalExchange/oneblind-protocol.md) and [simulations](LocalExchange/oneblind-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A classical switch can reproduce the geometric record within standard physics. The post-meter analyzer is trusted.
+**Current limit.** Only the incoming qubit is trusted. Leaking the state label defeats the test.
 
 ## Progress
 
@@ -1828,8 +1828,9 @@
 | [81E](LocalExchange/rimwords.md) | Which four-setting cases can be excluded without computing all six angles? | No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
 | [81F](LocalExchange/splitfilter.md) | Which four-setting proposals fail using the split fractions alone? | A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. |
 | [81G](LocalExchange/priceofchoice.md) | Can two settings reveal what the initial stores know? | Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. |
-| [81H](#from-a-wave-to-a-detector-record) | Replace the trusted post-meter qubit by a tested input and allow an arbitrary receiver. | Next |
-| [81I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81H](LocalExchange/oneblind.md) | Can an untested input direction hide incompatible measurements? | One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. |
+| [81I](#from-a-wave-to-a-detector-record) | Bound how well a side mode can mark the target without giving the entire label. | Next |
+| [81J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7350,7 +7351,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81G.** A projection on the prepared direction suffices for the perfect case.
 
-**Next assignment, 81H.** Replace the trusted post-meter qubit by a tested input and allow an arbitrary receiver.
+**Decision 1391, 1 January 2027.** [81H](LocalExchange/oneblind.md) One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. Only the incoming qubit is trusted. Leaking the state label defeats the test.
+
+**Simplicity check after 81H.** Two-dimensional geometry replaces the assumption of a trusted final qubit. A third input level can hide incompatible measurements.
+
+**Next assignment, 81I.** Bound how well a side mode can mark the target without giving the entire label.
 
 ## Define what light could minimize
 
@@ -10335,6 +10340,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81F · How far can four questions go?](LocalExchange/splitfilter.md)** A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring.
 
 **[81G · What the stores know before the choice](LocalExchange/priceofchoice.md)** Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records.
+
+**[81H · When an early record would be too accurate](LocalExchange/oneblind.md)** One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%.
 
 ## Decide what survives
 
