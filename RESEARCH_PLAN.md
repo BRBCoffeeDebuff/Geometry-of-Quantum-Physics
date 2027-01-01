@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76E.** Test whether a train of measured deposits and a finite store can bound the intrinsic spread of the incoming energy without assuming that each mark is sharp.
+**Current assignment — Note 76F.** Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response.
 
 ## Current assessment
 
@@ -254,14 +254,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76D |
+| Criterion | Assessment after 76E |
 |---|---|
-| Proof | [76D](LocalExchange/borrowed.md) For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit. |
-| Simplicity | The variance of a sum proves the bound. It removes the need to model a thermal reservoir or a detailed reset. |
-| Measurable distinction | [Design](LocalExchange/borrowed-protocol.md) and [simulations](LocalExchange/borrowed-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76E](LocalExchange/trainlaw.md) With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
+| Simplicity | The width bound and the variance of a sum are sufficient. Full recovery via exponential averages can be impractical. |
+| Measurable distinction | [Design](LocalExchange/trainlaw-protocol.md) and [simulations](LocalExchange/trainlaw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Fresh reservoirs evade the bound. A fluctuating input can produce independent fluctuating outputs.
+**Current limit.** Unknown resets imitate a broad source. Correlated inputs can hide their spread. This does not establish a numerical action constant.
 
 ## Progress
 
@@ -1574,8 +1574,9 @@
 | [76B](LocalExchange/tworulers.md) | Can the same delay experiment fit two different units of action? | Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. |
 | [76C](LocalExchange/samebath.md) | If the rest of a receiver returns to its initial state, where did the energy go? | Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary. |
 | [76D](LocalExchange/borrowed.md) | How long can a reused store hide correlations between deposits? | For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit. |
-| [76E](#from-a-wave-to-a-detector-record) | Test whether a train of measured deposits and a finite store can bound the intrinsic spread of the incoming energy without assuming that each mark is sharp. | Next |
-| [76F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76E](LocalExchange/trainlaw.md) | What can the total deposit tell us about the incoming pulse? | With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
+| [76F](#from-a-wave-to-a-detector-record) | Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response. | Next |
+| [76G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6564,7 +6565,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76D.** The variance of a sum proves the bound. It removes the need to model a thermal reservoir or a detailed reset.
 
-**Next assignment, 76E.** Test whether a train of measured deposits and a finite store can bound the intrinsic spread of the incoming energy without assuming that each mark is sharp.
+**Decision 1258, 1 January 2027.** [76E](LocalExchange/trainlaw.md) With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. Unknown resets imitate a broad source. Correlated inputs can hide their spread. This does not establish a numerical action constant.
+
+**Simplicity check after 76E.** The width bound and the variance of a sum are sufficient. Full recovery via exponential averages can be impractical.
+
+**Next assignment, 76F.** Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response.
 
 ## Define what light could minimize
 
@@ -9283,6 +9288,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76C · The other part of the detector can borrow energy](LocalExchange/samebath.md)** Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary.
 
 **[76D · How long a store can hide borrowing](LocalExchange/borrowed.md)** For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit.
+
+**[76E · What the sum reveals about the source](LocalExchange/trainlaw.md)** With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks.
 
 ## Decide what survives
 
