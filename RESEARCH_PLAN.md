@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73G.** Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record?
+**Current assignment — Note 73H.** Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable.
 
 ## Current assessment
 
@@ -220,14 +220,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73F |
+| Criterion | Assessment after 73G |
 |---|---|
-| Proof | [73F](LocalExchange/blankmode.md) If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. |
-| Simplicity | Two measured probabilities replace a count of unresolved states. The proof needs only projection and Cauchy–Schwarz. |
-| Measurable distinction | [Design](LocalExchange/blankmode-protocol.md) and [simulations](LocalExchange/blankmode-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73G](LocalExchange/movinggate.md) An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. |
+| Simplicity | The worst one-photon response fixes the sharp coverage guarantee for all photon numbers. |
+| Measurable distinction | [Design](LocalExchange/movinggate-protocol.md) and [simulations](LocalExchange/movinggate-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A visible blank can hide a complete label. The inverse must have the full receiver, and no irreversible event follows.
+**Current limit.** A common recording frame and a trusted counter remain physical inputs. A late pulse or an omitted polarization can carry a complete label.
 
 ## Progress
 
@@ -1464,8 +1464,9 @@
 | [73D](LocalExchange/pairprediction.md) | Can a single-input calibration force two blanks for an antisymmetric pair? | A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation. |
 | [73E](LocalExchange/blankspace.md) | What can a blank output guarantee about the quantum information left in a receiver? | With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
 | [73F](LocalExchange/blankmode.md) | Can two measured frequencies replace a bound on the number of unresolved output states? | If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. |
-| [73G](#from-a-wave-to-a-detector-record) | Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record? | Next |
-| [73H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73G](LocalExchange/movinggate.md) | Can one short observation certify the whole outgoing vacuum for the reversal test? | An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. |
+| [73H](#from-a-wave-to-a-detector-record) | Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable. | Next |
+| [73I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6150,7 +6151,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73F.** Two measured probabilities replace a count of unresolved states. The proof needs only projection and Cauchy–Schwarz.
 
-**Next assignment, 73G.** Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record?
+**Decision 1182, 1 January 2027.** [73G](LocalExchange/movinggate.md) An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. A common recording frame and a trusted counter remain physical inputs. A late pulse or an omitted polarization can carry a complete label.
+
+**Simplicity check after 73G.** The worst one-photon response fixes the sharp coverage guarantee for all photon numbers.
+
+**Next assignment, 73H.** Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable.
 
 ## Define what light could minimize
 
@@ -8717,6 +8722,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73E · How many states look blank?](LocalExchange/blankspace.md)** With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one.
 
 **[73F · What two rates say about a missing signal](LocalExchange/blankmode.md)** If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound.
+
+**[73G · A short window on the outgoing wave](LocalExchange/movinggate.md)** An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays.
 
 ## Decide what survives
 
