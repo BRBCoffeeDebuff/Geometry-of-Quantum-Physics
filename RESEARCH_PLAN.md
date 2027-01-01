@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82B.** Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate.
+**Current assignment — Note 82C.** Ask which finite measurements replace the symmetry of arbitrarily fine subdivision and whether the amount and routing still follow.
 
 ## Current assessment
 
@@ -393,14 +393,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82A |
+| Criterion | Assessment after 82B |
 |---|---|
-| Proof | [82A](LocalExchange/smallside.md) Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes. |
-| Simplicity | An uneven two-arm instrument suffices mathematically. The proposed precision bound makes it a poor first experiment. |
-| Measurable distinction | [Design](LocalExchange/smallside-protocol.md) and [simulations](LocalExchange/smallside-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82B](LocalExchange/thirdturn.md) For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles. |
+| Simplicity | A bounded residue test can separate the specified equal-noise alternatives in seven calibrated blocks. It requires no exponential moments. |
+| Measurable distinction | [Design](LocalExchange/thirdturn-protocol.md) and [simulations](LocalExchange/thirdturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Full spatial symmetry and a size ceiling remain inputs. Balanced and oversized controls can both pass falsely.
+**Current limit.** The theorem uses all lengths. One length misses smooth division. The step, local energy account and subdivision assumptions require independent support.
 
 ## Progress
 
@@ -1866,8 +1866,9 @@
 | [81Y](LocalExchange/tagthepulse.md) | Can a secret splitter angle expose a meter that pays the previous pulse? | A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test. |
 | [81Z](LocalExchange/stillcurve.md) | What incident amounts can long payment records identify at one setting? | At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. |
 | [82A](LocalExchange/smallside.md) | Can one extra weight replace a full family of rare-event tests? | Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes. |
-| [82B](#from-a-wave-to-a-detector-record) | Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate. | Next |
-| [82C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82B](LocalExchange/thirdturn.md) | Can a bounded circle reading replace the exponential test? | For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles. |
+| [82C](#from-a-wave-to-a-detector-record) | Ask which finite measurements replace the symmetry of arbitrarily fine subdivision and whether the amount and routing still follow. | Next |
+| [82D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7468,7 +7469,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82A.** An uneven two-arm instrument suffices mathematically. The proposed precision bound makes it a poor first experiment.
 
-**Next assignment, 82B.** Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate.
+**Decision 1411, 1 January 2027.** [82B](LocalExchange/thirdturn.md) For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles. The theorem uses all lengths. One length misses smooth division. The step, local energy account and subdivision assumptions require independent support.
+
+**Simplicity check after 82B.** A bounded residue test can separate the specified equal-noise alternatives in seven calibrated blocks. It requires no exponential moments.
+
+**Next assignment, 82C.** Ask which finite measurements replace the symmetry of arbitrarily fine subdivision and whether the amount and routing still follow.
 
 ## Define what light could minimize
 
@@ -10493,6 +10498,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81Z · Whole amounts and their destinations are different tests](LocalExchange/stillcurve.md)** At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation.
 
 **[82A · When the smaller arm tells us more](LocalExchange/smallside.md)** Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes.
+
+**[82B · A third of a turn can disappear](LocalExchange/thirdturn.md)** For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles.
 
 ## Decide what survives
 
