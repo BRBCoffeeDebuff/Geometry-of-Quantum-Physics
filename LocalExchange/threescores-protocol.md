@@ -18,6 +18,10 @@ Use orthogonal equal-length labels with pooled mean count parameter one under th
 
 One laboratory decision against the **specified** unit-rate reference using only the third pooled score on 30,000 fresh independent pairs, total mean bias .002 with .001 calibration risk, one-sided sampling risk .001. Reject for low score. Seek power .95 against the reserved mixture. Missing reports score zero. Other cases illustrative. Discuss finite errors, independent identification of physical action, the absence of a trusted zero bin, and whether a one-parameter pulse scan can certify the assumptions.
 
+## Additional control, before simulations
+
+For a meter satisfying the three score checks for all pairs, try replacing the true distribution of the score by a two-node quadrature for each launch. [NIST DLMF §3.5(v)](https://dlmf.nist.gov/3.5#v) gives Gaussian quadrature, and [Bayer and Teichmann, Thm. 2](https://arxiv.org/pdf/math/0502473#page=5), arXiv version, covers positive finite measures. The purpose is to challenge the full distribution premise, with exact equality in the measured scores.
+
 ## Search log
 
 ~~~text
@@ -42,4 +46,6 @@ Hankel determinant equality single atom discrete distribution Hausdorff moment p
 site:arxiv.org matrix valued complete Bernstein functions integral representation Hanyga matrix positive semidefinite measure
 site:arxiv.org positive Hankel matrix rank finite atomic measure flat extensions Curto Fialkow theorem finite support
 site:arxiv.org quadratic functional equation parallelogram identity positive quadratic form Jordan von Neumann real vector
+two point Gauss quadrature first three moments exact probability distributions Jacobi matrix Golub Welsch theorem nodes support
+Tchakaloff theorem positive cubature measure finite moments exact degree finite support Bayer Teichmann arxiv
 ~~~
