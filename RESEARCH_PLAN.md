@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81T.** Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law.
+**Current assignment — Note 81U.** Turn the exact angular comparison into a bound on departures that can be tested with imperfect continuous readings.
 
 ## Current assessment
 
@@ -387,14 +387,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81S |
+| Criterion | Assessment after 81T |
 |---|---|
-| Proof | [81S](LocalExchange/pastangle.md) A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit. |
-| Simplicity | One straight path explains the exact conditional law, while averaging statistical speed across pasts weakens the noisy prediction. |
-| Measurable distinction | [Design](LocalExchange/pastangle-protocol.md) and [simulations](LocalExchange/pastangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81T](LocalExchange/smallstore.md) Exact angular efficiency and storage below half the inferred step force constant integer payments. Independent late choices protecting the past give the binomial product law. A half-step store can hide a supply of 1.5. |
+| Simplicity | A single pooled inequality and the inventory replace an assumed total histogram. Standard photon counting remains shorter if photon states are given. |
+| Measurable distinction | [Design](LocalExchange/smallstore-protocol.md) and [simulations](LocalExchange/smallstore-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Correct pooled rates can conceal perfect dependence. A prior tag cannot supply the action scale.
+**Current limit.** Why angular efficiency would saturate and why the step would have a universal value remain open.
 
 ## Progress
 
@@ -1852,8 +1852,9 @@
 | [81Q](LocalExchange/lightestfirst.md) | If the payment fluctuates, how often can two pads share it? | Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments. |
 | [81R](LocalExchange/runningmiddle.md) | Can we predict a variable payment without looking inside the store? | With a finite reused store, squared fluctuations force a predictable part of the next payment. A visible forecast has the optimal worst-case cost at every horizon. |
 | [81S](LocalExchange/pastangle.md) | Does the shortest path through detector records leave room for memory? | A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit. |
-| [81T](#from-a-wave-to-a-detector-record) | Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law. | Next |
-| [81U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81T](LocalExchange/smallstore.md) | Can one angular comparison force both the amount and the routing of a train? | Exact angular efficiency and storage below half the inferred step force constant integer payments. Independent late choices protecting the past give the binomial product law. A half-step store can hide a supply of 1.5. |
+| [81U](#from-a-wave-to-a-detector-record) | Turn the exact angular comparison into a bound on departures that can be tested with imperfect continuous readings. | Next |
+| [81V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7422,7 +7423,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81S.** One straight path explains the exact conditional law, while averaging statistical speed across pasts weakens the noisy prediction.
 
-**Next assignment, 81T.** Combine angular efficiency with a finite store. Determine when a repeated continuous supply must yield an integer number of identical action steps and the correct joint path law.
+**Decision 1403, 1 January 2027.** [81T](LocalExchange/smallstore.md) Exact angular efficiency and storage below half the inferred step force constant integer payments. Independent late choices protecting the past give the binomial product law. A half-step store can hide a supply of 1.5. Why angular efficiency would saturate and why the step would have a universal value remain open.
+
+**Simplicity check after 81T.** A single pooled inequality and the inventory replace an assumed total histogram. Standard photon counting remains shorter if photon states are given.
+
+**Next assignment, 81U.** Turn the exact angular comparison into a bound on departures that can be tested with imperfect continuous readings.
 
 ## Define what light could minimize
 
@@ -10431,6 +10436,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81R · A forecast from the running midpoint](LocalExchange/runningmiddle.md)** With a finite reused store, squared fluctuations force a predictable part of the next payment. A visible forecast has the optimal worst-case cost at every horizon.
 
 **[81S · How much of the next sign can the past predict?](LocalExchange/pastangle.md)** A joint speed bound and perfect calibration force the ordinary conditional rates. At 1% pole error, the sharp guessing limits are 84.72% under a joint bound and 59.95% for a fresh qubit.
+
+**[81T · When half a step of storage changes the conclusion](LocalExchange/smallstore.md)** Exact angular efficiency and storage below half the inferred step force constant integer payments. Independent late choices protecting the past give the binomial product law. A half-step store can hide a supply of 1.5.
 
 ## Decide what survives
 
