@@ -4,7 +4,7 @@
 
 ## Recent questions
 
-[Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification.
+[Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification. [All directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average.
 
 [What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
 

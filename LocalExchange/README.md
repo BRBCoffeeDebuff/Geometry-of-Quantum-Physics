@@ -6,7 +6,7 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · Can the same point choose and pay?](can-the-point-pay.md)**
 
-[80W](earlytilts.md) tests the clock and [80X](diskclock.md) shows how to defeat the test. [80Y](stretchdisk.md) reuses one disk. [80Z](balanceaxis.md) and [81A](unequalpads.md) compare the same point with a physical budget.
+[80W](earlytilts.md) tests the clock and [80X](diskclock.md) shows how to defeat the test. [80Y](stretchdisk.md) reuses one disk. [80Z](balanceaxis.md) and [81A](unequalpads.md) compare the same point with a physical budget. [81B](allpreloads.md) gives the sharp mean budget for free choice of direction.
 
 **[Previous guide · What waiting costs](what-waiting-costs.md)**
 
@@ -417,6 +417,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 81C** · Find the fewest settings that force mean reserve above one despite fixed relabeling, and test the optimum using bounded readings.
 
 ## Replay
+
+**1 January 2027 check through 81B.** From the [81A guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d2bb25c3c2eaf1b644614524beecb6607c9f3361) through [81B](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dc8c79597eccdcd9f1ef3881dd16b48a9bf8e39e), an isolated run reproduced six new tables and one figure byte for byte. [Guide](can-the-point-pay.md).
 
 **1 January 2027 check through 81A.** From the [80V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dcd1929dd9295040c1ffb84654029360efb2973f) through [81A](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f1ed18218dae8afc7d5d5f6ea90057f63c19ff94), an isolated replay reproduced all 27 new tables and five figures byte for byte. [Guide](can-the-point-pay.md).
 

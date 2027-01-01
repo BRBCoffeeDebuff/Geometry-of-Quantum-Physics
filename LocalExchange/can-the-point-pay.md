@@ -29,6 +29,12 @@ On the orange part of the disk the two commitments add to 1.25. The hardware can
 
 A [simpler balance rule](resetprice.md) can give the same marginal frequencies without assigning those answers to the same hidden points. The shortage is a test of the proposed identification. It cannot by itself distinguish ordinary quantum mechanics from classical waves.
 
+## What if the loader sometimes has extra?
+
+Give the apparatus a choice of any direction. Both pads must be ready to receive only half a pulse and still pay a full one. For a hidden point halfway to the disk rim, one possible direction sends as little as a quarter of a pulse toward the pad selected by the point. That pad needs three quarters in reserve. The two pads together need 1.25. Near the rim the requirement rises to 1.5.
+
+Averaging over the disk gives **exactly 1⅓ spare pulses** for this model. One way to achieve it is to wire the rarer outcome to the better stocked pad. [Twelve directions already require more than one spare pulse on average](allpreloads.md). A bounded meter design counts failed payments and extra work as well as initial stock. These are amounts held ready for a single reading. They are not estimates of the heat released by measurement.
+
 ## Can timing decide?
 
 [A programmed waiting rule](earlytilts.md) puts all disagreements after a particular deadline even when its total rates are exactly right. [Two rotations](diskclock.md) remove that effect by using a different motion law and a fresh angle. A deterministic update using one regular arrow can also pass any prescribed finite number of timing bins by expanding the disk more. A truly continuous independent timestamp needs something extra in that model.
@@ -42,4 +48,4 @@ A [simpler balance rule](resetprice.md) can give the same marginal frequencies w
 | Prediction | The supply test could disprove a specific implementation. No actual experiment has been performed. |
 | What is missing | Why a pulse has a universal unit of action, how a durable event forms, and how the source and instrument realize the assumed dynamics. The disk lives in state space. No shorter path for light or extra time dimension follows. |
 
-The next calculation should ask whether a larger set of directions forces a shortage even if we can check only the **mean** preload.
+The next calculation should find the smallest menu of settings that forces a mean requirement above one. No real instrument has yet been shown to implement the assumptions.
