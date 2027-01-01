@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The price of removing a hidden sign](LocalExchange/flagbudget.md) An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.
+
 [What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
 
 [Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.

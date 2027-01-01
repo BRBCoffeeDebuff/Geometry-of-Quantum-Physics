@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.
+
 [What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
 
 [Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.
