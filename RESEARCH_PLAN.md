@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76H.** Choose pulse destinations after emission and test whether two totals expose hidden reordering.
+**Current assignment — Note 76I.** Can an ordinary balanced beam splitter supply the random signs and test the same action law without a switch?
 
 ## Current assessment
 
@@ -257,14 +257,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76G |
+| Criterion | Assessment after 76H |
 |---|---|
-| Proof | [76G](LocalExchange/launchlog.md) Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. |
-| Simplicity | A single preparation schedule avoids changing the mixture. The price is a reliable clock log and a known capacity. |
-| Measurable distinction | [Design](LocalExchange/launchlog-protocol.md) and [simulations](LocalExchange/launchlog-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76H](LocalExchange/latefork.md) Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly. |
+| Simplicity | A projection removes the unknown scale. The sign bound uses a known theorem and stronger isolation than the sequential test in 64M. |
+| Measurable distinction | [Design](LocalExchange/latefork-protocol.md) and [simulations](LocalExchange/latefork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test cannot locate a delay or separate fixed fractional loss from a change in scale.
+**Current limit.** Any one common scale per train passes. An informed input can imitate the receivers.
 
 ## Progress
 
@@ -1580,8 +1580,9 @@
 | [76E](LocalExchange/trainlaw.md) | What can the total deposit tell us about the incoming pulse? | With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
 | [76F](LocalExchange/bandspread.md) | Can total readings separate bandwidth from a fluctuating action? | Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. |
 | [76G](LocalExchange/launchlog.md) | Can a single launch log expose a wrong action despite a hidden store? | Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. |
-| [76H](#from-a-wave-to-a-detector-record) | Choose pulse destinations after emission and test whether two totals expose hidden reordering. | Next |
-| [76I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76H](LocalExchange/latefork.md) | Can two totals locate a delay? | Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly. |
+| [76I](#from-a-wave-to-a-detector-record) | Can an ordinary balanced beam splitter supply the random signs and test the same action law without a switch? | Next |
+| [76J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6582,7 +6583,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76G.** A single preparation schedule avoids changing the mixture. The price is a reliable clock log and a known capacity.
 
-**Next assignment, 76H.** Choose pulse destinations after emission and test whether two totals expose hidden reordering.
+**Decision 1261, 1 January 2027.** [76H](LocalExchange/latefork.md) Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly. Any one common scale per train passes. An informed input can imitate the receivers.
+
+**Simplicity check after 76H.** A projection removes the unknown scale. The sign bound uses a known theorem and stronger isolation than the sequential test in 64M.
+
+**Next assignment, 76I.** Can an ordinary balanced beam splitter supply the random signs and test the same action law without a switch?
 
 ## Define what light could minimize
 
@@ -9307,6 +9312,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76F · Separating bandwidth from variable action](LocalExchange/bandspread.md)** Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly.
 
 **[76G · One clock log and a finite energy store](LocalExchange/launchlog.md)** Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence.
+
+**[76H · Did the delay happen before the switch?](LocalExchange/latefork.md)** Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly.
 
 ## Decide what survives
 

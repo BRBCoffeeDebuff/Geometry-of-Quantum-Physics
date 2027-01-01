@@ -10,6 +10,8 @@ Imagine three groups with equal frequency sums of 12. The meter rises by 10, the
 
 This check [keeps one preparation schedule](bandspread.md). It catches some incorrect pairings of frequency with energy, even when the total histogram looks perfect. There is an exact blind spot. If the source sends the energy for the *preceding* label, the receiver can always look like a correct one with one pulse of delay.
 
+**Prior work correction, following the calculation.** [64N](twobatches.md) already uses the range of the cumulative deficit, incompatible windows and the same one-store example in an earlier design. This closer reference was missed in the initial screen. The interval obstruction is established within this project. Retain this note for its full offset and endpoint error calculation, the test of 76F and the explicit indistinguishable delays.
+
 ## A finite test
 
 Use sharp angular frequencies in fixed units. The label must describe the selected physical mode, not a nominal carrier for a short broadband pulse. Let $F_k$ be their cumulative sum up to stop $k$, starting at zero and increasing strictly. Let $M_k$ be the cumulative meter reading in independently calibrated energy units with arbitrary zero. Assume a common positive action $a$ so that each launched unit carries energy $a\omega$. Require full capture, one unmeasured energy inventory of known width $W$, no uncounted work, loss or reset, and simultaneous additive reading errors $|e_k|\le\epsilon$. Include controller and interaction energies in the inventory or close them at each stop.

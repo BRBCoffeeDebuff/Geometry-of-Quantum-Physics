@@ -1,0 +1,19 @@
+case,n,routes,squared_length,moment,at_std,guaranteed
+equal signs,2,4,8,8,0.5,0
+one shift,2,4,0.5,0.5,0.5,0
+constant,2,4,0,0,1,0
+equal signs,4,16,16,16,0.625,0.125
+one shift,4,16,2.75,2.75,0.25,0
+constant,4,16,0,0,1,0
+equal signs,6,64,24,24,0.21875,0.21875
+one shift,6,64,4,4,0.625,0
+constant,6,64,0,0,1,0
+equal signs,8,256,32,32,0.2890625,0.2890625
+one shift,8,256,4.875,4.875,0.375,0.0625
+constant,8,256,0,0,1,0
+equal signs,10,1024,40,40,0.34375,0.34375
+one shift,10,1024,6.9,6.9,0.388671875,0.125
+constant,10,1024,0,0,1,0
+equal signs,12,4096,48,48,0.3876953125,0.3876953125
+one shift,12,4096,8,8,0.2890625,0.0703125
+constant,12,4096,0,0,1,0
