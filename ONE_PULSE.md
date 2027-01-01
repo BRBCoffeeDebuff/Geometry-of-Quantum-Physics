@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When two pulses are close](LocalExchange/when-two-pulses-are-close.md) [One rotating pattern](LocalExchange/turnthepair.md) determines a conditional probability law. [Five reference pulses](LocalExchange/fivepulses.md) give a stable test for a chosen input.
+
 [What a clock hides inside one tick](LocalExchange/inside-a-clock-tick.md) A [finite clock menu](LocalExchange/delaymenu.md) can hide the path under a specified law. [A smooth counterexample](LocalExchange/finitemeter.md) passes finite timing checks and copies all seven spatial flag distributions.
 
 [Ten travel times and one misplaced tick](LocalExchange/ten-travel-times.md) See how [34 sums](LocalExchange/travelsum.md) and [two more differences](LocalExchange/privateerror.md) give a bound for seven ways of routing a pulse.

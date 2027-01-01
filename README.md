@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Five reference pulses for one chosen input](LocalExchange/fivepulses.md) One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt. [Limits and next step](LocalExchange/README.md#research-record)
 
+[When two pulses are close](LocalExchange/when-two-pulses-are-close.md) [One rotating pattern](LocalExchange/turnthepair.md) determines a conditional probability law. [Five reference pulses](LocalExchange/fivepulses.md) give a stable test for a chosen input.
+
 [What a clock hides inside one tick](LocalExchange/inside-a-clock-tick.md) A [finite clock menu](LocalExchange/delaymenu.md) can hide the path under a specified law. [A smooth counterexample](LocalExchange/finitemeter.md) passes finite timing checks and copies all seven spatial flag distributions.
 
 [Ten travel times and one misplaced tick](LocalExchange/ten-travel-times.md) See how [34 sums](LocalExchange/travelsum.md) and [two more differences](LocalExchange/privateerror.md) give a bound for seven ways of routing a pulse.
