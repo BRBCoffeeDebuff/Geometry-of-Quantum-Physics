@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Who can pay in time?](who-can-pay-in-time.md)**
+**[New guide · When does the next setting arrive?](when-the-setting-arrives.md)**
+
+[79V](splitnotice.md) prices an early hint. [79W](longcross.md) shows why a single cheap reset cannot be repeated indefinitely. [79X](rangecontrol.md) proves a controller optimal for every finite train.
+
+**[Previous guide · Who can pay in time?](who-can-pay-in-time.md)**
 
 [79S](conefill.md) prices the reserve, [79T](thirdload.md) tests its memory, and [79U](resetprice.md) calculates the least exchange that repairs it.
 
@@ -377,6 +381,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 79Y** · Test whether an isolated smooth reversible evolution on the phase space of a two-component field can generate independent threshold labels using its relative phase as the only hidden memory.
 
 ## Replay
+
+**1 January 2027 check through 79X.** From the [79U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bba4f6b01f59e94ec6fa843c2fa9d480477f0258) through [79X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/16f780466f97d0f0e7687446d31d786fdfb83cd8), an isolated replay of all three new programs reproduced 17 tables and three figures byte for byte. Together with earlier checks this covers 2,194 tables and 519 figures. [Guide](when-the-setting-arrives.md).
 
 **1 January 2027 check through 79U.** From the [79R guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6b4aba67cf8980f099e9ad1b3ca285444b710faf) through [79U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6fbf10ad54f9eebc2674f532f6d129414ab9b482), an isolated replay of all three new programs reproduced 17 tables and three figures byte for byte. Together with earlier checks this covers 2,177 tables and 516 figures. [Guide](who-can-pay-in-time.md).
 

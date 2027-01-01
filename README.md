@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One rule for a whole train of settings](LocalExchange/rangecontrol.md) Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic. [Limits and next step](LocalExchange/README.md#research-record)
 
+[When does the next setting arrive?](LocalExchange/when-the-setting-arrives.md) compares [a single reset](LocalExchange/splitnotice.md), [a long run](LocalExchange/longcross.md) and [a controller given only part of the setting](LocalExchange/rangecontrol.md).
+
 [Who can pay in time?](LocalExchange/who-can-pay-in-time.md) separates [what must be waiting](LocalExchange/conefill.md) from [what is spent](LocalExchange/thirdload.md) and [what must cross between launches](LocalExchange/resetprice.md).
 
 [What an empty input can tell us](LocalExchange/what-an-empty-input-weighs.md) explains how [a third path](LocalExchange/spareinput.md) exposes the cost of concentrating a wave, why [two exact directions](LocalExchange/polepair.md) can fail and what [nearby settings](LocalExchange/capwindow.md) recover.
