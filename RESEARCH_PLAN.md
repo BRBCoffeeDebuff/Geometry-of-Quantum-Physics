@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82S.** Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score.
+**Current assignment — Note 82T.** Find the smallest coherent memory that restores the joint measurement across a sequence of cuts.
 
 ## Current assessment
 
@@ -411,14 +411,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82R |
+| Criterion | Assessment after 82S |
 |---|---|
-| Proof | [82R](LocalExchange/softstart.md) One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy. |
-| Simplicity | The gain starts at first order in field amplitude while the spent energy is quadratic. |
-| Measurable distinction | [Design](LocalExchange/softstart-protocol.md) and [simulations](LocalExchange/softstart-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82S](LocalExchange/pulsecut.md) For two positive parts a classical message achieves the joint three-phase overlap exactly when the first part carries at least 2 log(2)/3 mean photons. Two equal parts at total 0.5 give an exclusion error floor of 0.002237. |
+| Simplicity | A straight segment and the curved coherent overlap settle the dim case. One count tests the separate-reading restriction. |
+| Measurable distinction | [Design](LocalExchange/pulsecut-protocol.md) and [simulations](LocalExchange/pulsecut-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The finite advantage can vanish with modest loss and requires extra reference light.
+**Current limit.** The exact size of the dim overlap loss remains open. Quantum mechanics predicts the restriction.
 
 ## Progress
 
@@ -1901,8 +1901,9 @@
 | [82P](LocalExchange/passivephase.md) | What is the best fixed passive receiver for three equally spaced coherent phases? | For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers. |
 | [82Q](LocalExchange/firsthit.md) | How far can a sequence of exact cancellations go? | For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap. |
 | [82R](LocalExchange/softstart.md) | Can a weak first reading beat every sequence of exact phase cancellations? | One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy. |
-| [82S](#from-a-wave-to-a-detector-record) | Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score. | Next |
-| [82T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82S](LocalExchange/pulsecut.md) | Does a classical record of an early part of the pulse suffice? | For two positive parts a classical message achieves the joint three-phase overlap exactly when the first part carries at least 2 log(2)/3 mean photons. Two equal parts at total 0.5 give an exclusion error floor of 0.002237. |
+| [82T](#from-a-wave-to-a-detector-record) | Find the smallest coherent memory that restores the joint measurement across a sequence of cuts. | Next |
+| [82U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7571,7 +7572,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82R.** The gain starts at first order in field amplitude while the spent energy is quadratic.
 
-**Next assignment, 82S.** Cut the coherent pulse in two and test whether arbitrary measurements linked only by a classical record can attain the joint three-phase score.
+**Decision 1428, 1 January 2027.** [82S](LocalExchange/pulsecut.md) For two positive parts a classical message achieves the joint three-phase overlap exactly when the first part carries at least 2 log(2)/3 mean photons. Two equal parts at total 0.5 give an exclusion error floor of 0.002237. The exact size of the dim overlap loss remains open. Quantum mechanics predicts the restriction.
+
+**Simplicity check after 82S.** A straight segment and the curved coherent overlap settle the dim case. One count tests the separate-reading restriction.
+
+**Next assignment, 82T.** Find the smallest coherent memory that restores the joint measurement across a sequence of cuts.
 
 ## Define what light could minimize
 
@@ -10630,6 +10635,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82Q · How the first click changes the meter](LocalExchange/firsthit.md)** For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap.
 
 **[82R · A weak first reading improves the next choice](LocalExchange/softstart.md)** One noncancelling probe followed by enough exact tests strictly improves the best exact-only limit for every fixed positive finite signal energy.
+
+**[82S · When a written record loses phase information](LocalExchange/pulsecut.md)** For two positive parts a classical message achieves the joint three-phase overlap exactly when the first part carries at least 2 log(2)/3 mean photons. Two equal parts at total 0.5 give an exclusion error floor of 0.002237.
 
 ## Decide what survives
 
