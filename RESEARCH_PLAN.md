@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79S.** Connect the required change of pad action to distance and time. Test whether passive local transport can pay for one complete deposit before a signal could cross between pads, and isolate the role of preloaded matter.
+**Current assignment — Note 79T.** Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments.
 
 ## Current assessment
 
@@ -338,14 +338,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79R |
+| Criterion | Assessment after 79S |
 |---|---|
-| Proof | [79R](LocalExchange/capwindow.md) Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal. |
-| Simplicity | The same spare input now limits direction error and partial polarization. The experiment becomes demanding as the tolerance shrinks. |
-| Measurable distinction | [Design](LocalExchange/capwindow-protocol.md) and [simulations](LocalExchange/capwindow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79S](LocalExchange/conefill.md) A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. |
+| Simplicity | The backward light cone bounds each payment. Two probability curves price all prepositioned supplies without specifying a detector algorithm. |
+| Measurable distinction | [Design](LocalExchange/conefill-protocol.md) and [simulations](LocalExchange/conefill-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The meter must remain nondecreasing and ignore the mixer choice. A 2.4 percentage point alignment loss can move the spare-input rate by six parts per million.
+**Current limit.** The claim requires true divided input energy, a deadline for absorption and reserves independent of the split. A biased counter or a supply routed with the split evades it.
 
 ## Progress
 
@@ -1750,8 +1750,9 @@
 | [79P](LocalExchange/spareinput.md) | What can an empty third input tell us about the same meter? | Two yes rates give the mean distance to a binary endpoint for pure waves with the same response across mixer sizes. An angular moment then identifies the mean alignment if the fixed meter has nonzero contrast. |
 | [79Q](LocalExchange/polepair.md) | Can two pole readings expose tilted pulses even with a message from the source? | Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings. |
 | [79R](LocalExchange/capwindow.md) | Do mixed pulses pass the four readings, and can small angular neighborhoods close the gap? | Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal. |
-| [79S](#from-a-wave-to-a-detector-record) | Connect the required change of pad action to distance and time. Test whether passive local transport can pay for one complete deposit before a signal could cross between pads, and isolate the role of preloaded matter. | Next |
-| [79T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79S](LocalExchange/conefill.md) | How much has to be waiting before the two pads can exchange energy? | A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. |
+| [79T](#from-a-wave-to-a-detector-record) | Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments. | Next |
+| [79U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7108,7 +7109,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79R.** The same spare input now limits direction error and partial polarization. The experiment becomes demanding as the tolerance shrinks.
 
-**Next assignment, 79S.** Connect the required change of pad action to distance and time. Test whether passive local transport can pay for one complete deposit before a signal could cross between pads, and isolate the role of preloaded matter.
+**Decision 1350, 1 January 2027.** [79S](LocalExchange/conefill.md) A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. The claim requires true divided input energy, a deadline for absorption and reserves independent of the split. A biased counter or a supply routed with the split evades it.
+
+**Simplicity check after 79S.** The backward light cone bounds each payment. Two probability curves price all prepositioned supplies without specifying a detector algorithm.
+
+**Next assignment, 79T.** Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments.
 
 ## Define what light could minimize
 
@@ -10011,6 +10016,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79Q · What two pole readings restore](LocalExchange/polepair.md)** Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings.
 
 **[79R · Why nearby directions tell more than the poles](LocalExchange/capwindow.md)** Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal.
+
+**[79S · One third spent, one whole pulse waiting](LocalExchange/conefill.md)** A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform.
 
 ## Decide what survives
 
