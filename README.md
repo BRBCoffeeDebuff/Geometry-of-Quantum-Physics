@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Trading angular terms](LocalExchange/switchdegrees.md) Within the single-edge regularity class the exact independent models are indexed by finite lists subject to positivity. Infinitely many lists work, with countably many distinct incident alignments. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.
+
 [Who knows the angle?](LocalExchange/who-knows-the-angle.md) [Two receiver models](LocalExchange/justtheshares.md) have identical angular rates but spend different amounts moving action.
 
 [How the answer is chosen](LocalExchange/how-the-answer-is-chosen.md) Three decision rules give the same rate. A [measurement before the receiver](LocalExchange/movetheanswer.md) can test one proposed mechanism.
