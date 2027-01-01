@@ -1,0 +1,3 @@
+type,comparisons,unit_failures
+ternary unit perturbation,104976,0
+random integer shifts,3500,0

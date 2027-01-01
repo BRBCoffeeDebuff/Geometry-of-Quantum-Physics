@@ -21,7 +21,9 @@ with TemporaryDirectory() as scratch:
     env["XDG_CACHE_HOME"] = str(work/"cache")
     copyfile(root/"common.py", work/"common.py")
     # 61F reads 61E's cells. The alphabetical pass also puts 62B before 62C.
-    for p in sorted(root.glob("*.py"), key=lambda p: (p.name == "exceptions.py", p.name)):
+    # 78V reads the 78T checks, generated after 78S. Run it after the alphabetical group.
+    deferred = {"exceptions.py", "clockerror.py"}
+    for p in sorted(root.glob("*.py"), key=lambda p: (p.name in deferred, p.name)):
         if p.name in {"common.py","verify.py"}:
             continue
         copyfile(p, work/p.name)
