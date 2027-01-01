@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82Y.** Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256.
+**Current assignment — Note 82Z.** Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut.
 
 ## Current assessment
 
@@ -417,14 +417,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82X |
+| Criterion | Assessment after 82Y |
 |---|---|
-| Proof | [82X](LocalExchange/weightspectrum.md) For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
-| Simplicity | After a reflection symmetry the optical calculation requires just one scalar. Independent measurements and dual checks agreed in 52 cases. |
-| Measurable distinction | [Design](LocalExchange/weightspectrum-protocol.md) and [simulations](LocalExchange/weightspectrum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82Y](LocalExchange/fullpulse.md) Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
+| Simplicity | Each last reading needs one real search variable. Feasible effects and dual matrices check the result independently. |
+| Measurable distinction | [Design](LocalExchange/fullpulse-protocol.md) and [simulations](LocalExchange/fullpulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The formula fails on mixed states. It assumes quantum measurement probabilities.
+**Current limit.** The early device is fixed. The 90% early split fails the precision target at mean 64. Counts and quantum probabilities remain inputs.
 
 ## Progress
 
@@ -1913,8 +1913,9 @@
 | [82V](LocalExchange/lastphoton.md) | Does an unknown final photon count cost a third memory level? | Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. |
 | [82W](LocalExchange/twokept.md) | How close can a qubit come on the actual optical pulses? | With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64. |
 | [82X](LocalExchange/weightspectrum.md) | Can one weighted spectrum determine the best phase exclusion measurement? | For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
-| [82Y](#from-a-wave-to-a-detector-record) | Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256. | Next |
-| [82Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82Y](LocalExchange/fullpulse.md) | Does optimizing only the final reading recover practical precision? | Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
+| [82Z](#from-a-wave-to-a-detector-record) | Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut. | Next |
+| [83A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7607,7 +7608,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82X.** After a reflection symmetry the optical calculation requires just one scalar. Independent measurements and dual checks agreed in 52 cases.
 
-**Next assignment, 82Y.** Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256.
+**Decision 1434, 1 January 2027.** [82Y](LocalExchange/fullpulse.md) Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. The early device is fixed. The 90% early split fails the precision target at mean 64. Counts and quantum probabilities remain inputs.
+
+**Simplicity check after 82Y.** Each last reading needs one real search variable. Feasible effects and dual matrices check the result independently.
+
+**Next assignment, 82Z.** Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut.
 
 ## Define what light could minimize
 
@@ -10678,6 +10683,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82W · A qubit can pass the optical test](LocalExchange/twokept.md)** With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64.
 
 **[82X · The best weights count the mistakes](LocalExchange/weightspectrum.md)** For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes.
+
+**[82Y · Reading the same qubit more accurately](LocalExchange/fullpulse.md)** Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%.
 
 ## Decide what survives
 
