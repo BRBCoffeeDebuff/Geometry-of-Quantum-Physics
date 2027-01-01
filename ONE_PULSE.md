@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much must a measurement change?](LocalExchange/the-second-reading.md) The [shortest update tried](LocalExchange/readturn.md) fails when repeated. [Six preparations](LocalExchange/sixarrows.md) can probe average movement under explicit assumptions.
+
 [What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
 
 [How far must the memory move?](LocalExchange/how-far-to-forget.md) The [middle of a reset](LocalExchange/middlecap.md) sets a time constraint. [Smooth motion](LocalExchange/smoothturn.md) can approach a limiting angle with no smooth minimizer.

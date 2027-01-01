@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Six preparations and a moving analyzer](LocalExchange/sixarrows.md) A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much must a measurement change?](LocalExchange/the-second-reading.md) The [shortest update tried](LocalExchange/readturn.md) fails when repeated. [Six preparations](LocalExchange/sixarrows.md) can probe average movement under explicit assumptions.
+
 [What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
 
 [How far must the memory move?](LocalExchange/how-far-to-forget.md) The [middle of a reset](LocalExchange/middlecap.md) sets a time constraint. [Smooth motion](LocalExchange/smoothturn.md) can approach a limiting angle with no smooth minimizer.
