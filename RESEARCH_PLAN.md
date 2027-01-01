@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72S.** Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation.
+**Current assignment — Note 72T.** Test whether a faithful Gibbs input and uniformly energy-limited pulses can still hide the cut to all orders in the loop size.
 
 ## Current assessment
 
@@ -211,14 +211,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72R |
+| Criterion | Assessment after 72S |
 |---|---|
-| Proof | [72R](LocalExchange/smallloops.md) Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes. |
-| Simplicity | Two additive pulse families and ray return replace the assumed rectangle law. The absolute coefficient remains free. |
-| Measurable distinction | [Design](LocalExchange/smallloops-protocol.md) and [simulations](LocalExchange/smallloops-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72S](LocalExchange/movetile.md) A sharp angular bound uses the mean small-loop error over ordered offsets. On the circle the first tile alone understates the large error by enough to invalidate the shortcut. |
+| Simplicity | A single randomly shifted probe replaces full process tomography. With the same bias allowance a direct large-loop check needs far fewer launches. |
+| Measurable distinction | [Design](LocalExchange/movetile-protocol.md) and [simulations](LocalExchange/movetile-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One-state precision cannot justify exact return. The shape comparison is also predicted by classical waves.
+**Current limit.** Thermal energy gives only a weak entropy estimate. The coefficient of the phase law and the occurrence of a discrete event remain independent inputs.
 
 ## Progress
 
@@ -1441,8 +1441,9 @@
 | [72P](LocalExchange/scaleangle.md) | How stable is the conclusion when the two local calibrations have error? | A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability. |
 | [72Q](LocalExchange/areatest.md) | Can one closed phase loop bound the spread of a positive gain? | One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. |
 | [72R](LocalExchange/smallloops.md) | Do small square loops determine the phase for every rectangle? | Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes. |
-| [72S](#from-a-wave-to-a-detector-record) | Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation. | Next |
-| [72T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72S](LocalExchange/movetile.md) | Which small loops control one large rectangle? | A sharp angular bound uses the mean small-loop error over ordered offsets. On the circle the first tile alone understates the large error by enough to invalidate the shortcut. |
+| [72T](#from-a-wave-to-a-detector-record) | Test whether a faithful Gibbs input and uniformly energy-limited pulses can still hide the cut to all orders in the loop size. | Next |
+| [72U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6070,7 +6071,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72R.** Two additive pulse families and ray return replace the assumed rectangle law. The absolute coefficient remains free.
 
-**Next assignment, 72S.** Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation.
+**Decision 1168, 1 January 2027.** [72S](LocalExchange/movetile.md) A sharp angular bound uses the mean small-loop error over ordered offsets. On the circle the first tile alone understates the large error by enough to invalidate the shortcut. Thermal energy gives only a weak entropy estimate. The coefficient of the phase law and the occurrence of a discrete event remain independent inputs.
+
+**Simplicity check after 72S.** A single randomly shifted probe replaces full process tomography. With the same bias allowance a direct large-loop check needs far fewer launches.
+
+**Next assignment, 72T.** Test whether a faithful Gibbs input and uniformly energy-limited pulses can still hide the cut to all orders in the loop size.
 
 ## Define what light could minimize
 
@@ -8609,6 +8614,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72Q · What one calibrated phase can tell us](LocalExchange/areatest.md)** One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability.
 
 **[72R · When square loops fix every rectangle](LocalExchange/smallloops.md)** Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes.
+
+**[72S · How to test a rectangle with small loops](LocalExchange/movetile.md)** A sharp angular bound uses the mean small-loop error over ordered offsets. On the circle the first tile alone understates the large error by enough to invalidate the shortcut.
 
 ## Decide what survives
 
