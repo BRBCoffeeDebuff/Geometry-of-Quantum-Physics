@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81B.** Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test.
+**Current assignment — Note 81C.** Find the fewest settings that force mean reserve above one despite fixed relabeling, and test the optimum using bounded readings.
 
 ## Current assessment
 
@@ -371,14 +371,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81A |
+| Criterion | Assessment after 81B |
 |---|---|
-| Proof | [81A](LocalExchange/unequalpads.md) With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. |
-| Simplicity | Two incompatible demands suffice. The division of the spare pulse is arbitrary. |
-| Measurable distinction | [Design](LocalExchange/unequalpads-protocol.md) and [simulations](LocalExchange/unequalpads-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81B](LocalExchange/allpreloads.md) All directions require an average of 4/3 spare pulses, attainable with fixed wiring. Twelve directions already force more than 1.1137 in the model, even when individual preloads are unlimited. |
+| Simplicity | One disk radius determines the worst possible demand. A common threshold is cheaper for the marginal rates. |
+| Measurable distinction | [Design](LocalExchange/allpreloads-protocol.md) and [simulations](LocalExchange/allpreloads-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The hidden signs, physical credits and payment size remain assumptions. A cap on average preload alone fails for this pair.
+**Current limit.** This is capacity for a specified classical sign mechanism. It assumes a unit, incoming fractions and a causal deadline.
 
 ## Progress
 
@@ -1818,8 +1818,9 @@
 | [80Y](LocalExchange/stretchdisk.md) | Can one deterministic chord supply an arbitrary sequence of qubit signs? | A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible. |
 | [80Z](LocalExchange/balanceaxis.md) | Can one physical reserve also be the coordinate selecting the sign? | In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. |
 | [81A](LocalExchange/unequalpads.md) | Can an arbitrary division of one spare pulse cover two measurement planes? | With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. |
-| [81B](#from-a-wave-to-a-detector-record) | Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test. | Next |
-| [81C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81B](LocalExchange/allpreloads.md) | How much must be ready on average for a free choice of analyzer? | All directions require an average of 4/3 spare pulses, attainable with fixed wiring. Twelve directions already force more than 1.1137 in the model, even when individual preloads are unlimited. |
+| [81C](#from-a-wave-to-a-detector-record) | Find the fewest settings that force mean reserve above one despite fixed relabeling, and test the optimum using bounded readings. | Next |
+| [81D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7316,7 +7317,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81A.** Two incompatible demands suffice. The division of the spare pulse is arbitrary.
 
-**Next assignment, 81B.** Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test.
+**Decision 1385, 1 January 2027.** [81B](LocalExchange/allpreloads.md) All directions require an average of 4/3 spare pulses, attainable with fixed wiring. Twelve directions already force more than 1.1137 in the model, even when individual preloads are unlimited. This is capacity for a specified classical sign mechanism. It assumes a unit, incoming fractions and a causal deadline.
+
+**Simplicity check after 81B.** One disk radius determines the worst possible demand. A common threshold is cheaper for the marginal rates.
+
+**Next assignment, 81C.** Find the fewest settings that force mean reserve above one despite fixed relabeling, and test the optimum using bounded readings.
 
 ## Define what light could minimize
 
@@ -10289,6 +10294,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80Z · A chord that can pay a detector](LocalExchange/balanceaxis.md)** In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse.
 
 **[81A · A test without knowing how the pulse was divided](LocalExchange/unequalpads.md)** With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling.
+
+**[81B · The exact mean reserve for a free analyzer](LocalExchange/allpreloads.md)** All directions require an average of 4/3 spare pulses, attainable with fixed wiring. Twelve directions already force more than 1.1137 in the model, even when individual preloads are unlimited.
 
 ## Decide what survives
 
