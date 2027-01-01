@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71Q.** Screen whether an energy difference, local work measurement or gravitational coupling can distinguish the scalar and central subtractions without presuming access to an absolute vacuum energy.
+**Current assignment — Note 71R.** Check the full Maxwell stress of the spatial cutoff before identifying the subtraction with a cosmological constant. Separate response, mean curvature and fluctuations.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71P |
+| Criterion | Assessment after 71Q |
 |---|---|
-| Proof | [71P](LocalExchange/vacuumzero.md) With the Maxwell energy calibration the vacuum-subtracted charge is proportional to the central scale times the clock generator. Finite local variance after scalar subtraction forces a constant scale. A central subtraction defeats the inference. |
-| Simplicity | One time average suffices given the scalar prescription. The ordinary mode expansion is still the shortest explanation of the free charge. |
-| Measurable distinction | [Design](LocalExchange/vacuumzero-protocol.md) and [simulations](LocalExchange/vacuumzero-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71Q](LocalExchange/workzero.md) A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm. |
+| Simplicity | An endpoint difference and one common phase explain the cancellation, including adaptive records. |
+| Measurable distinction | [Design](LocalExchange/workzero-protocol.md) and [simulations](LocalExchange/workzero-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Physical access to the raw quadratic reading and the need for a scalar baseline are unproved. The overall action constant remains free.
+**Current limit.** The result assumes a fixed preparation, sector-preserving apparatus and no direct coupling to the offset. Gravity needs a specified tensor source.
 
 ## Progress
 
@@ -1403,8 +1403,9 @@
 | [71N](LocalExchange/mixscales.md) | Does a reversible mixer force two wave fields to use the same action scale? | An exact nontrivial rotation in energy-calibrated amplitudes forces two central phase brackets to agree. A shared random factor survives, and a bounded two-reading test misses that common drift. |
 | [71O](LocalExchange/twoledgers.md) | What can transfer alone tell us without assuming linear mixing? | A switch preserving energy and the time generator can transfer between two unequal fixed scales only with outside help. A finite RMS budget bounds the frequency of such transfers. Failures and shared drift matter. |
 | [71P](LocalExchange/vacuumzero.md) | Can a single local energy calibration rule out a fluctuating field scale? | With the Maxwell energy calibration the vacuum-subtracted charge is proportional to the central scale times the clock generator. Finite local variance after scalar subtraction forces a constant scale. A central subtraction defeats the inference. |
-| [71Q](#from-a-wave-to-a-detector-record) | Screen whether an energy difference, local work measurement or gravitational coupling can distinguish the scalar and central subtractions without presuming access to an absolute vacuum energy. | Next |
-| [71R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71Q](LocalExchange/workzero.md) | Can a work meter detect the field-dependent vacuum subtraction? | A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm. |
+| [71R](#from-a-wave-to-a-detector-record) | Check the full Maxwell stress of the spatial cutoff before identifying the subtraction with a cosmological constant. Separate response, mean curvature and fluctuations. | Next |
+| [71S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5916,7 +5917,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71P.** One time average suffices given the scalar prescription. The ordinary mode expansion is still the shortest explanation of the free charge.
 
-**Next assignment, 71Q.** Screen whether an energy difference, local work measurement or gravitational coupling can distinguish the scalar and central subtractions without presuming access to an absolute vacuum energy.
+**Decision 1140, 1 January 2027.** [71Q](LocalExchange/workzero.md) A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm. The result assumes a fixed preparation, sector-preserving apparatus and no direct coupling to the offset. Gravity needs a specified tensor source.
+
+**Simplicity check after 71Q.** An endpoint difference and one common phase explain the cancellation, including adaptive records.
+
+**Next assignment, 71R.** Check the full Maxwell stress of the spatial cutoff before identifying the subtraction with a cosmological constant. Separate response, mean curvature and fluctuations.
 
 ## Define what light could minimize
 
@@ -8399,6 +8404,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71O · Count the failed transfers](LocalExchange/twoledgers.md)** A switch preserving energy and the time generator can transfer between two unequal fixed scales only with outside help. A finite RMS budget bounds the frequency of such transfers. Failures and shared drift matter.
 
 **[71P · Can a common vacuum zero fix the scale?](LocalExchange/vacuumzero.md)** With the Maxwell energy calibration the vacuum-subtracted charge is proportional to the central scale times the clock generator. Finite local variance after scalar subtraction forces a constant scale. A central subtraction defeats the inference.
+
+**[71Q · Why a work meter misses the vacuum zero](LocalExchange/workzero.md)** A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm.
 
 ## Decide what survives
 
