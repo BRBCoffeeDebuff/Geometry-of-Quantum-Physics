@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78S.** Determine whether one actual translated waveform per path attains the marginal bound. Identify which loop delays change its best possible score.
+**Current assignment — Note 78T.** Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows.
 
 ## Current assessment
 
@@ -311,14 +311,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78R |
+| Criterion | Assessment after 78S |
 |---|---|
-| Proof | [78R](LocalExchange/twotimes.md) Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference. |
-| Simplicity | Choosing independent final times avoids a monochromatic approximation. A timestamp is permitted at the receiver. |
-| Measurable distinction | [Design](LocalExchange/twotimes-protocol.md) and [simulations](LocalExchange/twotimes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78S](LocalExchange/clockgraph.md) For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. |
+| Simplicity | An interval picture identifies what a marginal analysis loses and distinguishes physical endpoints from a phase circle. |
+| Measurable distinction | [Design](LocalExchange/clockgraph-protocol.md) and [simulations](LocalExchange/clockgraph-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound may lose information by using only the two marginal response probabilities of a repeated waveform. Finite delay grids and spectral markers can break the comparison.
+**Current limit.** Rounding actual delay errors to a grid is unjustified for unlimited time resolution. A zero counting cost alone does not imply the full photon law.
 
 ## Progress
 
@@ -1697,8 +1697,9 @@
 | [78P](LocalExchange/reroute.md) | Can rewiring four receivers reduce the number of private phase controls to one? | Across all 1,632 assignments to four receivers, the best one-private-phase ceiling on the probability of a sole supported report is 13/14. Concentrating mistakes in triples defeats the hoped-for 6/7. |
 | [78Q](LocalExchange/threecounts.md) | Does the size of a counting mistake restore the test with just one private phase? | Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. |
 | [78R](LocalExchange/twotimes.md) | Can real delay lines replace ideal phase rotations for a finite pulse? | Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference. |
-| [78S](#from-a-wave-to-a-detector-record) | Determine whether one actual translated waveform per path attains the marginal bound. Identify which loop delays change its best possible score. | Next |
-| [78T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78S](LocalExchange/clockgraph.md) | Does one physical clock allow every set of marginal firing rates? | For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. |
+| [78T](#from-a-wave-to-a-detector-record) | Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows. | Next |
+| [78U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6951,7 +6952,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78R.** Choosing independent final times avoids a monochromatic approximation. A timestamp is permitted at the receiver.
 
-**Next assignment, 78S.** Determine whether one actual translated waveform per path attains the marginal bound. Identify which loop delays change its best possible score.
+**Decision 1324, 1 January 2027.** [78S](LocalExchange/clockgraph.md) For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. Rounding actual delay errors to a grid is unjustified for unlimited time resolution. A zero counting cost alone does not imply the full photon law.
+
+**Simplicity check after 78S.** An interval picture identifies what a marginal analysis loses and distinguishes physical endpoints from a phase circle.
+
+**Next assignment, 78T.** Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows.
 
 ## Define what light could minimize
 
@@ -9802,6 +9807,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78Q · Count the extra reports](LocalExchange/threecounts.md)** Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test.
 
 **[78R · Use two independent arrival times](LocalExchange/twotimes.md)** Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference.
+
+**[78S · Which arrivals can share an answer?](LocalExchange/clockgraph.md)** For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound.
 
 ## Decide what survives
 
