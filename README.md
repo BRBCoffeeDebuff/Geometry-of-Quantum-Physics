@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What one calibrated phase can tell us](LocalExchange/areatest.md) One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).
+
 [What two uses of a meter can reveal](LocalExchange/what-two-uses-reveal.md) A detector can pass a test once and fail when the model combines two operations. [Studies and replay](LocalExchange/README.md).
 
 [Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).

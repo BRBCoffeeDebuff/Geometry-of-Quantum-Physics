@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What two uses of a meter can reveal](what-two-uses-reveal.md)**
+**[New guide · Can two laboratories share a changing ruler?](the-gain-and-the-loop.md)**
+
+Notes 72K–72Q test a common gain. [A matched pair](matchedgain.md) · [An upper bound](allpowers.md) · [Local blindness](silentinputs.md) · [Two regions](tworegions.md) · [A common arrow](commonvector.md) · [Error bounds](scaleangle.md) · [A phase loop](areatest.md)
+
+**[Previous guide · What two uses of a meter can reveal](what-two-uses-reveal.md)**
 
 Notes 72A–72J test a clock and a local detector. [Resolution](blurclock.md) · [A failed domain assumption](largerscale.md) · [Extra packets](spectator.md) · [Two signs](twosigns.md) · [Four settings](onedial.md) · [Running backward](undo.md)
 
@@ -171,6 +175,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72R** · Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action.
 
 ## Replay
+
+**1 January 2027 check through 72Q.** From the [72J guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9f1011c4e04223940beb68f966c784c4877da59) through [72Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb7482240646f93db61adfb234269a289acb8361), an isolated replay of the seven new programs together reproduced 32 tables and seven figures byte for byte. Together with previous passes this covers 1,225 tables and 329 figures. The [guide](the-gain-and-the-loop.md) separates local observability, shared gain and the calibrated loop.
 
 **1 January 2027 check through 72J.** An isolated replay of the [reversible meter](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4a667a65108b4498b317f92fa0b16aa6a84ca5b4) from the [previous guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2a73f55688bf1e10af76f674f0575acd82bfad51) reproduced five additional tables and one figure byte for byte. Cumulative coverage is 1,193 tables and 322 figures. The small simulated run was inconclusive. [Count design and controls](undo.md).
 
