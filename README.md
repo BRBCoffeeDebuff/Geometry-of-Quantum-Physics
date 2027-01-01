@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A clock without a common tick](LocalExchange/uncutclock.md) Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Two pencils on a time line](LocalExchange/two-pencils-on-a-time-line.md) [Real propagation delays](LocalExchange/twotimes.md) replace ideal phase rotations. [One time scale](LocalExchange/uncutclock.md) predicts an entire family of optimal error bounds.
+
 [When one bad launch hides two mistakes](LocalExchange/how-many-extra-reports.md) [Counting bad launches](LocalExchange/reroute.md) loses a factor of two. [Keeping the number of extra reports](LocalExchange/threecounts.md) restores the conditional bound.
 
 [Who shares the clock?](LocalExchange/a-clock-without-a-time.md) A [common unknown angle](LocalExchange/sharedclock.md) can coordinate replies. [One private phase](LocalExchange/twoplates.md) exposes the wrong labels under explicit assumptions.

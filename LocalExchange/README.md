@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · When one bad launch hides two mistakes](how-many-extra-reports.md)**
+**[New guide · Two pencils on a time line](two-pencils-on-a-time-line.md)**
+
+[78R](twotimes.md) tests a broadband pulse in a fixed gate. [78S](clockgraph.md), [78T](countends.md) and [78U](uncutclock.md) reduce the clock comparison to a single time scale.
+
+**[Previous guide · When one bad launch hides two mistakes](how-many-extra-reports.md)**
 
 [78P](reroute.md) tests every wiring with one private phase. [78Q](threecounts.md) shows why a triple report deserves two error units.
 
@@ -337,6 +341,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 78V** · Seek a direct calibration bound for changes of the optimal cost under time shifts without a simultaneous approximation search.
 
 ## Replay
+
+**1 January 2027 check through 78U.** From the [78Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9d8ae7a3ceb7e8894029c03ebda7744442cc9257) through [78U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/77bfb421b1244b2145aba952fe9fa77b1ae7e14e), an isolated replay of four new programs reproduced 18 tables and four figures byte for byte. Together with the earlier checks this covers 2,039 tables and 490 figures. [Guide](two-pencils-on-a-time-line.md).
 
 **1 January 2027 check through 78Q.** From the [78O guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/15b22a95590c6f07545826da3ab5db6e817cd2d5) through [78Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d7900b649f919d34a155b58687d36a6e57665fb1), an isolated replay of the two new programs reproduced 13 tables and two figures byte for byte. Together with the earlier checks this covers 2,021 tables and 486 figures. [Guide](how-many-extra-reports.md).
 
