@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79Q.** Determine whether the empty-input comparison excludes tilted waves when a preparation flag can change the response.
+**Current assignment — Note 79R.** Remove single-pulse purity and decide whether nearby analyzer settings can replace exact pole checks.
 
 ## Current assessment
 
@@ -335,14 +335,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79P |
+| Criterion | Assessment after 79Q |
 |---|---|
-| Proof | [79P](LocalExchange/spareinput.md) Two yes rates give the mean distance to a binary endpoint for pure waves with the same response across mixer sizes. An angular moment then identifies the mean alignment if the fixed meter has nonzero contrast. |
-| Simplicity | One extra empty input supplies a known weighting of the same share. No separate replay source or monotone curve is needed. |
-| Measurable distinction | [Design](LocalExchange/spareinput-protocol.md) and [simulations](LocalExchange/spareinput-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79Q](LocalExchange/polepair.md) Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings. |
+| Simplicity | The difference between the two contrasts averages a nonnegative contribution from every tilted instruction. |
+| Measurable distinction | [Design](LocalExchange/polepair-protocol.md) and [simulations](LocalExchange/polepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The meter must ignore the rest of the apparatus. Unresolved pulse structure can break the cost identity.
+**Current limit.** A nonmonotone rule hides a fully reversed pulse on one launch in six, passing all ordinary angles and the extra mean.
 
 ## Progress
 
@@ -1745,8 +1745,9 @@
 | [79N](LocalExchange/fifthcheck.md) | Does one extra angular average let a smaller experiment test the same receiver? | Adding a small fifth-degree term gives a sharp stronger test near 80% mean alignment. Equal-confidence designs require 5.04 million versus 11.55 million launches. |
 | [79O](LocalExchange/replaybeam.md) | Can replaying the arriving split replace a long angular scan? | A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance. |
 | [79P](LocalExchange/spareinput.md) | What can an empty third input tell us about the same meter? | Two yes rates give the mean distance to a binary endpoint for pure waves with the same response across mixer sizes. An angular moment then identifies the mean alignment if the fixed meter has nonzero contrast. |
-| [79Q](#from-a-wave-to-a-detector-record) | Determine whether the empty-input comparison excludes tilted waves when a preparation flag can change the response. | Next |
-| [79R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79Q](LocalExchange/polepair.md) | Can two pole readings expose tilted pulses even with a message from the source? | Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings. |
+| [79R](#from-a-wave-to-a-detector-record) | Remove single-pulse purity and decide whether nearby analyzer settings can replace exact pole checks. | Next |
+| [79S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7095,7 +7096,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79P.** One extra empty input supplies a known weighting of the same share. No separate replay source or monotone curve is needed.
 
-**Next assignment, 79Q.** Determine whether the empty-input comparison excludes tilted waves when a preparation flag can change the response.
+**Decision 1348, 1 January 2027.** [79Q](LocalExchange/polepair.md) Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings. A nonmonotone rule hides a fully reversed pulse on one launch in six, passing all ordinary angles and the extra mean.
+
+**Simplicity check after 79Q.** The difference between the two contrasts averages a nonnegative contribution from every tilted instruction.
+
+**Next assignment, 79R.** Remove single-pulse purity and decide whether nearby analyzer settings can replace exact pole checks.
 
 ## Define what light could minimize
 
@@ -9994,6 +9999,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79O · Two pulses at the same meter](LocalExchange/replaybeam.md)** A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance.
 
 **[79P · An empty input weighs a hidden transfer](LocalExchange/spareinput.md)** Two yes rates give the mean distance to a binary endpoint for pure waves with the same response across mixer sizes. An angular moment then identifies the mean alignment if the fixed meter has nonzero contrast.
+
+**[79Q · What two pole readings restore](LocalExchange/polepair.md)** Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings.
 
 ## Decide what survives
 
