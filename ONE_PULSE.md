@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.
+
 [Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.
 
 [What does dimming tell us that phase misses?](LocalExchange/dimming-the-light.md) A [threshold wave](LocalExchange/halfsum.md) can match the whole pair fringe. The [entanglement test](LocalExchange/oddprofile.md) requires a trusted analyzer.

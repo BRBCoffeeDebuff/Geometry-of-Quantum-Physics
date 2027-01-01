@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 77R | What would advance the explanation |
+| Link in the argument | What survived through 77T | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -56,13 +56,16 @@
 | Sharing and the meter | [A calibrated dial](LocalExchange/one-meter-two-ports.md) can separate a genuine split from incomplete transfer without finding the hidden winner. | Test whether controlling interference gives a stronger comparison against fluctuating classical fields. |
 | Phase versus detector response | [A full angle scan](LocalExchange/dimming-the-light.md) can agree for two physically different models. An extra attenuated input tests all monotone scalar responses under intensity ordering. | Determine which assumptions on mode information, storage and loss the comparison really needs. |
 | What the meter can distinguish | [Passive mixing](LocalExchange/what-the-meter-sees.md) can remove shape information in law. Ranking the output intensities gives a finite calibrated comparison. | Explain how a count is paid for even if it occupies an extended time window. |
+| Physical action per flash | [Two timestamps](LocalExchange/paying-for-a-flash.md) can rule out any schedule in specified payment windows, even allowing lost surplus. | Replace a known waveform per trial with independent source measurements. Derive the payment rule itself. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 77R.** Keep the [finite comparison](LocalExchange/sortrays.md) for a receiver that distinguishes two intensities. A [finite menu fails](LocalExchange/turnbefore.md) for unrestricted angular responses. Now test whether a [one-unit payment per mark](WaveHistory/wheel.md) survives realistic freedom in the time taken to deliver it.
+**Decision after 77T.** Replace the [instant payment](WaveHistory/wheel.md) with a [window](LocalExchange/paymentwindow.md). With unrestricted dumping the [two recorded times](LocalExchange/spillpair.md) still constrain payment. Test how much of that comparison survives fluctuations in the incident wave.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.
 
 [Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.
 

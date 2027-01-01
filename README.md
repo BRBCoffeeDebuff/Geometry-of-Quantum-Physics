@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What two timestamps can rule out](LocalExchange/spillpair.md) With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.
+
 [Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.
 
 [What does dimming tell us that phase misses?](LocalExchange/dimming-the-light.md) A [threshold wave](LocalExchange/halfsum.md) can match the whole pair fringe. The [entanglement test](LocalExchange/oddprofile.md) requires a trusted analyzer.

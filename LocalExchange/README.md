@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Does the meter remember the path?](what-the-meter-sees.md)**
+**[New guide · How much action can a flash borrow?](paying-for-a-flash.md)**
+
+[77S](paymentwindow.md) gives the exact capacity for extended payments. [77T](spillpair.md) uses both recorded times with unrestricted dumping.
+
+**[Previous guide · Does the meter remember the path?](what-the-meter-sees.md)**
 
 [77P](turnbefore.md) removes path sensitivity by uniform mixing. [77Q](finiteaxes.md) tests two resolved intensities. [77R](sortrays.md) cuts the list of combined settings by 64.
 
@@ -301,6 +305,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77U** · Replace the fixed input profile by measurements of the incident wave on a randomly selected arm. Allow fluctuations correlated with the reported times.
 
 ## Replay
+
+**1 January 2027 check through 77T.** From the [77R guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/000dffd160a50ca8c01930e014973f5d1ee875ad) through [77T](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/67c4c56a5b111d30c7518925a17c76fc32fbd9b1), two isolated replays reproduced 11 tables and two figures byte for byte. Together with previous passes this covers 1,879 tables and 463 figures at this directory level. [Guide](paying-for-a-flash.md) · [Closed schedules](paymentwindow-checks.csv) · [Schedules with dumping](spillpair-checks.csv).
 
 **1 January 2027 check through 77R.** From the [77O guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d94c824eb5b875148f7e4479c24e14813349cb6) through [77R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5238824883af96bb26515fbda3d9154a56b1fa0d), isolated replays of three programs reproduced 15 tables and three figures byte for byte. Together with previous passes this covers 1,868 tables and 461 figures at this directory level. The [independent verifier](checks/sortrays_check.py) passed all 1,572,864 shifted cells. [Guide](what-the-meter-sees.md) · [Control list](sortrays-data.csv).
 
