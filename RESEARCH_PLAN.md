@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77S.** Return to the energy of one record. Test whether resolving the wave arrival history and fixing its action can force a physical count without adding a microscopic detector law.
+**Current assignment — Note 77T.** Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window.
 
 ## Current assessment
 
@@ -284,14 +284,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77R |
+| Criterion | Assessment after 77S |
 |---|---|
-| Proof | [77R](LocalExchange/sortrays.md) An integer certificate reduces the combined-light settings from 131,072 to 2,048 at the same nominal performance. A shifted grid independently verifies the stored optical controls. |
-| Simplicity | One uniform index works for either list. The singles list grows from 256 to 2,048 entries. |
-| Measurable distinction | [Design](LocalExchange/sortrays-protocol.md) and [simulations](LocalExchange/sortrays-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77S](LocalExchange/paymentwindow.md) A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. |
+| Simplicity | Two balance margins and a rate check replace an instantaneous count assumption. A separate burst bound is needed for fast input. |
+| Measurable distinction | [Design](LocalExchange/paymentwindow-protocol.md) and [simulations](LocalExchange/paymentwindow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The argument assumes monotonicity in two intensities. The failed spiral sizes do not establish a universal minimum.
+**Current limit.** The lossless store and one physical payment per mark remain hypotheses. Conservative power .9466 misses .95.
 
 ## Progress
 
@@ -1644,8 +1644,9 @@
 | [77P](LocalExchange/turnbefore.md) | Can a random mixer remove the meter's sensitivity to the way light arrives? | Uniform passive mixing restores the dimming bound for a detector that becomes more responsive along every ray. Every finite list of rotations fails for some such meter. |
 | [77Q](LocalExchange/finiteaxes.md) | Can finitely many splitter settings suffice for a meter that resolves both intensities? | Separate splitter distributions for single and combined light give a finite test even for abrupt thresholds on either mode. The proof includes small leakage into a dark port. |
 | [77R](LocalExchange/sortrays.md) | How many optical directions are enough if we compare sorted fractions directly? | An integer certificate reduces the combined-light settings from 131,072 to 2,048 at the same nominal performance. A shifted grid independently verifies the stored optical controls. |
-| [77S](#from-a-wave-to-a-detector-record) | Return to the energy of one record. Test whether resolving the wave arrival history and fixing its action can force a physical count without adding a microscopic detector law. | Next |
-| [77T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77S](LocalExchange/paymentwindow.md) | How small can the store be when each mark can take time to pay for? | A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. |
+| [77T](#from-a-wave-to-a-detector-record) | Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window. | Next |
+| [77U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6794,7 +6795,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77R.** One uniform index works for either list. The singles list grows from 256 to 2,048 entries.
 
-**Next assignment, 77S.** Return to the energy of one record. Test whether resolving the wave arrival history and fixing its action can force a physical count without adding a microscopic detector law.
+**Decision 1298, 1 January 2027.** [77S](LocalExchange/paymentwindow.md) A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. The lossless store and one physical payment per mark remain hypotheses. Conservative power .9466 misses .95.
+
+**Simplicity check after 77S.** Two balance margins and a rate check replace an instantaneous count assumption. A separate burst bound is needed for fast input.
+
+**Next assignment, 77T.** Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window.
 
 ## Define what light could minimize
 
@@ -9593,6 +9598,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77Q · A finite comparison for two intensity channels](LocalExchange/finiteaxes.md)** Separate splitter distributions for single and combined light give a finite test even for abrupt thresholds on either mode. The proof includes small leakage into a dark port.
 
 **[77R · Sorting reduces the optical control list](LocalExchange/sortrays.md)** An integer certificate reduces the combined-light settings from 131,072 to 2,048 at the same nominal performance. A shifted grid independently verifies the stored optical controls.
+
+**[77S · How long can a payment take?](LocalExchange/paymentwindow.md)** A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units.
 
 ## Decide what survives
 

@@ -1,0 +1,6 @@
+kind,rate_defect,initial,headroom,burst,cap,lp
+zero light,0,1,0,0,1,1
+no payments,0,0,2,0,2,2
+burst,0,0,0.8,1.8,1.8,1.8
+singleton,0,0,0,0,0,0
+zero length,1,0.7,0.3,0,,
