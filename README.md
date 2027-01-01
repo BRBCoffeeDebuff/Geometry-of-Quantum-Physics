@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two windows and one unknown edge](LocalExchange/twowindows.md) At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the wave itself remember?](LocalExchange/painted-sphere.md) The [shrinking cap](LocalExchange/polememory.md) rules out a simple smooth reset. A [strong twist](LocalExchange/twowindows.md) hides its failure at two finite settings.
+
 [When does the next setting arrive?](LocalExchange/when-the-setting-arrives.md) compares [a single reset](LocalExchange/splitnotice.md), [a long run](LocalExchange/longcross.md) and [a controller given only part of the setting](LocalExchange/rangecontrol.md).
 
 [Who can pay in time?](LocalExchange/who-can-pay-in-time.md) separates [what must be waiting](LocalExchange/conefill.md) from [what is spent](LocalExchange/thirdload.md) and [what must cross between launches](LocalExchange/resetprice.md).

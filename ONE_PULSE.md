@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the wave itself remember?](LocalExchange/painted-sphere.md) The [shrinking cap](LocalExchange/polememory.md) rules out a simple smooth reset. A [strong twist](LocalExchange/twowindows.md) hides its failure at two finite settings.
+
 [When does the next setting arrive?](LocalExchange/when-the-setting-arrives.md) compares [a single reset](LocalExchange/splitnotice.md), [a long run](LocalExchange/longcross.md) and [a controller given only part of the setting](LocalExchange/rangecontrol.md).
 
 [Who can pay in time?](LocalExchange/who-can-pay-in-time.md) separates [what must be waiting](LocalExchange/conefill.md) from [what is spent](LocalExchange/thirdload.md) and [what must cross between launches](LocalExchange/resetprice.md).

@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 79X | What would advance the explanation |
+| Link in the argument | What survived through 79Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -76,13 +76,16 @@
 | What an empty input reveals | [One additional rate](LocalExchange/spareinput.md) can measure the mean transfer distance. [Two small angular regions](LocalExchange/capwindow.md) test single-pulse purity. | Connect this action distance to transport through space. State where a source reservoir changes the accounting. |
 | Distance and local supply | [Early deposits](LocalExchange/conefill.md) need energy inside the backward light cone. [Repetitions](LocalExchange/thirdload.md) test the stores, and [two records](LocalExchange/resetprice.md) can price the link. | Determine what prior knowledge of the setting buys and whether a physical link can perform the reset. |
 | Information and physical time | [A full setting](LocalExchange/longcross.md) or [only a range](LocalExchange/rangecontrol.md) changes the optimal exchange. A complete future history offers no further sustained saving over one known setting. | Replace the exact rank and threshold update by a physical phase-space evolution, or identify the obstruction. |
+| Smooth detector memory | [A shrinking cap](LocalExchange/polememory.md) sees three possible fractions. [Two finite windows](LocalExchange/twowindows.md) suffice with a certified smoothness bound. | Determine whether the uncalibrated memory can match every accessible split exactly. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 79X.** [The time of the next choice](LocalExchange/when-the-setting-arrives.md) changes the minimum energy needed to keep records independent. One future setting suffices for the least sustained price with advance notice. Test whether a smooth two-mode phase space can implement the abrupt control operation.
+**Decision after 79Z.** A [smooth two-mode memory](LocalExchange/polememory.md) fails to supply independent labels at all later settings. [Two finite settings](LocalExchange/twowindows.md) require an independently certified limit on deformation. Keep the geometric obstruction and test the need for that calibration.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Can the wave itself remember?](LocalExchange/painted-sphere.md) The [shrinking cap](LocalExchange/polememory.md) rules out a simple smooth reset. A [strong twist](LocalExchange/twowindows.md) hides its failure at two finite settings.
 
 [When does the next setting arrive?](LocalExchange/when-the-setting-arrives.md) compares [a single reset](LocalExchange/splitnotice.md), [a long run](LocalExchange/longcross.md) and [a controller given only part of the setting](LocalExchange/rangecontrol.md).
 
