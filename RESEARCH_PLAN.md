@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72F.** Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws.
+**Current assignment — Note 72G.** Screen whether the two packet conditions follow from locality with weaker, independently justified resource bounds, or exhibit a responsive apparatus with nonzero loss.
 
 ## Current assessment
 
@@ -204,14 +204,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72E |
+| Criterion | Assessment after 72F |
 |---|---|
-| Proof | [72E](LocalExchange/spectator.md) Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
-| Simplicity | One calculation separates a change of preparation weights from a loss of response to fixed test packets. |
-| Measurable distinction | [Design](LocalExchange/spectator-protocol.md) and [simulations](LocalExchange/spectator-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72F](LocalExchange/twopackets.md) If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag. |
+| Simplicity | Copying the response removes the need to control every excited input or assume preservation of the minimal closed domain. |
+| Measurable distinction | [Design](LocalExchange/twopackets-protocol.md) and [simulations](LocalExchange/twopackets-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Product locality gives the residual formula. It has not forced that residual to vanish.
+**Current limit.** Recovery is an extra idealized assumption. Two finite trials do not establish it and determinacy does not fix the scale.
 
 ## Progress
 
@@ -1421,8 +1421,9 @@
 | [72C](LocalExchange/largerscale.md) | What does product locality force a meter to preserve? | Weak locality for products yields a common positive self-adjoint extension of the scale by distant field squares. An allowed projection violates preservation of the minimal domain. |
 | [72D](LocalExchange/doubleprobe.md) | Can an apparatus that responds to a packet stay below a fixed particle cutoff? | A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products. |
 | [72E](LocalExchange/spectator.md) | What is lost when a distant packet is added and removed from a measurement test? | Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
-| [72F](#from-a-wave-to-a-detector-record) | Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws. | Next |
-| [72G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72F](LocalExchange/twopackets.md) | Do a pair and a quartet suffice in place of the original domain assumption? | If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag. |
+| [72G](#from-a-wave-to-a-detector-record) | Screen whether the two packet conditions follow from locality with weaker, independently justified resource bounds, or exhibit a responsive apparatus with nonzero loss. | Next |
+| [72H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5995,7 +5996,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72E.** One calculation separates a change of preparation weights from a loss of response to fixed test packets.
 
-**Next assignment, 72F.** Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws.
+**Decision 1155, 1 January 2027.** [72F](LocalExchange/twopackets.md) If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag. Recovery is an extra idealized assumption. Two finite trials do not establish it and determinacy does not fix the scale.
+
+**Simplicity check after 72F.** Copying the response removes the need to control every excited input or assume preservation of the minimal closed domain.
+
+**Next assignment, 72G.** Screen whether the two packet conditions follow from locality with weaker, independently justified resource bounds, or exhibit a responsive apparatus with nonzero loss.
 
 ## Define what light could minimize
 
@@ -8508,6 +8513,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72D · Doubling a packet response](LocalExchange/doubleprobe.md)** A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products.
 
 **[72E · What a distant pair leaves behind](LocalExchange/spectator.md)** Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect.
+
+**[72F · When a pair and a quartet suffice](LocalExchange/twopackets.md)** If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag.
 
 ## Decide what survives
 
