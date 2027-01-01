@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82A.** Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory.
+**Current assignment — Note 82B.** Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate.
 
 ## Current assessment
 
@@ -393,14 +393,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81Z |
+| Criterion | Assessment after 82A |
 |---|---|
-| Proof | [81Z](LocalExchange/stillcurve.md) At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. |
-| Simplicity | The noise ratio gives a candidate step. The full exponential test is harder than conventional counting. |
-| Measurable distinction | [Design](LocalExchange/stillcurve-protocol.md) and [simulations](LocalExchange/stillcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82A](LocalExchange/smallside.md) Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes. |
+| Simplicity | An uneven two-arm instrument suffices mathematically. The proposed precision bound makes it a poor first experiment. |
+| Measurable distinction | [Design](LocalExchange/smallside-protocol.md) and [simulations](LocalExchange/smallside-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional reconstruction. Exact exponential growth needs rare events and source independence.
+**Current limit.** Full spatial symmetry and a size ceiling remain inputs. Balanced and oversized controls can both pass falsely.
 
 ## Progress
 
@@ -1865,8 +1865,9 @@
 | [81X](LocalExchange/oneanglebank.md) | How much energy storage is needed at just one splitter setting? | At one setting an indefinitely reusable finite store forces independent payments to have the incoming law. With sharp starting charge the least long-run width per launch is the sum of the two largest directional gaps in log exponential means. |
 | [81Y](LocalExchange/tagthepulse.md) | Can a secret splitter angle expose a meter that pays the previous pulse? | A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test. |
 | [81Z](LocalExchange/stillcurve.md) | What incident amounts can long payment records identify at one setting? | At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. |
-| [82A](#from-a-wave-to-a-detector-record) | Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory. | Next |
-| [82B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82A](LocalExchange/smallside.md) | Can one extra weight replace a full family of rare-event tests? | Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes. |
+| [82B](#from-a-wave-to-a-detector-record) | Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate. | Next |
+| [82C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7463,7 +7464,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81Z.** The noise ratio gives a candidate step. The full exponential test is harder than conventional counting.
 
-**Next assignment, 82A.** Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory.
+**Decision 1410, 1 January 2027.** [82A](LocalExchange/smallside.md) Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes. Full spatial symmetry and a size ceiling remain inputs. Balanced and oversized controls can both pass falsely.
+
+**Simplicity check after 82A.** An uneven two-arm instrument suffices mathematically. The proposed precision bound makes it a poor first experiment.
+
+**Next assignment, 82B.** Seek a bounded periodic test on total payments and determine how much unmeasured storage it can tolerate.
 
 ## Define what light could minimize
 
@@ -10486,6 +10491,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81Y · Which pulse did the meter pay?](LocalExchange/tagthepulse.md)** A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test.
 
 **[81Z · Whole amounts and their destinations are different tests](LocalExchange/stillcurve.md)** At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation.
+
+**[82A · When the smaller arm tells us more](LocalExchange/smallside.md)** Spatial subdivision symmetry, noise and one asymmetric exponential score force a common action step and conditional allocation despite bounded storage and correlated pulse sizes.
 
 ## Decide what survives
 
