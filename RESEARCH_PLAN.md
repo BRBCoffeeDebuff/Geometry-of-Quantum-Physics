@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79G.** Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration.
+**Current assignment — Note 79H.** Remove the arbitrary fit criterion. Seek the least direct action compatible with measured input polarization and the full angular response.
 
 ## Current assessment
 
@@ -323,14 +323,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79F |
+| Criterion | Assessment after 79G |
 |---|---|
-| Proof | [79F](LocalExchange/movetheanswer.md) A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. |
-| Simplicity | Choosing the fuller pad is simple. Its savings require an input ensemble different from a perfectly aligned wave. |
-| Measurable distinction | [Design](LocalExchange/movetheanswer-protocol.md) and [simulations](LocalExchange/movetheanswer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79G](LocalExchange/validfits.md) Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. |
+| Simplicity | For a pure incident wave the difference between direct action moved and squared error is always one sixth on average. |
+| Measurable distinction | [Design](LocalExchange/validfits-protocol.md) and [simulations](LocalExchange/validfits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An aligned wave costs one third under every direct rule. The field test assumes the internal vector is the measurable input.
+**Current limit.** The calibration applies to the proposed intermediate field. Counts alone cannot test that identification.
 
 ## Progress
 
@@ -1723,8 +1723,9 @@
 | [79D](LocalExchange/fivepulses.md) | Can a small set of reference pulses replace a continuous wait? | One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt. |
 | [79E](LocalExchange/hiddenplans.md) | How far from an affine rate must individual predetermined answers be? | The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. |
 | [79F](LocalExchange/movetheanswer.md) | Can the same rule minimize the geometric error and the action moved between pads? | A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. |
-| [79G](#from-a-wave-to-a-detector-record) | Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration. | Next |
-| [79H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79G](LocalExchange/validfits.md) | What survives when a fitted rate must be a valid probability and respect calibration? | Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. |
+| [79H](#from-a-wave-to-a-detector-record) | Remove the arbitrary fit criterion. Seek the least direct action compatible with measured input polarization and the full angular response. | Next |
+| [79I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7033,7 +7034,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79F.** Choosing the fuller pad is simple. Its savings require an input ensemble different from a perfectly aligned wave.
 
-**Next assignment, 79G.** Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration.
+**Decision 1338, 1 January 2027.** [79G](LocalExchange/validfits.md) Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. The calibration applies to the proposed intermediate field. Counts alone cannot test that identification.
+
+**Simplicity check after 79G.** For a pure incident wave the difference between direct action moved and squared error is always one sixth on average.
+
+**Next assignment, 79H.** Remove the arbitrary fit criterion. Seek the least direct action compatible with measured input polarization and the full angular response.
 
 ## Define what light could minimize
 
@@ -9912,6 +9917,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79E · Painting the answer on a sphere](LocalExchange/hiddenplans.md)** The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625.
 
 **[79F · Moving the answer between two pads](LocalExchange/movetheanswer.md)** A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856.
+
+**[79G · What two calibration points force](LocalExchange/validfits.md)** Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth.
 
 ## Decide what survives
 
