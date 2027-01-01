@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82H.** Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order.
+**Current assignment — Note 82I.** Compare the statistical distance for a fixed change in wave amplitude at the vacuum and on a bright background with a noisy total meter.
 
 ## Current assessment
 
@@ -399,14 +399,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82G |
+| Criterion | Assessment after 82H |
 |---|---|
-| Proof | [82G](LocalExchange/brightpair.md) For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap. |
-| Simplicity | Two source settings replace sharp input preparations. The condition on brightness information is strong and must hold in rare tails. |
-| Measurable distinction | [Design](LocalExchange/brightpair-protocol.md) and [simulations](LocalExchange/brightpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82H](LocalExchange/hiddencount.md) A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed. |
+| Simplicity | Comparing two bracketings produces the counting structure. Distinct pulse sizes can still be encoded using unlimited precision. |
+| Measurable distinction | [Design](LocalExchange/hiddencount-protocol.md) and [simulations](LocalExchange/hiddencount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A programmed counter also passes. No numerical action unit or independent physical reason for this information rule follows.
+**Current limit.** Worst-case resolution across all possible totals would force a single size, but its necessity may rest in rare events.
 
 ## Progress
 
@@ -1878,8 +1878,9 @@
 | [82E](LocalExchange/widthofastep.md) | How wide can the apparent action levels be when the two paths almost match? | Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
 | [82F](LocalExchange/traincontrast.md) | Does forgetting the temporal preparation explain noise proportional to action? | One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. |
 | [82G](LocalExchange/brightpair.md) | Can two brightness settings force a common step without sharp inputs? | For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap. |
-| [82H](#from-a-wave-to-a-detector-record) | Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order. | Next |
-| [82I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82H](LocalExchange/hiddencount.md) | What survives if brightness evidence need not increase with the amount? | A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed. |
+| [82I](#from-a-wave-to-a-detector-record) | Compare the statistical distance for a fixed change in wave amplitude at the vacuum and on a bright background with a noisy total meter. | Next |
+| [82J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7504,7 +7505,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82G.** Two source settings replace sharp input preparations. The condition on brightness information is strong and must hold in rare tails.
 
-**Next assignment, 82H.** Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order.
+**Decision 1417, 1 January 2027.** [82H](LocalExchange/hiddencount.md) A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed. Worst-case resolution across all possible totals would force a single size, but its necessity may rest in rare events.
+
+**Simplicity check after 82H.** Comparing two bracketings produces the counting structure. Distinct pulse sizes can still be encoded using unlimited precision.
+
+**Next assignment, 82I.** Compare the statistical distance for a fixed change in wave amplitude at the vacuum and on a bright background with a noisy total meter.
 
 ## Define what light could minimize
 
@@ -10541,6 +10546,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82F · What long trains forget](LocalExchange/traincontrast.md)** One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise.
 
 **[82G · Two brightnesses and a common amount](LocalExchange/brightpair.md)** For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap.
+
+**[82H · What the sum knows about the count](LocalExchange/hiddencount.md)** A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed.
 
 ## Decide what survives
 
