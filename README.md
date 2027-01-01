@@ -8,7 +8,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Reverse the memory before the meter answers](LocalExchange/earlyreturn.md) At separation, 90% occupation of one known state on the entire outgoing side guarantees at least 81% Bell return for an isolated memory. If the later meter accepts 93%, both tests pass on at least 74.7% of launches. [Limits and next step](LocalExchange/README.md#research-record)
 
-[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from the energy it deposits to the phase that can be recovered. [Studies and replay](LocalExchange/README.md).
+[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 

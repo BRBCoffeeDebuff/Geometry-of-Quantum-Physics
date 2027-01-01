@@ -4,7 +4,7 @@
 
 ## Recent questions
 
-[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from the energy it deposits to the phase that can be recovered. [Studies and replay](LocalExchange/README.md).
+[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 

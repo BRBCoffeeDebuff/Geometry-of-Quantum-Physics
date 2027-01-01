@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 73F | What would advance the explanation |
+| Link in the argument | What survived through 73I | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -32,15 +32,16 @@
 | From a gap to a receiver | [Exact acceptance](LocalExchange/unknownreceiver.md) forces repeated energy steps. [A finite forward test](LocalExchange/upward.md) can count some levels. | Exclude a hidden drive. Explain the gap and the coupling independently. |
 | Storing two arrivals | [Commuting operations](LocalExchange/keeporder.md) have a sharp success ceiling. [Single-input failures](LocalExchange/pairprediction.md) can predict an interference test with two arrivals. | Calibrate signed work, common blanks and identical contacts. |
 | Recovering phase after absorption | [The physical blank space](LocalExchange/blankspace.md) matters. [Two measured rates](LocalExchange/blankmode.md) suffice if the entire output can be tested. | Derive or bound the unseen part of a finite boundary recording. Separate reversible storage from a durable event. |
+| How long to watch | [A random interval](LocalExchange/movinggate.md) tests a complete recording. [A mean delay](LocalExchange/lastarrival.md) cannot generally be verified with finite samples. [Testing the residual emitter](LocalExchange/earlyreturn.md) avoids both clock assumptions. | Test what survives with a mixed or degenerate reference state. Justify isolation and the cost of the fresh replacement. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 73F.** Keep the [two-rate test of reversible memory](LocalExchange/when-the-output-is-blank.md). It predicts the minimum return of an entangled pair without specifying the receiver spectrum. A dark display alone can hide a complete copy of the signal. Test whether observation at a boundary is sufficient. We have no physical derivation of one irreversible outcome, a universal action scale, an extra time dimension or gravitational holography.
+**Decision after 73I.** Keep the [finite test of reversible memory](LocalExchange/when-the-output-is-blank.md#4-must-we-wait-for-the-last-photon). At a fixed time we can avoid assumptions about the last arrival if we can test the whole outgoing side, including the emitter. No experiment here establishes that boundary light alone contains the whole record. The physical origin of one irreversible outcome, a universal action scale and any role for an extra time dimension or gravitational holography remain open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
 
-[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from the energy it deposits to the phase that can be recovered. [Studies and replay](LocalExchange/README.md).
+[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 

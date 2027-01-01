@@ -44,6 +44,22 @@ The guaranteed fraction is $a\max(0,a+p-1)$. For these numbers, $0.90\times0.83=
 
 **Try to fool the test.** Let the visible output be blank every time while an overlooked part carries a copy of the label. In the example the visible reading gives 100%, the complete projection gives 50%, and recovery succeeds only 25% of the time. A perfect meter on the wrong part of the apparatus gives a confidently wrong prediction.
 
+## 4. Must we wait for the last photon?
+
+Imagine that a cavity can hold light and slowly let it out. The light already outside can be completely absent while the cavity still contains the signal. Where should we put the boundary around the receiver?
+
+| What we know independently | What we can do | Where the prediction fails |
+|---|---|---|
+| [A complete recording interval](movinggate.md) | Watch one random quarter of each outgoing wave. At 80% efficiency a nonempty field registers at least 20% of the time. | An unmonitored polarization or a later pulse can carry the entire label. |
+| [A bound on total delay](lastarrival.md) | Randomize when the counter stops. A short average listening time can still give a sharp guarantee. | Finite samples cannot certify this mean bound against rare late pulses. |
+| [Access to the outgoing side at a chosen time](earlyreturn.md) | Check the light already out **and** everything that can still emit. On other launches, reverse the isolated memory immediately. | If the meter can still interact with that memory, an escaped copy can spoil the return. |
+
+![A quiet early field can hide residual excitation. When the complete outgoing side has been checked, the isolated memory can be reversed before the delayed meter answers.](earlyreturn.png)
+
+The last option is the simplest if we can reach the cavity. In the worked example, matching the specified empty state on the whole outgoing side 90% of the time guarantees at least $0.90^2=81\%$ pair recovery when we ignore the meter. If we also require acceptance by a deadline with probability 93%, the joint guarantee is 74.7%. Keep all launches in both denominators.
+
+A drive applied later to the outgoing apparatus can change the final empty-state probability from 90% to 10% without changing the earlier recovery at all. That is why the timing of the test matters. The measurement certifies what was available at separation. The later apparatus can create new light.
+
 ## Where does geometry earn its keep?
 
 | Question | Short conventional calculation | What the geometric argument adds |
@@ -58,4 +74,4 @@ These are reductions in what an experimenter must specify. The derivations still
 
 Two light histories can have the [same shortest distance after sliding the clock](closest.md) and still be distinguishable in different ways. The phase between possible orders is another example of why a single distance can throw away information. These operations compare histories in state space. They give no evidence of light taking a shortcut through another time dimension.
 
-The [boundary question](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question) is now operational. Can a finite observation at a boundary certify that the *whole* outgoing wave is in a known state? [Two regions](tworegions.md) can share a classical label in circumstances where recovering an arbitrary wave would be a stronger demand. We need a quantitative limit on what the unobserved region can carry. A boundary description by itself supplies no such limit and establishes no theory of gravity.
+The [boundary question](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question) is now operational. Can a finite observation at a boundary certify that the *whole* outgoing wave is in a known state? [Two regions](tworegions.md) can share a classical label in circumstances where recovering an arbitrary wave would be a stronger demand. A finite observation of the light alone generally misses the interior record. Adding access to the emitter fixes the recovery prediction under isolation. It leaves open whether the required information can be obtained from a boundary alone, and establishes no theory of gravity.

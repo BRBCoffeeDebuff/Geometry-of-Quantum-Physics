@@ -6,6 +6,8 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · What is left when the signal disappears?](when-the-output-is-blank.md)**
 
+Notes 73G–73I ask how long to watch. [Time window](movinggate.md) · [Delay limit](lastarrival.md) · [Early return](earlyreturn.md)
+
 Notes 73A–73F study energy and memory. [Ladders](unknownreceiver.md) · [Finite test](upward.md) · [Order](keeporder.md) · [Interference](pairprediction.md) · [Blank states](blankspace.md) · [Two measured rates](blankmode.md)
 
 **[Previous guide · How much energy does one turn cost?](from-one-tone-to-an-energy.md)**
@@ -185,6 +187,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73J** · Screen how much the receiver inference survives if the state left at separation is a known thermal mixture or a degenerate ground space. Find a test that separates unobservable reset costs from recoverable phase.
 
 ## Replay
+
+**1 January 2027 check through 73I.** From the [73F guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d3e9926751730430cfee066699e9776879a22e94) through [73I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d336d26d54f65a04b99646c3dec1e5579f6a0049), an isolated replay reproduced 17 tables and three figures byte for byte. Including prior passes covers 1,316 tables and 347 figures. [Timing guide](when-the-output-is-blank.md#4-must-we-wait-for-the-last-photon) · [Circuits](earlyreturn-circuits.csv) · [Detector records](earlyreturn-trials.csv).
 
 **1 January 2027 check through 73F.** From the [72Z checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33e48b9378d7b6ffe830cfd8b1b205f0a7b2faeb) through [73F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eadf10bf289c51e8cf3a6a27dfcca95c4da5c1f5), a clean replay of all six programs together reproduced 30 tables and six figures byte for byte. Including prior passes covers 1,299 tables and 344 figures. [Reader guide](when-the-output-is-blank.md) · [Sharp bound](blankmode.md) · [Power](blankmode-power.csv).
 

@@ -4,7 +4,7 @@
 
 **A detector with half a second of listening time per launch can do better than always listening for the first half second.** Flip a fair coin. On heads, listen from launch to a random time uniformly distributed between zero and two seconds. On tails, skip the observation and record zero. This spends half a second on average. It still needs the ability to run for two seconds.
 
-Suppose the sum of all photon delays averages at most one tenth of a second per launch, including empty launches. If 10% contain any photons, the proposed gate catches at least a quarter of those nonempty launches before efficiency losses. A fixed stop at half a second could miss every photon. Just let all nonempty pulses arrive after one second.
+Suppose the sum of all photon delays averages at most one tenth of a second per launch, including empty launches. If 10% contain any photons, the proposed gate catches at least a quarter of those nonempty launches before efficiency losses. A fixed stop at half a second could miss every photon. Just let all nonempty pulses arrive at the one-second mark.
 
 ![The gate is most likely to be open early, with a steadily decreasing chance of listening later. The second panel compares the best randomized schedule with a single fixed cutoff.](lastarrival.png)
 
