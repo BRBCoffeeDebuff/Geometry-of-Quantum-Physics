@@ -1,0 +1,2 @@
+directions,lines,knots,thresholds,cells_checked,intercept,penalty,total,offset,old_intercept,demand,supply,conditional0,conditional1,conditional_gap,branch,launch_gap
+159,154,140,280,36390,1192326,10861586,32584764,9669266,1192324,110932.7991439,89982.63310993,0.669428222132,0.6700711657492,0.0006429436172687,0.002481404895005,1.595403439103e-06

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80R.** Seek a finite detector comparison excluding a 90° cap, counting the branch rate and every launch.
+**Current assignment — Note 80S.** Determine the strongest turn bound accessible with just one first axis and one final axis.
 
 ## Current assessment
 
@@ -362,14 +362,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80Q |
+| Criterion | Assessment after 80R |
 |---|---|
-| Proof | [80Q](LocalExchange/freeaxis.md) With full preparation knowledge the least uniform turn limit for two ideal projective signs is 102.547° in the cosine arrow model. A rare branch sets the bound. |
-| Simplicity | A planar disk and a latitude tail suffice for the proof. The quantum joint law still takes one line. |
-| Measurable distinction | [Design](LocalExchange/freeaxis-protocol.md) and [simulations](LocalExchange/freeaxis-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80R](LocalExchange/wedge.md) An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. |
+| Simplicity | Integer cell enumeration replaces full output tomography. The observation is too costly for a first experiment. |
+| Measurable distinction | [Design](LocalExchange/wedge-protocol.md) and [simulations](LocalExchange/wedge-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact bound uses a continuum of final directions. These angles concern an assumed hidden state.
+**Current limit.** The ideal inference assumes a calibrated input law and sign convention. At least this design demands extreme precision.
 
 ## Progress
 
@@ -1799,8 +1799,9 @@
 | [80O](LocalExchange/menucost.md) | Can one extra bit replace modest average information? | The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. |
 | [80P](LocalExchange/rim.md) | Can finitely many extra states fit the whole return curve at 45°? | No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. |
 | [80Q](LocalExchange/freeaxis.md) | With full preparation knowledge, how far must an arrow move to pass every later sign test? | With full preparation knowledge the least uniform turn limit for two ideal projective signs is 102.547° in the cosine arrow model. A rare branch sets the bound. |
-| [80R](#from-a-wave-to-a-detector-record) | Seek a finite detector comparison excluding a 90° cap, counting the branch rate and every launch. | Next |
-| [80S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80R](LocalExchange/wedge.md) | Can finitely many last signs rule out a right-angle cap? | An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. |
+| [80S](#from-a-wave-to-a-detector-record) | Determine the strongest turn bound accessible with just one first axis and one final axis. | Next |
+| [80T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7257,7 +7258,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80Q.** A planar disk and a latitude tail suffice for the proof. The quantum joint law still takes one line.
 
-**Next assignment, 80R.** Seek a finite detector comparison excluding a 90° cap, counting the branch rate and every launch.
+**Decision 1375, 1 January 2027.** [80R](LocalExchange/wedge.md) An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. The ideal inference assumes a calibrated input law and sign convention. At least this design demands extreme precision.
+
+**Simplicity check after 80R.** Integer cell enumeration replaces full output tomography. The observation is too costly for a first experiment.
+
+**Next assignment, 80S.** Determine the strongest turn bound accessible with just one first axis and one final axis.
 
 ## Define what light could minimize
 
@@ -10210,6 +10215,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80P · When the angle limit cannot be attained](LocalExchange/rim.md)** No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality.
 
 **[80Q · How far a freely tested arrow must move](LocalExchange/freeaxis.md)** With full preparation knowledge the least uniform turn limit for two ideal projective signs is 102.547° in the cosine arrow model. A rare branch sets the bound.
+
+**[80R · A finite but weak right-angle test](LocalExchange/wedge.md)** An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches.
 
 ## Decide what survives
 
