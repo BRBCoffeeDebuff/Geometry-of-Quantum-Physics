@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two launches remove the need to know which clock leads](LocalExchange/pairclock.md) With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).
+
 [What can one mark tell us about the route?](LocalExchange/why-one-mark-is-hard.md) A [shutter](LocalExchange/shutter.md) tests the origin of one mark. A [ring](LocalExchange/ringcurrent.md) tests minimum motion. An [entangled pair](LocalExchange/hiddenorbit.md) limits which parts of the history could be read. [Research record](LocalExchange/README.md).
 
 [Can one turn give one detector record?](LocalExchange/what-the-first-mark-keeps.md) The [original two deposits](LocalExchange/gaincurve.md) reveal too much about the input. A [direct rotation](LocalExchange/turnclock.md) gives the first label and time but leaves [the second mark](LocalExchange/stopdelay.md) to explain. [Research record](LocalExchange/README.md).

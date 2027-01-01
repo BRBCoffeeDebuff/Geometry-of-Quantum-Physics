@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 74X | What would advance the explanation |
+| Link in the argument | What survived through 75F | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -41,14 +41,17 @@
 | A finite turn | [One phase reading](LocalExchange/onecontrast.md) at the best slope tests exclusivity and a single active amount. [An extra tag](LocalExchange/onetag.md) controls the mean destination error. [The full phase disk](LocalExchange/phasemin.md) gives a lower bound for each probe. | [A doubled turn](LocalExchange/doubleturn.md) allows inference of a size conditional on equality. Check whether the action ruler is physical and universal across frequencies. |
 | Sharing with loss | [Opposite quarter turns](LocalExchange/quarterreturn.md) separate imbalance from the center. [Adding zero offsets](LocalExchange/zeroreturn.md) removes the assumption of perfect reversal. For stored deposits [independent port tags](LocalExchange/portproduct.md) resolve splits hidden by a sum. | Check for setting-dependent drift, and distinguish the intensity left in a branch from integrated rotor gain. |
 | From the wave to one mark | A [short fixed interaction](LocalExchange/stillcenter.md) orders every branch, and a [rotation into empty modes](LocalExchange/turnclock.md) avoids programming the frequencies. A [moving analyzer](LocalExchange/driftangle.md) can imitate every fringe. | A [shuffled ruler](LocalExchange/endpoints.md) covers all three-arm divisions but fails a [shutter test](LocalExchange/shutter.md). Derive a record that also accounts for intercepted light and the source of the action. |
-| Motion and records | [Local cuts](LocalExchange/ringcurrent.md) force circulation under a response constraint. [Entangled histories](LocalExchange/hiddenorbit.md) can differ even when every local reading is fair. | Remove repeated timing from the [switch readout bound](LocalExchange/quietphase.md). Identify which features of any proposed path could remain accessible. |
+| Motion and records | A [fresh crossing](LocalExchange/newturn.md) breaks the repeated-phase argument. [Varying the remote drive](LocalExchange/followturn.md) rules out passive timing information for a minimal jump process. | Establish a physical detector that leaves a durable mark and accounts for the transferred action. |
+| Timing of shortest turns | [Equal shortest lengths](LocalExchange/turnschedule.md) leave timing open. [Matched pairs](LocalExchange/pairclock.md) test repeatability despite changes of leader. | Separate source impurity, pulse variation and common timing errors using independently calibrated observables. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 74X.** A [three-arm interval sampler](LocalExchange/endpoints.md) can match one mark with a bounded delay. Abandon the assumption that local half-intensity histories alone explain the [shutter response](LocalExchange/shutter.md). A marked wave can reproduce that response, but [minimum motion](LocalExchange/ringcurrent.md) misses circulation. A [readable switch phase](LocalExchange/quietphase.md) is incompatible with exact independence of remote settings in the periodic model. No universal action or physical readout follows.
+**Decision after 75F.** Individual shortest turns leave the timing of the pair undetermined. Retain the [two-setting comparison](LocalExchange/pairclock.md) as a test of repeated timing under a calibrated pure source. Discard a [passive local record of hidden arm changes](LocalExchange/followturn.md) under the stated support assumptions. A [finite supply](LocalExchange/turnbattery.md) presupposes an action spacing. The ordinary optical account of all measured statistics is shorter.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).
 
 [What can one mark tell us about the route?](LocalExchange/why-one-mark-is-hard.md) A [shutter](LocalExchange/shutter.md) tests the origin of one mark. A [ring](LocalExchange/ringcurrent.md) tests minimum motion. An [entangled pair](LocalExchange/hiddenorbit.md) limits which parts of the history could be read. [Research record](LocalExchange/README.md).
 

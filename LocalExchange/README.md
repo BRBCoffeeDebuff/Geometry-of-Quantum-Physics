@@ -4,7 +4,15 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can one mark tell us about the route?](why-one-mark-is-hard.md)**
+**[New guide · Can two shortest paths tell different stories?](two-clocks-one-route.md)**
+
+Notes 74Y–75A test a timing record as the controls change. [Fresh switches](newturn.md) · [Memory](fairmemory.md) · [Remote drive](followturn.md)
+
+Notes 75B–75C account for energy exchange. [Finite supplies](turnbattery.md) · [Bound from interference](turnbound.md)
+
+Notes 75D–75F compare distance and timing using ordinary joint measurements. [Random stops](turnschedule.md) · [One leading clock](turnjitter.md) · [Two launches](pairclock.md)
+
+**[Previous guide · What can one mark tell us about the route?](why-one-mark-is-hard.md)**
 
 Notes 74S–74U test a common schedule as the illuminated arms change. [Unequal pairs](unequalclock.md) · [Three arms](endpoints.md) · [Shutter](shutter.md)
 
@@ -225,6 +233,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 75G** · Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations.
 
 ## Replay
+
+**1 January 2027 check through 75F.** From the [74X checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/823db90be86d62bb1b13d8dc69def7686b64a7d7) through [75F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/831af2c0c76f7b8b4c47d38e2b9f69c1c243718e), an isolated replay of the eight added programs reproduced 36 tables and eight figures byte for byte. Together with previous passes this covers 1,593 tables and 396 figures at this directory level. [Guide](two-clocks-one-route.md) · [Real meter](followturn-meter.csv) · [Matched stops](pairclock-data.csv).
 
 **1 January 2027 check through 74X.** From the [74R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b2abb1564366a15b49baaebd71871804dbd9cd4) through [74X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27ff2ad140757dbdcf14b50d7c0d23c15fc251f3), an isolated replay of the six added programs reproduced 28 tables and six figures byte for byte. Together with the previous passes this covers 1,557 tables and 388 figures at this directory level. [Guide](why-one-mark-is-hard.md) · [All gates](shutter-data.csv) · [Optimal readers](quietphase-sharp.csv).
 
