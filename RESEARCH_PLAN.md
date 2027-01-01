@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79M.** Ask whether finite calibration accuracy leaves any robust polarization gap without assuming smooth power edges.
+**Current assignment — Note 79N.** Try a fifth angular coefficient or a direct split calibration to strengthen the comparison and reduce the number of launches.
 
 ## Current assessment
 
@@ -332,14 +332,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79L |
+| Criterion | Assessment after 79M |
 |---|---|
-| Proof | [79L](LocalExchange/switchdegrees.md) Within the single-edge regularity class the exact independent models are indexed by finite lists subject to positivity. Infinitely many lists work, with countably many distinct incident alignments. |
-| Simplicity | A pair can exchange responsibility for two angular terms. The count law alone cannot tell which pair is present. |
-| Measurable distinction | [Design](LocalExchange/switchdegrees-protocol.md) and [simulations](LocalExchange/switchdegrees-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79M](LocalExchange/thirdgap.md) A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%. |
+| Simplicity | One cubic tangent and one variance give an exclusion without resolving any cutoff. |
+| Measurable distinction | [Design](LocalExchange/thirdgap-protocol.md) and [simulations](LocalExchange/thirdgap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result classifies axial laws under explicit smoothness assumptions. Signed auxiliary expressions alone do not define a physical sampler.
+**Current limit.** Correlating the response with the source or allowing each input to be partly polarized can restore the target.
 
 ## Progress
 
@@ -1738,8 +1738,9 @@
 | [79J](LocalExchange/oneknob.md) | Can independent tilt and threshold noise reproduce the entire angular law with one increasing response? | Two independent tilt and threshold pairs give the exact angular probability with a single monotone meter. Their responses to a direct 70/30 input differ by 14 percentage points. |
 | [79K](LocalExchange/tiltedge.md) | Must one distribution pile up near a sharp edge? | For smooth profiles with a single power at each meeting edge, exact independent response forces a 45° limit on the state sphere and one of two pairs of edge powers. One density must be unbounded. |
 | [79L](LocalExchange/switchdegrees.md) | Are the two matched laws unique once their edge powers are known? | Within the single-edge regularity class the exact independent models are indexed by finite lists subject to positivity. Infinitely many lists work, with countably many distinct incident alignments. |
-| [79M](#from-a-wave-to-a-detector-record) | Ask whether finite calibration accuracy leaves any robust polarization gap without assuming smooth power edges. | Next |
-| [79N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79M](LocalExchange/thirdgap.md) | Can two angular averages rule out a range of polarizations without any edge assumptions? | A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%. |
+| [79N](#from-a-wave-to-a-detector-record) | Try a fifth angular coefficient or a direct split calibration to strengthen the comparison and reduce the number of launches. | Next |
+| [79O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7072,7 +7073,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79L.** A pair can exchange responsibility for two angular terms. The count law alone cannot tell which pair is present.
 
-**Next assignment, 79M.** Ask whether finite calibration accuracy leaves any robust polarization gap without assuming smooth power edges.
+**Decision 1344, 1 January 2027.** [79M](LocalExchange/thirdgap.md) A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%. Correlating the response with the source or allowing each input to be partly polarized can restore the target.
+
+**Simplicity check after 79M.** One cubic tangent and one variance give an exclusion without resolving any cutoff.
+
+**Next assignment, 79N.** Try a fifth angular coefficient or a direct split calibration to strengthen the comparison and reduce the number of launches.
 
 ## Define what light could minimize
 
@@ -9963,6 +9968,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79K · The cost of matching every angle](LocalExchange/tiltedge.md)** For smooth profiles with a single power at each meeting edge, exact independent response forces a 45° limit on the state sphere and one of two pairs of edge powers. One density must be unbounded.
 
 **[79L · Trading angular terms](LocalExchange/switchdegrees.md)** Within the single-edge regularity class the exact independent models are indexed by finite lists subject to positivity. Infinitely many lists work, with countably many distinct incident alignments.
+
+**[79M · An interval that two readings exclude](LocalExchange/thirdgap.md)** A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%.
 
 ## Decide what survives
 
