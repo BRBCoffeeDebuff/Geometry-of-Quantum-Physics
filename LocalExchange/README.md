@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can one turn explain the size of a signal?](what-one-turn-fixes.md)**
+**[New guide · What a dark return tells us](when-the-center-goes-dark.md)**
+
+Notes 74K–74L return to Note 12. [Three arrows](quarterreturn.md) · [Sharing with passive loss](zeroreturn.md)
+
+Notes 74F–74J probe stored amounts. [Color](colorbalance.md) · [Two circles](twochords.md) · [Random sensitivity](randomdial.md) · [One probe](oneprobe.md) · [Separate tags](portproduct.md)
+
+**[Previous guide · Can one turn explain the size of a signal?](what-one-turn-fixes.md)**
 
 Note 74E tests a [regular and a doubled turn](doubleturn.md) together. [What the two readings leave open](what-one-turn-fixes.md#what-if-we-turn-the-dial-twice-as-far)
 
@@ -207,6 +213,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 74M** · Screen and bound how much a setting-dependent change in preparation or readout can fake the two-return result. Seek an independent calibration or give an indistinguishable false split.
 
 ## Replay
+
+**1 January 2027 check through 74L.** From the [74E checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/158566957434f0c21dbc74f06f305f4987a6bdc1) through [74L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/869ac4b669c40dd1c590626eddf5376e0f6a3820), an isolated replay of all seven added programs reproduced 46 tables and seven figures byte for byte. Including prior passes covers 1,498 tables and 376 figures at this directory level. A separate check matched all 179,200 archived trajectories. Run `python3 -B LocalExchange/checks/quarterreturn_archive.py` from the repository root. [Archive comparison](checks/quarterreturn-archive.csv) · [Current and loss balance](zeroreturn-data.csv) · [Reader guide](when-the-center-goes-dark.md).
 
 **1 January 2027 check through 74E.** From the [74D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fe354bc82d8226d064ea573e52d5cab15136c9ce) through [74E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a81b4d530e70f3bbf2e3b53e449ca092d774f2e), the new program reproduced eight tables and one figure byte for byte in isolation. Including prior passes covers 1,452 tables and 369 figures. [Example](doubleturn-data.csv) · [Hidden full turns](doubleturn-aliases.csv) · [Power](doubleturn-power.csv).
 

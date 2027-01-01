@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 74E | What would advance the explanation |
+| Link in the argument | What survived through 74L | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -39,13 +39,16 @@
 | Amount in a flash | [Equal records](LocalExchange/equalclick.md) can hide unbounded mean absorption. [Four lamps](LocalExchange/splitreceipt.md) limit this mean. A [triangle](LocalExchange/threeenergies.md) or [binary tree](LocalExchange/splitdepth.md) tests discrete totals with analog meters. | Derive the noise slope across frequencies and materials. Test errors without ideal conditional sampling. |
 | Geometry at one setting | [A continuous score](LocalExchange/forkscore.md) tests fluctuations. [All local angle and phase inner products](LocalExchange/equaltilts.md) can agree for two different spectra. [A mixed response](LocalExchange/mixedfork.md) can probe the missing third moment. | Test whether memory breaks the relation between successive controls. Compare direct total measurements. |
 | A finite turn | [One phase reading](LocalExchange/onecontrast.md) at the best slope tests exclusivity and a single active amount. [An extra tag](LocalExchange/onetag.md) controls the mean destination error. [The full phase disk](LocalExchange/phasemin.md) gives a lower bound for each probe. | [A doubled turn](LocalExchange/doubleturn.md) allows inference of a size conditional on equality. Check whether the action ruler is physical and universal across frequencies. |
+| Sharing with loss | [Opposite quarter turns](LocalExchange/quarterreturn.md) separate imbalance from the center. [Adding zero offsets](LocalExchange/zeroreturn.md) removes the assumption of perfect reversal. For stored deposits [independent port tags](LocalExchange/portproduct.md) resolve splits hidden by a sum. | Check for setting-dependent drift, and distinguish the intensity left in a branch from integrated rotor gain. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 74E.** Keep the [joint two-strength bound](LocalExchange/doubleturn.md). If the independent mean reaches this bound, we can infer an unknown active amount and exclude splitting without tuning to a preferred angle. Above the bound even all integer harmonics and the mean can hide splits. [Minimizing separately](LocalExchange/phasemin.md) fails. The calibration of the phase coupling and why a source would attain the joint minimum remain open.
+**Decision after 74L.** Prefer [the original phase controls](LocalExchange/quarterreturn.md) to extra reference hardware for testing sharing in the reversible sweep. [Two mean returns](LocalExchange/zeroreturn.md) tolerate common passive loss. A setting-dependent reset can imitate a perfect split. An independent check of the torque law is still needed to say what the rotor received. The geometry simplifies the inference. It has not fixed the amount of one detection or explained one irreversible record.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What a dark return tells us](LocalExchange/when-the-center-goes-dark.md) See why [opposite turns](LocalExchange/quarterreturn.md) reveal sharing and how [a second reading](LocalExchange/zeroreturn.md) protects against loss. [Studies and replay](LocalExchange/README.md).
 
 [Can one turn explain the size of a signal?](LocalExchange/what-one-turn-fixes.md) See how [doubling the sensitivity](LocalExchange/what-one-turn-fixes.md#what-if-we-turn-the-dial-twice-as-far) can test an unknown action unit and why [separate minima](LocalExchange/phasemin.md) fail. [Studies and replay](LocalExchange/README.md).
 

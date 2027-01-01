@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a dark return tells us](LocalExchange/when-the-center-goes-dark.md) See why [opposite turns](LocalExchange/quarterreturn.md) reveal sharing and how [a second reading](LocalExchange/zeroreturn.md) protects against loss. [Studies and replay](LocalExchange/README.md).
+
 [Can one turn explain the size of a signal?](LocalExchange/what-one-turn-fixes.md) See how [doubling the sensitivity](LocalExchange/what-one-turn-fixes.md#what-if-we-turn-the-dial-twice-as-far) can test an unknown action unit and why [separate minima](LocalExchange/phasemin.md) fail. [Studies and replay](LocalExchange/README.md).
 
 [How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) See why [all small turns can agree](LocalExchange/how-much-in-one-flash.md#can-small-changes-in-phase-explain-why-it-comes-in-units) while every deposited amount differs. [Studies and replay](LocalExchange/README.md).
