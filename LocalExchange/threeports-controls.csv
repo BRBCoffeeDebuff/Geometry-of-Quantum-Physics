@@ -1,0 +1,5 @@
+test,trials,single,all_lit
+two equal thresholds,8192,1,0
+different thresholds,1,1,0
+identical eigenvalues on cutoff,1,0,1
+blank,1,0,0
