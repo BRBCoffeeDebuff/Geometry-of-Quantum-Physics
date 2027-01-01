@@ -39,7 +39,7 @@ $$
  P\le B_K(q):=\sin^2\!\left(\min\left\{\frac\pi2,K\arcsin\sqrt q\right\}\right)\le\min(1,K^2q).
 $$
 
-**Proof.** Write $[a,b]=aba^{-1}b^{-1}$ and $\operatorname{Ad}_a b=aba^{-1}$. The identities $[ab,c]=(\operatorname{Ad}_a[b,c])[a,c]$ and $[a,bc]=[a,b](\operatorname{Ad}_b[a,c])$ give
+**Proof.** Write $[a,b]=aba^{-1}b^{-1}$ and $\operatorname{Ad}_a b=aba^{-1}$. The identities $[ab,c]=(\operatorname{Ad}_a[b,c])[a,c]$ and $[a,bc]=[a,b]\,(\operatorname{Ad}_b[a,c])$ give
 $$
  R=\prod_{i=m-1,\ldots,0}\ \prod_{j=0,\ldots,n-1} V_{ij} Q V_{ij}^\dagger ,
 $$

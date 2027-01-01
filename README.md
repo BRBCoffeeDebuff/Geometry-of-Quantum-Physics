@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One push and an independent energy meter](LocalExchange/onepush.md) Equality in a work and clock comparison for one nonzero displacement fixes the physical energy spacing throughout the visible oscillator, under equilibrium and clock symmetry. An extra register can change the mean cost without changing any visible clock data. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) One contact gives a timing test and a loop test. A separate measurement checks the energy of a clock step. [Studies and replay](LocalExchange/README.md).
+
 [Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).
 
 [What two uses of a meter can reveal](LocalExchange/what-two-uses-reveal.md) A detector can pass a test once and fail when the model combines two operations. [Studies and replay](LocalExchange/README.md).

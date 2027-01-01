@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can two laboratories share a changing ruler?](the-gain-and-the-loop.md)**
+**[New guide · How much energy does one turn cost?](from-one-tone-to-an-energy.md)**
+
+Notes 72S–72W follow one clock and one energy meter. [Moved loops](movetile.md) · [A thermal cut](thermalcut.md) · [Fourth power](fourthpower.md) · [One tone](onefrequency.md) · [One push](onepush.md)
+
+**[Previous guide · Can two laboratories share a changing ruler?](the-gain-and-the-loop.md)**
 
 Notes 72K–72R test a common gain and the loop law. [A matched pair](matchedgain.md) · [An upper bound](allpowers.md) · [Local blindness](silentinputs.md) · [Two regions](tworegions.md) · [A common arrow](commonvector.md) · [Error bounds](scaleangle.md) · [A phase loop](areatest.md) · [The circle test](smallloops.md)
 
@@ -175,6 +179,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72X** · Screen whether physically permitted conversion between distinct clock frequencies forces one common action scale and whether finite observations can test that inference.
 
 ## Replay
+
+**1 January 2027 check through 72W.** From the [72R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2faa7c8e433826d1fb9c726a5ced2c26470c8e4e) through [72W](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a10ba38c49e69be4dc4a007a5769a42d8a0d87f4), an isolated replay of all five new programs together reproduced 27 tables and five figures byte for byte. With previous passes this covers 1,256 tables and 335 figures. The [reader guide](from-one-tone-to-an-energy.md) connects the timing, fringe and energy tests.
 
 **1 January 2027 check through 72R.** An isolated replay of [the starting point for 72K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9f1011c4e04223940beb68f966c784c4877da59) through [72R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e5cb79e239b2c480f68b7162ce9d04b4efa2f48) reproduced all 36 tables and eight figures of those eight studies byte for byte, including the seven already checked through 72Q. Together with earlier passes this covers 1,229 tables and 330 figures. The [circle test](smallloops.md) extends the [guide](the-gain-and-the-loop.md).
 

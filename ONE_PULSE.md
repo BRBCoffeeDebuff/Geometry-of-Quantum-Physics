@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) One contact gives a timing test and a loop test. A separate measurement checks the energy of a clock step. [Studies and replay](LocalExchange/README.md).
+
 [Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).
 
 [What two uses of a meter can reveal](LocalExchange/what-two-uses-reveal.md) A detector can pass a test once and fail when the model combines two operations. [Studies and replay](LocalExchange/README.md).
