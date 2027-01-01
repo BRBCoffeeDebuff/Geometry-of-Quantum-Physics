@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76G.** Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states.
+**Current assignment — Note 76H.** Choose pulse destinations after emission and test whether two totals expose hidden reordering.
 
 ## Current assessment
 
@@ -257,14 +257,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76F |
+| Criterion | Assessment after 76G |
 |---|---|
-| Proof | [76F](LocalExchange/bandspread.md) Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. |
-| Simplicity | The squared distance to a line is enough. Independent spectral preparation and a complete energy account remain inputs. |
-| Measurable distinction | [Design](LocalExchange/bandspread-protocol.md) and [simulations](LocalExchange/bandspread-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76G](LocalExchange/launchlog.md) Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. |
+| Simplicity | A single preparation schedule avoids changing the mixture. The price is a reliable clock log and a known capacity. |
+| Measurable distinction | [Design](LocalExchange/launchlog-protocol.md) and [simulations](LocalExchange/launchlog-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test concerns incident energy. It neither selects a numerical scale nor explains why a local detector retains one amount.
+**Current limit.** The test cannot locate a delay or separate fixed fractional loss from a change in scale.
 
 ## Progress
 
@@ -1579,8 +1579,9 @@
 | [76D](LocalExchange/borrowed.md) | How long can a reused store hide correlations between deposits? | For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit. |
 | [76E](LocalExchange/trainlaw.md) | What can the total deposit tell us about the incoming pulse? | With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
 | [76F](LocalExchange/bandspread.md) | Can total readings separate bandwidth from a fluctuating action? | Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. |
-| [76G](#from-a-wave-to-a-detector-record) | Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states. | Next |
-| [76H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76G](LocalExchange/launchlog.md) | Can a single launch log expose a wrong action despite a hidden store? | Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. |
+| [76H](#from-a-wave-to-a-detector-record) | Choose pulse destinations after emission and test whether two totals expose hidden reordering. | Next |
+| [76I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6577,7 +6578,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76F.** The squared distance to a line is enough. Independent spectral preparation and a complete energy account remain inputs.
 
-**Next assignment, 76G.** Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states.
+**Decision 1260, 1 January 2027.** [76G](LocalExchange/launchlog.md) Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. The test cannot locate a delay or separate fixed fractional loss from a change in scale.
+
+**Simplicity check after 76G.** A single preparation schedule avoids changing the mixture. The price is a reliable clock log and a known capacity.
+
+**Next assignment, 76H.** Choose pulse destinations after emission and test whether two totals expose hidden reordering.
 
 ## Define what light could minimize
 
@@ -9300,6 +9305,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76E · What the sum reveals about the source](LocalExchange/trainlaw.md)** With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks.
 
 **[76F · Separating bandwidth from variable action](LocalExchange/bandspread.md)** Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly.
+
+**[76G · One clock log and a finite energy store](LocalExchange/launchlog.md)** Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence.
 
 ## Decide what survives
 

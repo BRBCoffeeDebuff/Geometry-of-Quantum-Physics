@@ -1,0 +1,57 @@
+law,step,width,repeats,rejection
+independent,2,0.5,2500,1
+weak noise,2,0.5,2500,0.9992
+independent,2,1,2500,1
+weak noise,2,1,2500,0.5608
+independent,2,2,2500,1
+weak noise,2,2,2500,0.0036
+independent,2,4,2500,0.9972
+weak noise,2,4,2500,0
+independent,4,0.5,2500,1
+weak noise,4,0.5,2500,0.9956
+independent,4,1,2500,1
+weak noise,4,1,2500,0.4632
+independent,4,2,2500,1
+weak noise,4,2,2500,0.002
+independent,4,4,2500,0.9896
+weak noise,4,4,2500,0
+independent,8,0.5,2500,1
+weak noise,8,0.5,2500,0.97
+independent,8,1,2500,1
+weak noise,8,1,2500,0.3532
+independent,8,2,2500,1
+weak noise,8,2,2500,0.0004
+independent,8,4,2500,0.954
+weak noise,8,4,2500,0
+independent,16,0.5,2500,1
+weak noise,16,0.5,2500,0.8756
+independent,16,1,2500,1
+weak noise,16,1,2500,0.2316
+independent,16,2,2500,0.9956
+weak noise,16,2,2500,0.0004
+independent,16,4,2500,0.8464
+weak noise,16,4,2500,0
+independent,32,0.5,2500,0.9984
+weak noise,32,0.5,2500,0.6544
+independent,32,1,2500,0.9836
+weak noise,32,1,2500,0.1336
+independent,32,2,2500,0.9136
+weak noise,32,2,2500,0.0004
+independent,32,4,2500,0.6184
+weak noise,32,4,2500,0
+independent,64,0.5,2500,0.874
+weak noise,64,0.5,2500,0.3364
+independent,64,1,2500,0.778
+weak noise,64,1,2500,0.0644
+independent,64,2,2500,0.596
+weak noise,64,2,2500,0.0004
+independent,64,4,2500,0.3096
+weak noise,64,4,2500,0
+independent,128,0.5,2500,0
+weak noise,128,0.5,2500,0
+independent,128,1,2500,0
+weak noise,128,1,2500,0
+independent,128,2,2500,0
+weak noise,128,2,2500,0
+independent,128,4,2500,0
+weak noise,128,4,2500,0
