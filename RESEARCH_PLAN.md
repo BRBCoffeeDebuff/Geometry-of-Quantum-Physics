@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75K.** Quantify the least extra ray length or time-integrated energy uncertainty forced by two readings beyond the shortest-path ceiling.
+**Current assignment — Note 75L.** Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case.
 
 ## Current assessment
 
@@ -245,14 +245,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75J |
+| Criterion | Assessment after 75K |
 |---|---|
-| Proof | [75J](LocalExchange/freeazimuth.md) For pole-to-pole two-mode rays, a pair of axes 120 degrees apart gives a sharp sum ceiling of one on every ensemble of shortest paths. A phase change reaches 1.126 even though every fixed projection passes. |
-| Simplicity | An interval construction handles unknown phase, direction and speed and yields a full criterion for transverse readings alone. |
-| Measurable distinction | [Design](LocalExchange/freeazimuth-protocol.md) and [simulations](LocalExchange/freeazimuth-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75K](LocalExchange/longerturn.md) A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. |
+| Simplicity | A one-angle maximum gives the sharp cost even for mixtures. The distance equals integrated energy uncertainty in units of the assumed action scale. |
+| Measurable distinction | [Design](LocalExchange/longerturn-protocol.md) and [simulations](LocalExchange/longerturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This uses a fixed state metric, pure paths and calibrated endpoint and analyzer assumptions. The calculation also works for ordinary waves.
+**Current limit.** Energy uncertainty is not a deposit. The endpoints, metric and purity must be justified.
 
 ## Progress
 
@@ -1545,8 +1545,9 @@
 | [75H](LocalExchange/orderedarc.md) | Can two ordinary readings at different times rule out every random forward turn? | An exact two-stop test covers all random forward half-turns with a common orientation. A 40% to 50% population increase can fail it when interference disappears. |
 | [75I](LocalExchange/onecrest.md) | Can every pair of stops look right while the whole motion is impossible? | Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates. |
 | [75J](LocalExchange/freeazimuth.md) | Can interference alone exclude every shortest route, even when each launch chooses its own meridian? | For pole-to-pole two-mode rays, a pair of axes 120 degrees apart gives a sharp sum ceiling of one on every ensemble of shortest paths. A phase change reaches 1.126 even though every fixed projection passes. |
-| [75K](#from-a-wave-to-a-detector-record) | Quantify the least extra ray length or time-integrated energy uncertainty forced by two readings beyond the shortest-path ceiling. | Next |
-| [75L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75K](LocalExchange/longerturn.md) | How much extra state-space length do two interference readings force? | A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. |
+| [75L](#from-a-wave-to-a-detector-record) | Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case. | Next |
+| [75M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6455,7 +6456,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75J.** An interval construction handles unknown phase, direction and speed and yields a full criterion for transverse readings alone.
 
-**Next assignment, 75K.** Quantify the least extra ray length or time-integrated energy uncertainty forced by two readings beyond the shortest-path ceiling.
+**Decision 1238, 1 January 2027.** [75K](LocalExchange/longerturn.md) A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. Energy uncertainty is not a deposit. The endpoints, metric and purity must be justified.
+
+**Simplicity check after 75K.** A one-angle maximum gives the sharp cost even for mixtures. The distance equals integrated energy uncertainty in units of the assumed action scale.
+
+**Next assignment, 75L.** Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case.
 
 ## Define what light could minimize
 
@@ -9134,6 +9139,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75I · Every pair can pass while one history fails](LocalExchange/onecrest.md)** Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates.
 
 **[75J · Two views exclude every shortest meridian](LocalExchange/freeazimuth.md)** For pole-to-pole two-mode rays, a pair of axes 120 degrees apart gives a sharp sum ceiling of one on every ensemble of shortest paths. A phase change reaches 1.126 even though every fixed projection passes.
+
+**[75K · How far beyond the shortest path?](LocalExchange/longerturn.md)** A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much.
 
 ## Decide what survives
 
