@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Exchange two supplies before scanning the phase](LocalExchange/swapsupply.md) A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The price of removing a hidden sign](LocalExchange/flagbudget.md) An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
 
@@ -1330,6 +1330,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [76M · What can a late change of basis on a stored label tell us?](LocalExchange/latemirror.md) | At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time. |
 | [76N · Can a middle reading reveal coherence between the two outer energies?](LocalExchange/endcoherence.md) | A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
 | [76O · Do separate phase scans tell us where the coherence sits?](LocalExchange/swapsupply.md) | A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. |
+| [76P · How much energy range is needed to remove an arbitrary hidden sign?](LocalExchange/flagbudget.md) | An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
