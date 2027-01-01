@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How wide can an action step be?](LocalExchange/widthofastep.md) Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Two paths, one step](LocalExchange/two-paths-one-step.md) connects [the two-path proof](LocalExchange/oneturntwice.md) to [other angles](LocalExchange/threefractions.md) and [the counterexample at weak inputs](LocalExchange/widthofastep.md).
+
 [A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).
 
 [What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).

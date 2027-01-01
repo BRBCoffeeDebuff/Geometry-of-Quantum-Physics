@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Two paths, one step](LocalExchange/two-paths-one-step.md) connects [the two-path proof](LocalExchange/oneturntwice.md) to [other angles](LocalExchange/threefractions.md) and [the counterexample at weak inputs](LocalExchange/widthofastep.md).
+
 [A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).
 
 [What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).
