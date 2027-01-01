@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).
+
 [What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
 
 [Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.

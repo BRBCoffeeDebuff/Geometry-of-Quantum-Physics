@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How the first click changes the meter](LocalExchange/firsthit.md) For exact phase cancellation one can optimize over all feedback trees by following the quiet path. A recurrence gives the best finite slices and their limiting overlap. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).
+
 [What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
 
 [Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.

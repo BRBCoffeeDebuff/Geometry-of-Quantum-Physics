@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 82N | What would advance the explanation |
+| Link in the argument | What survived through 82Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -97,14 +97,17 @@
 | Brightness and action | [Adding trains](LocalExchange/traincontrast.md) restates the noise condition. [Two brightnesses](LocalExchange/brightpair.md) and ordered information force Poisson steps. | [Different sizes](LocalExchange/hiddencount.md) can encode a count. Seek a geometric test on typical pulses. |
 | Finite precision and counting | [Ordinary addition](LocalExchange/justadd.md) suffices under bounded error and a zero lower edge. [Two amplitude changes](LocalExchange/equalchange.md) give a quantitative bound if blanks are known. | Derive the information equality or measure a failure. The step can still vary with frequency and apparatus. |
 | Recording wave geometry | [A fringe](LocalExchange/fringesum.md) bounds the amount overlap. [Three phases](LocalExchange/trinecost.md) give a sharp two-mode optimum. A [full phase circle](LocalExchange/phasecircle.md) cannot be preserved by one meter. | Close the weak three-phase loss bound. Derive a physically justified meter for a selected family. |
+| Three coherent inputs | [One Fourier identity](LocalExchange/sharedtriple.md) closes the weak-pulse gap. [Static receivers](LocalExchange/passivephase.md) and [exact cancellations with feedback](LocalExchange/firsthit.md) have separate limits. | Test a first step with no exact cancellation. Establish a physical measurement mechanism and its cost. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 82N.** [One meter](LocalExchange/what-one-meter-keeps.md) can preserve some selected comparisons. Retire a universal equality of measured and wave overlaps. Keep the [three-phase bound](LocalExchange/phasecircle.md) as a constraint on actual records. The control fringe alone leaves payment sizes open.
+**Decision after 82Q.** [Three coherent phases](LocalExchange/what-the-first-click-changes.md) now have an exact unrestricted overlap. The best static optical instrument has a stricter limit. Feedback improves it when one phase is cancelled at a time. Test the necessity of that restriction. None of these meters yet explains individual quantization.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).
 
 [What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
 
