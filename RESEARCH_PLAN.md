@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82Z.** Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut.
+**Current assignment — Note 83A.** Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains.
 
 ## Current assessment
 
@@ -420,14 +420,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82Y |
+| Criterion | Assessment after 82Z |
 |---|---|
-| Proof | [82Y](LocalExchange/fullpulse.md) Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
-| Simplicity | Each last reading needs one real search variable. Feasible effects and dual matrices check the result independently. |
-| Measurable distinction | [Design](LocalExchange/fullpulse-protocol.md) and [simulations](LocalExchange/fullpulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82Z](LocalExchange/brighter.md) For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. |
+| Simplicity | One explicit change of weight replaces the search to leading order. The proof keeps the integer rounding of the last fallible count. |
+| Measurable distinction | [Design](LocalExchange/brighter-protocol.md) and [simulations](LocalExchange/brighter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The early device is fixed. The 90% early split fails the precision target at mean 64. Counts and quantum probabilities remain inputs.
+**Current limit.** The expansion is nonuniform for vanishing late light. Dim signals retain a gap for this device. No large-power experiment can resolve these tiny absolute errors at the assumed precision.
 
 ## Progress
 
@@ -1917,8 +1917,9 @@
 | [82W](LocalExchange/twokept.md) | How close can a qubit come on the actual optical pulses? | With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64. |
 | [82X](LocalExchange/weightspectrum.md) | Can one weighted spectrum determine the best phase exclusion measurement? | For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
 | [82Y](LocalExchange/fullpulse.md) | Does optimizing only the final reading recover practical precision? | Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
-| [82Z](#from-a-wave-to-a-detector-record) | Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut. | Next |
-| [83A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82Z](LocalExchange/brighter.md) | Does the relative cost of a qubit vanish for bright references? | For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. |
+| [83A](#from-a-wave-to-a-detector-record) | Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains. | Next |
+| [83B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7615,7 +7616,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82Y.** Each last reading needs one real search variable. Feasible effects and dual matrices check the result independently.
 
-**Next assignment, 82Z.** Screen and bound the relative error of two coherent levels as the reference gets brighter. Check whether the leading coefficient survives the temporal cut.
+**Decision 1435, 1 January 2027.** [82Z](LocalExchange/brighter.md) For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. The expansion is nonuniform for vanishing late light. Dim signals retain a gap for this device. No large-power experiment can resolve these tiny absolute errors at the assumed precision.
+
+**Simplicity check after 82Z.** One explicit change of weight replaces the search to leading order. The proof keeps the integer rounding of the last fallible count.
+
+**Next assignment, 83A.** Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains.
 
 ## Define what light could minimize
 
@@ -10688,6 +10693,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82X · The best weights count the mistakes](LocalExchange/weightspectrum.md)** For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes.
 
 **[82Y · Reading the same qubit more accurately](LocalExchange/fullpulse.md)** Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%.
+
+**[82Z · When a single correction suffices](LocalExchange/brighter.md)** For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions.
 
 ## Decide what survives
 
