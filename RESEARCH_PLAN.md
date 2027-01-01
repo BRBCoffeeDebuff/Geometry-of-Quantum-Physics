@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72J.** Screen whether the product test can be expressed as an interference experiment with calibrated coherent access to the effects and no sharp scale readout.
+**Current assignment — Note 72K.** Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain.
 
 ## Current assessment
 
@@ -207,14 +207,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72I |
+| Criterion | Assessment after 72J |
 |---|---|
-| Proof | [72I](LocalExchange/onedial.md) Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings. |
-| Simplicity | The proof needs only pairs of effects on vacuum scale inputs. The detector never needs a hidden gain dial or arbitrarily sharp resolution. |
-| Measurable distinction | [Design](LocalExchange/onedial-protocol.md) and [simulations](LocalExchange/onedial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72J](LocalExchange/undo.md) A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
+| Simplicity | One known meter and its inverse replace a sharp scale measurement. The return must check every auxiliary register. |
+| Measurable distinction | [Design](LocalExchange/undo-protocol.md) and [simulations](LocalExchange/undo-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact general test needs a family of settings. Individual counts do not measure the product identity.
+**Current limit.** The instrument, coherent inputs and subspace check are major assumptions. Simulated counts do not provide evidence of new physics.
 
 ## Progress
 
@@ -1428,8 +1428,9 @@
 | [72G](LocalExchange/compressedcos.md) | Can one weakly local cosine fail locality when squared? | One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate. |
 | [72H](LocalExchange/twosigns.md) | Can two raw field signs replace knowledge of the gain? | A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
 | [72I](LocalExchange/onedial.md) | Can fixed noise and one threshold dial replace a joint sign apparatus? | Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings. |
-| [72J](#from-a-wave-to-a-detector-record) | Screen whether the product test can be expressed as an interference experiment with calibrated coherent access to the effects and no sharp scale readout. | Next |
-| [72K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72J](LocalExchange/undo.md) | Can a reversible noisy meter turn the bracket test into a count contrast? | A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
+| [72K](#from-a-wave-to-a-detector-record) | Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain. | Next |
+| [72L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6019,7 +6020,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72I.** The proof needs only pairs of effects on vacuum scale inputs. The detector never needs a hidden gain dial or arbitrarily sharp resolution.
 
-**Next assignment, 72J.** Screen whether the product test can be expressed as an interference experiment with calibrated coherent access to the effects and no sharp scale readout.
+**Decision 1159, 1 January 2027.** [72J](LocalExchange/undo.md) A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. The instrument, coherent inputs and subspace check are major assumptions. Simulated counts do not provide evidence of new physics.
+
+**Simplicity check after 72J.** One known meter and its inverse replace a sharp scale measurement. The return must check every auxiliary register.
+
+**Next assignment, 72K.** Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain.
 
 ## Define what light could minimize
 
@@ -8540,6 +8545,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72H · Two signs without a gain dial](LocalExchange/twosigns.md)** A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models.
 
 **[72I · One noisy detector with two controls](LocalExchange/onedial.md)** Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings.
+
+**[72J · Running the noisy meter backward](LocalExchange/undo.md)** A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million.
 
 ## Decide what survives
 
