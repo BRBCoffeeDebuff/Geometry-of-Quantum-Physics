@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80I.** Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost.
+**Current assignment — Note 80J.** Use the established hemisphere response and its inversion to find the least angular disturbance a projective qubit reading requires. Compare a uniformly random first axis to a fixed axis and test whether a passive update can work.
 
 ## Current assessment
 
@@ -353,14 +353,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80H |
+| Criterion | Assessment after 80I |
 |---|---|
-| Proof | [80H](LocalExchange/equatorflow.md) An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. |
-| Simplicity | Gross crossing rate replaces an entire sphere of trajectories. Counting a recrossing twice can overstate the net transport. |
-| Measurable distinction | [Design](LocalExchange/equatorflow-protocol.md) and [simulations](LocalExchange/equatorflow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80I](LocalExchange/shortprobes.md) Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both. |
+| Simplicity | The triangle is elementary. Matching one qubit through time exposes a missing state update even with fair marginals. |
+| Measurable distinction | [Design](LocalExchange/shortprobes-protocol.md) and [simulations](LocalExchange/shortprobes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The angular variation must be independently certified. A peak alone does not imply this stronger inequality.
+**Current limit.** Calibration is conditional. Pair probabilities of fresh launches and consecutive projective measurements on one system are different experiments.
 
 ## Progress
 
@@ -1781,8 +1781,9 @@
 | [80F](LocalExchange/smoothturn.md) | Is sixty degrees a true minimum for a smooth memory, or just a limit? | For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels. |
 | [80G](LocalExchange/equatorgap.md) | What can a bound on stretching add to the sixty-degree test? | A bound on the stretching of both halves forces additional agreement beyond the protected polar caps. For stretch at most two, this argument raises the 60 degree requirement to about 60.085 degrees. |
 | [80H](LocalExchange/equatorflow.md) | How much area can the wave actually send across the equator? | An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. |
-| [80I](#from-a-wave-to-a-detector-record) | Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost. | Next |
-| [80J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80I](LocalExchange/shortprobes.md) | Can one measure the crossing cost without fitting a phase profile? | Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both. |
+| [80J](#from-a-wave-to-a-detector-record) | Use the established hemisphere response and its inversion to find the least angular disturbance a projective qubit reading requires. Compare a uniformly random first axis to a fixed axis and test whether a passive update can work. | Next |
+| [80K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7203,7 +7204,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80H.** Gross crossing rate replaces an entire sphere of trajectories. Counting a recrossing twice can overstate the net transport.
 
-**Next assignment, 80I.** Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost.
+**Decision 1366, 1 January 2027.** [80I](LocalExchange/shortprobes.md) Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both. Calibration is conditional. Pair probabilities of fresh launches and consecutive projective measurements on one system are different experiments.
+
+**Simplicity check after 80I.** The triangle is elementary. Matching one qubit through time exposes a missing state update even with fair marginals.
+
+**Next assignment, 80J.** Use the established hemisphere response and its inversion to find the least angular disturbance a projective qubit reading requires. Compare a uniformly random first axis to a fixed axis and test whether a passive update can work.
 
 ## Define what light could minimize
 
@@ -10138,6 +10143,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80G · A finite stretch requires extra time](LocalExchange/equatorgap.md)** A bound on the stretching of both halves forces additional agreement beyond the protected polar caps. For stretch at most two, this argument raises the 60 degree requirement to about 60.085 degrees.
 
 **[80H · A speed measurement on one circle](LocalExchange/equatorflow.md)** An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator.
+
+**[80I · Can we measure the crossing cost?](LocalExchange/shortprobes.md)** Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both.
 
 ## Decide what survives
 
