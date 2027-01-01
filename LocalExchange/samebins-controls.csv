@@ -1,0 +1,17 @@
+case,phase,port
+opposite,0,0.6666666666667
+opposite,0.1,0.6658340275463
+opposite,1.570796326795,0.5
+opposite,3.14159265359,0.3333333333333
+identical,0,0
+identical,0.1,0.002497917360987
+identical,1.570796326795,0.5
+identical,3.14159265359,1
+wrong labels,0,0.5
+wrong labels,0.1,0.5
+wrong labels,1.570796326795,0.5
+wrong labels,3.14159265359,0.5
+hidden unused sector,0,0
+hidden unused sector,0.1,0.002497917360987
+hidden unused sector,1.570796326795,0.5
+hidden unused sector,3.14159265359,1

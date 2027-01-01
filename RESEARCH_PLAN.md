@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76J.** Remove the splitter model and test the response of the actual meter using a known sum and observed coverage.
+**Current assignment — Note 76K.** Determine whether a single extremal interference reading forces the shape of both measurements without assuming uniform counts.
 
 ## Current assessment
 
@@ -257,14 +257,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76I |
+| Criterion | Assessment after 76J |
 |---|---|
-| Proof | [76I](LocalExchange/missinghalf.md) A known frequency sum and vacuum at a passive splitter let opposite meters test the occupied one-particle energy law. Correlated exits can hide equal and opposite errors. |
-| Simplicity | The two readings remove the route log at the cost of a known sum, additive operators and a specified quantum splitter. |
-| Measurable distinction | [Design](LocalExchange/missinghalf-protocol.md) and [simulations](LocalExchange/missinghalf-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76J](LocalExchange/samebins.md) The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port. |
+| Simplicity | A vector alignment gives a sharp test without a source sum or particle model. |
+| Measurable distinction | [Design](LocalExchange/samebins-protocol.md) and [simulations](LocalExchange/samebins-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Continuous division and a second populated input can both erase the signal.
+**Current limit.** The experiment needs matched coherent markings. Unobserved phases can defeat the interpretation.
 
 ## Progress
 
@@ -1582,8 +1582,9 @@
 | [76G](LocalExchange/launchlog.md) | Can a single launch log expose a wrong action despite a hidden store? | Two incompatible intervals can reject every fixed action even when the total agrees. An exact one-pulse delay passes at any reading cadence. |
 | [76H](LocalExchange/latefork.md) | Can two totals locate a delay? | Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly. |
 | [76I](LocalExchange/missinghalf.md) | Can the other port tell us which frequencies reached the energy meter? | A known frequency sum and vacuum at a passive splitter let opposite meters test the occupied one-particle energy law. Correlated exits can hide equal and opposite errors. |
-| [76J](#from-a-wave-to-a-detector-record) | Remove the splitter model and test the response of the actual meter using a known sum and observed coverage. | Next |
-| [76K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76J](LocalExchange/samebins.md) | How different can two meters be if their histograms agree? | The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port. |
+| [76K](#from-a-wave-to-a-detector-record) | Determine whether a single extremal interference reading forces the shape of both measurements without assuming uniform counts. | Next |
+| [76L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6592,7 +6593,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76I.** The two readings remove the route log at the cost of a known sum, additive operators and a specified quantum splitter.
 
-**Next assignment, 76J.** Remove the splitter model and test the response of the actual meter using a known sum and observed coverage.
+**Decision 1263, 1 January 2027.** [76J](LocalExchange/samebins.md) The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port. The experiment needs matched coherent markings. Unobserved phases can defeat the interpretation.
+
+**Simplicity check after 76J.** A vector alignment gives a sharp test without a source sum or particle model.
+
+**Next assignment, 76K.** Determine whether a single extremal interference reading forces the shape of both measurements without assuming uniform counts.
 
 ## Define what light could minimize
 
@@ -9321,6 +9326,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76H · Did the delay happen before the switch?](LocalExchange/latefork.md)** Two final totals catch a sufficiently large preexisting mismatch with probability at least 7/32 under independent whole-pulse routing. Separate delays in the receivers can pass exactly.
 
 **[76I · The clock on the other side](LocalExchange/missinghalf.md)** A known frequency sum and vacuum at a passive splitter let opposite meters test the occupied one-particle energy law. Correlated exits can hide equal and opposite errors.
+
+**[76J · Two identical histograms can hide a reflection](LocalExchange/samebins.md)** The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port.
 
 ## Decide what survives
 
