@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77Z.** Can the experiment avoid measuring tiny residual action without assuming a fixed input budget? Revisit the finite range counterexamples and try a reciprocal use of the same receivers.
+**Current assignment — Note 78A.** Test genuinely different analyzer bases with no assumption on input brightness. Derive the best single-mark rate for equal thresholds and unresolved wave modes.
 
 ## Current assessment
 
@@ -293,14 +293,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77Y |
+| Criterion | Assessment after 77Z |
 |---|---|
-| Proof | [77Y](LocalExchange/masklocal.md) A common random reversal hides the target from every one of the eight switches. Arbitrary local wave shapes then allow at most twelve of sixteen checks when one path could pay for a mark. |
-| Simplicity | A local control bit replaces a uniform bound on shape errors. One explicit two-shape device wins every unreversed check. |
-| Measurable distinction | [Design](LocalExchange/masklocal-protocol.md) and [simulations](LocalExchange/masklocal-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77Z](LocalExchange/priceofquiet.md) An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units. |
+| Simplicity | The target in all sixteen settings tests a single ray of the incident field. The two-ray cost follows from a standard projection bound. |
+| Measurable distinction | [Design](LocalExchange/priceofquiet-protocol.md) and [simulations](LocalExchange/priceofquiet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Loss into an unmonitored channel defeats the comparison. Local reserves and independently calibrated payments remain essential.
+**Current limit.** The mimic assumes a particular threshold and spends extra light. The discarded action remains detectable with a different instrument.
 
 ## Progress
 
@@ -1660,8 +1660,9 @@
 | [77W](LocalExchange/pathcheck.md) | Can separate paths replace a clock without a bound on the source brightness? | A single path receives at most .49359 unit on a good check pass. Under the stated calibration the two branches give a 53% ceiling versus a 70.7% reference floor. |
 | [77X](LocalExchange/randomsum.md) | Can a randomly chosen bright output replace calibration of the mixer? | A field capable of paying a direct mark can pass at most six of eight randomized output checks through a common unknown mixer. An explicit unitary attains six. |
 | [77Y](LocalExchange/masklocal.md) | Can one extra random sign remove the need to preserve the pulse shape? | A common random reversal hides the target from every one of the eight switches. Arbitrary local wave shapes then allow at most twelve of sixteen checks when one path could pay for a mark. |
-| [77Z](#from-a-wave-to-a-detector-record) | Can the experiment avoid measuring tiny residual action without assuming a fixed input budget? Revisit the finite range counterexamples and try a reciprocal use of the same receivers. | Next |
-| [78A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77Z](LocalExchange/priceofquiet.md) | What can identical paid counters tell us if we stop measuring the other light? | An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units. |
+| [78A](#from-a-wave-to-a-detector-record) | Test genuinely different analyzer bases with no assumption on input brightness. Derive the best single-mark rate for equal thresholds and unresolved wave modes. | Next |
+| [78B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6838,7 +6839,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77Y.** A local control bit replaces a uniform bound on shape errors. One explicit two-shape device wins every unreversed check.
 
-**Next assignment, 77Z.** Can the experiment avoid measuring tiny residual action without assuming a fixed input budget? Revisit the finite range counterexamples and try a reciprocal use of the same receivers.
+**Decision 1305, 1 January 2027.** [77Z](LocalExchange/priceofquiet.md) An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units. The mimic assumes a particular threshold and spends extra light. The discarded action remains detectable with a different instrument.
+
+**Simplicity check after 77Z.** The target in all sixteen settings tests a single ray of the incident field. The two-ray cost follows from a standard projection bound.
+
+**Next assignment, 78A.** Test genuinely different analyzer bases with no assumption on input brightness. Derive the best single-mark rate for equal thresholds and unresolved wave modes.
 
 ## Define what light could minimize
 
@@ -9651,6 +9656,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77X · Make the bright output a surprise](LocalExchange/randomsum.md)** A field capable of paying a direct mark can pass at most six of eight randomized output checks through a common unknown mixer. An explicit unitary attains six.
 
 **[77Y · One more random sign protects the comparison](LocalExchange/masklocal.md)** A common random reversal hides the target from every one of the eight switches. Arbitrary local wave shapes then allow at most twelve of sixteen checks when one path could pay for a mark.
+
+**[77Z · The price of seven silent receivers](LocalExchange/priceofquiet.md)** An explicit wave supplies every reported unit and matches all sixteen settings when residual action goes unmeasured. The minimum cost with guaranteed marks in both choices is 1.47759 units.
 
 ## Decide what survives
 
