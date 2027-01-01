@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82F.** Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand.
+**Current assignment — Note 82G.** Test whether reversible mixing of temporal modes preserves the independence needed for the train argument.
 
 ## Current assessment
 
@@ -399,14 +399,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82E |
+| Criterion | Assessment after 82F |
 |---|---|
-| Proof | [82E](LocalExchange/widthofastep.md) Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
-| Simplicity | The mean estimate is short. The allocation certificates and sampling cost make direct calibrated counts simpler in practice. |
-| Measurable distinction | [Design](LocalExchange/widthofastep-protocol.md) and [simulations](LocalExchange/widthofastep-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82F](LocalExchange/traincontrast.md) One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. |
+| Simplicity | Reading only totals gives a simple diagnostic. Combining trains supplies no physical reason for the order. |
+| Measurable distinction | [Design](LocalExchange/traincontrast-protocol.md) and [simulations](LocalExchange/traincontrast-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A hidden continuum of weak inputs passes every test restricted to a finite ladder. Uniform noise ordering and exact closure remain essential.
+**Current limit.** Independent responses and comparable sharp preparations are extra assumptions. Even complete histograms of long sums can hide a changed single-pulse law.
 
 ## Progress
 
@@ -1876,8 +1876,9 @@
 | [82C](LocalExchange/oneturntwice.md) | Can an equal-path comparison determine both the step and destination law? | Matching the marginal laws on two equal-intensity paths, scalar reuse and nonincreasing variance per amount force either smooth deterministic division or a common step with binomial routing at one setting. |
 | [82D](LocalExchange/threefractions.md) | Can one reference splitter determine the laws at other angles? | One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound. |
 | [82E](LocalExchange/widthofastep.md) | How wide can the apparent action levels be when the two paths almost match? | Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
-| [82F](#from-a-wave-to-a-detector-record) | Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand. | Next |
-| [82G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82F](LocalExchange/traincontrast.md) | Does forgetting the temporal preparation explain noise proportional to action? | One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. |
+| [82G](#from-a-wave-to-a-detector-record) | Test whether reversible mixing of temporal modes preserves the independence needed for the train argument. | Next |
+| [82H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7494,7 +7495,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82E.** The mean estimate is short. The allocation certificates and sampling cost make direct calibrated counts simpler in practice.
 
-**Next assignment, 82F.** Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand.
+**Decision 1415, 1 January 2027.** [82F](LocalExchange/traincontrast.md) One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. Independent responses and comparable sharp preparations are extra assumptions. Even complete histograms of long sums can hide a changed single-pulse law.
+
+**Simplicity check after 82F.** Reading only totals gives a simple diagnostic. Combining trains supplies no physical reason for the order.
+
+**Next assignment, 82G.** Test whether reversible mixing of temporal modes preserves the independence needed for the train argument.
 
 ## Define what light could minimize
 
@@ -10527,6 +10532,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82D · Three fractions can settle a balanced split](LocalExchange/threefractions.md)** One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound.
 
 **[82E · How wide can an action step be?](LocalExchange/widthofastep.md)** Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises.
+
+**[82F · What long trains forget](LocalExchange/traincontrast.md)** One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise.
 
 ## Decide what survives
 
