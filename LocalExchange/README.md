@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can one turn give one detector record?](what-the-first-mark-keeps.md)**
+**[New guide · What can one mark tell us about the route?](why-one-mark-is-hard.md)**
+
+Notes 74S–74U test a common schedule as the illuminated arms change. [Unequal pairs](unequalclock.md) · [Three arms](endpoints.md) · [Shutter](shutter.md)
+
+Notes 74V–74X compare what a wave, a marked path and an instrument can reveal. [Ring](ringcurrent.md) · [Path laws](hiddenorbit.md) · [Timing information](quietphase.md)
+
+**[Previous guide · Can one turn give one detector record?](what-the-first-mark-keeps.md)**
 
 Notes 74M–74O test what a receiver learns from a return curve and two raw deposits. [Drift](driftangle.md) · [Remote test](gaincurve.md) · [Direct test](localcopies.md)
 
@@ -219,6 +225,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 74Y** · Test the timing obstruction without a repeating switch phase. Compare histories with correlated or independent successive crossings and identify what a local record can reveal.
 
 ## Replay
+
+**1 January 2027 check through 74X.** From the [74R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b2abb1564366a15b49baaebd71871804dbd9cd4) through [74X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27ff2ad140757dbdcf14b50d7c0d23c15fc251f3), an isolated replay of the six added programs reproduced 28 tables and six figures byte for byte. Together with the previous passes this covers 1,557 tables and 388 figures at this directory level. [Guide](why-one-mark-is-hard.md) · [All gates](shutter-data.csv) · [Optimal readers](quietphase-sharp.csv).
 
 **1 January 2027 check through 74R.** From the [74L checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7f8a0ec66050a03a81cd51e9282e04d6fc06ed03) through [74R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88541f758fa030484c50d22b71d3e2efce9833ac), an isolated replay of all six added programs reproduced 31 tables and six figures byte for byte. Combined with prior passes this covers 1,529 tables and 382 figures at this directory level. The separate integer checks at the repository root are `python3 -B LocalExchange/checks/gaincurve_bound.py` and `python3 -B LocalExchange/checks/stillcenter_sign.py`. The first matched the [two intervals](checks/gaincurve-bound.csv). The second reproduced the failed degree-18 control and verified the two wrong signs at degree 32. [Guide](what-the-first-mark-keeps.md) · [Survival curves](turnclock-cdf.csv) · [Delayed inhibition](stopdelay-data.csv).
 

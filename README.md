@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much of a hidden switch can a sensor reveal?](LocalExchange/quietphase.md) For the repeating marker model, exact independence from the distant angle erases switch timing. If early answers range from 49% to 51%, the sharp accuracy limit is 62.87%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can one mark tell us about the route?](LocalExchange/why-one-mark-is-hard.md) A [shutter](LocalExchange/shutter.md) tests the origin of one mark. A [ring](LocalExchange/ringcurrent.md) tests minimum motion. An [entangled pair](LocalExchange/hiddenorbit.md) limits which parts of the history could be read. [Research record](LocalExchange/README.md).
+
 [Can one turn give one detector record?](LocalExchange/what-the-first-mark-keeps.md) The [original two deposits](LocalExchange/gaincurve.md) reveal too much about the input. A [direct rotation](LocalExchange/turnclock.md) gives the first label and time but leaves [the second mark](LocalExchange/stopdelay.md) to explain. [Research record](LocalExchange/README.md).
 
 [What a dark return tells us](LocalExchange/when-the-center-goes-dark.md) See why [opposite turns](LocalExchange/quarterreturn.md) reveal sharing and how [a second reading](LocalExchange/zeroreturn.md) protects against loss. [Studies and replay](LocalExchange/README.md).
