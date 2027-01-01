@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74T.** Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample.
+**Current assignment — Note 74U.** Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto.
 
 ## Current assessment
 
@@ -239,14 +239,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74S |
+| Criterion | Assessment after 74T |
 |---|---|
-| Proof | [74S](LocalExchange/unequalclock.md) A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. |
-| Simplicity | A classical cutoff reproduces the joint first record. Smooth mean behavior cannot identify a smooth device. |
-| Measurable distinction | [Design](LocalExchange/unequalclock-protocol.md) and [simulations](LocalExchange/unequalclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74T](LocalExchange/endpoints.md) A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. |
+| Simplicity | Two local comparisons suffice, but logging a threshold bit distinguishes two equivalent quantum preparations. |
+| Measurable distinction | [Design](LocalExchange/endpoints-protocol.md) and [simulations](LocalExchange/endpoints-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Three equal inputs leave this plan silent on a third of launches. Neither the clock nor the action unit follows from the race.
+**Current limit.** A fixed quantum detector cannot return that extra bit with these correlations. The interval plan assumes normalized inputs and an independent clock.
 
 ## Progress
 
@@ -1522,8 +1522,9 @@
 | [74Q](LocalExchange/turnclock.md) | Which records of a rotating threshold experiment can a fixed quantum meter reproduce? | The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes. |
 | [74R](LocalExchange/stopdelay.md) | How long can a stop message take before second records become unavoidable? | For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions. |
 | [74S](LocalExchange/unequalclock.md) | Do the best three timers still work when the selected pair gets unequal shares? | A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. |
-| [74T](#from-a-wave-to-a-detector-record) | Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample. | Next |
-| [74U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74T](LocalExchange/endpoints.md) | Can one triple of local timers cover all three inputs at once? | A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. |
+| [74U](#from-a-wave-to-a-detector-record) | Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto. | Next |
+| [74V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6364,7 +6365,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74S.** A classical cutoff reproduces the joint first record. Smooth mean behavior cannot identify a smooth device.
 
-**Next assignment, 74T.** Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample.
+**Decision 1221, 1 January 2027.** [74T](LocalExchange/endpoints.md) A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. A fixed quantum detector cannot return that extra bit with these correlations. The interval plan assumes normalized inputs and an independent clock.
+
+**Simplicity check after 74T.** Two local comparisons suffice, but logging a threshold bit distinguishes two equivalent quantum preparations.
+
+**Next assignment, 74U.** Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto.
 
 ## Define what light could minimize
 
@@ -9009,6 +9014,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74R · The cost of stopping the other reader](LocalExchange/stopdelay.md)** For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions.
 
 **[74S · One plan for every pair and division](LocalExchange/unequalclock.md)** A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports.
+
+**[74T · Two ends and one waiting reader](LocalExchange/endpoints.md)** A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock.
 
 ## Decide what survives
 
