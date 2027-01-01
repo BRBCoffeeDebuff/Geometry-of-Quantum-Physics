@@ -2,7 +2,7 @@
 
 [Index](README.md) · [Prior work and test design](fringeandblank-protocol.md) · [Program](fringeandblank.py) · [Data](fringeandblank-data.csv) · [Hull](fringeandblank-grid.csv) · [Checks](fringeandblank-checks.csv) · [Samples](fringeandblank-samples.csv) · [Trials](fringeandblank-trials.csv) · [Replay](README.md#replay)
 
-**A fringe costs something in a conventional wave model.** If reversing one path changes the flash rate by 80 percentage points, the two paths together must have at least a 30.56% chance of producing two signal detections with separate idealized readers. This bound even allows the brightness of either wave to change on every gate. A photon delocalized over the two arms can give the same change with zero simultaneous signal detections.
+**A fringe costs something in a conventional wave model.** If reversing one path changes the flash rate by 80 percentage points, the two paths together must have at least a 30.55% chance of producing two signal detections with separate idealized readers. This bound even allows the brightness of either wave to change on every gate. A photon delocalized over the two arms can give the same change with zero simultaneous signal detections.
 
 We can measure both quantities with **one** binary detector by randomly changing what reaches it. The first four settings keep the paths distinguishable. The last two deliberately let them interfere. Where [77J](blankchoice.md) treated interference as a source of error, here we control and measure it.
 
@@ -35,7 +35,7 @@ $$
 c=(1-e^{-x})(1-e^{-y}),\qquad
 |\Delta|=e^{-t}(e^z-e^{-z}).
 $$
-Write $h=e^{-t}(e^z-1)$. The essential geometric step is again Cauchy–Schwarz, now on the positive powers of the wave sizes:
+Write $h=e^{-t}(e^z-1)$. The essential geometric step is again Cauchy–Schwarz, now on the positive powers of the wave sizes.
 $$
 e^z-1\le\sum_{j\ge1}\frac{x^{j/2}y^{j/2}}{j!}
 \le\sqrt{(e^x-1)(e^y-1)}.

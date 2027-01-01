@@ -1,0 +1,10 @@
+input,vacuum,C,D,ceiling,naive,tangent,win
+coherent pair,0.36,0.16,0.64,0.64,0.48,0.4,0.55
+zero or one locally,0.36,0.16,0.48,0.64,0.48,0.24,0.53
+two single photons,0,1,0,1,0,-1.5,0.3125
+one shared,0,0,1,0,0,1,0.625
+"one shared, quadrature",0,0,2.22044604925e-16,0,0,2.22044604925e-16,0.5
+two shared,0,0,0,0,0,0,0.5
+three shared,0,0,0.25,0,0,0.25,0.53125
+five shared,0,0,0.0625,0,0,0.0625,0.5078125
+one each or vacuum,0.5,0.5,0,0.9142135623731,1,-0.75,0.40625
