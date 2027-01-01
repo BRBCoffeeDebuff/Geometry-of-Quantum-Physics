@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 71P | What would advance the explanation |
+| Link in the argument | What survived through 71Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -23,13 +23,16 @@
 | Higher correlations and measurement | [One common scale](LocalExchange/onecenter.md) controls polynomial field fluctuations. The [weighted moment criterion](LocalExchange/sharpcriterion.md) characterizes sharp local measurements. | Determine whether [detector blindness](LocalExchange/quietalgebra.md) follows with weak locality alone. Derive a physical instrument and explain its individual records. |
 | A ball and a clock | [One weighted time recording](LocalExchange/pointwindow.md) realizes the quiet magnetic average. [Cubic weights](LocalExchange/cubicball.md) give a single-scale test for the free scalar equation. | Verify bandwidth, clock and signed field calibration. Neither average supplies the action scale or a discrete event. |
 | A common action | [Count every transfer attempt](LocalExchange/twoledgers.md) to constrain mismatch. [A local energy variance](LocalExchange/vacuumzero.md) excludes shared scale fluctuations under scalar subtraction. | Establish a physical reason for that subtraction or find a measurable work difference. No absolute scale follows. |
+| Time and a measured amount | [Two pushes](LocalExchange/workdrive.md) weight a changing scale differently. A [half-turn delay](LocalExchange/delaycheck.md) measures label errors on a coherent binary probe. | Control hidden changes of calibration. Bound the raw energy error with finite time and distinguish a meter test from a derivation of the action unit. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 71P.** Keep [the ball and clock](LocalExchange/a-ball-and-a-clock.md) as a way to visualize propagation. [Two rulers can stretch together](LocalExchange/two-rulers.md) separates the agreement of action scales from constancy. A field-dependent vacuum subtraction preserves the ambiguity. The available proofs already assume quantum field structure. No end-to-end derivation or physical spacetime shortcut has been established.
+**Decision after 71Z.** Keep [the two rulers](LocalExchange/two-rulers.md) as a warning about shared fluctuations. [A controlled delay](LocalExchange/a-turn-and-a-reading.md) gives a direct geometric comparison with the reported energy. Its half-turn already acts as a calibrated second analyzer. A wave history and a boundary representation still need a detector, an energy scale and a probability rule. No end-to-end derivation or physical shortcut has been established.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).
 
 [Two rulers can stretch together](LocalExchange/two-rulers.md) Can energy exchange explain one universal action? A shared fluctuation survives the mixer. The answer from energy noise depends on what the instrument subtracts. [Studies and replay](LocalExchange/README.md).
 
@@ -1534,6 +1537,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **What is left beyond pair measurements?** | [70V–71C](LocalExchange/beyond-pairs-of-waves.md) isolate a shared scale and the role of sharp, noisy and bounded local measurements. | A domain condition remains open. Conventional free oscillators are still simpler for the vacuum calculation. |
 | **Can a recording replace a whole ball?** | [71D–71M](LocalExchange/a-ball-and-a-clock.md) connect local measurement limits to a weighted magnetic probe and one-scale wave test. | One linear average can be recovered. The exact converse needs all centers. High frequencies weaken the test. |
 | **What can force a common action?** | [71N–71P](LocalExchange/two-rulers.md) compare a mixer, a nonlinear switch and a vacuum energy reading. | Energy exchange allows common drift. A field-dependent background defeats an unrestricted variance argument. |
+| **How to compare the clock and the payment?** | [71Q–71Z](LocalExchange/a-turn-and-a-reading.md) compare work, local controls, readings of partial pulses and coherent delays. | A known energy zero can disappear from cyclic work. Hidden phase changes can erase a calibration error. The half-turn is an ordinary quantum phase measurement. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.

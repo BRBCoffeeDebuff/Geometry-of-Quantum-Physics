@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).
+
 [Two rulers can stretch together](LocalExchange/two-rulers.md) Can energy exchange explain one universal action? A shared fluctuation survives the mixer. The answer from energy noise depends on what the instrument subtracts. [Studies and replay](LocalExchange/README.md).
 
 [A ball, a clock and the wave equation](LocalExchange/a-ball-and-a-clock.md) One set of weights minimizes field noise. Another lets a single ball size test the wave equation. A clock at the center can reproduce either average for free waves. [Studies and replay](LocalExchange/README.md).

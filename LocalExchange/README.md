@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Two rulers can stretch together](two-rulers.md)**
+**[New guide · Can a meter undo a turn of light?](a-turn-and-a-reading.md)**
+
+Notes 71Q–71Z compare a turn of phase with energy. [Backgrounds](workzero.md) · [Two pushes](workdrive.md) · [Parts of a pulse](subsets.md) · [A false zero](quietoperator.md) · [Error guarantee](binerror.md) · [The half-turn](delaycheck.md)
+
+**[Previous guide · Two rulers can stretch together](two-rulers.md)**
 
 Notes 71N–71P test what could force a common scale. [Mixer](mixscales.md) · [All transfers](twoledgers.md) · [Vacuum energy](vacuumzero.md)
 
@@ -163,6 +167,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72A** · Screen a finite-time bound for unrounded energy errors on coherent inputs with separated frequencies. Compare dephasing with a single controlled wait distribution.
 
 ## Replay
+
+**1 January 2027 check through 71Z.** From the [71P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4236d374567ec2ca7539450fae0fc732e9c1ce9c) through [71Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dcb79b741f26acba8312a7181112f3b1a9706f02), an isolated replay of the ten new programs together reproduced 35 tables and ten figures byte for byte. Together with previous passes this covers 1,153 tables and 312 figures. The [guide](a-turn-and-a-reading.md) explains what a timed comparison can test and where the action calibration enters.
 
 **1 January 2027 check through 71P.** From the [71M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac8854b2f4de27ba34b6b80d8750f99a44ae0ab4) through [71P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94d5c325eb2ac7ff387d5e05a104b2e220dcece5), an isolated replay of the three new programs together reproduced 11 tables and three figures byte for byte. Together with previous passes this covers 1,118 tables and 302 figures. The [guide](two-rulers.md) distinguishes relative agreement, a constant scale and the measured zero of energy.
 
