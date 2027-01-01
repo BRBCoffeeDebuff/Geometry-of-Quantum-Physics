@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78X.** Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound.
+**Current assignment — Note 78Y.** Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit.
 
 ## Current assessment
 
@@ -314,14 +314,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78W |
+| Criterion | Assessment after 78X |
 |---|---|
-| Proof | [78W](LocalExchange/travelsum.md) Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
-| Simplicity | No grid, continuous optimization or time-resolution assumption about the response is needed to compute this bound. The calculation uses eight signed travel-time differences. |
-| Measurable distinction | [Design](LocalExchange/travelsum-protocol.md) and [simulations](LocalExchange/travelsum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78X](LocalExchange/privateerror.md) The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
+| Simplicity | Ten measured differences replace an optimization over arbitrary local clock responses. A schedule can concentrate its misses or extra reports at one selected setting. |
+| Measurable distinction | [Design](LocalExchange/privateerror-protocol.md) and [simulations](LocalExchange/privateerror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The private paths must repeat exactly. Changes in pulse shape, losses and control leakage are separate effects.
+**Current limit.** The formula assumes pure translations and two independent continuous uniform target times. It does not predict the detector label or a unit of action.
 
 ## Progress
 
@@ -1705,8 +1705,9 @@
 | [78U](LocalExchange/uncutclock.md) | Does the width law survive arbitrary real differences in travel time? | Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. |
 | [78V](LocalExchange/clockerror.md) | How much can a calibration error change the best possible timing score? | The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero. |
 | [78W](LocalExchange/travelsum.md) | Can a few sums of path delays replace all the time cells? | Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
-| [78X](#from-a-wave-to-a-detector-record) | Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound. | Next |
-| [78Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78X](LocalExchange/privateerror.md) | What if both private paths also have unequal travel times? | The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
+| [78Y](#from-a-wave-to-a-detector-record) | Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit. | Next |
+| [78Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6979,7 +6980,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78W.** No grid, continuous optimization or time-resolution assumption about the response is needed to compute this bound. The calculation uses eight signed travel-time differences.
 
-**Next assignment, 78X.** Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound.
+**Decision 1329, 1 January 2027.** [78X](LocalExchange/privateerror.md) The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. The formula assumes pure translations and two independent continuous uniform target times. It does not predict the detector label or a unit of action.
+
+**Simplicity check after 78X.** Ten measured differences replace an optimization over arbitrary local clock responses. A schedule can concentrate its misses or extra reports at one selected setting.
+
+**Next assignment, 78Y.** Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit.
 
 ## Define what light could minimize
 
@@ -9840,6 +9845,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78V · A direct bound on timing calibration errors](LocalExchange/clockerror.md)** The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero.
 
 **[78W · The timing test in 34 sums](LocalExchange/travelsum.md)** Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply.
+
+**[78X · The two private travel times](LocalExchange/privateerror.md)** The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example.
 
 ## Decide what survives
 
