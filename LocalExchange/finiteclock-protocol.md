@@ -17,6 +17,10 @@ Try a finite construction on the five irregular stops and mixed targets from 75M
 
 For one prospective comparison preselect the first feasible small schedule from the analytic proof that excludes a calibrated root mean square spread of $1.8/\delta$ with a positive error allowance. Use a family risk at most .001 for a single test of all arm labels, temporal and readout calibration bias included. State the sample size before generating the synthetic trials. Use 20,000 tests, seed 75018. Other schedules explore the limit only.
 
+## Finite design chosen from the analytic bound before sampling
+
+Use the two gaps $\delta$ and $3\delta/2$ from the first feasible window, $n=2,m=3$. Collect the initial-arm or opposite-arm target at times $0,1,2,3.5$ in units of $\delta$, with labels $0,1,0,1$. Use the tangent lower bound on cosine instead of its weaker global quadratic. At mean variance at most $1.8^2/\delta^2$ at least one wrong-arm probability must exceed .000006. Allow absolute error .000001 per wrong-arm probability including timing and missed records. With 2,000,000 independent launches per time, reject only on zero wrong events at **all four** times. The worst-case size is at most $\exp(-10)<.001$ because at least one time must be bad. Test a noiseless alternative, a small error alternative, the statistical least-favorable relaxed null, and a false control that drops wrong events. This is an intentionally stringent design. A different schedule could need far less precision.
+
 ## Search log
 
 ~~~text
