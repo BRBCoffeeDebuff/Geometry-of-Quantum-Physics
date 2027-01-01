@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82V.** Split reference and signal proportionally. Find the memory needed when the eventual photon number is unknown at the first operation.
+**Current assignment — Note 82W.** Bound or construct a two-level approximation in the photon sectors carrying most of the optical error. Compare against the actual test tolerance.
 
 ## Current assessment
 
@@ -414,14 +414,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82U |
+| Criterion | Assessment after 82V |
 |---|---|
-| Proof | [82U](LocalExchange/referenceprice.md) At half a mean signal photon the 2,992-launch exclusion test needs about 205 coherent reference photons for 99% power. With 64 the predicted power falls to 78%. |
-| Simplicity | A binomial distribution in each number sector gives a finite sum for exclusion error. Even exact zero is lost with a reference bounded below in number. |
-| Measurable distinction | [Design](LocalExchange/referenceprice-protocol.md) and [simulations](LocalExchange/referenceprice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82V](LocalExchange/lastphoton.md) Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. |
+| Simplicity | Two possible endings force incompatible early measurements. A single residue register handles every count. |
+| Measurable distinction | [Design](LocalExchange/lastphoton-protocol.md) and [simulations](LocalExchange/lastphoton-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This allows a joint number-conserving measurement. Its sequential memory cost is unresolved.
+**Current limit.** The proof can rely on vanishingly rare counts. A separate six-state test diagnoses memory size under demanding source and isolation assumptions.
 
 ## Progress
 
@@ -1907,8 +1907,9 @@
 | [82S](LocalExchange/pulsecut.md) | Does a classical record of an early part of the pulse suffice? | For two positive parts a classical message achieves the joint three-phase overlap exactly when the first part carries at least 2 log(2)/3 mean photons. Two equal parts at total 0.5 give an exclusion error floor of 0.002237. |
 | [82T](LocalExchange/onequbit.md) | How much coherent memory restores a joint measurement chosen in advance? | A qubit with classical flags implements the chosen three-phase measurement. For a known d-dimensional input subspace and one fixed finite measurement, d−1 coherent levels suffice between arrivals and are necessary in the worst case for d ≥ 2. |
 | [82U](LocalExchange/referenceprice.md) | Can a finite optical reference support the exclusion test? | At half a mean signal photon the 2,992-launch exclusion test needs about 205 coherent reference photons for 99% power. With 64 the predicted power falls to 78%. |
-| [82V](#from-a-wave-to-a-detector-record) | Split reference and signal proportionally. Find the memory needed when the eventual photon number is unknown at the first operation. | Next |
-| [82W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82V](LocalExchange/lastphoton.md) | Does an unknown final photon count cost a third memory level? | Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. |
+| [82W](#from-a-wave-to-a-detector-record) | Bound or construct a two-level approximation in the photon sectors carrying most of the optical error. Compare against the actual test tolerance. | Next |
+| [82X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7589,7 +7590,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82U.** A binomial distribution in each number sector gives a finite sum for exclusion error. Even exact zero is lost with a reference bounded below in number.
 
-**Next assignment, 82V.** Split reference and signal proportionally. Find the memory needed when the eventual photon number is unknown at the first operation.
+**Decision 1431, 1 January 2027.** [82V](LocalExchange/lastphoton.md) Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. The proof can rely on vanishingly rare counts. A separate six-state test diagnoses memory size under demanding source and isolation assumptions.
+
+**Simplicity check after 82V.** Two possible endings force incompatible early measurements. A single residue register handles every count.
+
+**Next assignment, 82W.** Bound or construct a two-level approximation in the photon sectors carrying most of the optical error. Compare against the actual test tolerance.
 
 ## Define what light could minimize
 
@@ -10654,6 +10659,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82T · One qubit restores the joint reading](LocalExchange/onequbit.md)** A qubit with classical flags implements the chosen three-phase measurement. For a known d-dimensional input subspace and one fixed finite measurement, d−1 coherent levels suffice between arrivals and are necessary in the worst case for d ≥ 2.
 
 **[82U · The price of a finite phase reference](LocalExchange/referenceprice.md)** At half a mean signal photon the 2,992-launch exclusion test needs about 205 coherent reference photons for 99% power. With 64 the predicted power falls to 78%.
+
+**[82V · What the last photon changes](LocalExchange/lastphoton.md)** Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied.
 
 ## Decide what survives
 
