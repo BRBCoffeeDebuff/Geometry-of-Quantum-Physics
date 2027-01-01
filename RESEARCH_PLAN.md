@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 75F | What would advance the explanation |
+| Link in the argument | What survived through 75N | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -42,14 +42,17 @@
 | Sharing with loss | [Opposite quarter turns](LocalExchange/quarterreturn.md) separate imbalance from the center. [Adding zero offsets](LocalExchange/zeroreturn.md) removes the assumption of perfect reversal. For stored deposits [independent port tags](LocalExchange/portproduct.md) resolve splits hidden by a sum. | Check for setting-dependent drift, and distinguish the intensity left in a branch from integrated rotor gain. |
 | From the wave to one mark | A [short fixed interaction](LocalExchange/stillcenter.md) orders every branch, and a [rotation into empty modes](LocalExchange/turnclock.md) avoids programming the frequencies. A [moving analyzer](LocalExchange/driftangle.md) can imitate every fringe. | A [shuffled ruler](LocalExchange/endpoints.md) covers all three-arm divisions but fails a [shutter test](LocalExchange/shutter.md). Derive a record that also accounts for intercepted light and the source of the action. |
 | Motion and records | A [fresh crossing](LocalExchange/newturn.md) breaks the repeated-phase argument. [Varying the remote drive](LocalExchange/followturn.md) rules out passive timing information for a minimal jump process. | Establish a physical detector that leaves a durable mark and accounts for the transferred action. |
-| Timing of shortest turns | [Equal shortest lengths](LocalExchange/turnschedule.md) leave timing open. [Matched pairs](LocalExchange/pairclock.md) test repeatability despite changes of leader. | Separate source impurity, pulse variation and common timing errors using independently calibrated observables. |
+| Timing of shortest turns | [Equal shortest lengths](LocalExchange/turnschedule.md) leave timing open. [Bypass comparisons](LocalExchange/clockbypass.md) can separate contrast from clock variation. | Establish timing and source symmetry independently. |
+| Dimension and speed | [Two stops](LocalExchange/mixedturn.md) admit a pure imitation. [Three stops](LocalExchange/thirdclock.md) can exclude all pure two-component paths within calibrated speed limits. | Check whether one constant drive can replace four programmed rotations. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 75F.** Individual shortest turns leave the timing of the pair undetermined. Retain the [two-setting comparison](LocalExchange/pairclock.md) as a test of repeated timing under a calibrated pure source. Discard a [passive local record of hidden arm changes](LocalExchange/followturn.md) under the stated support assumptions. A [finite supply](LocalExchange/turnbattery.md) presupposes an action spacing. The ordinary optical account of all measured statistics is shorter.
+**Decision after 75N.** Keep [the three interrupted readings](LocalExchange/thirdclock.md) as a way to detect motion that is too fast for a pure two-component wave. The [conditional purity bound](LocalExchange/middlepurity.md) is sharp. Drop the inference of entanglement for the average of all launches. The geometry gives a useful apparatus test within ordinary physics. It leaves the calibrated speed and the source of discrete records open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How many wave components does the motion need?](LocalExchange/how-many-waves.md) [Two readings](LocalExchange/longerturn.md) can measure a minimum detour. [Three readings](LocalExchange/thirdclock.md) can exclude every pure two-component path with the calibrated speed limit. [What this says about mixing](LocalExchange/middlepurity.md).
 
 [Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).
 

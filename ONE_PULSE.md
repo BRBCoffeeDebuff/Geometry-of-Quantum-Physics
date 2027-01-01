@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How many wave components does the motion need?](LocalExchange/how-many-waves.md) [Two readings](LocalExchange/longerturn.md) can measure a minimum detour. [Three readings](LocalExchange/thirdclock.md) can exclude every pure two-component path with the calibrated speed limit. [What this says about mixing](LocalExchange/middlepurity.md).
+
 [Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).
 
 [What can one mark tell us about the route?](LocalExchange/why-one-mark-is-hard.md) A [shutter](LocalExchange/shutter.md) tests the origin of one mark. A [ring](LocalExchange/ringcurrent.md) tests minimum motion. An [entangled pair](LocalExchange/hiddenorbit.md) limits which parts of the history could be read. [Research record](LocalExchange/README.md).

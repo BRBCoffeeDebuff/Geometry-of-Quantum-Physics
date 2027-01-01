@@ -4,7 +4,15 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can two shortest paths tell different stories?](two-clocks-one-route.md)**
+**[New guide · How many wave components does the motion need?](how-many-waves.md)**
+
+Notes 75G–75I test a [bypass](clockbypass.md), [ordered motion](orderedarc.md) and [three stops](onecrest.md).
+
+Notes 75J–75L allow [different meridians](freeazimuth.md), calculate a [minimum detour](longerturn.md) and check [hidden partners](mixedturn.md).
+
+Notes 75M–75N compare [two and four components](thirdclock.md) and bound the [purity of the visible signal](middlepurity.md).
+
+**[Previous guide · Can two shortest paths tell different stories?](two-clocks-one-route.md)**
 
 Notes 74Y–75A test a timing record as the controls change. [Fresh switches](newturn.md) · [Memory](fairmemory.md) · [Remote drive](followturn.md)
 
@@ -233,6 +241,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 75O** · Test whether one constant generator can exceed the two-component score within the same time and speed limits.
 
 ## Replay
+
+**1 January 2027 check through 75N.** From the [75F checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/09caf847ec533bed22d43ed193f5e4257ea133f3) through [75N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d7531b6df67750434602ae8e83f2e0975502875), an isolated replay of eight new programs reproduced 34 tables and eight figures byte for byte. Together with previous passes this covers 1,627 tables and 404 figures at this directory level. [Guide](how-many-waves.md) · [Four generators](thirdclock-generators.csv) · [Averaging control](middlepurity-twirl.csv).
 
 **1 January 2027 check through 75F.** From the [74X checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/823db90be86d62bb1b13d8dc69def7686b64a7d7) through [75F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/831af2c0c76f7b8b4c47d38e2b9f69c1c243718e), an isolated replay of the eight added programs reproduced 36 tables and eight figures byte for byte. Together with previous passes this covers 1,593 tables and 396 figures at this directory level. [Guide](two-clocks-one-route.md) · [Real meter](followturn-meter.csv) · [Matched stops](pairclock-data.csv).
 
