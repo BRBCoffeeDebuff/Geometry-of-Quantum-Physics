@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83B.** Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory.
+**Current assignment — Note 83C.** Screen and prove or break a matching lower bound over all qubit instruments that first record the early total, allowing arbitrary flags and errors on easy endings.
 
 ## Current assessment
 
@@ -420,14 +420,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83A |
+| Criterion | Assessment after 83B |
 |---|---|
-| Proof | [83A](LocalExchange/thresholdcurve.md) A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. |
-| Simplicity | One strictly convex curve classifies the early maps. Chords and triangles represent complete instruments. |
-| Measurable distinction | [Design](LocalExchange/thresholdcurve-protocol.md) and [simulations](LocalExchange/thresholdcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83B](LocalExchange/shiftedtarget.md) Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect. |
+| Simplicity | One predetermined target replaces a continuous threshold promise. The receiver never uses the unseen late count to choose its first operation. |
+| Measurable distinction | [Design](LocalExchange/shiftedtarget-protocol.md) and [simulations](LocalExchange/shiftedtarget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This classification assumes an exact threshold promise, with pure product triples and no other link. A discrete count can overshoot that threshold.
+**Current limit.** The rule loses at mean reference 256. Exact integer alignment can spoil the first perfect count. This is a conditional receiver design.
 
 ## Progress
 
@@ -1919,8 +1919,9 @@
 | [82Y](LocalExchange/fullpulse.md) | Does optimizing only the final reading recover practical precision? | Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
 | [82Z](LocalExchange/brighter.md) | Does the relative cost of a qubit vanish for bright references? | For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. |
 | [83A](LocalExchange/thresholdcurve.md) | Which qubit instruments preserve perfect exclusion at the threshold? | A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. |
-| [83B](#from-a-wave-to-a-detector-record) | Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory. | Next |
-| [83C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83B](LocalExchange/shiftedtarget.md) | Can tuning to a finite count beat the exact-threshold triangle? | Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect. |
+| [83C](#from-a-wave-to-a-detector-record) | Screen and prove or break a matching lower bound over all qubit instruments that first record the early total, allowing arbitrary flags and errors on easy endings. | Next |
+| [83D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7625,7 +7626,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83A.** One strictly convex curve classifies the early maps. Chords and triangles represent complete instruments.
 
-**Next assignment, 83B.** Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory.
+**Decision 1437, 1 January 2027.** [83B](LocalExchange/shiftedtarget.md) Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect. The rule loses at mean reference 256. Exact integer alignment can spoil the first perfect count. This is a conditional receiver design.
+
+**Simplicity check after 83B.** One predetermined target replaces a continuous threshold promise. The receiver never uses the unseen late count to choose its first operation.
+
+**Next assignment, 83C.** Screen and prove or break a matching lower bound over all qubit instruments that first record the early total, allowing arbitrary flags and errors on easy endings.
 
 ## Define what light could minimize
 
@@ -10702,6 +10707,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82Z · When a single correction suffices](LocalExchange/brighter.md)** For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions.
 
 **[83A · A chord for perfection and a triangle for accuracy](LocalExchange/thresholdcurve.md)** A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class.
+
+**[83B · Aim just short of perfect exclusion](LocalExchange/shiftedtarget.md)** Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect.
 
 ## Decide what survives
 
