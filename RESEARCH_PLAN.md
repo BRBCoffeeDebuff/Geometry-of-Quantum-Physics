@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80V.** Test whether a smooth controller with variable duration can implement the update, and derive the cost in stopping times.
+**Current assignment — Note 80W.** Find a finite experiment testing the joint time and sign distribution against a calibrated qubit analyzer.
 
 ## Current assessment
 
@@ -365,14 +365,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80U |
+| Criterion | Assessment after 80V |
 |---|---|
-| Proof | [80U](LocalExchange/fivetilts.md) Four tilted axes and a repeat constrain the mirror slope of the mean despite imperfect repeats. The nominal projection rate is 1.392% against at least 2.094% under the specified slope-one and angular bounds. |
-| Simplicity | The test compares observed signs directly and removes the movement cap. The mirror bound still requires a physical model. |
-| Measurable distinction | [Design](LocalExchange/fivetilts-protocol.md) and [simulations](LocalExchange/fivetilts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80V](LocalExchange/relaxclock.md) A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. |
+| Simplicity | The stopping rule imports the target distribution. The simple projector calculation still wins. |
+| Measurable distinction | [Design](LocalExchange/relaxclock-protocol.md) and [simulations](LocalExchange/relaxclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional design. A hidden discontinuity or sufficient sensitivity can evade it.
+**Current limit.** The relaxation law and access to its clock remain hypotheses.
 
 ## Progress
 
@@ -1806,8 +1806,9 @@
 | [80S](LocalExchange/onepair.md) | How much movement can a single pair of axes require? | One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. |
 | [80T](LocalExchange/midline.md) | How smooth can the response across the first decision be? | For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π). |
 | [80U](LocalExchange/fivetilts.md) | Do four tilts and a repeat constrain a smooth mean response? | Four tilted axes and a repeat constrain the mirror slope of the mean despite imperfect repeats. The nominal projection rate is 1.392% against at least 2.094% under the specified slope-one and angular bounds. |
-| [80V](#from-a-wave-to-a-detector-record) | Test whether a smooth controller with variable duration can implement the update, and derive the cost in stopping times. | Next |
-| [80W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80V](LocalExchange/relaxclock.md) | Can smooth motion plus a stopping time replace the singular update? | A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. |
+| [80W](#from-a-wave-to-a-detector-record) | Find a finite experiment testing the joint time and sign distribution against a calibrated qubit analyzer. | Next |
+| [80X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7280,7 +7281,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80U.** The test compares observed signs directly and removes the movement cap. The mirror bound still requires a physical model.
 
-**Next assignment, 80V.** Test whether a smooth controller with variable duration can implement the update, and derive the cost in stopping times.
+**Decision 1379, 1 January 2027.** [80V](LocalExchange/relaxclock.md) A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. The relaxation law and access to its clock remain hypotheses.
+
+**Simplicity check after 80V.** The stopping rule imports the target distribution. The simple projector calculation still wins.
+
+**Next assignment, 80W.** Find a finite experiment testing the joint time and sign distribution against a calibrated qubit analyzer.
 
 ## Define what light could minimize
 
@@ -10241,6 +10246,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80T · The sharp square root at the decision boundary](LocalExchange/midline.md)** For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π).
 
 **[80U · Four tilts and a direct repeat](LocalExchange/fivetilts.md)** Four tilted axes and a repeat constrain the mirror slope of the mean despite imperfect repeats. The nominal projection rate is 1.392% against at least 2.094% under the specified slope-one and angular bounds.
+
+**[80V · The clock must know the starting height](LocalExchange/relaxclock.md)** A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline.
 
 ## Decide what survives
 
