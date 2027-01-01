@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82M.** Find the least distortion when one fixed meter tries to preserve wave overlap in several phase directions.
+**Current assignment — Note 82N.** Find exactly when three equally spaced coherent oscillator phases admit one measurement preserving every pair overlap.
 
 ## Current assessment
 
@@ -405,14 +405,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82L |
+| Criterion | Assessment after 82M |
 |---|---|
-| Proof | [82L](LocalExchange/fringesum.md) The control visibility squared bounds the overlap after concentrating two copies. Equality forces a single Poisson payment under positive quadratic control response, intensity addition and a bounded error with a zero raw lower edge. |
-| Simplicity | Combining waves first halves the required spacing relative to adding two meter readings. The fringe gives the rate if the bound is attained. |
-| Measurable distinction | [Design](LocalExchange/fringesum-protocol.md) and [simulations](LocalExchange/fringesum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82M](LocalExchange/trinecost.md) For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound. |
+| Simplicity | A balancing filter and three cancellation outputs attain it. The failed attempt is observable and essential. |
+| Measurable distinction | [Design](LocalExchange/trinecost-protocol.md) and [simulations](LocalExchange/trinecost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Equal control fringes allow unequal payments and lossy readings. Ordinary beam contrast is a different observable.
+**Current limit.** These normalized two-mode inputs differ from full coherent oscillator states. The positive quadratic meter is assumed.
 
 ## Progress
 
@@ -1889,8 +1889,9 @@
 | [82J](LocalExchange/noisysum.md) | Can two illuminated settings settle the size question with a bounded meter error? | If adding two bounded-error readings and extra blur preserves brightness information, a zero lower support edge and intensity doubling force one Poisson step or silence. |
 | [82K](LocalExchange/justadd.md) | Is ordinary addition enough to force a common step? | Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error. |
 | [82L](LocalExchange/fringesum.md) | Can a fringe and one reading of a combined pulse fix the payment law? | The control visibility squared bounds the overlap after concentrating two copies. Equality forces a single Poisson payment under positive quadratic control response, intensity addition and a bounded error with a zero raw lower edge. |
-| [82M](#from-a-wave-to-a-detector-record) | Find the least distortion when one fixed meter tries to preserve wave overlap in several phase directions. | Next |
-| [82N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82M](LocalExchange/trinecost.md) | How much overlap must a fixed meter add for three phase directions? | For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound. |
+| [82N](#from-a-wave-to-a-detector-record) | Find exactly when three equally spaced coherent oscillator phases admit one measurement preserving every pair overlap. | Next |
+| [82O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7535,7 +7536,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82L.** Combining waves first halves the required spacing relative to adding two meter readings. The fringe gives the rate if the bound is attained.
 
-**Next assignment, 82M.** Find the least distortion when one fixed meter tries to preserve wave overlap in several phase directions.
+**Decision 1422, 1 January 2027.** [82M](LocalExchange/trinecost.md) For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound. These normalized two-mode inputs differ from full coherent oscillator states. The positive quadratic meter is assumed.
+
+**Simplicity check after 82M.** A balancing filter and three cancellation outputs attain it. The failed attempt is observable and essential.
+
+**Next assignment, 82N.** Find exactly when three equally spaced coherent oscillator phases admit one measurement preserving every pair overlap.
 
 ## Define what light could minimize
 
@@ -10582,6 +10587,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82K · Just add the two readings](LocalExchange/justadd.md)** Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error.
 
 **[82L · What a control fringe tells us about a combined pulse](LocalExchange/fringesum.md)** The control visibility squared bounds the overlap after concentrating two copies. Equality forces a single Poisson payment under positive quadratic control response, intensity addition and a bounded error with a zero raw lower edge.
+
+**[82M · One meter for three phase directions](LocalExchange/trinecost.md)** For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound.
 
 ## Decide what survives
 
