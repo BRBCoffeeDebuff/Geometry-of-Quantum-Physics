@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 79D | What would advance the explanation |
+| Link in the argument | What survived through 79G | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -69,13 +69,16 @@
 | Reading the ends of a pulse window | [34 sums](LocalExchange/travelsum.md) reduce a continuum of decisions to three ranges. [Two more timing differences](LocalExchange/privateerror.md) allow imperfect private paths. | Replace the two uniform physical times by a controller with measurable errors. Test information visible outside the intended channels. |
 | What finite calibration misses | [Physical jitter](LocalExchange/delaymenu.md) can hide the grid. [Smooth peaks](LocalExchange/finitemeter.md) can pass the same finite calibration and expose the setting. | Derive or independently test a bound on how well a reader can distinguish nearby pulses. |
 | From pulse distance to probability | [A slow pulse](LocalExchange/closepulse.md) can carry an arbitrarily precise timestamp. [Five reference pulses](LocalExchange/fivepulses.md) test probability reconstruction on selected inputs. | Establish a physical reason why the two lists should agree. Quantify what individual predetermined decisions have to hide. |
+| From rates to single answers | [Several rules](LocalExchange/hiddenplans.md) give every angular frequency. [Moving action](LocalExchange/movetheanswer.md) and fitting an affine law select different rules. | Determine the cost with the actual input polarization. Explain the exclusive record and the size of each deposit. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 79D.** [One pattern of four pulses](LocalExchange/turnthepair.md) forces the ordinary two-mode probability form under equality of its randomized preparations in every orientation. [An exact waiting time](LocalExchange/onewait.md) fails at finite precision. Keep the [per-target comparison](LocalExchange/fivepulses.md) and separate the mean rate from the still unexplained event.
+**Decision after 79G.** Keep the [two-pad action test](LocalExchange/movetheanswer.md). Retire the [quality of a hidden fit](LocalExchange/validfits.md) as a mechanism for selecting outcomes. Ideal single counts still require a physical record and a source of fixed action.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How the answer is chosen](LocalExchange/how-the-answer-is-chosen.md) Three decision rules give the same rate. A [measurement before the receiver](LocalExchange/movetheanswer.md) can test one proposed mechanism.
 
 [When two pulses are close](LocalExchange/when-two-pulses-are-close.md) [One rotating pattern](LocalExchange/turnthepair.md) determines a conditional probability law. [Five reference pulses](LocalExchange/fivepulses.md) give a stable test for a chosen input.
 

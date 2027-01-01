@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What two calibration points force](LocalExchange/validfits.md) Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How the answer is chosen](LocalExchange/how-the-answer-is-chosen.md) Three decision rules give the same rate. A [measurement before the receiver](LocalExchange/movetheanswer.md) can test one proposed mechanism.
+
 [When two pulses are close](LocalExchange/when-two-pulses-are-close.md) [One rotating pattern](LocalExchange/turnthepair.md) determines a conditional probability law. [Five reference pulses](LocalExchange/fivepulses.md) give a stable test for a chosen input.
 
 [What a clock hides inside one tick](LocalExchange/inside-a-clock-tick.md) A [finite clock menu](LocalExchange/delaymenu.md) can hide the path under a specified law. [A smooth counterexample](LocalExchange/finitemeter.md) passes finite timing checks and copies all seven spatial flag distributions.
