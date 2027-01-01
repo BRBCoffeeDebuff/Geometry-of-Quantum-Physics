@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71V.** Screen a simultaneous comparison of energy and independently calibrated silence in split copies of the same fluctuating pulse. Seek a test immune to arbitrary brightness changes.
+**Current assignment — Note 71W.** Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71U |
+| Criterion | Assessment after 71V |
 |---|---|
-| Proof | [71U](LocalExchange/onecalorimeter.md) A reciprocal score on two sums tests equality of the whole conditional signal law under independent resets and a conditional convolution law. A drifting source also gives a positive result. |
-| Simplicity | The comparison uses one meter and no photon count or vacuum energy baseline. |
-| Measurable distinction | [Design](LocalExchange/onecalorimeter-protocol.md) and [simulations](LocalExchange/onecalorimeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71V](LocalExchange/balancedquiet.md) A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. |
+| Simplicity | One generating function handles any incoming photon number. Source stability is replaced by a matched spectral response and fresh settings. |
+| Measurable distinction | [Design](LocalExchange/balancedquiet-protocol.md) and [simulations](LocalExchange/balancedquiet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A conditional change can be caused by brightness or instrumental drift. A scale shared across the four launches can remain invisible.
+**Current limit.** A wrong counter efficiency can imitate the effect. Opposite changes can cancel and one-photon inputs have zero curvature.
 
 ## Progress
 
@@ -1408,8 +1408,9 @@
 | [71S](LocalExchange/twokicks.md) | Do two different local kicks reveal the shared scale using only excess energy? | For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. |
 | [71T](LocalExchange/workdrive.md) | What happens if the knobs set energy couplings instead of phase coefficients? | A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm. |
 | [71U](LocalExchange/onecalorimeter.md) | Can one energy meter expose a fluctuating response without counting individual quanta? | A reciprocal score on two sums tests equality of the whole conditional signal law under independent resets and a conditional convolution law. A drifting source also gives a positive result. |
-| [71V](#from-a-wave-to-a-detector-record) | Screen a simultaneous comparison of energy and independently calibrated silence in split copies of the same fluctuating pulse. Seek a test immune to arbitrary brightness changes. | Next |
-| [71W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71V](LocalExchange/balancedquiet.md) | Can a random split cancel arbitrary source brightness in a test of one action? | A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. |
+| [71W](#from-a-wave-to-a-detector-record) | Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse. | Next |
+| [71X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5941,7 +5942,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71U.** The comparison uses one meter and no photon count or vacuum energy baseline.
 
-**Next assignment, 71V.** Screen a simultaneous comparison of energy and independently calibrated silence in split copies of the same fluctuating pulse. Seek a test immune to arbitrary brightness changes.
+**Decision 1145, 1 January 2027.** [71V](LocalExchange/balancedquiet.md) A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. A wrong counter efficiency can imitate the effect. Opposite changes can cancel and one-photon inputs have zero curvature.
+
+**Simplicity check after 71V.** One generating function handles any incoming photon number. Source stability is replaced by a matched spectral response and fresh settings.
+
+**Next assignment, 71W.** Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse.
 
 ## Define what light could minimize
 
@@ -8434,6 +8439,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71T · How the arithmetic and harmonic means meet](LocalExchange/workdrive.md)** A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm.
 
 **[71U · A single calorimeter and four fresh launches](LocalExchange/onecalorimeter.md)** A reciprocal score on two sums tests equality of the whole conditional signal law under independent resets and a conditional convolution law. A drifting source also gives a positive result.
+
+**[71V · Match a quiet port to an energy meter](LocalExchange/balancedquiet.md)** A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon.
 
 ## Decide what survives
 
