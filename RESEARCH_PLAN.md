@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83E.** Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side.
+**Current assignment — Note 83F.** Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response.
 
 ## Current assessment
 
@@ -423,14 +423,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83D |
+| Criterion | Assessment after 83E |
 |---|---|
-| Proof | [83D](LocalExchange/twonumbers.md) Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
-| Simplicity | One binomial odds ratio identifies the missing term in the recorded-count argument. |
-| Measurable distinction | [Design](LocalExchange/twonumbers-protocol.md) and [simulations](LocalExchange/twonumbers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83E](LocalExchange/neighborchain.md) A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. |
+| Simplicity | A recurrence assigns the two uses of each possible count. A three-dimensional correlation matrix fixes the limiting split. |
+| Measurable distinction | [Design](LocalExchange/neighborchain-protocol.md) and [simulations](LocalExchange/neighborchain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The paired input is a conditional calculation. It must be embedded in a complete instrument on the actual source before claiming a gain.
+**Current limit.** The proof concerns the bright-reference limit. Outside its narrow band the receiver guesses. Mean 0.5 is outside the proof and the finite example still wastes many launches.
 
 ## Progress
 
@@ -1925,8 +1925,9 @@
 | [83B](LocalExchange/shiftedtarget.md) | Can tuning to a finite count beat the exact-threshold triangle? | Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect. |
 | [83C](LocalExchange/memoryprice.md) | Does any count-resolving qubit beat the shifted design at leading order? | Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings. |
 | [83D](LocalExchange/twonumbers.md) | Can one shared phase change the leading price of two coherent levels? | Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
-| [83E](#from-a-wave-to-a-detector-record) | Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side. | Next |
-| [83F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83E](LocalExchange/neighborchain.md) | Can a fixed qubit beat the recorded-count bound on all launches? | A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. |
+| [83F](#from-a-wave-to-a-detector-record) | Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response. | Next |
+| [83G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7643,7 +7644,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83D.** One binomial odds ratio identifies the missing term in the recorded-count argument.
 
-**Next assignment, 83E.** Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side.
+**Decision 1440, 1 January 2027.** [83E](LocalExchange/neighborchain.md) A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. The proof concerns the bright-reference limit. Outside its narrow band the receiver guesses. Mean 0.5 is outside the proof and the finite example still wastes many launches.
+
+**Simplicity check after 83E.** A recurrence assigns the two uses of each possible count. A three-dimensional correlation matrix fixes the limiting split.
+
+**Next assignment, 83F.** Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response.
 
 ## Define what light could minimize
 
@@ -10726,6 +10731,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83C · A variance sets the price of a qubit](LocalExchange/memoryprice.md)** Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings.
 
 **[83D · A qubit between two photon numbers](LocalExchange/twonumbers.md)** Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail.
+
+**[83E · A shared phase can lower the price of memory](LocalExchange/neighborchain.md)** A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count.
 
 ## Decide what survives
 
