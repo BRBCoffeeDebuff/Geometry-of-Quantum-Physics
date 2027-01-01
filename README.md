@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A third of a turn can disappear](LocalExchange/thirdturn.md) For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).
+
 [What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).
 
 [What half a step can hide](LocalExchange/what-half-a-step-can-hide.md) connects the [sharp storage threshold](LocalExchange/smallstore.md) to both amount and destination. [Two raw readings](LocalExchange/weighthesplit.md) can test the assumed angular optimum.

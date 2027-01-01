@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).
+
 [What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).
 
 [What half a step can hide](LocalExchange/what-half-a-step-can-hide.md) connects the [sharp storage threshold](LocalExchange/smallstore.md) to both amount and destination. [Two raw readings](LocalExchange/weighthesplit.md) can test the assumed angular optimum.

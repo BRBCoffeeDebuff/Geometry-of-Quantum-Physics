@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81X | What would advance the explanation |
+| Link in the argument | What survived through 82B | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -92,14 +92,17 @@
 | Energy or number of launches | [Two calibrated means](LocalExchange/pursemeter.md) fix the ideal bounded dial. [Variable payments](LocalExchange/lightestfirst.md) separate sharing by energy from sharing by count. | Find a physical limit on changes in the amount from launch to launch. |
 | One step and its destination | [Angular efficiency and a small store](LocalExchange/smallstore.md) imply integer payments. With past records protected the product allocation follows. [Mean-score test](LocalExchange/weighthesplit.md). | Explain the angular efficiency, separate wave geometry from meter coupling, then test universality of the inferred step. |
 | Readings versus real payments | [A meter can change the step](LocalExchange/recount.md). [Across all angles](LocalExchange/paythesample.md) or [at one angle](LocalExchange/oneanglebank.md), local energy balance prices the change. | A delayed record can still have exactly the right distribution. Test each launch. |
+| Inferring individual amounts | [The long-run law](LocalExchange/stillcurve.md) separates quantization from allocation. With spatial symmetry a [single weight](LocalExchange/smallside.md) or a [circle comparison](LocalExchange/thirdturn.md) helps fix both. | Replace unlimited refinement by a finite splitter comparison. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81X.** [Calibrated meters](LocalExchange/recount.md) can change the inferred action step while preserving optimal angular efficiency. [Local storage](LocalExchange/paythesample.md) and [one-setting tails](LocalExchange/oneanglebank.md) constrain actual payment. Test timing with an independent tag on each launch.
+**Decision after 82B.** [The cumulative circle](LocalExchange/thirdturn.md) gives a sharp storage threshold. [Private angles](LocalExchange/tagthepulse.md) expose promptness errors with a trusted source. Eliminate the assumption of arbitrary spatial refinement before claiming that phase geometry explains a common step.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).
 
 [What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).
 
