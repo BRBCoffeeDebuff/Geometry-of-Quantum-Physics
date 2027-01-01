@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83G.** Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics.
+**Current assignment — Note 83H.** Screen the sharp controller work per unit action. Is the fastest angular speed enough for every smooth mark or only for a restricted class?
 
 ## Current assessment
 
@@ -426,14 +426,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83F |
+| Criterion | Assessment after 83G |
 |---|---|
-| Proof | [83F](LocalExchange/windowturn.md) Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. |
-| Simplicity | Two timing patterns replace an empty reference for a common additive record. No Poisson law or independence across windows is needed. |
-| Measurable distinction | [Design](LocalExchange/windowturn-protocol.md) and [simulations](LocalExchange/windowturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83G](LocalExchange/turngain.md) For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain. |
+| Simplicity | The same half-plane geometry computes wave action, energy in filtered coordinates and the leading cost of a mark. A full planar turn imposes a lower bound on the coefficient. |
+| Measurable distinction | [Design](LocalExchange/turngain-protocol.md) and [simulations](LocalExchange/turngain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A control-dependent continuous stream passes both tests. The readout coupling, a common record and the proposed unit are still premises.
+**Current limit.** The large gain exploits low frequencies. It can occur with vanishing work at fixed action. The gate does not preserve the canonical phase operation.
 
 ## Progress
 
@@ -1930,8 +1930,9 @@
 | [83D](LocalExchange/twonumbers.md) | Can one shared phase change the leading price of two coherent levels? | Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
 | [83E](LocalExchange/neighborchain.md) | Can a fixed qubit beat the recorded-count bound on all launches? | A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. |
 | [83F](LocalExchange/windowturn.md) | What does one turn reveal about the amount in a time interval? | Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. |
-| [83G](#from-a-wave-to-a-detector-record) | Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics. | Next |
-| [83H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83G](LocalExchange/turngain.md) | Can a local mark on the incident wave preserve action at bounded energy gain? | For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain. |
+| [83H](#from-a-wave-to-a-detector-record) | Screen the sharp controller work per unit action. Is the fastest angular speed enough for every smooth mark or only for a restricted class? | Next |
+| [83I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7656,7 +7657,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83F.** Two timing patterns replace an empty reference for a common additive record. No Poisson law or independence across windows is needed.
 
-**Next assignment, 83G.** Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics.
+**Decision 1442, 1 January 2027.** [83G](LocalExchange/turngain.md) For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain. The large gain exploits low frequencies. It can occur with vanishing work at fixed action. The gate does not preserve the canonical phase operation.
+
+**Simplicity check after 83G.** The same half-plane geometry computes wave action, energy in filtered coordinates and the leading cost of a mark. A full planar turn imposes a lower bound on the coefficient.
+
+**Next assignment, 83H.** Screen the sharp controller work per unit action. Is the fastest angular speed enough for every smooth mark or only for a restricted class?
 
 ## Define what light could minimize
 
@@ -10743,6 +10748,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83E · A shared phase can lower the price of memory](LocalExchange/neighborchain.md)** A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count.
 
 **[83F · A second clock exposes a hidden stream](LocalExchange/windowturn.md)** Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit.
+
+**[83G · What a turn costs the wave](LocalExchange/turngain.md)** For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain.
 
 ## Decide what survives
 
