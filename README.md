@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Only the arriving intensities](LocalExchange/justtheshares.md) With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Who knows the angle?](LocalExchange/who-knows-the-angle.md) [Two receiver models](LocalExchange/justtheshares.md) have identical angular rates but spend different amounts moving action.
+
 [How the answer is chosen](LocalExchange/how-the-answer-is-chosen.md) Three decision rules give the same rate. A [measurement before the receiver](LocalExchange/movetheanswer.md) can test one proposed mechanism.
 
 [When two pulses are close](LocalExchange/when-two-pulses-are-close.md) [One rotating pattern](LocalExchange/turnthepair.md) determines a conditional probability law. [Five reference pulses](LocalExchange/fivepulses.md) give a stable test for a chosen input.

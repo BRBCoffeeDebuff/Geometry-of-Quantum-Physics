@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How the answer is chosen](how-the-answer-is-chosen.md)**
+**[New guide · Who knows the angle?](who-knows-the-angle.md)**
+
+[79H](almostaligned.md) gives a sharp small-tilt limit. [79I](justtheshares.md) tests what happens when the analyzer direction is hidden.
+
+**[Previous guide · How the answer is chosen](how-the-answer-is-chosen.md)**
 
 [79E](hiddenplans.md) finds a mixed decision rule. [79F](movetheanswer.md) prices the motion it requires. [79G](validfits.md) checks whether fitted probabilities retain the physical calibration.
 
@@ -357,6 +361,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 79J** · Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible.
 
 ## Replay
+
+**1 January 2027 check through 79I.** From the [79G guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8f33b689cb969f9b17ff6687dde078929d9a9bc9) through [79I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/99406924201fb53b6abad5a0972c86b55a05db70), an isolated replay of the two new programs reproduced 13 tables and two figures byte for byte. Together with earlier checks this covers 2,112 tables and 504 figures. [Guide](who-knows-the-angle.md).
 
 **1 January 2027 check through 79G.** From the [79D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce12f2c552153c4654106769a72a30c1bfd72d5d) through [79G](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f6691c70ad25b7d204f1641bf2b3c355b96c30b), an isolated replay of the three new programs reproduced 14 tables and three figures byte for byte. Together with earlier checks this covers 2,099 tables and 502 figures. [Guide](how-the-answer-is-chosen.md).
 
