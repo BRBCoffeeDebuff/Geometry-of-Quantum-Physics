@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77E.** Check whether the same difference energy bounds distance to passive linear optics for an unknown number preserving quantum operation.
+**Current assignment — Note 77F.** Screen whether an operational relation between phase, transfer and two coherent inputs can constrain the underlying action spectrum without assuming Fock space.
 
 ## Current assessment
 
@@ -272,14 +272,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77D |
+| Criterion | Assessment after 77E |
 |---|---|
-| Proof | [77D](LocalExchange/changeorder.md) The difference energy between two circuit orders bounds mean squared error to the best linear unitary for a deterministic phase covariant, norm and covariance preserving device. |
-| Simplicity | One averaged reading replaces a Hamiltonian model, at the cost of matched copies and a calibrated input distribution. |
-| Measurable distinction | [Design](LocalExchange/changeorder-protocol.md) and [simulations](LocalExchange/changeorder-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77E](LocalExchange/unknownunitary.md) With identical number preserving quantum devices, difference light bounds thermal entanglement infidelity to some passive optical unitary across all photon numbers. A six-flag example gives 92.38% fidelity or better. |
+| Simplicity | A single output statistic tests existence of a passive model. It relies on quantum preparation and reference assumptions. |
+| Measurable distinction | [Design](LocalExchange/unknownunitary-protocol.md) and [simulations](LocalExchange/unknownunitary-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An empty second input can miss a repeating phase completely. A coherent quantum source can populate a difference port even when its mean field is known.
+**Current limit.** A phase on a rare sector defeats worst-case inference. The proof already assumes photon numbers and cannot explain their origin.
 
 ## Progress
 
@@ -1618,8 +1618,9 @@
 | [77B](LocalExchange/wrappedprobes.md) | Can fresh pairs of waves rule out fast rotation even when phase readings wrap? | For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. |
 | [77C](LocalExchange/endpowers.md) | Can two total action settings protect the transfer between them? | For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8). |
 | [77D](LocalExchange/changeorder.md) | Can one comparison of two circuit orders bound the distance to ordinary linear waves? | The difference energy between two circuit orders bounds mean squared error to the best linear unitary for a deterministic phase covariant, norm and covariance preserving device. |
-| [77E](#from-a-wave-to-a-detector-record) | Check whether the same difference energy bounds distance to passive linear optics for an unknown number preserving quantum operation. | Next |
-| [77F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77E](LocalExchange/unknownunitary.md) | Does a dark comparison certify a single linear optical device across photon numbers? | With identical number preserving quantum devices, difference light bounds thermal entanglement infidelity to some passive optical unitary across all photon numbers. A six-flag example gives 92.38% fidelity or better. |
+| [77F](#from-a-wave-to-a-detector-record) | Screen whether an operational relation between phase, transfer and two coherent inputs can constrain the underlying action spectrum without assuming Fock space. | Next |
+| [77G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6712,7 +6713,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77D.** One averaged reading replaces a Hamiltonian model, at the cost of matched copies and a calibrated input distribution.
 
-**Next assignment, 77E.** Check whether the same difference energy bounds distance to passive linear optics for an unknown number preserving quantum operation.
+**Decision 1284, 1 January 2027.** [77E](LocalExchange/unknownunitary.md) With identical number preserving quantum devices, difference light bounds thermal entanglement infidelity to some passive optical unitary across all photon numbers. A six-flag example gives 92.38% fidelity or better. A phase on a rare sector defeats worst-case inference. The proof already assumes photon numbers and cannot explain their origin.
+
+**Simplicity check after 77E.** A single output statistic tests existence of a passive model. It relies on quantum preparation and reference assumptions.
+
+**Next assignment, 77F.** Screen whether an operational relation between phase, transfer and two coherent inputs can constrain the underlying action spectrum without assuming Fock space.
 
 ## Define what light could minimize
 
@@ -9483,6 +9488,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77C · What can happen between two perfect exchanges?](LocalExchange/endpowers.md)** For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8).
 
 **[77D · Mix the waves before or after the device?](LocalExchange/changeorder.md)** The difference energy between two circuit orders bounds mean squared error to the best linear unitary for a deterministic phase covariant, norm and covariance preserving device.
+
+**[77E · How much can a dark output certify?](LocalExchange/unknownunitary.md)** With identical number preserving quantum devices, difference light bounds thermal entanglement infidelity to some passive optical unitary across all photon numbers. A six-flag example gives 92.38% fidelity or better.
 
 ## Decide what survives
 
