@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What the sum knows about the count](LocalExchange/hiddencount.md) A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What a sum reveals](LocalExchange/what-a-sum-reveals.md) compares [long trains](LocalExchange/traincontrast.md), [two brightness settings](LocalExchange/brightpair.md) and [several hidden sizes](LocalExchange/hiddencount.md).
+
 [Two paths, one step](LocalExchange/two-paths-one-step.md) connects [the two-path proof](LocalExchange/oneturntwice.md) to [other angles](LocalExchange/threefractions.md) and [the counterexample at weak inputs](LocalExchange/widthofastep.md).
 
 [A circle for the payments](LocalExchange/a-circle-for-the-payments.md) explains [the one-third threshold](LocalExchange/thirdturn.md), the difference between [amount and allocation](LocalExchange/stillcurve.md) and a [delay check](LocalExchange/tagthepulse.md).

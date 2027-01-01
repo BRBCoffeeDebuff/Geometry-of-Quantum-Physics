@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Two paths, one step](two-paths-one-step.md)**
+**[New guide · What a sum reveals](what-a-sum-reveals.md)**
+
+[82F](traincontrast.md) compares noise. [82G](brightpair.md) and [82H](hiddencount.md) classify the laws of two brightness settings with and without ordering.
+
+**[Previous guide · Two paths, one step](two-paths-one-step.md)**
 
 [82C](oneturntwice.md) gives a conditional dichotomy. [82D](threefractions.md) transfers the reference law. [82E](widthofastep.md) bounds errors and shows what a finite ladder can hide.
 
@@ -453,6 +457,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 82I** · Compare the statistical distance for a fixed change in wave amplitude at the vacuum and on a bright background with a noisy total meter.
 
 ## Replay
+
+**1 January 2027 check through 82H.** From the [82E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bdd912a328ff732791b2a5111c9fa39c895cb8b4) through [82H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b2cb16bbf085f152db0c58b8701341d759e7cf4b), an isolated replay reproduced 13 tables and three figures byte for byte. [Guide](what-a-sum-reveals.md).
 
 **1 January 2027 check through 82E.** From the [82B guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c3643adf48e59a9c404f478a0d1d0b5d5edb6049) through [82E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/558c62ce3006286f9b0b5eec2ecacb79098d7930), an isolated replay reproduced 16 tables and three figures byte for byte. [Guide](two-paths-one-step.md).
 

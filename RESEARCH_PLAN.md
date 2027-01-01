@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 82E | What would advance the explanation |
+| Link in the argument | What survived through 82H | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -94,14 +94,17 @@
 | Readings versus real payments | [A meter can change the step](LocalExchange/recount.md). [Across all angles](LocalExchange/paythesample.md) or [at one angle](LocalExchange/oneanglebank.md), local energy balance prices the change. | A delayed record can still have exactly the right distribution. Test each launch. |
 | Inferring individual amounts | [The long-run law](LocalExchange/stillcurve.md) separates quantization from allocation. With spatial symmetry a [single weight](LocalExchange/smallside.md) or a [circle comparison](LocalExchange/thirdturn.md) helps fix both. | Replace unlimited refinement by a finite splitter comparison. |
 | One reference splitter | [Equal paths](LocalExchange/oneturntwice.md) plus scalar reuse and noise ordering determine amounts and allocation. [A contraction](LocalExchange/threefractions.md) transfers the result. | [A continuous weak sector](LocalExchange/widthofastep.md) evades every test confined to a finite ladder. Explain the noise at weak inputs. |
+| Brightness and action | [Adding trains](LocalExchange/traincontrast.md) restates the noise condition. [Two brightnesses](LocalExchange/brightpair.md) and ordered information force Poisson steps. | [Different sizes](LocalExchange/hiddencount.md) can encode a count. Seek a geometric test on typical pulses. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 82E.** [Two paths through one reference splitter](LocalExchange/oneturntwice.md) conditionally force a smooth or whole-step response. [Other settings](LocalExchange/threefractions.md) follow from additional path comparisons. [The hidden weak-input example](LocalExchange/widthofastep.md) locates the missing premise. Seek a physical reason for the noise ordering before attributing a universal action scale to geometry.
+**Decision after 82H.** [The brightness comparison](LocalExchange/brightpair.md) gives a conditional count law without sharp inputs. [Removing order](LocalExchange/hiddencount.md) allows multiple sizes hidden by unlimited precision. Compare two equal amplitude changes with a finite-resolution meter.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What a sum reveals](LocalExchange/what-a-sum-reveals.md) compares [long trains](LocalExchange/traincontrast.md), [two brightness settings](LocalExchange/brightpair.md) and [several hidden sizes](LocalExchange/hiddencount.md).
 
 [Two paths, one step](LocalExchange/two-paths-one-step.md) connects [the two-path proof](LocalExchange/oneturntwice.md) to [other angles](LocalExchange/threefractions.md) and [the counterexample at weak inputs](LocalExchange/widthofastep.md).
 
