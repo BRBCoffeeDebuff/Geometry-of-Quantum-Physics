@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78Y.** Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit.
+**Current assignment — Note 78Z.** Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption.
 
 ## Current assessment
 
@@ -317,14 +317,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78X |
+| Criterion | Assessment after 78Y |
 |---|---|
-| Proof | [78X](LocalExchange/privateerror.md) The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
-| Simplicity | Ten measured differences replace an optimization over arbitrary local clock responses. A schedule can concentrate its misses or extra reports at one selected setting. |
-| Measurable distinction | [Design](LocalExchange/privateerror-protocol.md) and [simulations](LocalExchange/privateerror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78Y](LocalExchange/delaymenu.md) For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
+| Simplicity | The bound uses a single period of the timing distribution and the two ends of the range. Ordinary photon theory still gives the shorter count prediction. |
+| Measurable distinction | [Design](LocalExchange/delaymenu-protocol.md) and [simulations](LocalExchange/delaymenu-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The formula assumes pure translations and two independent continuous uniform target times. It does not predict the detector label or a unit of action.
+**Current limit.** A distribution with the same variance can reveal every shift. Electronic noise added after a flag cannot protect the comparison. Hidden continuous optical timing and isolation remain assumptions.
 
 ## Progress
 
@@ -1709,8 +1709,9 @@
 | [78V](LocalExchange/clockerror.md) | How much can a calibration error change the best possible timing score? | The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero. |
 | [78W](LocalExchange/travelsum.md) | Can a few sums of path delays replace all the time cells? | Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
 | [78X](LocalExchange/privateerror.md) | What if both private paths also have unequal travel times? | The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
-| [78Y](#from-a-wave-to-a-detector-record) | Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit. | Next |
-| [78Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78Y](LocalExchange/delaymenu.md) | Can a finite delay menu hide the route? | For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
+| [78Z](#from-a-wave-to-a-detector-record) | Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption. | Next |
+| [79A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6987,7 +6988,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78X.** Ten measured differences replace an optimization over arbitrary local clock responses. A schedule can concentrate its misses or extra reports at one selected setting.
 
-**Next assignment, 78Y.** Test a finite list of physical delays with continuous timing noise. Determine which timing information a local reader could still exploit.
+**Decision 1330, 1 January 2027.** [78Y](LocalExchange/delaymenu.md) For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. A distribution with the same variance can reveal every shift. Electronic noise added after a flag cannot protect the comparison. Hidden continuous optical timing and isolation remain assumptions.
+
+**Simplicity check after 78Y.** The bound uses a single period of the timing distribution and the two ends of the range. Ordinary photon theory still gives the shorter count prediction.
+
+**Next assignment, 78Z.** Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption.
 
 ## Define what light could minimize
 
@@ -9850,6 +9855,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78W · The timing test in 34 sums](LocalExchange/travelsum.md)** Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply.
 
 **[78X · The two private travel times](LocalExchange/privateerror.md)** The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example.
+
+**[78Y · A finite menu of delays](LocalExchange/delaymenu.md)** For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison.
 
 ## Decide what survives
 

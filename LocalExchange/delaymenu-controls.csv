@@ -1,0 +1,7 @@
+model,menu,shift,TV,observed,wrapped,claimed_bound
+zero,100,0.4,1,1,1,1
+public,100,0.4,1,1,1,1
+electronic,100,0.4,1,1,1,1
+equal_variance,100,0.4,1,1,1,1
+cell_uniform,100,0.4,0.004,0.00392,0,0.004
+two_bands,100,0.5,1,exact,0,1/200
