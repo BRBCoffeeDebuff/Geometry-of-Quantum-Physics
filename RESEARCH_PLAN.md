@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79T.** Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments.
+**Current assignment — Note 79U.** Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances.
 
 ## Current assessment
 
@@ -338,14 +338,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79S |
+| Criterion | Assessment after 79T |
 |---|---|
-| Proof | [79S](LocalExchange/conefill.md) A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. |
-| Simplicity | The backward light cone bounds each payment. Two probability curves price all prepositioned supplies without specifying a detector algorithm. |
-| Measurable distinction | [Design](LocalExchange/conefill-protocol.md) and [simulations](LocalExchange/conefill-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79T](LocalExchange/thirdload.md) A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts. |
+| Simplicity | Rotating a running balance around the unit circle explains both the mean and the memory. |
+| Measurable distinction | [Design](LocalExchange/thirdload-protocol.md) and [simulations](LocalExchange/thirdload-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The claim requires true divided input energy, a deadline for absorption and reserves independent of the split. A biased counter or a supply routed with the split evades it.
+**Current limit.** The test requires actual energy decrements and no exchange for a full burst. An independent reset or a store prepared with the first setting can pass.
 
 ## Progress
 
@@ -1751,8 +1751,9 @@
 | [79Q](LocalExchange/polepair.md) | Can two pole readings expose tilted pulses even with a message from the source? | Even arbitrary shared instructions require perfectly aligned pure waves at the ideal four readings if each response is monotone. A sharp family of inequalities handles imperfect readings. |
 | [79R](LocalExchange/capwindow.md) | Do mixed pulses pass the four readings, and can small angular neighborhoods close the gap? | Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal. |
 | [79S](LocalExchange/conefill.md) | How much has to be waiting before the two pads can exchange energy? | A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. |
-| [79T](#from-a-wave-to-a-detector-record) | Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments. | Next |
-| [79U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79T](LocalExchange/thirdload.md) | Does one spare pulse keep working on the next two launches? | A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts. |
+| [79U](#from-a-wave-to-a-detector-record) | Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances. | Next |
+| [79V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7113,7 +7114,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79S.** The backward light cone bounds each payment. Two probability curves price all prepositioned supplies without specifying a detector algorithm.
 
-**Next assignment, 79T.** Test the minimum reserve on repeated independent splits without rebalancing. Compare conditional outcomes, correlations and missing payments.
+**Decision 1351, 1 January 2027.** [79T](LocalExchange/thirdload.md) A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts. The test requires actual energy decrements and no exchange for a full burst. An independent reset or a store prepared with the first setting can pass.
+
+**Simplicity check after 79T.** Rotating a running balance around the unit circle explains both the mean and the memory.
+
+**Next assignment, 79U.** Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances.
 
 ## Define what light could minimize
 
@@ -10018,6 +10023,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79R · Why nearby directions tell more than the poles](LocalExchange/capwindow.md)** Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal.
 
 **[79S · One third spent, one whole pulse waiting](LocalExchange/conefill.md)** A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform.
+
+**[79T · One random split and two equal splits](LocalExchange/thirdload.md)** A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts.
 
 ## Decide what survives
 
