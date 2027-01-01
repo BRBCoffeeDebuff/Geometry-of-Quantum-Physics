@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72K.** Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain.
+**Current assignment — Note 72L.** Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it.
 
 ## Current assessment
 
@@ -207,14 +207,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72J |
+| Criterion | Assessment after 72K |
 |---|---|
-| Proof | [72J](LocalExchange/undo.md) A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
-| Simplicity | One known meter and its inverse replace a sharp scale measurement. The return must check every auxiliary register. |
-| Measurable distinction | [Design](LocalExchange/undo-protocol.md) and [simulations](LocalExchange/undo-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72K](LocalExchange/matchedgain.md) Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
+| Simplicity | A relative quarter turn or one mixture replaces the path readout. The real return effect and control of the input amplitudes remain essential. |
+| Measurable distinction | [Design](LocalExchange/matchedgain-protocol.md) and [simulations](LocalExchange/matchedgain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The instrument, coherent inputs and subspace check are major assumptions. Simulated counts do not provide evidence of new physics.
+**Current limit.** The preparations are indistinguishable to every device acting separately at each gain. This is an engineered projection test.
 
 ## Progress
 
@@ -1429,8 +1429,9 @@
 | [72H](LocalExchange/twosigns.md) | Can two raw field signs replace knowledge of the gain? | A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
 | [72I](LocalExchange/onedial.md) | Can fixed noise and one threshold dial replace a joint sign apparatus? | Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings. |
 | [72J](LocalExchange/undo.md) | Can a reversible noisy meter turn the bracket test into a count contrast? | A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
-| [72K](#from-a-wave-to-a-detector-record) | Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain. | Next |
-| [72L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72K](LocalExchange/matchedgain.md) | Can different preparations give a stronger count test using the same three inputs? | Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
+| [72L](#from-a-wave-to-a-detector-record) | Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it. | Next |
+| [72M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6024,7 +6025,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72J.** One known meter and its inverse replace a sharp scale measurement. The return must check every auxiliary register.
 
-**Next assignment, 72K.** Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain.
+**Decision 1160, 1 January 2027.** [72K](LocalExchange/matchedgain.md) Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. The preparations are indistinguishable to every device acting separately at each gain. This is an engineered projection test.
+
+**Simplicity check after 72K.** A relative quarter turn or one mixture replaces the path readout. The real return effect and control of the input amplitudes remain essential.
+
+**Next assignment, 72L.** Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it.
 
 ## Define what light could minimize
 
@@ -8547,6 +8552,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72I · One noisy detector with two controls](LocalExchange/onedial.md)** Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings.
 
 **[72J · Running the noisy meter backward](LocalExchange/undo.md)** A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million.
+
+**[72K · Two preparations with the same gain distribution](LocalExchange/matchedgain.md)** Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent.
 
 ## Decide what survives
 

@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Running the noisy meter backward](LocalExchange/undo.md) A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Two preparations with the same gain distribution](LocalExchange/matchedgain.md) Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What two uses of a meter can reveal](LocalExchange/what-two-uses-reveal.md) A detector can pass a test once and fail when the model combines two operations. [Studies and replay](LocalExchange/README.md).
 
@@ -1191,6 +1191,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [72H · Can two raw field signs replace knowledge of the gain?](LocalExchange/twosigns.md) | A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
 | [72I · Can fixed noise and one threshold dial replace a joint sign apparatus?](LocalExchange/onedial.md) | Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings. |
 | [72J · Can a reversible noisy meter turn the bracket test into a count contrast?](LocalExchange/undo.md) | A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
+| [72K · Can different preparations give a stronger count test using the same three inputs?](LocalExchange/matchedgain.md) | Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
