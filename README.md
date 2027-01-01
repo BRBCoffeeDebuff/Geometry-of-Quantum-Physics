@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A two-detector test with one fixed preparation](LocalExchange/onepair.md) One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why the last question matters](LocalExchange/one-question-or-many.md) [One pair](LocalExchange/onepair.md) and [arbitrary later axes](LocalExchange/freeaxis.md) demand different changes of a hidden arrow.
+
 [What can one bit buy?](LocalExchange/what-a-bit-buys.md) [Two options](LocalExchange/menucost.md) can miss the required rate even with extra information. At the [limiting angle](LocalExchange/rim.md) no finite menu fits every preparation.
 
 [How much must a measurement change?](LocalExchange/the-second-reading.md) The [shortest update tried](LocalExchange/readturn.md) fails when repeated. [Six preparations](LocalExchange/sixarrows.md) can probe average movement under explicit assumptions.
