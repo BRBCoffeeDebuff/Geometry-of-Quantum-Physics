@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76B.** Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law.
+**Current assignment — Note 76C.** Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations.
 
 ## Current assessment
 
@@ -254,14 +254,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76A |
+| Criterion | Assessment after 76B |
 |---|---|
-| Proof | [76A](LocalExchange/phasedates.md) At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. |
-| Simplicity | One projection angle and one interference average reproduce the familiar multipath curve without reconstructing the receiver. |
-| Measurable distinction | [Design](LocalExchange/phasedates-protocol.md) and [simulations](LocalExchange/phasedates-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76B](LocalExchange/tworulers.md) Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. |
+| Simplicity | Two rotating directions give the calibration limit. Independent energy and time standards still carry the units. |
+| Measurable distinction | [Design](LocalExchange/tworulers-protocol.md) and [simulations](LocalExchange/tworulers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Timing and energy must be read together. A chosen action and a stable reference enter the phase correction.
+**Current limit.** Inferring a conversion under an exact law leaves its physical origin open. Small deposits and sparse times can make the fit uninformative.
 
 ## Progress
 
@@ -1571,8 +1571,9 @@
 | [75Y](LocalExchange/fractionalspread.md) | How much must the action vary when two pulses overlap? | For two short pulses marked 90% and 80% of the time, energy divided by nominal frequency must have at least 3.91% relative spread. A common measurement attains the bound. |
 | [75Z](LocalExchange/spectralmatch.md) | Can three filtered preparations test an amount per spectral component? | Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference. |
 | [76A](LocalExchange/phasedates.md) | How much launch timing can survive a measured energy match? | At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. |
-| [76B](#from-a-wave-to-a-detector-record) | Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law. | Next |
-| [76C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76B](LocalExchange/tworulers.md) | Can the same delay experiment fit two different units of action? | Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. |
+| [76C](#from-a-wave-to-a-detector-record) | Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations. | Next |
+| [76D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6549,7 +6550,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76A.** One projection angle and one interference average reproduce the familiar multipath curve without reconstructing the receiver.
 
-**Next assignment, 76B.** Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law.
+**Decision 1255, 1 January 2027.** [76B](LocalExchange/tworulers.md) Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. Inferring a conversion under an exact law leaves its physical origin open. Small deposits and sparse times can make the fit uninformative.
+
+**Simplicity check after 76B.** Two rotating directions give the calibration limit. Independent energy and time standards still carry the units.
+
+**Next assignment, 76C.** Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations.
 
 ## Define what light could minimize
 
@@ -9262,6 +9267,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75Z · Testing an energy for each spectral component](LocalExchange/spectralmatch.md)** Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference.
 
 **[76A · A clock limit from two random delays](LocalExchange/phasedates.md)** At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount.
+
+**[76B · When two different action scales fit](LocalExchange/tworulers.md)** Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine.
 
 ## Decide what survives
 
