@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why the leading edge of a wave is only half the story](two-sides-of-the-light-cone.md)**
+**[New guide · What a detector can learn beyond pairs of waves](beyond-pairs-of-waves.md)**
+
+Notes 70V–71C connect the vacuum pair function to operational measurement assumptions. [Two vacua](twovacua.md) · [One scale](onecenter.md) · [Equal moments](samepowers.md) · [Sharp locality](sharpfields.md) · [Converse](sharpcriterion.md) · [One meter](onemeter.md) · [One bit](onebit.md) · [Blindness](quietalgebra.md)
+
+**[Previous guide · Why the leading edge of a wave is only half the story](two-sides-of-the-light-cone.md)**
 
 Notes 70M–70U ask which physical premises can force the light law. [Leading edge](causalfront.md) · [Long waves](fullspeed.md) · [One reading](onequarter.md) · [Three directions](threedirections.md) · [Four lines](fourrays.md) · [Six lines](skybound.md) · [Local field](curlcontact.md) · [Moving observers](movingvacuum.md) · [Vacuum weights](travelfrequency.md)
 
@@ -151,6 +155,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 71D** · Screen whether the extra domain assumption can be removed or broken by a local apparatus with product locality alone. Seek a direct implication for the simplest detector coupling.
 
 ## Replay
+
+**1 January 2027 check through 71C.** From the [70U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2877a8955d9eeaa9398caa65c8126d0455fae6d4) through [71C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/df51ecd21476f898eef222e2d7826e7eaf9954f1), an isolated replay of the eight new programs together reproduced 22 tables and eight figures byte for byte. Together with previous passes this covers 1,077 tables and 289 figures. The [guide](beyond-pairs-of-waves.md) separates the common scale, ambiguous detector readings and stronger locality tests.
 
 **31 December 2026 check through 70U.** From the [70L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f16189b39e8e7c59b3ce97df965ff1f37da0b9b8) through [70U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c5b02a5e59aa7249b287aa871e34b229a8d9f616), an isolated replay of the nine new programs together reproduced 48 tables and nine figures byte for byte. Together with previous passes this covers 1,055 tables and 281 figures. The [guide](two-sides-of-the-light-cone.md) gives the short proof, transverse probes and contact counterexamples.
 
