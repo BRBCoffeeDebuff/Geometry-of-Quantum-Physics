@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77V.** Test the concentration limit with a lossy or imperfect sorter. Determine which calibration errors are fatal without a bandwidth premise.
+**Current assignment — Note 77W.** Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison.
 
 ## Current assessment
 
@@ -287,14 +287,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77U |
+| Criterion | Assessment after 77V |
 |---|---|
-| Proof | [77U](LocalExchange/eightparts.md) Two hidden bursts reproduce a flat mean and the entire time law. A random choice between timing and recombining eight slots gives a conditional 51.5% ceiling versus a 53.51% lower prediction. |
-| Simplicity | The projection proof allows arbitrary shapes and no bound on brightness. |
-| Measurable distinction | [Design](LocalExchange/eightparts-protocol.md) and [simulations](LocalExchange/eightparts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77V](LocalExchange/slotguard.md) Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. |
+| Simplicity | Use a timing guard and a relative transmission bound directly on measured outputs. |
+| Measurable distinction | [Design](LocalExchange/slotguard-protocol.md) and [simulations](LocalExchange/slotguard-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Two independently reliable action measurements and a genuine payment for each mark remain premises.
+**Current limit.** An invisible output destroys the unrestricted bound. No optical apparatus is certified.
 
 ## Progress
 
@@ -1650,8 +1650,9 @@
 | [77S](LocalExchange/paymentwindow.md) | How small can the store be when each mark can take time to pay for? | A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. |
 | [77T](LocalExchange/spillpair.md) | What can two timestamps exclude if surplus action may be discarded? | With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. |
 | [77U](LocalExchange/eightparts.md) | Can the meter hide the fuel for a close pair in a fluctuating wave? | Two hidden bursts reproduce a flat mean and the entire time law. A random choice between timing and recombining eight slots gives a conditional 51.5% ceiling versus a 53.51% lower prediction. |
-| [77V](#from-a-wave-to-a-detector-record) | Test the concentration limit with a lossy or imperfect sorter. Determine which calibration errors are fatal without a bandwidth premise. | Next |
-| [77W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77V](LocalExchange/slotguard.md) | How much misalignment and loss can a clock versus interference test tolerate? | Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. |
+| [77W](#from-a-wave-to-a-detector-record) | Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison. | Next |
+| [77X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6812,7 +6813,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77U.** The projection proof allows arbitrary shapes and no bound on brightness.
 
-**Next assignment, 77V.** Test the concentration limit with a lossy or imperfect sorter. Determine which calibration errors are fatal without a bandwidth premise.
+**Decision 1301, 1 January 2027.** [77V](LocalExchange/slotguard.md) Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. An invisible output destroys the unrestricted bound. No optical apparatus is certified.
+
+**Simplicity check after 77V.** Use a timing guard and a relative transmission bound directly on measured outputs.
+
+**Next assignment, 77W.** Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison.
 
 ## Define what light could minimize
 
@@ -9617,6 +9622,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77T · What two timestamps can rule out](LocalExchange/spillpair.md)** With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25.
 
 **[77U · Can a burst hide in a flat average?](LocalExchange/eightparts.md)** Two hidden bursts reproduce a flat mean and the entire time law. A random choice between timing and recombining eight slots gives a conditional 51.5% ceiling versus a 53.51% lower prediction.
+
+**[77V · How much delay error can the test tolerate?](LocalExchange/slotguard.md)** Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%.
 
 ## Decide what survives
 
