@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75N.** Derive the minimum loss of visible purity at the middle stop from the score. Separate conditional purity from entanglement of an averaged state.
+**Current assignment — Note 75O.** Test whether one constant generator can exceed the two-component score within the same time and speed limits.
 
 ## Current assessment
 
@@ -245,14 +245,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75M |
+| Criterion | Assessment after 75N |
 |---|---|
-| Proof | [75M](LocalExchange/thirdclock.md) A three-setting score is at most 0.4243 for arbitrary pure two-mode trajectories under the prescribed segment caps. A four-mode unitary reaches 0.6000 at the same maximum ray speed. |
-| Simplicity | The restriction gives a measurable difference between apparatus models using three mean signs and one independent speed scale. |
-| Measurable distinction | [Design](LocalExchange/thirdclock-protocol.md) and [simulations](LocalExchange/thirdclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75N](LocalExchange/middlepurity.md) Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state. |
+| Simplicity | One extra coordinate covers every unresolved partner. Ordinary wave evolution supplies the same predictions. |
+| Measurable distinction | [Design](LocalExchange/middlepurity-protocol.md) and [simulations](LocalExchange/middlepurity-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The per-launch speed cap is essential. Ordinary quantum mechanics and classical four-mode waves both allow the larger score.
+**Current limit.** The bound needs a fixed visible system and independent speed limits on every realization. Averaged data alone do not establish entanglement.
 
 ## Progress
 
@@ -1548,8 +1548,9 @@
 | [75K](LocalExchange/longerturn.md) | How much extra state-space length do two interference readings force? | A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. |
 | [75L](LocalExchange/mixedturn.md) | Can an invisible system lower the distance cost of the two measured projections? | Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths. |
 | [75M](LocalExchange/thirdclock.md) | Can three interrupted measurements separate a speed-limited pure signal from one coupled to a partner? | A three-setting score is at most 0.4243 for arbitrary pure two-mode trajectories under the prescribed segment caps. A four-mode unitary reaches 0.6000 at the same maximum ray speed. |
-| [75N](#from-a-wave-to-a-detector-record) | Derive the minimum loss of visible purity at the middle stop from the score. Separate conditional purity from entanglement of an averaged state. | Next |
-| [75O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75N](LocalExchange/middlepurity.md) | How much hidden mixing must the three visible readings imply? | Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state. |
+| [75O](#from-a-wave-to-a-detector-record) | Test whether one constant generator can exceed the two-component score within the same time and speed limits. | Next |
+| [75P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6470,7 +6471,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75M.** The restriction gives a measurable difference between apparatus models using three mean signs and one independent speed scale.
 
-**Next assignment, 75N.** Derive the minimum loss of visible purity at the middle stop from the score. Separate conditional purity from entanglement of an averaged state.
+**Decision 1241, 1 January 2027.** [75N](LocalExchange/middlepurity.md) Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state. The bound needs a fixed visible system and independent speed limits on every realization. Averaged data alone do not establish entanglement.
+
+**Simplicity check after 75N.** One extra coordinate covers every unresolved partner. Ordinary wave evolution supplies the same predictions.
+
+**Next assignment, 75O.** Test whether one constant generator can exceed the two-component score within the same time and speed limits.
 
 ## Define what light could minimize
 
@@ -9155,6 +9160,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75L · A hidden partner cannot shorten the two-reading bound](LocalExchange/mixedturn.md)** Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths.
 
 **[75M · A third stop separates two and four modes at equal speed](LocalExchange/thirdclock.md)** A three-setting score is at most 0.4243 for arbitrary pure two-mode trajectories under the prescribed segment caps. A four-mode unitary reaches 0.6000 at the same maximum ray speed.
+
+**[75N · How pure can the middle signal be?](LocalExchange/middlepurity.md)** Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state.
 
 ## Decide what survives
 
