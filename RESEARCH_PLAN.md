@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 72Q | What would advance the explanation |
+| Link in the argument | What survived through 72R | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -26,9 +26,10 @@
 | Time and a measured amount | [Random delays](LocalExchange/rawdelay.md) and [a shared resolution](LocalExchange/blurclock.md) bound meter error with different spectral assumptions. | Derive the independently assumed conversion from energy to angular frequency. |
 | Which operations a meter permits | [Two signs](LocalExchange/twosigns.md) test a product condition. The [reversible probe](LocalExchange/undo.md) can yield [11.88 extra returns per million](LocalExchange/matchedgain.md) in a programmed comparison. | [Local records](LocalExchange/silentinputs.md) force zero difference. Retire this probe as a proposed local measurement of the hidden amplitudes. |
 | Two laboratories and a common scale | [Intersecting real spaces](LocalExchange/commonvector.md) can force constant relative gain with one calibrated pair in each laboratory. [Covariance](LocalExchange/scaleangle.md) and [a calibrated loop](LocalExchange/areatest.md) constrain different errors. | Derive the pulse law, independent calibration and physical conversion from phase to action. |
+| From small loops to physical action | [The square test](LocalExchange/smallloops.md) derives an area law from exact returns. The coefficient changes when a pulse is rescaled. | Bound the effect of errors on intermediate states and establish independent absolute units. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 72Q.** Keep the [intersection argument](LocalExchange/the-gain-and-the-loop.md) as a conditional simplification of free field correlations. A [phase loop](LocalExchange/areatest.md) is a direct test of calibration. The [boundary example](LocalExchange/tworegions.md) permits shared labels when independence or faithfulness fails. Neither the time geometry nor the boundary description fixes the unit of action or the formation of an individual record.
+**Decision after 72R.** [Exact returns](LocalExchange/smallloops.md) determine the area dependence up to a free coefficient. A circle defeats the same inference from arbitrarily high asymptotic accuracy on one reference. Keep the [intersection argument](LocalExchange/the-gain-and-the-loop.md) as a conditional simplification of free field correlations. A [phase loop](LocalExchange/areatest.md) is a direct test of calibration. The [boundary example](LocalExchange/tworegions.md) permits shared labels when independence or faithfulness fails. Neither the time geometry nor the boundary description fixes the unit of action or the formation of an individual record.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 

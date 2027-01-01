@@ -6,7 +6,7 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · Can two laboratories share a changing ruler?](the-gain-and-the-loop.md)**
 
-Notes 72K–72Q test a common gain. [A matched pair](matchedgain.md) · [An upper bound](allpowers.md) · [Local blindness](silentinputs.md) · [Two regions](tworegions.md) · [A common arrow](commonvector.md) · [Error bounds](scaleangle.md) · [A phase loop](areatest.md)
+Notes 72K–72R test a common gain and the loop law. [A matched pair](matchedgain.md) · [An upper bound](allpowers.md) · [Local blindness](silentinputs.md) · [Two regions](tworegions.md) · [A common arrow](commonvector.md) · [Error bounds](scaleangle.md) · [A phase loop](areatest.md) · [The circle test](smallloops.md)
 
 **[Previous guide · What two uses of a meter can reveal](what-two-uses-reveal.md)**
 
@@ -175,6 +175,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72S** · Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation.
 
 ## Replay
+
+**1 January 2027 check through 72R.** An isolated replay of [the starting point for 72K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9f1011c4e04223940beb68f966c784c4877da59) through [72R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1e5cb79e239b2c480f68b7162ce9d04b4efa2f48) reproduced all 36 tables and eight figures of those eight studies byte for byte, including the seven already checked through 72Q. Together with earlier passes this covers 1,229 tables and 330 figures. The [circle test](smallloops.md) extends the [guide](the-gain-and-the-loop.md).
 
 **1 January 2027 check through 72Q.** From the [72J guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9f1011c4e04223940beb68f966c784c4877da59) through [72Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/bb7482240646f93db61adfb234269a289acb8361), an isolated replay of the seven new programs together reproduced 32 tables and seven figures byte for byte. Together with previous passes this covers 1,225 tables and 329 figures. The [guide](the-gain-and-the-loop.md) separates local observability, shared gain and the calibrated loop.
 

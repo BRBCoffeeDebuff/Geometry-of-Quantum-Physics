@@ -32,6 +32,12 @@ At a mean known within .01 of one, an average absolute departure of at least .20
 
 A twist is that the bound says little about the variance. A gain near two million on about one trial in two billion can coexist with a dark probability of roughly 2.5 per million and variance 2,000. This measurement alone cannot replace the calibration in the two-laboratory theorem.
 
+## Does the area law follow from geometry?
+
+[The square test](smallloops.md) works if each kind of push adds consistently and the reference detects every local operation. Suppose a sequence of ever smaller square loops returns that whole reference to its original state up to phase, exactly. A rectangle can be tiled by those squares. Interchanging the order of two pushes then gives a phase proportional to signed area, up to a free scale.
+
+The dangerous word is *exactly*. On a circle a wave can be almost absent where the coordinate wraps around. Small loops appear to pass the test to every power of the side length. Stretch two loops into different rectangles of the same area and the simulated dark intensities can be zero and one half. This is why the instrument needs a change of shape as well as a change of size. The geometry here concerns the controls applied to a wave.
+
 ## The comparison we abandoned
 
 We [programmed a return test](matchedgain.md) that gives two preparations the same gain distribution but different amplitudes. The difference reaches 11.88 returns per million. [Adding any number of powers](allpowers.md) cannot carry this particular meter past 12.24 per million. More decisively, [the local apparatus proof](silentinputs.md) makes the difference exactly zero under the model's locality assumption. The programmed projection supplies an extra operation. A nonzero difference would challenge that assumption or the identification of the instrument with the model.
