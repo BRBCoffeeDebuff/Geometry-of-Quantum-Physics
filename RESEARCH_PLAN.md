@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71F.** Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction.
+**Current assignment — Note 71G.** Screen whether the free Maxwell particle representation and weak locality alone bound the finite-distance error, using conformal clustering or direct propagation.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71E |
+| Criterion | Assessment after 71F |
 |---|---|
-| Proof | [71E](LocalExchange/onepacket.md) With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. |
-| Simplicity | A single field tangent replaces the failed domain condition and does not require the apparatus to generate every state. |
-| Measurable distinction | [Design](LocalExchange/onepacket-protocol.md) and [simulations](LocalExchange/onepacket-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71F](LocalExchange/threebins.md) If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions. |
+| Simplicity | The test uses one invariant preparation, two binned outcomes and no scale calibration. |
+| Measurable distinction | [Design](LocalExchange/threebins-protocol.md) and [simulations](LocalExchange/threebins-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A scalar count rate alone does not identify the tangent. The small impulse port has vanishing probability.
+**Current limit.** Finite-range correlations can increase rank. Repeated readings within one sector cannot silently replace independent draws.
 
 ## Progress
 
@@ -1386,8 +1386,9 @@
 | [71C](LocalExchange/quietalgebra.md) | Can a local apparatus respond to excitations at unchanged scale? | Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag. |
 | [71D](LocalExchange/twodomains.md) | Does local commutation preserve the domain of the scale operator? | Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. |
 | [71E](LocalExchange/onepacket.md) | Does access to a single field packet already resolve the scale ambiguity? | With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. |
-| [71F](#from-a-wave-to-a-detector-record) | Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction. | Next |
-| [71G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71F](LocalExchange/threebins.md) | Can two bounded meters reveal the obstruction with a single preparation? | If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions. |
+| [71G](#from-a-wave-to-a-detector-record) | Screen whether the free Maxwell particle representation and weak locality alone bound the finite-distance error, using conformal clustering or direct propagation. | Next |
+| [71H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5853,7 +5854,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71E.** A single field tangent replaces the failed domain condition and does not require the apparatus to generate every state.
 
-**Next assignment, 71F.** Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction.
+**Decision 1129, 1 January 2027.** [71F](LocalExchange/threebins.md) If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions. Finite-range correlations can increase rank. Repeated readings within one sector cannot silently replace independent draws.
+
+**Simplicity check after 71F.** The test uses one invariant preparation, two binned outcomes and no scale calibration.
+
+**Next assignment, 71G.** Screen whether the free Maxwell particle representation and weak locality alone bound the finite-distance error, using conformal clustering or direct propagation.
 
 ## Define what light could minimize
 
@@ -8314,6 +8319,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71D · Two domains for the same scale](LocalExchange/twodomains.md)** Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain.
 
 **[71E · One reachable field packet suffices](LocalExchange/onepacket.md)** With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum.
+
+**[71F · Two meters with three labels each](LocalExchange/threebins.md)** If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions.
 
 ## Decide what survives
 
