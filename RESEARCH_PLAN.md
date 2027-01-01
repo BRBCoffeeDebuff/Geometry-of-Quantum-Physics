@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82K.** Test whether ordinary addition alone forces equal payments for a continuous bounded meter error.
+**Current assignment — Note 82L.** Test whether a wave interference comparison can supply the missing brightness equality using the same preparations.
 
 ## Current assessment
 
@@ -402,14 +402,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82J |
+| Criterion | Assessment after 82K |
 |---|---|
-| Proof | [82J](LocalExchange/noisysum.md) If adding two bounded-error readings and extra blur preserves brightness information, a zero lower support edge and intensity doubling force one Poisson step or silence. |
-| Simplicity | This replaces the exact blank indicator, high intensities and moment assumptions with one comparison of two illuminated settings. |
-| Measurable distinction | [Design](LocalExchange/noisysum-protocol.md) and [simulations](LocalExchange/noisysum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82K](LocalExchange/justadd.md) Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error. |
+| Simplicity | The extra blur can be removed. A possible exponential likelihood law is excluded by a complex zero of the meter transform. |
+| Measurable distinction | [Design](LocalExchange/justadd-protocol.md) and [simulations](LocalExchange/justadd-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An elevated lower edge gives a bounded counterexample. Hard error bounds and exact equality do real work.
+**Current limit.** The exact equality still needs a physical reason. Gaussian tails change the conclusion.
 
 ## Progress
 
@@ -1884,8 +1884,9 @@
 | [82H](LocalExchange/hiddencount.md) | What survives if brightness evidence need not increase with the amount? | A two-reading sum sufficient for brightness, with convolution doubling and overlap, forces a compound Poisson law whose total identifies its count. No probability of zero is assumed. |
 | [82I](LocalExchange/equalchange.md) | When do equal changes of amplitude remain equally visible on bright light? | With independent intensity addition, continuous readout noise and a reliable blank flag, equal limiting visibility forces one Poisson payment size. |
 | [82J](LocalExchange/noisysum.md) | Can two illuminated settings settle the size question with a bounded meter error? | If adding two bounded-error readings and extra blur preserves brightness information, a zero lower support edge and intensity doubling force one Poisson step or silence. |
-| [82K](#from-a-wave-to-a-detector-record) | Test whether ordinary addition alone forces equal payments for a continuous bounded meter error. | Next |
-| [82L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82K](LocalExchange/justadd.md) | Is ordinary addition enough to force a common step? | Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error. |
+| [82L](#from-a-wave-to-a-detector-record) | Test whether a wave interference comparison can supply the missing brightness equality using the same preparations. | Next |
+| [82M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7522,7 +7523,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82J.** This replaces the exact blank indicator, high intensities and moment assumptions with one comparison of two illuminated settings.
 
-**Next assignment, 82K.** Test whether ordinary addition alone forces equal payments for a continuous bounded meter error.
+**Decision 1420, 1 January 2027.** [82K](LocalExchange/justadd.md) Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error. The exact equality still needs a physical reason. Gaussian tails change the conclusion.
+
+**Simplicity check after 82K.** The extra blur can be removed. A possible exponential likelihood law is excluded by a complex zero of the meter transform.
+
+**Next assignment, 82L.** Test whether a wave interference comparison can supply the missing brightness equality using the same preparations.
 
 ## Define what light could minimize
 
@@ -10565,6 +10570,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82I · Equal amplitude changes in darkness and bright light](LocalExchange/equalchange.md)** With independent intensity addition, continuous readout noise and a reliable blank flag, equal limiting visibility forces one Poisson payment size.
 
 **[82J · Two illuminated settings and a noisy sum](LocalExchange/noisysum.md)** If adding two bounded-error readings and extra blur preserves brightness information, a zero lower support edge and intensity doubling force one Poisson step or silence.
+
+**[82K · Just add the two readings](LocalExchange/justadd.md)** Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error.
 
 ## Decide what survives
 
