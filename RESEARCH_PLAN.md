@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77T.** Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window.
+**Current assignment — Note 77U.** Replace the fixed input profile by measurements of the incident wave on a randomly selected arm. Allow fluctuations correlated with the reported times.
 
 ## Current assessment
 
@@ -284,14 +284,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77S |
+| Criterion | Assessment after 77T |
 |---|---|
-| Proof | [77S](LocalExchange/paymentwindow.md) A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. |
-| Simplicity | Two balance margins and a rate check replace an instantaneous count assumption. A separate burst bound is needed for fast input. |
-| Measurable distinction | [Design](LocalExchange/paymentwindow-protocol.md) and [simulations](LocalExchange/paymentwindow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77T](LocalExchange/spillpair.md) With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. |
+| Simplicity | Interval demand reduces the comparison to three inequalities. |
+| Measurable distinction | [Design](LocalExchange/spillpair-protocol.md) and [simulations](LocalExchange/spillpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The lossless store and one physical payment per mark remain hypotheses. Conservative power .9466 misses .95.
+**Current limit.** This requires a calibrated payment per mark and a known incoming profile on each good launch.
 
 ## Progress
 
@@ -1645,8 +1645,9 @@
 | [77Q](LocalExchange/finiteaxes.md) | Can finitely many splitter settings suffice for a meter that resolves both intensities? | Separate splitter distributions for single and combined light give a finite test even for abrupt thresholds on either mode. The proof includes small leakage into a dark port. |
 | [77R](LocalExchange/sortrays.md) | How many optical directions are enough if we compare sorted fractions directly? | An integer certificate reduces the combined-light settings from 131,072 to 2,048 at the same nominal performance. A shifted grid independently verifies the stored optical controls. |
 | [77S](LocalExchange/paymentwindow.md) | How small can the store be when each mark can take time to pay for? | A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units. |
-| [77T](#from-a-wave-to-a-detector-record) | Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window. | Next |
-| [77U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77T](LocalExchange/spillpair.md) | What can two timestamps exclude if surplus action may be discarded? | With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. |
+| [77U](#from-a-wave-to-a-detector-record) | Replace the fixed input profile by measurements of the incident wave on a randomly selected arm. Allow fluctuations correlated with the reported times. | Next |
+| [77V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6799,7 +6800,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77S.** Two balance margins and a rate check replace an instantaneous count assumption. A separate burst bound is needed for fast input.
 
-**Next assignment, 77T.** Use both timestamps to find the exact forbidden area and test whether the comparison can survive dumping or a much longer window.
+**Decision 1299, 1 January 2027.** [77T](LocalExchange/spillpair.md) With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. This requires a calibrated payment per mark and a known incoming profile on each good launch.
+
+**Simplicity check after 77T.** Interval demand reduces the comparison to three inequalities.
+
+**Next assignment, 77U.** Replace the fixed input profile by measurements of the incident wave on a randomly selected arm. Allow fluctuations correlated with the reported times.
 
 ## Define what light could minimize
 
@@ -9600,6 +9605,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77R · Sorting reduces the optical control list](LocalExchange/sortrays.md)** An integer certificate reduces the combined-light settings from 131,072 to 2,048 at the same nominal performance. A shifted grid independently verifies the stored optical controls.
 
 **[77S · How long can a payment take?](LocalExchange/paymentwindow.md)** A rate and two time windows per pair are enough to calculate the minimum store even when payments overlap. At one simulated setting a capacity requirement falls from 1.60 to 1.16 units.
+
+**[77T · What two timestamps can rule out](LocalExchange/spillpair.md)** With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25.
 
 ## Decide what survives
 
