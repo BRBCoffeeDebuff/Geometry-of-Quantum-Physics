@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What an empty input can tell us](LocalExchange/what-an-empty-input-weighs.md) explains how [a third path](LocalExchange/spareinput.md) exposes the cost of concentrating a wave, why [two exact directions](LocalExchange/polepair.md) can fail and what [nearby settings](LocalExchange/capwindow.md) recover.
+
 [Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
 
 [Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.

@@ -25,7 +25,7 @@ $$
 $$
 Choose $0<a\le1/2$. For two more runs choose $n$ uniformly in a north cap $z\ge1-2a$ and a south cap $z\le-1+2a^2$. Let $E_N$ be the conditional probability of **no** in the north and $E_S$ that of **yes** in the south. Both are actual experimental configurations, with every launch retained. Then
 $$
- \boxed{\quad \Delta\ge0,\qquad 1-A\le {\Delta\over 3a^2}+2(E_N+E_S).\quad}
+ \boxed{\quad \Delta\ge0,\qquad 1-A\le \frac{\Delta}{3a^2}+2(E_N+E_S).\quad}
 $$
 In particular, if the ordinary angular curve is ideal and $H=1/3$, then $A=1$. This forces fully polarized, perfectly aligned inputs on almost every launch, despite the arbitrary correlated instructions. No proof that the laboratory implements such an input model follows from this implication.
 

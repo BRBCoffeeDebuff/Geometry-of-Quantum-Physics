@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Two tests of one meter](which-pulse-was-sent.md)**
+**[New guide · What an empty input can tell us](what-an-empty-input-weighs.md)**
+
+[79P](spareinput.md) connects count rates to motion, [79Q](polepair.md) permits a message from the source, and [79R](capwindow.md) replaces the single-pulse purity premise by two small angular regions.
+
+**[Previous guide · Two tests of one meter](which-pulse-was-sent.md)**
 
 [79M](thirdgap.md) excludes an interval, [79N](fifthcheck.md) reduces the planned angular sample and [79O](replaybeam.md) separates a replay test from an ordinary scan.
 
@@ -369,6 +373,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 79S** · Connect the required change of pad action to distance and time. Test whether passive local transport can pay for one complete deposit before a signal could cross between pads, and isolate the role of preloaded matter.
 
 ## Replay
+
+**1 January 2027 check through 79R.** From the [79O guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/361d21774b415fad33273c458faa277da99048af) through [79R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6b44b5c612fe9556efee69557780c68aac88fc99), an isolated replay of all three new programs reproduced 15 tables and three figures byte for byte. Together with earlier checks this covers 2,160 tables and 513 figures. [Guide](what-an-empty-input-weighs.md).
 
 **1 January 2027 check through 79O.** From the [79L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb1fbae2c4ca62cd2503a87f72c5027bed98a64b) through [79O](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3267e432a5799b23e94a24ddb34faafdac096f24), an isolated replay of all three new programs reproduced 17 tables and three figures byte for byte. Together with the earlier checks this covers 2,145 tables and 510 figures. [Guide](which-pulse-was-sent.md).
 

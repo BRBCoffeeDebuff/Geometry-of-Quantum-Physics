@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Why nearby directions tell more than the poles](LocalExchange/capwindow.md) Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What an empty input can tell us](LocalExchange/what-an-empty-input-weighs.md) explains how [a third path](LocalExchange/spareinput.md) exposes the cost of concentrating a wave, why [two exact directions](LocalExchange/polepair.md) can fail and what [nearby settings](LocalExchange/capwindow.md) recover.
+
 [Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
 
 [Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.

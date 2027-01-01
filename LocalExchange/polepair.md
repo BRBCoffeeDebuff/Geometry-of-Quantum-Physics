@@ -35,7 +35,7 @@ To prove this let $c$ denote the individual pole difference. For $c=1$, we have 
 $$
  (y-x)^2\left[(1+\alpha)y+\alpha/x^2\right]\ge0 .
 $$
-For $c\le0$, allow the whole interval $0\le d\le2$. At zero it is nonnegative and at two the slack is at least $[2(1+\alpha)-\beta](1-y^2)\ge0$. Average over the instructions. Arbitrary correlations of the cutoff with the state are allowed.
+For $c\le0$, allow the whole interval $0\le d\le2$. At zero it is nonnegative and at two the slack is at least $\bigl(2(1+\alpha)-\beta\bigr)(1-y^2)\ge0$. Average over the instructions. Arbitrary correlations of the cutoff with the state are allowed.
 
 Every mixture of the following three instructions attains equality for this $x$. A fully aligned wave with a zero cutoff, a wave of height $x$ with an inclusive cutoff $x$, and a fully reversed wave that always answers no. For $x=.7$ and weights .52, .40 and .08 one obtains $K=1.086,L=.9942,C=.92$ and $1-A=R=.28$. Decreasing the last coefficient even by .01 fails on the third instruction. Sharpness here concerns supporting planes, without a claim that these planes describe every attainable moment vector.
 
