@@ -41,3 +41,15 @@ site:arxiv.org bounded mean testing betting martingale nonnegative supermartinga
 "Regression analysis under link violation" Li Duan 1989 DOI linearity condition spherical theorem
 site:arxiv.org observed covariate detector test qubit hidden variable conditional probability polarization strength unknown link moment martingale label minimum transfer
 ~~~
+
+## Follow-up control after the first runs
+
+The first seven mechanisms and the fixed batch test passed their registered numerical checks. While checking the equality conditions, I noticed a simpler control. Mix a known aligned threshold with the known hemisphere receiver, using one pre-choice source flag. Test the two edges of the action interval by reversing or retaining the hemisphere input while preserving its label. This supplementary test was added after examining the original simulations. It is separate from the fixed rejection rule and does not change it.
+
+The prior components are [32F](../Receivers/hemisphere-proof.md) and the aligned threshold in [79E](hiddenplans.md). Convex randomization is elementary. Additional searches on exact mixtures and action costs produced no specific matching two-pad tradeoff. This says nothing about priority. Use seed 790091 for 200,000 trials per arm, absolute errors below .006 in alignment, selected fixed-angle rates and mean motion, with at least one off-center alignment.
+
+~~~text
+site:arxiv.org classical mixing Kochen Specker qubit hemisphere uniform threshold response pure polarization mixed strategies simulation minimize measurement energy transfer two detector outputs
+site:arxiv.org local model convex mixture of Kochen Specker Bell hidden state single qubit epistemic visibility response distribution hemispheres prepare and measure randomness classical tradeoff 2026
+site:arxiv.org affine combination two classical protocols simulate qubit Malus law measurement hidden states independent calibration cost communication two outputs exact simulation resource curve
+~~~
