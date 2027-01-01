@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A slower return needs a faster clock](LocalExchange/threeflags.md) Three arm readings at times 0, 1 and 2.25 require a minimum steady frequency spread of about 2.00508 for perfect transfer and return. A programmed wave needs at most π/2. A three-frequency solution attains the steady bound. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.
+
 [How many wave components does the motion need?](LocalExchange/how-many-waves.md) [Two readings](LocalExchange/longerturn.md) can measure a minimum detour. [Three readings](LocalExchange/thirdclock.md) can exclude every pure two-component path with the calibrated speed limit. [What this says about mixing](LocalExchange/middlepurity.md).
 
 [Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).

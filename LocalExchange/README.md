@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How many wave components does the motion need?](how-many-waves.md)**
+**[New guide · Can a hidden clock copy the whole trip?](the-price-of-a-clock.md)**
+
+Notes 75O–75Q compare [bandwidth](staticturn.md), [variance](rmsclock.md) and [reversal](twolags.md) as ways to test a hidden clock.
+
+Notes 75R–75S give the [sharp universal cost of fitting a finite record](finiteclock.md) and a [three-time arm test](threeflags.md).
+
+**[Previous guide · How many wave components does the motion need?](how-many-waves.md)**
 
 Notes 75G–75I test a [bypass](clockbypass.md), [ordered motion](orderedarc.md) and [three stops](onecrest.md).
 
@@ -241,6 +247,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 75T** · Return to the detector. Determine whether timing and the observed wave alone can constrain the action of a persistent record without inserting a detector spacing. Check existing scale and receiver results before adding a model.
 
 ## Replay
+
+**1 January 2027 check through 75S.** From the [75N guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/76d2472e9badebb85a61c1953276bd650f338751) through [75S](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0c4e6b8f36831683da645f40b66e1f7732190f17), an isolated replay of five programs reproduced 25 tables and five figures byte for byte. Together with previous passes this covers 1,652 tables and 409 figures at this directory level. The [optional matrix search](checks/rmsclock_search.py) ran separately. The [exact integer check](rmsclock.py) runs in the standard replay. [Guide](the-price-of-a-clock.md) · [Spectra](finiteclock-spectrum.csv) · [Test power](threeflags-trials.csv).
 
 **1 January 2027 check through 75N.** From the [75F checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/09caf847ec533bed22d43ed193f5e4257ea133f3) through [75N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0d7531b6df67750434602ae8e83f2e0975502875), an isolated replay of eight new programs reproduced 34 tables and eight figures byte for byte. Together with previous passes this covers 1,627 tables and 404 figures at this directory level. [Guide](how-many-waves.md) · [Four generators](thirdclock-generators.csv) · [Averaging control](middlepurity-twirl.csv).
 

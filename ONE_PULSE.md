@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.
+
 [How many wave components does the motion need?](LocalExchange/how-many-waves.md) [Two readings](LocalExchange/longerturn.md) can measure a minimum detour. [Three readings](LocalExchange/thirdclock.md) can exclude every pure two-component path with the calibrated speed limit. [What this says about mixing](LocalExchange/middlepurity.md).
 
 [Can two shortest paths tell different stories?](LocalExchange/two-clocks-one-route.md) [Random stops](LocalExchange/turnschedule.md) expose delays between planned checks. [Paired observations](LocalExchange/pairclock.md) remove the need to know which clock leads. A [physical meter](LocalExchange/followturn.md) changes the path it tests. [Research record](LocalExchange/README.md).
