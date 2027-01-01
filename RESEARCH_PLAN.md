@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78J.** Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained.
+**Current assignment — Note 78K.** Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity.
 
 ## Current assessment
 
@@ -302,14 +302,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78I |
+| Criterion | Assessment after 78J |
 |---|---|
-| Proof | [78I](LocalExchange/fixedbank.md) A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
-| Simplicity | Counting uses of each tap explains the failure. A finite lossless network attains the bound. |
-| Measurable distinction | [Design](LocalExchange/fixedbank-protocol.md) and [simulations](LocalExchange/fixedbank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78J](LocalExchange/intercept.md) An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
+| Simplicity | Conservation of probability at each mixer explains when a route model of the separate measurements exists. |
+| Measurable distinction | [Design](LocalExchange/intercept-protocol.md) and [simulations](LocalExchange/intercept-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This covers terminal selection, excluding subsequent coherent reuse. It bounds classical action but does not convert action to a mark.
+**Current limit.** The coupling is input dependent and does not describe an intervening measurement or equate a reconstructed path with the original wire.
 
 ## Progress
 
@@ -1679,8 +1679,9 @@
 | [78G](LocalExchange/samerow.md) | Can we reuse the same physical detector for each repeated path without assuming a threshold? | The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison. |
 | [78H](LocalExchange/lostone.md) | Can a prewritten list reproduce the entire lossy photon record at six sevenths efficiency? | For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
 | [78I](LocalExchange/fixedbank.md) | Can one fixed optical network supply all ten paths with enough probability to test parity? | A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
-| [78J](#from-a-wave-to-a-detector-record) | Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained. | Next |
-| [78K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78J](LocalExchange/intercept.md) | Can we protect repeatability by stopping the same light at different stages of one interferometer? | An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
+| [78K](#from-a-wave-to-a-detector-record) | Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity. | Next |
+| [78L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6897,7 +6898,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78I.** Counting uses of each tap explains the failure. A finite lossless network attains the bound.
 
-**Next assignment, 78J.** Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained.
+**Decision 1315, 1 January 2027.** [78J](LocalExchange/intercept.md) An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. The coupling is input dependent and does not describe an intervening measurement or equate a reconstructed path with the original wire.
+
+**Simplicity check after 78J.** Conservation of probability at each mixer explains when a route model of the separate measurements exists.
+
+**Next assignment, 78K.** Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity.
 
 ## Define what light could minimize
 
@@ -9730,6 +9735,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78H · Fourteen cards reproduce every label](LocalExchange/lostone.md)** For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6.
 
 **[78I · The cost of opening shutters late](LocalExchange/fixedbank.md)** A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven.
+
+**[78J · Stopping the same circuit at different stages](LocalExchange/intercept.md)** An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation.
 
 ## Decide what survives
 
