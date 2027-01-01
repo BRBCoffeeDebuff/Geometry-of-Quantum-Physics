@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74I.** Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either.
+**Current assignment — Note 74J.** Screen whether retaining the measured port subset can bound genuine sharing uniformly at high gain with one reference. Compare a signed sum, separate port tags and direct calorimetry.
 
 ## Current assessment
 
@@ -233,14 +233,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74H |
+| Criterion | Assessment after 74I |
 |---|---|
-| Proof | [74H](LocalExchange/randomdial.md) Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. |
-| Simplicity | Comparing the two readings avoids fitting a target. Direct probes of the two ports give a much tighter bound if only sharing matters. |
-| Measurable distinction | [Design](LocalExchange/randomdial-protocol.md) and [simulations](LocalExchange/randomdial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74I](LocalExchange/oneprobe.md) Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses. |
+| Simplicity | A random sum of strengths removes repeated reads. The simplicity of one reference comes with a high precision cost. |
+| Measurable distinction | [Design](LocalExchange/oneprobe-protocol.md) and [simulations](LocalExchange/oneprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite dial still has blind spots. The continuous probe law, independent trials and preserved records need physical justification.
+**Current limit.** The pooled response flattens at large gain. A small residual need not control the true active fraction.
 
 ## Progress
 
@@ -1505,8 +1505,9 @@
 | [74F](LocalExchange/colorbalance.md) | Can one detector distinguish a common action from changing sensitivity with color? | If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data. |
 | [74G](LocalExchange/twochords.md) | Can a finite set of average phases certify one amount in one port without a known absolute gain? | Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. |
 | [74H](LocalExchange/randomdial.md) | Can randomized phase strengths test an unknown common amount at finite precision? | Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. |
-| [74I](#from-a-wave-to-a-detector-record) | Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either. | Next |
-| [74J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74I](LocalExchange/oneprobe.md) | Can one reference per launch test the amount and the active fraction together? | Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses. |
+| [74J](#from-a-wave-to-a-detector-record) | Screen whether retaining the measured port subset can bound genuine sharing uniformly at high gain with one reference. Compare a signed sum, separate port tags and direct calorimetry. | Next |
+| [74K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6303,7 +6304,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74H.** Comparing the two readings avoids fitting a target. Direct probes of the two ports give a much tighter bound if only sharing matters.
 
-**Next assignment, 74I.** Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either.
+**Decision 1210, 1 January 2027.** [74I](LocalExchange/oneprobe.md) Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses. The pooled response flattens at large gain. A small residual need not control the true active fraction.
+
+**Simplicity check after 74I.** A random sum of strengths removes repeated reads. The simplicity of one reference comes with a high precision cost.
+
+**Next assignment, 74J.** Screen whether retaining the measured port subset can bound genuine sharing uniformly at high gain with one reference. Compare a signed sum, separate port tags and direct calorimetry.
 
 ## Define what light could minimize
 
@@ -8926,6 +8931,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74G · Do two circles fix one amount?](LocalExchange/twochords.md)** Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded.
 
 **[74H · A warning when two positive readings disagree](LocalExchange/randomdial.md)** Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing.
+
+**[74I · One reading per launch can test an unknown amount](LocalExchange/oneprobe.md)** Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses.
 
 ## Decide what survives
 
