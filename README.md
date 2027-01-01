@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much delay error can the test tolerate?](LocalExchange/slotguard.md) Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the light hide a burst?](LocalExchange/can-bursts-hide.md) A [flat average](LocalExchange/eightparts.md) can hide every payment. A random interference check can expose bursts, within [specific delay and loss limits](LocalExchange/slotguard.md).
+
 [How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.
 
 [Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.

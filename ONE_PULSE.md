@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the light hide a burst?](LocalExchange/can-bursts-hide.md) A [flat average](LocalExchange/eightparts.md) can hide every payment. A random interference check can expose bursts, within [specific delay and loss limits](LocalExchange/slotguard.md).
+
 [How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.
 
 [Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.
