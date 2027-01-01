@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73V.** Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount.
+**Current assignment — Note 73W.** Screen whether an independently measured phase response and a geometric restriction at just one balanced setting imply the local fluctuation law, without imposing counts or an entire angular sweep.
 
 ## Current assessment
 
@@ -229,14 +229,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73U |
+| Criterion | Assessment after 73V |
 |---|---|
-| Proof | [73U](LocalExchange/splitdepth.md) Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. |
-| Simplicity | The finite tree needs one local noise law and no independent routing or limit of interchangeable subdivisions. |
-| Measurable distinction | [Design](LocalExchange/splitdepth-protocol.md) and [simulations](LocalExchange/splitdepth-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73V](LocalExchange/forkscore.md) One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32. |
+| Simplicity | This avoids bins of exactly matching readings. Reading the total directly is simpler if a unit is known. |
+| Measurable distinction | [Design](LocalExchange/forkscore-protocol.md) and [simulations](LocalExchange/forkscore-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The law already carries the action scale. It allows non-binomial routes and gives no individual outcome.
+**Current limit.** The converse fails and the six-level guarantee can be vanishingly small. The fluctuation law still needs a physical explanation.
 
 ## Progress
 
@@ -1488,8 +1488,9 @@
 | [73S](LocalExchange/splitreceipt.md) | Can splitting one detector bound the amount hidden in each sole registration? | Four equal arms bound the mean excess on sole flashes by the coincidence rate divided by three times the sole rate. A positive angle between accessible output waves and individual counters is necessary and sufficient for a finite coefficient. |
 | [73T](LocalExchange/threeenergies.md) | Can three analog readings test an unknown action step without assuming photon sectors? | Three bounded averages determine a candidate common amount and test equality under consistent interchangeable subdivision. No count law or exact silence measurement is needed. |
 | [73U](LocalExchange/splitdepth.md) | Can a finite tree of balanced differences force a discrete total? | Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. |
-| [73V](#from-a-wave-to-a-detector-record) | Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount. | Next |
-| [73W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73V](LocalExchange/forkscore.md) | Can one continuous reading expose every forbidden total? | One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32. |
+| [73W](#from-a-wave-to-a-detector-record) | Screen whether an independently measured phase response and a geometric restriction at just one balanced setting imply the local fluctuation law, without imposing counts or an entire angular sweep. | Next |
+| [73X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6234,7 +6235,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73U.** The finite tree needs one local noise law and no independent routing or limit of interchangeable subdivisions.
 
-**Next assignment, 73V.** Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount.
+**Decision 1197, 1 January 2027.** [73V](LocalExchange/forkscore.md) One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32. The converse fails and the six-level guarantee can be vanishingly small. The fluctuation law still needs a physical explanation.
+
+**Simplicity check after 73V.** This avoids bins of exactly matching readings. Reading the total directly is simpler if a unit is known.
+
+**Next assignment, 73W.** Screen whether an independently measured phase response and a geometric restriction at just one balanced setting imply the local fluctuation law, without imposing counts or an entire angular sweep.
 
 ## Define what light could minimize
 
@@ -8831,6 +8836,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73T · Three energy readings form a triangle](LocalExchange/threeenergies.md)** Three bounded averages determine a candidate common amount and test equality under consistent interchangeable subdivision. No count law or exact silence measurement is needed.
 
 **[73U · When fluctuations force whole totals](LocalExchange/splitdepth.md)** Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does.
+
+**[73V · A continuous score for four meters](LocalExchange/forkscore.md)** One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32.
 
 ## Decide what survives
 
