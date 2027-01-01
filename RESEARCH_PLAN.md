@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79E.** Quantify what a deterministic assignment of individual outcomes must hide when a whole sphere of measured probabilities passes the affine comparison.
+**Current assignment — Note 79F.** Compare the least geometric residual with the action that must move between two detector pads under the same answer rules.
 
 ## Current assessment
 
@@ -323,14 +323,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79D |
+| Criterion | Assessment after 79E |
 |---|---|
-| Proof | [79D](LocalExchange/fivepulses.md) One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt. |
-| Simplicity | Finite reference pulses replace the phase integral for a new per-target test. The target itself must be included each time. |
-| Measurable distinction | [Design](LocalExchange/fivepulses-protocol.md) and [simulations](LocalExchange/fivepulses-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79E](LocalExchange/hiddenplans.md) The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. |
+| Simplicity | The hemisphere picture wins under label reversal. A geometric fit alone favors a more complicated mixture. |
+| Measurable distinction | [Design](LocalExchange/hiddenplans-protocol.md) and [simulations](LocalExchange/hiddenplans-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Agreement between equal-coherence lists is a measurement assumption. Testing finitely many targets leaves untested inputs unrestricted. The result does not select an individual event.
+**Current limit.** A fresh hidden instruction on each trial erases the discrepancy in averaged data.
 
 ## Progress
 
@@ -1721,8 +1721,9 @@
 | [79B](LocalExchange/turnthepair.md) | Can one equal-coherence comparison determine every two-mode probability? | All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. |
 | [79C](LocalExchange/onewait.md) | Can two uses of one waiting time replace the rotating pattern? | An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors. |
 | [79D](LocalExchange/fivepulses.md) | Can a small set of reference pulses replace a continuous wait? | One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt. |
-| [79E](#from-a-wave-to-a-detector-record) | Quantify what a deterministic assignment of individual outcomes must hide when a whole sphere of measured probabilities passes the affine comparison. | Next |
-| [79F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79E](LocalExchange/hiddenplans.md) | How far from an affine rate must individual predetermined answers be? | The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. |
+| [79F](#from-a-wave-to-a-detector-record) | Compare the least geometric residual with the action that must move between two detector pads under the same answer rules. | Next |
+| [79G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7023,7 +7024,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79D.** Finite reference pulses replace the phase integral for a new per-target test. The target itself must be included each time.
 
-**Next assignment, 79E.** Quantify what a deterministic assignment of individual outcomes must hide when a whole sphere of measured probabilities passes the affine comparison.
+**Decision 1336, 1 January 2027.** [79E](LocalExchange/hiddenplans.md) The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. A fresh hidden instruction on each trial erases the discrepancy in averaged data.
+
+**Simplicity check after 79E.** The hemisphere picture wins under label reversal. A geometric fit alone favors a more complicated mixture.
+
+**Next assignment, 79F.** Compare the least geometric residual with the action that must move between two detector pads under the same answer rules.
 
 ## Define what light could minimize
 
@@ -9898,6 +9903,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79C · Two ways to wait, and a failure of precision](LocalExchange/onewait.md)** An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors.
 
 **[79D · Five reference pulses for one chosen input](LocalExchange/fivepulses.md)** One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt.
+
+**[79E · Painting the answer on a sphere](LocalExchange/hiddenplans.md)** The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625.
 
 ## Decide what survives
 
