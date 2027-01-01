@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a list of detector settings can hide](LocalExchange/what-a-list-can-hide.md) A [smooth strip](LocalExchange/latitude.md) can give exactly the usual joint rates. Even an [analytic reset](LocalExchange/fixedmenu.md) can match any finite list.
+
 [Can the wave itself remember?](LocalExchange/painted-sphere.md) The [shrinking cap](LocalExchange/polememory.md) rules out a simple smooth reset. A [strong twist](LocalExchange/twowindows.md) hides its failure at two finite settings.
 
 [When does the next setting arrive?](LocalExchange/when-the-setting-arrives.md) compares [a single reset](LocalExchange/splitnotice.md), [a long run](LocalExchange/longcross.md) and [a controller given only part of the setting](LocalExchange/rangecontrol.md).
