@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72L.** Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it.
+**Current assignment — Note 72M.** Screen what a truly localized apparatus can distinguish between matched preparations, including all later operations and references.
 
 ## Current assessment
 
@@ -207,14 +207,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72K |
+| Criterion | Assessment after 72L |
 |---|---|
-| Proof | [72K](LocalExchange/matchedgain.md) Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
-| Simplicity | A relative quarter turn or one mixture replaces the path readout. The real return effect and control of the input amplitudes remain essential. |
-| Measurable distinction | [Design](LocalExchange/matchedgain-protocol.md) and [simulations](LocalExchange/matchedgain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72L](LocalExchange/allpowers.md) Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814. |
+| Simplicity | A higher-degree preparation can improve the absolute gap by less than three percent. This calculation closes that route to a much stronger signal. |
+| Measurable distinction | [Design](LocalExchange/allpowers-protocol.md) and [simulations](LocalExchange/allpowers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The preparations are indistinguishable to every device acting separately at each gain. This is an engineered projection test.
+**Current limit.** The computer-assisted bounds use the lognormal law, fixed binary response and projection. They do not bound other detectors.
 
 ## Progress
 
@@ -1430,8 +1430,9 @@
 | [72I](LocalExchange/onedial.md) | Can fixed noise and one threshold dial replace a joint sign apparatus? | Varying direction and threshold at fixed noise replaces a joint sign apparatus. A specific lognormal example fails the product condition using just four settings. |
 | [72J](LocalExchange/undo.md) | Can a reversible noisy meter turn the bracket test into a count contrast? | A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million. |
 | [72K](LocalExchange/matchedgain.md) | Can different preparations give a stronger count test using the same three inputs? | Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
-| [72L](#from-a-wave-to-a-detector-record) | Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it. | Next |
-| [72M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72L](LocalExchange/allpowers.md) | Can arbitrarily many gain powers make the return contrast large? | Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814. |
+| [72M](#from-a-wave-to-a-detector-record) | Screen what a truly localized apparatus can distinguish between matched preparations, including all later operations and references. | Next |
+| [72N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6029,7 +6030,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72K.** A relative quarter turn or one mixture replaces the path readout. The real return effect and control of the input amplitudes remain essential.
 
-**Next assignment, 72L.** Screen a bound for every polynomial degree on the return gap and check how close the three-state design comes to it.
+**Decision 1161, 1 January 2027.** [72L](LocalExchange/allpowers.md) Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814. The computer-assisted bounds use the lognormal law, fixed binary response and projection. They do not bound other detectors.
+
+**Simplicity check after 72L.** A higher-degree preparation can improve the absolute gap by less than three percent. This calculation closes that route to a much stronger signal.
+
+**Next assignment, 72M.** Screen what a truly localized apparatus can distinguish between matched preparations, including all later operations and references.
 
 ## Define what light could minimize
 
@@ -8554,6 +8559,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72J · Running the noisy meter backward](LocalExchange/undo.md)** A reversible binary meter makes the product test an unconditional interference contrast. The programmed signal is only 5.94 per million.
 
 **[72K · Two preparations with the same gain distribution](LocalExchange/matchedgain.md)** Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent.
+
+**[72L · A ceiling for every gain power](LocalExchange/allpowers.md)** Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814.
 
 ## Decide what survives
 
