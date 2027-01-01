@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80P.** At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve.
+**Current assignment — Note 80Q.** With full preparation knowledge, bound the angular movement needed to reproduce every freely chosen final direction after a first projective sign.
 
 ## Current assessment
 
@@ -359,14 +359,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80O |
+| Criterion | Assessment after 80P |
 |---|---|
-| Proof | [80O](LocalExchange/menucost.md) The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. |
-| Simplicity | A covering of a circle separates a fixed memory alphabet from mutual information. |
-| Measurable distinction | [Design](LocalExchange/menucost-protocol.md) and [simulations](LocalExchange/menucost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80P](LocalExchange/rim.md) No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. |
+| Simplicity | A thin preparation band reveals the difference between a mean and a hard limit. The successful imitations use the target law explicitly. |
+| Measurable distinction | [Design](LocalExchange/rim-protocol.md) and [simulations](LocalExchange/rim-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The tested three-choice rule fails the aligned and perpendicular inputs. The receiver already has the correlated arrow.
+**Current limit.** The three-choice endpoint design requires impractical precision. Only matched returns are tested.
 
 ## Progress
 
@@ -1794,8 +1794,9 @@
 | [80M](LocalExchange/sixarrows.md) | Which finite lists of preparations determine the mean squared chord? | A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. |
 | [80N](LocalExchange/memoryangle.md) | How much extra preparation information buys a shorter turn? | For a 45° hard cap the hidden arrow needs at least .231 bit of extra conditional information on average, rounded, to reach a one-third negative rate. Even full knowledge fails below 35.264°. |
 | [80O](LocalExchange/menucost.md) | Can one extra bit replace modest average information? | The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. |
-| [80P](#from-a-wave-to-a-detector-record) | At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve. | Next |
-| [80Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80P](LocalExchange/rim.md) | Can finitely many extra states fit the whole return curve at 45°? | No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. |
+| [80Q](#from-a-wave-to-a-detector-record) | With full preparation knowledge, bound the angular movement needed to reproduce every freely chosen final direction after a first projective sign. | Next |
+| [80R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7244,7 +7245,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80O.** A covering of a circle separates a fixed memory alphabet from mutual information.
 
-**Next assignment, 80P.** At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve.
+**Decision 1373, 1 January 2027.** [80P](LocalExchange/rim.md) No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. The three-choice endpoint design requires impractical precision. Only matched returns are tested.
+
+**Simplicity check after 80P.** A thin preparation band reveals the difference between a mean and a hard limit. The successful imitations use the target law explicitly.
+
+**Next assignment, 80Q.** With full preparation knowledge, bound the angular movement needed to reproduce every freely chosen final direction after a first projective sign.
 
 ## Define what light could minimize
 
@@ -10193,6 +10198,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80N · How memory trades against a shorter turn](LocalExchange/memoryangle.md)** For a 45° hard cap the hidden arrow needs at least .231 bit of extra conditional information on average, rounded, to reach a one-third negative rate. Even full knowledge fails below 35.264°.
 
 **[80O · Two turns are too few](LocalExchange/menucost.md)** The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average.
+
+**[80P · When the angle limit cannot be attained](LocalExchange/rim.md)** No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality.
 
 ## Decide what survives
 
