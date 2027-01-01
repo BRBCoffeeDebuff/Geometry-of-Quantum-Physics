@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74U.** Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto.
+**Current assignment — Note 74V.** Screen local transport of one hidden marker alongside a coherent wave. Test which part of the route follows from minimizing motion, especially at recombination and on a loop.
 
 ## Current assessment
 
@@ -239,14 +239,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74T |
+| Criterion | Assessment after 74U |
 |---|---|
-| Proof | [74T](LocalExchange/endpoints.md) A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. |
-| Simplicity | Two local comparisons suffice, but logging a threshold bit distinguishes two equivalent quantum preparations. |
-| Measurable distinction | [Design](LocalExchange/endpoints-protocol.md) and [simulations](LocalExchange/endpoints-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74U](LocalExchange/shutter.md) Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half. |
+| Simplicity | The old correlation inequality and a silence argument replace fast timing and a hidden-seed readout. |
+| Measurable distinction | [Design](LocalExchange/shutter-protocol.md) and [simulations](LocalExchange/shutter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fixed quantum detector cannot return that extra bit with these correlations. The interval plan assumes normalized inputs and an independent clock.
+**Current limit.** A fair tag sent by the splitter evades the premise. This restricts intensity-only first reports, with no claim of a general Bell test.
 
 ## Progress
 
@@ -1523,8 +1523,9 @@
 | [74R](LocalExchange/stopdelay.md) | How long can a stop message take before second records become unavoidable? | For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions. |
 | [74S](LocalExchange/unequalclock.md) | Do the best three timers still work when the selected pair gets unequal shares? | A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. |
 | [74T](LocalExchange/endpoints.md) | Can one triple of local timers cover all three inputs at once? | A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. |
-| [74U](#from-a-wave-to-a-detector-record) | Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto. | Next |
-| [74V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74U](LocalExchange/shutter.md) | Can a shutter rule out every timer that only reacts to its own intensity until the first report? | Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half. |
+| [74V](#from-a-wave-to-a-detector-record) | Screen local transport of one hidden marker alongside a coherent wave. Test which part of the route follows from minimizing motion, especially at recombination and on a loop. | Next |
+| [74W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6369,7 +6370,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74T.** Two local comparisons suffice, but logging a threshold bit distinguishes two equivalent quantum preparations.
 
-**Next assignment, 74U.** Screen and test a shutter applied after distribution. Count all silent gates and bound the resulting change in any-report probability even with an instantaneous veto.
+**Decision 1222, 1 January 2027.** [74U](LocalExchange/shutter.md) Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half. A fair tag sent by the splitter evades the premise. This restricts intensity-only first reports, with no claim of a general Bell test.
+
+**Simplicity check after 74U.** The old correlation inequality and a silence argument replace fast timing and a hidden-seed readout.
+
+**Next assignment, 74V.** Screen local transport of one hidden marker alongside a coherent wave. Test which part of the route follows from minimizing motion, especially at recombination and on a loop.
 
 ## Define what light could minimize
 
@@ -9016,6 +9021,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74S · One plan for every pair and division](LocalExchange/unequalclock.md)** A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports.
 
 **[74T · Two ends and one waiting reader](LocalExchange/endpoints.md)** A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock.
+
+**[74U · What a shutter reveals](LocalExchange/shutter.md)** Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half.
 
 ## Decide what survives
 
