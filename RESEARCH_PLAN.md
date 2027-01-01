@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 80S | What would advance the explanation |
+| Link in the argument | What survived through 80V | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -83,13 +83,16 @@
 | Successive measurements | [A cheap first update](LocalExchange/readturn.md) fails on repetition. [A universal update](LocalExchange/mandatory.md) must redraw the arrow. | Determine what extra information would allow cheaper movement, and whether it has a physical source. |
 | Preparation memory | [Average information](LocalExchange/memoryangle.md) and [finite options](LocalExchange/menucost.md) constrain movement differently. The [conditional curve](LocalExchange/rim.md) rules out any fixed finite menu at the limiting angle. | Bound the motion when the last axis is freely chosen after the first outcome. Require a mechanism independent of the target table. |
 | Choosing the last analyzer | [Every later sign](LocalExchange/freeaxis.md) requires more motion than [one fixed pair](LocalExchange/onepair.md) even with full preparation knowledge. | Test ordinary smooth dynamics across the first decision boundary without assuming a turn limit. |
+| Smoothness and stopping | A [square-root change](LocalExchange/midline.md) works. A [finite slope test](LocalExchange/fivetilts.md) excludes gentle changes with specified sensitivity. [Smooth relaxation](LocalExchange/relaxclock.md) needs a state-dependent time with an unlimited tail. | Determine whether the time is recorded and what it predicts for a later sign. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 80S.** Keep the [102.55° proof](LocalExchange/freeaxis.md) as a model constraint. The [finite 90° comparison](LocalExchange/wedge.md) is impractical. A [single pair](LocalExchange/onepair.md) tests a tighter cap more efficiently. Remove the arbitrary cap in the next study.
+**Decision after 80V.** Keep the [square-root obstruction](LocalExchange/midline.md) and [finite slope test](LocalExchange/fivetilts.md). A [smooth polar motion](LocalExchange/relaxclock.md) works with a singular timing rule. Test the clock against the sign it predicts.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
 
 [Why the last question matters](LocalExchange/one-question-or-many.md) [One pair](LocalExchange/onepair.md) and [arbitrary later axes](LocalExchange/freeaxis.md) demand different changes of a hidden arrow.
 

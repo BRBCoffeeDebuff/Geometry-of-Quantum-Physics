@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The clock must know the starting height](LocalExchange/relaxclock.md) A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
+
 [Why the last question matters](LocalExchange/one-question-or-many.md) [One pair](LocalExchange/onepair.md) and [arbitrary later axes](LocalExchange/freeaxis.md) demand different changes of a hidden arrow.
 
 [What can one bit buy?](LocalExchange/what-a-bit-buys.md) [Two options](LocalExchange/menucost.md) can miss the required rate even with extra information. At the [limiting angle](LocalExchange/rim.md) no finite menu fits every preparation.

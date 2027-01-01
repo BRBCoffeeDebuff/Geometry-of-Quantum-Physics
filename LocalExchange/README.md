@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why the last question matters](one-question-or-many.md)**
+**[New guide · What waiting costs](what-waiting-costs.md)**
+
+[80T](midline.md) gives the sharp exponent, [80U](fivetilts.md) the finite experiment and [80V](relaxclock.md) the cost of smooth motion.
+
+**[Previous guide · Why the last question matters](one-question-or-many.md)**
 
 Compare [all axes](freeaxis.md), a [finite inequality](wedge.md) and [one pair](onepair.md).
 
@@ -409,6 +413,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 80W** · Find a finite experiment testing the joint time and sign distribution against a calibrated qubit analyzer.
 
 ## Replay
+
+**1 January 2027 check through 80V.** From the [80S guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/978609919fc516bb168f25e7be9dc5b31d868298) through [80V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a7bda24b834c713eb79c8acd4a5151c19c5c9f2e), an isolated replay reproduced all 14 new tables and three figures byte for byte. [Guide](what-waiting-costs.md).
 
 **1 January 2027 check through 80S.** From the [80P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/85045ac6d7a73728de9625b4dd60a434feacb97c) through [80S](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/81a5d6338dc98f559fab5ab08445b26e3728c2ad), an isolated replay reproduced all 15 new tables and three figures byte for byte. [Guide](one-question-or-many.md).
 
