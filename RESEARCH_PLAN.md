@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80K.** Determine whether the known independent cosine redraw is forced for a preparation-independent Markov kernel on a single arrow when all pure inputs and later measurement axes must work.
+**Current assignment — Note 80L.** Test whether a randomized return probability directly fixes an average disturbance without full process reconstruction.
 
 ## Current assessment
 
@@ -356,14 +356,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80J |
+| Criterion | Assessment after 80K |
 |---|---|
-| Proof | [80J](LocalExchange/readturn.md) A measured sign score forces a mean movement of at least 12.30 degrees for an ideal pair in the hemisphere model. A height square root attains it once but predicts 84.375 percent instead of 75 percent after a repeated check and a tilt. |
-| Simplicity | A spherical lune supplies the measured bound. The competing projection update is simpler on repeated readings. |
-| Measurable distinction | [Design](LocalExchange/readturn-protocol.md) and [simulations](LocalExchange/readturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80K](LocalExchange/mandatory.md) A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°. |
+| Simplicity | The established independent update becomes necessary under these assumptions. Ordinary projectors still require fewer ingredients. |
+| Measurable distinction | [Design](LocalExchange/mandatory-protocol.md) and [simulations](LocalExchange/mandatory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The angular cost is conditional on a hidden sign response and independently randomized axes. It is not an observed physical rotation of the qubit.
+**Current limit.** A finite set of pure inputs admits exactly invisible perturbations. The angle is a hidden-model cost.
 
 ## Progress
 
@@ -1786,8 +1786,9 @@
 | [80H](LocalExchange/equatorflow.md) | How much area can the wave actually send across the equator? | An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. |
 | [80I](LocalExchange/shortprobes.md) | Can one measure the crossing cost without fitting a phase profile? | Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both. |
 | [80J](LocalExchange/readturn.md) | How far must a projective reading move a hidden arrow? | A measured sign score forces a mean movement of at least 12.30 degrees for an ideal pair in the hemisphere model. A height square root attains it once but predicts 84.375 percent instead of 75 percent after a repeated check and a tilt. |
-| [80K](#from-a-wave-to-a-detector-record) | Determine whether the known independent cosine redraw is forced for a preparation-independent Markov kernel on a single arrow when all pure inputs and later measurement axes must work. | Next |
-| [80L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80K](LocalExchange/mandatory.md) | Does a universal one-arrow update have to forget the old arrow? | A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°. |
+| [80L](#from-a-wave-to-a-detector-record) | Test whether a randomized return probability directly fixes an average disturbance without full process reconstruction. | Next |
+| [80M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7216,7 +7217,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80J.** A spherical lune supplies the measured bound. The competing projection update is simpler on repeated readings.
 
-**Next assignment, 80K.** Determine whether the known independent cosine redraw is forced for a preparation-independent Markov kernel on a single arrow when all pure inputs and later measurement axes must work.
+**Decision 1368, 1 January 2027.** [80K](LocalExchange/mandatory.md) A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°. A finite set of pure inputs admits exactly invisible perturbations. The angle is a hidden-model cost.
+
+**Simplicity check after 80K.** The established independent update becomes necessary under these assumptions. Ordinary projectors still require fewer ingredients.
+
+**Next assignment, 80L.** Test whether a randomized return probability directly fixes an average disturbance without full process reconstruction.
 
 ## Define what light could minimize
 
@@ -10155,6 +10160,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80I · Can we measure the crossing cost?](LocalExchange/shortprobes.md)** Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both.
 
 **[80J · The least disturbance of a hidden arrow](LocalExchange/readturn.md)** A measured sign score forces a mean movement of at least 12.30 degrees for an ideal pair in the hemisphere model. A height square root attains it once but predicts 84.375 percent instead of 75 percent after a repeated check and a tilt.
+
+**[80K · A universal sign model must redraw its arrow](LocalExchange/mandatory.md)** A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°.
 
 ## Decide what survives
 
