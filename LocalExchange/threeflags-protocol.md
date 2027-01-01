@@ -16,6 +16,10 @@ Choose the 5/4 interval ratio now. Keep the [75R](finiteclock.md) target spread 
 
 Select one test at one-sided risk .001 for the three predeclared labels at $0,1,9/4$. After deriving the allowance, fix the sample count and tolerances before 20,000 simulated experiments, seed 75019. Count missing events as errors. Assess the gain over 75R on every variant including the unsuccessful ones. Do not infer microscopic physics from the engineered control.
 
+## Design after derivation, before simulations
+
+With spread at most 1.8 at least one wrong-arm rate must exceed .00068 in the ideal model. Bound absolute calibration bias by .00003 per rate including time and readout. Thus at least one observed rate is above .00065. Use 65,536 independent launches per time. Reject only when every time has at most 20 failures. A lower-tail Chernoff bound at mean 42.5984 gives risk below .00057. Simulate the relaxed null, ideal switched model, total failure rates .000001, .0001, .0002 and .0004 under the alternative, the fixed fast imitation, and an example with missed detections. All additional timing ratios are exploratory.
+
 ## Search log
 
 ~~~text
