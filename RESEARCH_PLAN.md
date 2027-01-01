@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79O.** Determine whether intervention on the prepared input can test the same common-response premise with substantially fewer trials.
+**Current assignment — Note 79P.** Test whether diverting a known fraction to a spare port can constrain the meter without a separate replay source.
 
 ## Current assessment
 
@@ -332,14 +332,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79N |
+| Criterion | Assessment after 79O |
 |---|---|
-| Proof | [79N](LocalExchange/fifthcheck.md) Adding a small fifth-degree term gives a sharp stronger test near 80% mean alignment. Equal-confidence designs require 5.04 million versus 11.55 million launches. |
-| Simplicity | Reweighting a recorded answer improves precision without an extra hardware channel. |
-| Measurable distinction | [Design](LocalExchange/fifthcheck-protocol.md) and [simulations](LocalExchange/fifthcheck-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79O](LocalExchange/replaybeam.md) A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance. |
+| Simplicity | The comparison needs two binary answers and a calibrated order on actual inputs. |
+| Measurable distinction | [Design](LocalExchange/replaybeam-protocol.md) and [simulations](LocalExchange/replaybeam-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test still assumes an independently calibrated classical source. A larger weight can invalidate the proposed bound.
+**Current limit.** Direct access to the meter is extra. Matching only mean shares can give a false effect of fifty percentage points.
 
 ## Progress
 
@@ -1740,8 +1740,9 @@
 | [79L](LocalExchange/switchdegrees.md) | Are the two matched laws unique once their edge powers are known? | Within the single-edge regularity class the exact independent models are indexed by finite lists subject to positivity. Infinitely many lists work, with countably many distinct incident alignments. |
 | [79M](LocalExchange/thirdgap.md) | Can two angular averages rule out a range of polarizations without any edge assumptions? | A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%. |
 | [79N](LocalExchange/fifthcheck.md) | Does one extra angular average let a smaller experiment test the same receiver? | Adding a small fifth-degree term gives a sharp stronger test near 80% mean alignment. Equal-confidence designs require 5.04 million versus 11.55 million launches. |
-| [79O](#from-a-wave-to-a-detector-record) | Determine whether intervention on the prepared input can test the same common-response premise with substantially fewer trials. | Next |
-| [79P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79O](LocalExchange/replaybeam.md) | Can replaying the arriving split replace a long angular scan? | A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance. |
+| [79P](#from-a-wave-to-a-detector-record) | Test whether diverting a known fraction to a spare port can constrain the meter without a separate replay source. | Next |
+| [79Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7082,7 +7083,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79N.** Reweighting a recorded answer improves precision without an extra hardware channel.
 
-**Next assignment, 79O.** Determine whether intervention on the prepared input can test the same common-response premise with substantially fewer trials.
+**Decision 1346, 1 January 2027.** [79O](LocalExchange/replaybeam.md) A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance. Direct access to the meter is extra. Matching only mean shares can give a false effect of fifty percentage points.
+
+**Simplicity check after 79O.** The comparison needs two binary answers and a calibrated order on actual inputs.
+
+**Next assignment, 79P.** Test whether diverting a known fraction to a spare port can constrain the meter without a separate replay source.
 
 ## Define what light could minimize
 
@@ -9977,6 +9982,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79M · An interval that two readings exclude](LocalExchange/thirdgap.md)** A common increasing response to unit-polarization inputs cannot match two standard angular averages when mean alignment lies strictly between 77.46% and 83.33%.
 
 **[79N · One more calculation on the same record](LocalExchange/fifthcheck.md)** Adding a small fifth-degree term gives a sharp stronger test near 80% mean alignment. Equal-confidence designs require 5.04 million versus 11.55 million launches.
+
+**[79O · Two pulses at the same meter](LocalExchange/replaybeam.md)** A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance.
 
 ## Decide what survives
 

@@ -1,0 +1,505 @@
+case,n,reject
+same answer,16,0
+same answer,24,0
+same answer,32,0
+same answer,40,0
+same answer,48,0
+same answer,56,0
+same answer,64,0
+same answer,72,0
+same answer,80,0
+same answer,88,0
+same answer,96,0
+same answer,104,0
+same answer,112,0
+same answer,120,0
+same answer,128,0
+same answer,136,0
+same answer,144,0
+same answer,152,0
+same answer,160,0
+same answer,168,0
+same answer,176,0
+same answer,184,0
+same answer,192,0
+same answer,200,0
+same answer,208,0
+same answer,216,0
+same answer,224,0
+same answer,232,0
+same answer,240,0
+same answer,248,0
+same answer,256,0
+same answer,264,0
+same answer,272,0
+same answer,280,0
+same answer,288,0
+same answer,296,0
+same answer,304,0
+same answer,312,0
+same answer,320,0
+same answer,328,0
+same answer,336,0
+same answer,344,0
+same answer,352,0
+same answer,360,0
+same answer,368,0
+same answer,376,0
+same answer,384,0
+same answer,392,0
+same answer,400,0
+same answer,408,0
+same answer,416,0
+same answer,424,0
+same answer,432,0
+same answer,440,0
+same answer,448,0
+same answer,456,0
+same answer,464,0
+same answer,472,0
+same answer,480,0
+same answer,488,0
+same answer,496,0
+same answer,504,0
+same answer,512,0
+fair uncorrelated,16,0.0005160218570381
+fair uncorrelated,24,0.0009054067648684
+fair uncorrelated,32,0.001190008860781
+fair uncorrelated,40,0.001105891379329
+fair uncorrelated,48,0.000898888909914
+fair uncorrelated,56,0.0007772273558817
+fair uncorrelated,64,0.0005597383174072
+fair uncorrelated,72,0.0004325363192919
+fair uncorrelated,80,0.0003430607220866
+fair uncorrelated,88,0.000235135466297
+fair uncorrelated,96,0.0001791372608942
+fair uncorrelated,104,0.0001364924853663
+fair uncorrelated,112,9.312849617836e-05
+fair uncorrelated,120,7.011912059127e-05
+fair uncorrelated,128,5.229953253944e-05
+fair uncorrelated,136,3.590644455914e-05
+fair uncorrelated,144,2.675534572605e-05
+fair uncorrelated,152,1.972047528285e-05
+fair uncorrelated,160,1.435893884229e-05
+fair uncorrelated,168,1.013791429837e-05
+fair uncorrelated,176,7.380268983522e-06
+fair uncorrelated,184,5.360848319817e-06
+fair uncorrelated,192,3.815390037247e-06
+fair uncorrelated,200,2.75287561275e-06
+fair uncorrelated,208,1.999131198924e-06
+fair uncorrelated,216,1.43296123159e-06
+fair uncorrelated,224,1.025808035038e-06
+fair uncorrelated,232,7.457213624947e-07
+fair uncorrelated,240,5.376359240315e-07
+fair uncorrelated,248,3.823620690552e-07
+fair uncorrelated,256,2.784023144127e-07
+fair uncorrelated,264,2.015937000375e-07
+fair uncorrelated,272,1.42660182814e-07
+fair uncorrelated,280,1.040307425764e-07
+fair uncorrelated,288,7.555781693434e-08
+fair uncorrelated,296,5.32934264395e-08
+fair uncorrelated,304,3.890381906206e-08
+fair uncorrelated,312,2.831074531854e-08
+fair uncorrelated,320,1.993509820406e-08
+fair uncorrelated,328,1.455788804302e-08
+fair uncorrelated,336,1.065373939471e-08
+fair uncorrelated,344,7.466567118015e-09
+fair uncorrelated,352,5.450314111276e-09
+fair uncorrelated,360,3.987376233297e-09
+fair uncorrelated,368,2.909757450669e-09
+fair uncorrelated,376,2.056934967041e-09
+fair uncorrelated,384,1.492934860032e-09
+fair uncorrelated,392,1.089324646559e-09
+fair uncorrelated,400,7.729263757027e-10
+fair uncorrelated,408,5.592419851317e-10
+fair uncorrelated,416,4.080649680714e-10
+fair uncorrelated,424,2.906350920743e-10
+fair uncorrelated,432,2.096126526194e-10
+fair uncorrelated,440,1.529684775173e-10
+fair uncorrelated,448,1.093443300609e-10
+fair uncorrelated,456,7.862035359584e-11
+fair uncorrelated,464,5.738293350023e-11
+fair uncorrelated,472,4.115611220794e-11
+fair uncorrelated,480,2.951091651939e-11
+fair uncorrelated,488,2.154087766762e-11
+fair uncorrelated,496,1.549609999369e-11
+fair uncorrelated,504,1.108611516805e-11
+fair uncorrelated,512,8.091441668359e-12
+boundary,16,1.72781208641e-08
+boundary,24,8.929165456319e-07
+boundary,32,8.687868640675e-06
+boundary,40,3.859768194418e-05
+boundary,48,0.0001086601212057
+boundary,56,6.532798013836e-05
+boundary,64,0.0001351050327899
+boundary,72,0.0002378547201447
+boundary,80,0.0003713561403944
+boundary,88,0.0005301209122208
+boundary,96,0.0007055151285018
+boundary,104,0.0008879017079539
+boundary,112,0.001067613314816
+boundary,120,0.001058863696339
+boundary,128,0.001156466057359
+boundary,136,0.001235639216692
+boundary,144,0.001299525712351
+boundary,152,0.001347019881944
+boundary,160,0.001387512469177
+boundary,168,0.001235360497131
+boundary,176,0.001298459946484
+boundary,184,0.001352148185823
+boundary,192,0.00126577161777
+boundary,200,0.001275563682616
+boundary,208,0.00127241582073
+boundary,216,0.001264134655644
+boundary,224,0.001252663617688
+boundary,232,0.001082937143774
+boundary,240,0.001083124283807
+boundary,248,0.001081264724451
+boundary,256,0.001008945084392
+boundary,264,0.0009916482820628
+boundary,272,0.0009551291949828
+boundary,280,0.0009353986615949
+boundary,288,0.0009153427729368
+boundary,296,0.0008931521804871
+boundary,304,0.0007817239940351
+boundary,312,0.0007660735762259
+boundary,320,0.0007501254466748
+boundary,328,0.0006940993994832
+boundary,336,0.0006732755537225
+boundary,344,0.0006358592750022
+boundary,352,0.0006158667461537
+boundary,360,0.0005976245694006
+boundary,368,0.0005270551456581
+boundary,376,0.0005117519806636
+boundary,384,0.0004961619312698
+boundary,392,0.0004611270272056
+boundary,400,0.0004447361116993
+boundary,408,0.0004133047682558
+boundary,416,0.0003987083522934
+boundary,424,0.0003855370180583
+boundary,432,0.0003429710955653
+boundary,440,0.0003312375315977
+boundary,448,0.0003199337893027
+boundary,456,0.0003080862966869
+boundary,464,0.0002859246362985
+boundary,472,0.0002748159520775
+boundary,480,0.0002541049468025
+boundary,488,0.0002439433300004
+boundary,496,0.0002350563962793
+boundary,504,0.0002105866931782
+boundary,512,0.000202675136373
+max discordance,16,0.002222209896395
+max discordance,24,0.0008377048431927
+max discordance,32,0.001153430400754
+max discordance,40,0.0003804109511865
+max discordance,48,0.0001269381169622
+max discordance,56,0.0001353306418905
+max discordance,64,4.553850927374e-05
+max discordance,72,4.496115639625e-05
+max discordance,80,1.535215423141e-05
+max discordance,88,1.455209046309e-05
+max discordance,96,5.03606790345e-06
+max discordance,104,1.746593316039e-06
+max discordance,112,1.629801277307e-06
+max discordance,120,5.709116903482e-07
+max discordance,128,5.23683261379e-07
+max discordance,136,1.85018090924e-07
+max discordance,144,6.53660805017e-08
+max discordance,152,5.965242183938e-08
+max discordance,160,2.121771154483e-08
+max discordance,168,1.917254679858e-08
+max discordance,176,6.859712902863e-09
+max discordance,184,6.150315436769e-09
+max discordance,192,2.211875994132e-09
+max discordance,200,7.946332639117e-10
+max discordance,208,7.119445447039e-10
+max discordance,216,2.568859354331e-10
+max discordance,224,2.288861707485e-10
+max discordance,232,8.290852747086e-11
+max discordance,240,7.352885196319e-11
+max discordance,248,2.672692706112e-11
+max discordance,256,9.702080631632e-12
+max discordance,264,8.608701727573e-12
+max discordance,272,3.134616419102e-12
+max discordance,280,2.771232767545e-12
+max discordance,288,1.011882939521e-12
+max discordance,296,8.917329224654e-13
+max discordance,304,3.264353164119e-13
+max discordance,312,1.19334666166e-13
+max discordance,320,1.052585125576e-13
+max discordance,328,3.856801037055e-14
+max discordance,336,3.392861939818e-14
+max discordance,344,1.245830489153e-14
+max discordance,352,1.093370170714e-14
+max discordance,360,4.022660815344e-15
+max discordance,368,1.478030342663e-15
+max discordance,376,1.298469323583e-15
+max discordance,384,4.779577115217e-16
+max discordance,392,4.190315121401e-16
+max discordance,400,1.545036466527e-16
+max discordance,408,5.689625579138e-17
+max discordance,416,4.993013665737e-17
+max discordance,424,1.841587465322e-17
+max discordance,432,1.613197288503e-17
+max discordance,440,5.958805496914e-18
+max discordance,448,5.211158886559e-18
+max discordance,456,1.927566625856e-18
+max discordance,464,7.121407128008e-19
+max discordance,472,6.233959206634e-19
+max discordance,480,2.30616006764e-19
+max discordance,488,2.015768103054e-19
+max discordance,496,7.466265954777e-20
+max discordance,504,6.517096571812e-20
+max discordance,512,2.416714083039e-20
+matched target,16,5.9243230045e-06
+matched target,24,0.0003212650319666
+matched target,32,0.003295380843704
+matched target,40,0.01549530541444
+matched target,48,0.04629038580728
+matched target,56,0.04941134545833
+matched target,64,0.1027867921847
+matched target,72,0.1799154533108
+matched target,80,0.2765500840187
+matched target,88,0.3847135112828
+matched target,96,0.4952147053765
+matched target,104,0.599900106819
+matched target,112,0.6929858680825
+matched target,120,0.7714083771662
+matched target,128,0.834474671313
+matched target,136,0.8831787285446
+matched target,144,0.9194766146889
+matched target,152,0.9456895945438
+matched target,160,0.9640953401591
+matched target,168,0.9766975591975
+matched target,176,0.9851322265008
+matched target,184,0.9906623813438
+matched target,192,0.9942207674305
+matched target,200,0.996471434457
+matched target,208,0.9949521519172
+matched target,216,0.9968837307319
+matched target,224,0.9980994140326
+matched target,232,0.9988539772036
+matched target,240,0.9993163191442
+matched target,248,0.9995962208055
+matched target,256,0.9997637792813
+matched target,264,0.9998630354245
+matched target,272,0.9999212539145
+matched target,280,0.9999550864162
+matched target,288,0.9999745764039
+matched target,296,0.9999857118606
+matched target,304,0.9999920246391
+matched target,312,0.9999955771084
+matched target,320,0.9999975623089
+matched target,328,0.9999986643481
+matched target,336,0.9999992722746
+matched target,344,0.9999996056236
+matched target,352,0.9999997873693
+matched target,360,0.9999995826691
+matched target,368,0.9999997722755
+matched target,376,0.9999998763519
+matched target,384,0.9999999331809
+matched target,392,0.9999999640556
+matched target,400,0.9999999807489
+matched target,408,0.9999999897329
+matched target,416,0.9999999945465
+matched target,424,0.9999999971146
+matched target,432,0.9999999984791
+matched target,440,0.9999999992012
+matched target,448,0.999999999582
+matched target,456,0.999999999782
+matched target,464,0.9999999998867
+matched target,472,0.9999999999413
+matched target,480,0.9999999999697
+matched target,488,0.9999999999844
+matched target,496,0.999999999992
+matched target,504,0.9999999999959
+matched target,512,0.99999999999
+worst tail bound,16,2.365770793988e-06
+worst tail bound,24,0.0001326483098092
+worst tail bound,32,0.001405295704405
+worst tail bound,40,0.006820288687914
+worst tail bound,48,0.02102989516535
+worst tail bound,56,0.02140064275929
+worst tail bound,64,0.04656321927329
+worst tail bound,72,0.08549781135997
+worst tail bound,80,0.1382337813133
+worst tail bound,88,0.202734587593
+worst tail bound,96,0.2755690067049
+worst tail bound,104,0.3527659247846
+worst tail bound,112,0.4305303458582
+worst tail bound,120,0.4990961654574
+worst tail bound,128,0.5670209667885
+worst tail bound,136,0.6285604764317
+worst tail bound,144,0.6832287574146
+worst tail bound,152,0.7310818362655
+worst tail bound,160,0.7725484672305
+worst tail bound,168,0.7785565368901
+worst tail bound,176,0.8137788247062
+worst tail bound,184,0.8443813494693
+worst tail bound,192,0.8695756824731
+worst tail bound,200,0.8917687392386
+worst tail bound,208,0.9074451925975
+worst tail bound,216,0.9241615102731
+worst tail bound,224,0.9379225831404
+worst tail bound,232,0.9436773087778
+worst tail bound,240,0.9534000442103
+worst tail bound,248,0.9615030318553
+worst tail bound,256,0.9681193653874
+worst tail bound,264,0.9737120501515
+worst tail bound,272,0.9758142489944
+worst tail bound,280,0.9803087923646
+worst tail bound,288,0.9839987755418
+worst tail bound,296,0.9870163031296
+worst tail bound,304,0.98873294044
+worst tail bound,312,0.9907790028378
+worst tail bound,320,0.9923586981225
+worst tail bound,328,0.9937505830555
+worst tail bound,336,0.9948977342144
+worst tail bound,344,0.9952545091833
+worst tail bound,352,0.9961363069047
+worst tail bound,360,0.99685847139
+worst tail bound,368,0.9973512908118
+worst tail bound,376,0.9978371893946
+worst tail bound,384,0.9981391402358
+worst tail bound,392,0.9984908452242
+worst tail bound,400,0.9987768583161
+worst tail bound,408,0.9988876965917
+worst tail bound,416,0.9990940923477
+worst tail bound,424,0.999259037
+worst tail bound,432,0.9993856707624
+worst tail bound,440,0.9994991792612
+worst tail bound,448,0.99959179013
+worst tail bound,456,0.9996371578119
+worst tail bound,464,0.9997062604779
+worst tail bound,472,0.9997623880839
+worst tail bound,480,0.9997895201289
+worst tail bound,488,0.9998287164853
+worst tail bound,496,0.9998578806483
+worst tail bound,504,0.9998832613659
+worst tail bound,512,0.9999051302619
+linear both,16,1.195167912962e-06
+linear both,24,3.083705887302e-05
+linear both,32,0.0001526818560577
+linear both,40,0.0003587218445094
+linear both,48,0.0005694757011949
+linear both,56,0.0004750535949281
+linear both,64,0.0006685409670003
+linear both,72,0.0008431169742654
+linear both,80,0.0008974442327641
+linear both,88,0.0009401614011877
+linear both,96,0.0009419087339015
+linear both,104,0.0009167344673734
+linear both,112,0.0008813779900077
+linear both,120,0.0007665651772112
+linear both,128,0.0007530363619352
+linear both,136,0.0007270430998681
+linear both,144,0.0006900821386022
+linear both,152,0.0005650163421911
+linear both,160,0.0005268610857969
+linear both,168,0.0004914942186096
+linear both,176,0.0004354396541969
+linear both,184,0.0003988339420892
+linear both,192,0.0003575594045723
+linear both,200,0.0003260639025895
+linear both,208,0.0002970518216497
+linear both,216,0.0002483686391565
+linear both,224,0.0002280745153684
+linear both,232,0.0002090398726898
+linear both,240,0.0001764474194959
+linear both,248,0.0001599409263325
+linear both,256,0.0001441215596777
+linear both,264,0.0001272349533716
+linear both,272,0.0001146486506639
+linear both,280,9.900528937522e-05
+linear both,288,8.945712563277e-05
+linear both,296,8.093304919995e-05
+linear both,304,7.304557511175e-05
+linear both,312,6.145806753592e-05
+linear both,320,5.557081188012e-05
+linear both,328,5.020071042241e-05
+linear both,336,4.278956505679e-05
+linear both,344,3.847791091087e-05
+linear both,352,3.414414819677e-05
+linear both,360,3.00603127843e-05
+linear both,368,2.698432045824e-05
+linear both,376,2.316334737372e-05
+linear both,384,2.077680499406e-05
+linear both,392,1.869838538157e-05
+linear both,400,1.583824920218e-05
+linear both,408,1.423833079521e-05
+linear both,416,1.273808682761e-05
+linear both,424,1.099851578882e-05
+linear both,432,9.861053414554e-06
+linear both,440,8.625894687929e-06
+linear both,448,7.633672156767e-06
+linear both,456,6.849518915914e-06
+linear both,464,6.141121925949e-06
+linear both,472,5.240623940588e-06
+linear both,480,4.71002565642e-06
+linear both,488,4.224156103322e-06
+linear both,496,3.604137553749e-06
+linear both,504,3.230713315876e-06
+linear both,512,2.871793300337e-06
+unmatched step,16,0.4018096923828
+unmatched step,24,0.9242051839828
+unmatched step,32,0.9964998166543
+unmatched step,40,0.9999089170851
+unmatched step,48,0.9999983473666
+unmatched step,56,0.9999998714214
+unmatched step,64,0.9999999982289
+unmatched step,72,0.9999999999791
+unmatched step,80,0.9999999999998
+unmatched step,88,1
+unmatched step,96,1
+unmatched step,104,1
+unmatched step,112,1
+unmatched step,120,1
+unmatched step,128,1
+unmatched step,136,1
+unmatched step,144,1
+unmatched step,152,1
+unmatched step,160,1
+unmatched step,168,1
+unmatched step,176,1
+unmatched step,184,1
+unmatched step,192,1
+unmatched step,200,1
+unmatched step,208,1
+unmatched step,216,1
+unmatched step,224,1
+unmatched step,232,1
+unmatched step,240,1
+unmatched step,248,1
+unmatched step,256,1
+unmatched step,264,1
+unmatched step,272,1
+unmatched step,280,1
+unmatched step,288,1
+unmatched step,296,1
+unmatched step,304,1
+unmatched step,312,1
+unmatched step,320,1
+unmatched step,328,1
+unmatched step,336,1
+unmatched step,344,1
+unmatched step,352,1
+unmatched step,360,1
+unmatched step,368,1
+unmatched step,376,1
+unmatched step,384,1
+unmatched step,392,1
+unmatched step,400,1
+unmatched step,408,1
+unmatched step,416,1
+unmatched step,424,1
+unmatched step,432,1
+unmatched step,440,1
+unmatched step,448,1
+unmatched step,456,1
+unmatched step,464,1
+unmatched step,472,1
+unmatched step,480,1
+unmatched step,488,1
+unmatched step,496,1
+unmatched step,504,1
+unmatched step,512,1
