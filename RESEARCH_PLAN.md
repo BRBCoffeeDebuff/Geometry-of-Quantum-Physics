@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76A.** Find a finite tradeoff between an observed time signal and spectral matching on the actual pulse. Avoid uniform recovery of the whole detector.
+**Current assignment — Note 76B.** Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law.
 
 ## Current assessment
 
@@ -254,14 +254,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75Z |
+| Criterion | Assessment after 76A |
 |---|---|
-| Proof | [75Z](LocalExchange/spectralmatch.md) Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference. |
-| Simplicity | A squared distance explains why varying the delay works. The construction uses ordinary measurement theory and presupposes a trial action. |
-| Measurable distinction | [Design](LocalExchange/spectralmatch-protocol.md) and [simulations](LocalExchange/spectralmatch-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76A](LocalExchange/phasedates.md) At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. |
+| Simplicity | One projection angle and one interference average reproduce the familiar multipath curve without reconstructing the receiver. |
+| Measurable distinction | [Design](LocalExchange/phasedates-protocol.md) and [simulations](LocalExchange/phasedates-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A short scan can miss a large mismatch for nearby frequencies. Exact matching leaves no timing information in compatible successful records.
+**Current limit.** Timing and energy must be read together. A chosen action and a stable reference enter the phase correction.
 
 ## Progress
 
@@ -1570,8 +1570,9 @@
 | [75X](LocalExchange/localcopy.md) | Can one forward test check the same action across colors? | Two local thermal references and three scores test for a common action on successful writes. An inaccessible partner no longer changes the relative weights within a color. |
 | [75Y](LocalExchange/fractionalspread.md) | How much must the action vary when two pulses overlap? | For two short pulses marked 90% and 80% of the time, energy divided by nominal frequency must have at least 3.91% relative spread. A common measurement attains the bound. |
 | [75Z](LocalExchange/spectralmatch.md) | Can three filtered preparations test an amount per spectral component? | Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference. |
-| [76A](#from-a-wave-to-a-detector-record) | Find a finite tradeoff between an observed time signal and spectral matching on the actual pulse. Avoid uniform recovery of the whole detector. | Next |
-| [76B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76A](LocalExchange/phasedates.md) | How much launch timing can survive a measured energy match? | At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. |
+| [76B](#from-a-wave-to-a-detector-record) | Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law. | Next |
+| [76C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6544,7 +6545,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75Z.** A squared distance explains why varying the delay works. The construction uses ordinary measurement theory and presupposes a trial action.
 
-**Next assignment, 76A.** Find a finite tradeoff between an observed time signal and spectral matching on the actual pulse. Avoid uniform recovery of the whole detector.
+**Decision 1254, 1 January 2027.** [76A](LocalExchange/phasedates.md) At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. Timing and energy must be read together. A chosen action and a stable reference enter the phase correction.
+
+**Simplicity check after 76A.** One projection angle and one interference average reproduce the familiar multipath curve without reconstructing the receiver.
+
+**Next assignment, 76B.** Determine how far apart two trial actions could be if both fit the interference data. Keep the observed energy distribution and test the role of the delay sampling law.
 
 ## Define what light could minimize
 
@@ -9255,6 +9260,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75Y · What two overlapping pulses can leave behind](LocalExchange/fractionalspread.md)** For two short pulses marked 90% and 80% of the time, energy divided by nominal frequency must have at least 3.91% relative spread. A common measurement attains the bound.
 
 **[75Z · Testing an energy for each spectral component](LocalExchange/spectralmatch.md)** Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference.
+
+**[76A · A clock limit from two random delays](LocalExchange/phasedates.md)** At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount.
 
 ## Decide what survives
 
