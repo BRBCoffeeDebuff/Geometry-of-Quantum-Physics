@@ -1,0 +1,4 @@
+case,rank,independent_costs,alternative_residual
+one_sum,1,2,0
+all_sums,2,1,1
+one_irrational_sum,1,2,0
