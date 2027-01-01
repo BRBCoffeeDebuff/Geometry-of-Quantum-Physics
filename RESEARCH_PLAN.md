@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73E.** Screen quantitative bounds for distinguishing two reversed histories in the receiver. Can a phase experiment tell where the order resides or whether a durable record was created?
+**Current assignment — Note 73F.** Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes.
 
 ## Current assessment
 
@@ -215,14 +215,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73D |
+| Criterion | Assessment after 73E |
 |---|---|
-| Proof | [73D](LocalExchange/pairprediction.md) A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation. |
-| Simplicity | A phase average removes the need for a reverse calibration. Even arbitrarily large negative work needs no resolution in this direction. |
-| Measurable distinction | [Design](LocalExchange/pairprediction-protocol.md) and [simulations](LocalExchange/pairprediction-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73E](LocalExchange/blankspace.md) With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
+| Simplicity | One projection and its reversal can test phase storage without identifying every receiver mode. A single known blank is a strong physical assumption. |
+| Measurable distinction | [Design](LocalExchange/blankspace-protocol.md) and [simulations](LocalExchange/blankspace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A positive result can also occur with classical order storage or a fresh reset. The instrument and the energy unit are still assumed.
+**Current limit.** Classical readability, quantum recovery and a durable outcome are distinct. No irreversible event is derived.
 
 ## Progress
 
@@ -1457,8 +1457,9 @@
 | [73B](LocalExchange/upward.md) | What does a one-way transfer reveal about the size and shape of a receiver? | One-way transfer gives a sharp minimum number of distinct energy levels. A driven wrap at the top can be almost unseen going forward and prevent every reverse run from terminating. |
 | [73C](LocalExchange/keeporder.md) | If two inputs leave the same blank, can the receiver ignore arrival order? | For two labels at a gap of log 4 thermal units, commuting storage can succeed at most 87.5% of the time under exact energy matching. A receiver storing arrival order can approach certainty. |
 | [73D](LocalExchange/pairprediction.md) | Can a single-input calibration force two blanks for an antisymmetric pair? | A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation. |
-| [73E](#from-a-wave-to-a-detector-record) | Screen quantitative bounds for distinguishing two reversed histories in the receiver. Can a phase experiment tell where the order resides or whether a durable record was created? | Next |
-| [73F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73E](LocalExchange/blankspace.md) | What can a blank output guarantee about the quantum information left in a receiver? | With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
+| [73F](#from-a-wave-to-a-detector-record) | Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes. | Next |
+| [73G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6135,7 +6136,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73D.** A phase average removes the need for a reverse calibration. Even arbitrarily large negative work needs no resolution in this direction.
 
-**Next assignment, 73E.** Screen quantitative bounds for distinguishing two reversed histories in the receiver. Can a phase experiment tell where the order resides or whether a durable record was created?
+**Decision 1180, 1 January 2027.** [73E](LocalExchange/blankspace.md) With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. Classical readability, quantum recovery and a durable outcome are distinct. No irreversible event is derived.
+
+**Simplicity check after 73E.** One projection and its reversal can test phase storage without identifying every receiver mode. A single known blank is a strong physical assumption.
+
+**Next assignment, 73F.** Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes.
 
 ## Define what light could minimize
 
@@ -8698,6 +8703,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73C · How much must a receiver remember?](LocalExchange/keeporder.md)** For two labels at a gap of log 4 thermal units, commuting storage can succeed at most 87.5% of the time under exact energy matching. A receiver storing arrival order can approach certainty.
 
 **[73D · Predicting the fate of a pair from one incoming label](LocalExchange/pairprediction.md)** A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation.
+
+**[73E · How many states look blank?](LocalExchange/blankspace.md)** With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one.
 
 ## Decide what survives
 
