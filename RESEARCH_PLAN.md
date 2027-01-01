@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75A.** Screen a pair of locally driven two-level systems. Test whether a remote rotation can choose the hidden crossing schedule and thereby rule out a useful nondisturbing local timing record.
+**Current assignment — Note 75B.** Put an excitation-conserving finite drive in each laboratory and test whether hidden changes survive when co-rotation is imperfect.
 
 ## Current assessment
 
@@ -242,14 +242,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74Z |
+| Criterion | Assessment after 75A |
 |---|---|
-| Proof | [74Z](LocalExchange/fairmemory.md) A steady reader with S memory states can keep its whole output stream fair while making only one error in 2S balanced inputs. This is optimal under the stationary assumptions. |
-| Simplicity | A register and one fresh coin per turn suffice. Preparing its distribution costs additional resources. |
-| Measurable distinction | [Design](LocalExchange/fairmemory-protocol.md) and [simulations](LocalExchange/fairmemory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75A](LocalExchange/followturn.md) Two local rotation schedules force opposite hidden parities given single-arm jumps. For minimal jumps a full set of schedules rules out passive information about any finite list of local switch times in a nonsignaling report. |
+| Simplicity | The two-gate probe always records a full turn and temporarily changes the pair. Ordinary local quantum evolution needs no hidden timing law. |
+| Measurable distinction | [Design](LocalExchange/followturn-protocol.md) and [simulations](LocalExchange/followturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The steady result assumes a fixed input law. A change of setting can expose the stored distribution.
+**Current limit.** Neither the unobserved path nor its payment has been measured. Simultaneous changes or active readout change the premises.
 
 ## Progress
 
@@ -1532,8 +1532,9 @@
 | [74X](LocalExchange/quietphase.md) | Can a sensor report when the arm changed without revealing the other laboratory's setting? | For the repeating marker model, exact independence from the distant angle erases switch timing. If early answers range from 49% to 51%, the sharp accuracy limit is 62.87%. |
 | [74Y](LocalExchange/newturn.md) | Can a fixed local reader learn about an earlier switch if each turn has a fresh phase? | With fresh crossings a fixed reader guesses an earlier switch 72.54% correctly while answering yes half the time at every setting. |
 | [74Z](LocalExchange/fairmemory.md) | Can a reader keep guessing every turn while the whole visible stream stays fair? | A steady reader with S memory states can keep its whole output stream fair while making only one error in 2S balanced inputs. This is optimal under the stationary assumptions. |
-| [75A](#from-a-wave-to-a-detector-record) | Screen a pair of locally driven two-level systems. Test whether a remote rotation can choose the hidden crossing schedule and thereby rule out a useful nondisturbing local timing record. | Next |
-| [75B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75A](LocalExchange/followturn.md) | Can changing the distant drive force a hidden switch while leaving the whole final pair unchanged? | Two local rotation schedules force opposite hidden parities given single-arm jumps. For minimal jumps a full set of schedules rules out passive information about any finite list of local switch times in a nonsignaling report. |
+| [75B](#from-a-wave-to-a-detector-record) | Put an excitation-conserving finite drive in each laboratory and test whether hidden changes survive when co-rotation is imperfect. | Next |
+| [75C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6402,7 +6403,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74Z.** A register and one fresh coin per turn suffice. Preparing its distribution costs additional resources.
 
-**Next assignment, 75A.** Screen a pair of locally driven two-level systems. Test whether a remote rotation can choose the hidden crossing schedule and thereby rule out a useful nondisturbing local timing record.
+**Decision 1228, 1 January 2027.** [75A](LocalExchange/followturn.md) Two local rotation schedules force opposite hidden parities given single-arm jumps. For minimal jumps a full set of schedules rules out passive information about any finite list of local switch times in a nonsignaling report. Neither the unobserved path nor its payment has been measured. Simultaneous changes or active readout change the premises.
+
+**Simplicity check after 75A.** The two-gate probe always records a full turn and temporarily changes the pair. Ordinary local quantum evolution needs no hidden timing law.
+
+**Next assignment, 75B.** Put an excitation-conserving finite drive in each laboratory and test whether hidden changes survive when co-rotation is imperfect.
 
 ## Define what light could minimize
 
@@ -9061,6 +9066,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74Y · A fair answer can know when the marker moved](LocalExchange/newturn.md)** With fresh crossings a fixed reader guesses an earlier switch 72.54% correctly while answering yes half the time at every setting.
 
 **[74Z · What a fair stream costs in memory](LocalExchange/fairmemory.md)** A steady reader with S memory states can keep its whole output stream fair while making only one error in 2S balanced inputs. This is optimal under the stationary assumptions.
+
+**[75A · When a distant drive can choose the hidden switch](LocalExchange/followturn.md)** Two local rotation schedules force opposite hidden parities given single-arm jumps. For minimal jumps a full set of schedules rules out passive information about any finite list of local switch times in a nonsignaling report.
 
 ## Decide what survives
 
