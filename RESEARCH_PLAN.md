@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81F.** Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design.
+**Current assignment — Note 81G.** Test the early store reading as a predictor with only two final qubit settings.
 
 ## Current assessment
 
@@ -375,14 +375,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81E |
+| Criterion | Assessment after 81F |
 |---|---|
-| Proof | [81E](LocalExchange/rimwords.md) No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
-| Simplicity | Closely spaced axes agree often. Separated axes reveal a correlation with a rare sign. |
-| Measurable distinction | [Design](LocalExchange/rimwords-protocol.md) and [simulations](LocalExchange/rimwords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81F](LocalExchange/splitfilter.md) A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. |
+| Simplicity | Counting occupied stores avoids most angular searches. |
+| Measurable distinction | [Design](LocalExchange/splitfilter-protocol.md) and [simulations](LocalExchange/splitfilter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Removing rare bits arbitrarily on a radius gives a false witness. At least three unequal splits would be needed for four choices.
+**Current limit.** Four arbitrary axes remain open. The bound concerns a payment model.
 
 ## Progress
 
@@ -1826,8 +1826,9 @@
 | [81C](LocalExchange/smallmenu.md) | What is the smallest number of axes forcing a mean reserve above one? | Three settings cost at most .959375 under some wiring. A rationally certified five-setting example costs 1.012225 on average even for the best wiring. |
 | [81D](LocalExchange/paircuts.md) | Do the six pair overlaps suffice to bound four genuine analyzer settings? | A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness. |
 | [81E](LocalExchange/rimwords.md) | Which four-setting cases can be excluded without computing all six angles? | No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
-| [81F](#from-a-wave-to-a-detector-record) | Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design. | Next |
-| [81G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81F](LocalExchange/splitfilter.md) | Which four-setting proposals fail using the split fractions alone? | A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. |
+| [81G](#from-a-wave-to-a-detector-record) | Test the early store reading as a predictor with only two final qubit settings. | Next |
+| [81H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7340,7 +7341,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81E.** Closely spaced axes agree often. Separated axes reveal a correlation with a rare sign.
 
-**Next assignment, 81F.** Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design.
+**Decision 1389, 1 January 2027.** [81F](LocalExchange/splitfilter.md) A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. Four arbitrary axes remain open. The bound concerns a payment model.
+
+**Simplicity check after 81F.** Counting occupied stores avoids most angular searches.
+
+**Next assignment, 81G.** Test the early store reading as a predictor with only two final qubit settings.
 
 ## Define what light could minimize
 
@@ -10321,6 +10326,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81D · Reconstruct a menu from pairs](LocalExchange/paircuts.md)** A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness.
 
 **[81E · Two balanced directions rule out a four-setting test](LocalExchange/rimwords.md)** No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check.
+
+**[81F · How far can four questions go?](LocalExchange/splitfilter.md)** A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring.
 
 ## Decide what survives
 
