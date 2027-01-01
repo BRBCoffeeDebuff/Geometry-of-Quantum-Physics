@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75P.** Remove the spectral cutoff. Test a constant drive with only a bound on the energy standard deviation.
+**Current assignment — Note 75Q.** Replace the variance calibration by finitely many measured overlaps. Check whether an unknown time origin or invisible high frequencies defeat the test.
 
 ## Current assessment
 
@@ -248,14 +248,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75O |
+| Criterion | Assessment after 75P |
 |---|---|
-| Proof | [75O](LocalExchange/staticturn.md) A single constant generator of scaled spectral width two scores at most .2925, regardless of the number of hidden modes. Four programmed rotations score .6000. |
-| Simplicity | Smooth interpolation gives the exclusion using only endpoint means and a bandwidth guarantee. |
-| Measurable distinction | [Design](LocalExchange/staticturn-protocol.md) and [simulations](LocalExchange/staticturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75P](LocalExchange/rmsclock.md) One fixed drive gives a score at most .381 at unit mean variance and perfect endpoints. An explicit broad-spectrum example reaches .36384. Copying .6000 would require at least 1.39388 units of variance. |
+| Simplicity | A five-time matrix removes the cutoff and the per-launch speed assumption. It costs more algebra than the interpolation proof. |
+| Measurable distinction | [Design](LocalExchange/rmsclock-protocol.md) and [simulations](LocalExchange/rmsclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The upper bound is conservative and needs the full occupied frequency range, including an internal clock.
+**Current limit.** The second moment still needs independent calibration of its high-frequency tail. No energy dissipation or universal quantum follows.
 
 ## Progress
 
@@ -1553,8 +1553,9 @@
 | [75M](LocalExchange/thirdclock.md) | Can three interrupted measurements separate a speed-limited pure signal from one coupled to a partner? | A three-setting score is at most 0.4243 for arbitrary pure two-mode trajectories under the prescribed segment caps. A four-mode unitary reaches 0.6000 at the same maximum ray speed. |
 | [75N](LocalExchange/middlepurity.md) | How much hidden mixing must the three visible readings imply? | Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state. |
 | [75O](LocalExchange/staticturn.md) | Could one constant drive replace all four rotations? | A single constant generator of scaled spectral width two scores at most .2925, regardless of the number of hidden modes. Four programmed rotations score .6000. |
-| [75P](#from-a-wave-to-a-detector-record) | Remove the spectral cutoff. Test a constant drive with only a bound on the energy standard deviation. | Next |
-| [75Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75P](LocalExchange/rmsclock.md) | Does a limit on energy spread suffice for one fixed drive? | One fixed drive gives a score at most .381 at unit mean variance and perfect endpoints. An explicit broad-spectrum example reaches .36384. Copying .6000 would require at least 1.39388 units of variance. |
+| [75Q](#from-a-wave-to-a-detector-record) | Replace the variance calibration by finitely many measured overlaps. Check whether an unknown time origin or invisible high frequencies defeat the test. | Next |
+| [75R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6483,7 +6484,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75O.** Smooth interpolation gives the exclusion using only endpoint means and a bandwidth guarantee.
 
-**Next assignment, 75P.** Remove the spectral cutoff. Test a constant drive with only a bound on the energy standard deviation.
+**Decision 1243, 1 January 2027.** [75P](LocalExchange/rmsclock.md) One fixed drive gives a score at most .381 at unit mean variance and perfect endpoints. An explicit broad-spectrum example reaches .36384. Copying .6000 would require at least 1.39388 units of variance. The second moment still needs independent calibration of its high-frequency tail. No energy dissipation or universal quantum follows.
+
+**Simplicity check after 75P.** A five-time matrix removes the cutoff and the per-launch speed assumption. It costs more algebra than the interpolation proof.
+
+**Next assignment, 75Q.** Replace the variance calibration by finitely many measured overlaps. Check whether an unknown time origin or invisible high frequencies defeat the test.
 
 ## Define what light could minimize
 
@@ -9172,6 +9177,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75N · How pure can the middle signal be?](LocalExchange/middlepurity.md)** Three visible means sharply bound the average purity on individual paths with calibrated speeds and endpoints. A random partner basis hides all entanglement in the averaged state.
 
 **[75O · Can one steady drive replace the four rotations?](LocalExchange/staticturn.md)** A single constant generator of scaled spectral width two scores at most .2925, regardless of the number of hidden modes. Four programmed rotations score .6000.
+
+**[75P · What spread of energies must a hidden clock allow?](LocalExchange/rmsclock.md)** One fixed drive gives a score at most .381 at unit mean variance and perfect endpoints. An explicit broad-spectrum example reaches .36384. Copying .6000 would require at least 1.39388 units of variance.
 
 ## Decide what survives
 
