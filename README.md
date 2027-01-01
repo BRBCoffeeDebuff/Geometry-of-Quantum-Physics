@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Perfect guesses at the correct rates](LocalExchange/raterestriction.md) The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A clue in the wave](LocalExchange/a-clue-in-the-wave.md) [Pulse shapes](LocalExchange/targettime.md) can reveal the preparation even at equal travel times. [Four ports](LocalExchange/raterestriction.md) attain the exact overlap limit with the requested target rates.
+
 [What would an early clue tell us?](LocalExchange/an-early-clue.md) The [energy reading](LocalExchange/priceofchoice.md) can be a prediction. [One target and four checks](LocalExchange/oneblind.md) test its accuracy with an arbitrary receiver.
 
 [How many questions test the stores?](LocalExchange/how-many-questions.md) [Five choices](LocalExchange/smallmenu.md) suffice. [Two balanced directions](LocalExchange/rimwords.md) exclude a large class of four-question proposals.

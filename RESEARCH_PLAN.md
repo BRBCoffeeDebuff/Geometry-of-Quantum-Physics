@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81H | What would advance the explanation |
+| Link in the argument | What survived through 81K | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -87,14 +87,17 @@
 | Readiness across planes | [Free directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average. Twelve settings give a test without any hard cap. | Find the smallest experiment. Check the actual supply and setting independence. |
 | A small experiment | [Five choices](LocalExchange/smallmenu.md) force more than one spare pulse on average. [Three never do, nor four with two balanced choices](LocalExchange/rimwords.md). | Test the remaining four-direction case and compare the cost of stricter calibration with larger menus. |
 | A private preparation | [The exact calibration cost](LocalExchange/oneblind.md) limits a recorded prediction without trusting the receiver. [The stores](LocalExchange/priceofchoice.md) provide one concrete predictor. | Quantify what an extra input label, such as a weak timing difference, could explain. |
+| A clue in the wave | [Pulse overlap](LocalExchange/targettime.md) controls prediction errors. [The exact ceiling with correct rates](LocalExchange/raterestriction.md) is 83.1554% under perfect calibration and prediction. | Keep one spare pulse on all launches. Use the [finite-error comparison](LocalExchange/separateprobes.md) for imperfect data. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81H.** Prioritize [the early record test](LocalExchange/an-early-clue.md). Two right-angle questions and private incoming qubits give a sharp prediction tradeoff even with a completely general receiver. Calibrate side modes before interpreting it. Neither a new action scale nor a spacetime path follows.
+**Decision after 81K.** The [temporal-mode guide](LocalExchange/a-clue-in-the-wave.md) separates a hidden extra input from a change of travel time. An explicit quantum mixer reproduces the target reserve record and the desired frequencies while requiring excess stores on some probes. Compare the same physical budget on every preparation.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[A clue in the wave](LocalExchange/a-clue-in-the-wave.md) [Pulse shapes](LocalExchange/targettime.md) can reveal the preparation even at equal travel times. [Four ports](LocalExchange/raterestriction.md) attain the exact overlap limit with the requested target rates.
 
 [What would an early clue tell us?](LocalExchange/an-early-clue.md) The [energy reading](LocalExchange/priceofchoice.md) can be a prediction. [One target and four checks](LocalExchange/oneblind.md) test its accuracy with an arbitrary receiver.
 
