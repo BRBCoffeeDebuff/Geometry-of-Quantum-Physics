@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72Q.** Screen a bounded four-displacement loop as a test of the shared gain, including phase wrapping, scale choice and classical alternatives.
+**Current assignment — Note 72R.** Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action.
 
 ## Current assessment
 
@@ -207,14 +207,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72P |
+| Criterion | Assessment after 72Q |
 |---|---|
-| Proof | [72P](LocalExchange/scaleangle.md) A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability. |
-| Simplicity | The covariance route needs no estimate of the angle between complete algebras. A distance bound for traveling waves omits the shared component. |
-| Measurable distinction | [Design](LocalExchange/scaleangle-protocol.md) and [simulations](LocalExchange/scaleangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72Q](LocalExchange/areatest.md) One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. |
+| Simplicity | A single reference replaces a scan for this positive-gain test. The proof uses only the deficit below the calibrated mean. |
+| Measurable distinction | [Design](LocalExchange/areatest-protocol.md) and [simulations](LocalExchange/areatest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact locality does not quantify calibration. The numerical test is of signs, without a verified field instrument.
+**Current limit.** The controlled displacement law and phase units are inputs. Ordinary wave interference gives the same intensity.
 
 ## Progress
 
@@ -1435,8 +1435,9 @@
 | [72N](LocalExchange/tworegions.md) | Can two independently preparable regions recover the same fluctuating scale? | Two fixed regions cannot read a common varying label with vanishing error in a faithful vacuum admitting a normal product of its marginals. Applying this to readable Gaussian packets fixes the normalized gain. |
 | [72O](LocalExchange/commonvector.md) | Do two laboratories need infinitely many sharp readings to fix the shared gain? | If the two local algebras have only scalars in common, vacuum-vector calibration of one field bracket in each forces the relative gain to be constant. A different proof uses cross moments at unequal batch sizes. |
 | [72P](LocalExchange/scaleangle.md) | How stable is the conclusion when the two local calibrations have error? | A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability. |
-| [72Q](#from-a-wave-to-a-detector-record) | Screen a bounded four-displacement loop as a test of the shared gain, including phase wrapping, scale choice and classical alternatives. | Next |
-| [72R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72Q](LocalExchange/areatest.md) | Can one closed phase loop bound the spread of a positive gain? | One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. |
+| [72R](#from-a-wave-to-a-detector-record) | Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action. | Next |
+| [72S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6054,7 +6055,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72P.** The covariance route needs no estimate of the angle between complete algebras. A distance bound for traveling waves omits the shared component.
 
-**Next assignment, 72Q.** Screen a bounded four-displacement loop as a test of the shared gain, including phase wrapping, scale choice and classical alternatives.
+**Decision 1166, 1 January 2027.** [72Q](LocalExchange/areatest.md) One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. The controlled displacement law and phase units are inputs. Ordinary wave interference gives the same intensity.
+
+**Simplicity check after 72Q.** A single reference replaces a scan for this positive-gain test. The proof uses only the deficit below the calibrated mean.
+
+**Next assignment, 72R.** Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action.
 
 ## Define what light could minimize
 
@@ -8589,6 +8594,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72O · Two wave components in each laboratory](LocalExchange/commonvector.md)** If the two local algebras have only scalars in common, vacuum-vector calibration of one field bracket in each forces the relative gain to be constant. A different proof uses cross moments at unequal batch sizes.
 
 **[72P · When an angle controls calibration](LocalExchange/scaleangle.md)** A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability.
+
+**[72Q · What one calibrated phase can tell us](LocalExchange/areatest.md)** One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability.
 
 ## Decide what survives
 
