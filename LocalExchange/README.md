@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Two readings, one total](two-readings-one-total.md)**
+**[New guide · What one meter can keep](what-one-meter-keeps.md)**
+
+[82L](fringesum.md) tests the control fringe. [82M](trinecost.md) gives a sharp bound for two modes. [82N](phasecircle.md) resolves the three-phase threshold for a coherent oscillator.
+
+**[Previous guide · Two readings, one total](two-readings-one-total.md)**
 
 [82I](equalchange.md) bounds the cost of unequal sizes. [82J](noisysum.md) and [82K](justadd.md) trade a blank flag for a bounded meter error and compare only illuminated settings.
 
@@ -461,6 +465,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 82O** · Close the gap for weak coherent triples by optimizing cyclic output rows and finding a matching lower bound.
 
 ## Replay
+
+**1 January 2027 check through 82N.** From the [82K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ca72710cff56de929971e1686afb781c8fd53605) through [82N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/97a304545aa155267b0043c0bddf75f67f27ce85), a fresh replay of all three programs reproduced 12 tables and 3 figures byte for byte. [Guide](what-one-meter-keeps.md).
 
 **1 January 2027 check through 82K.** From the [82H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/23e08d69eede8a9dcc6dff3d32c79e992f8bc785) through [82K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7391e961f5c022a24e62518bccab5020714d8584), an isolated replay of all three programs reproduced 14 tables and 3 figures byte for byte. [Guide](two-readings-one-total.md).
 

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
+
 [Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.
 
 [What a sum reveals](LocalExchange/what-a-sum-reveals.md) compares [long trains](LocalExchange/traincontrast.md), [two brightness settings](LocalExchange/brightpair.md) and [several hidden sizes](LocalExchange/hiddencount.md).

@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 82K | What would advance the explanation |
+| Link in the argument | What survived through 82N | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -96,14 +96,17 @@
 | One reference splitter | [Equal paths](LocalExchange/oneturntwice.md) plus scalar reuse and noise ordering determine amounts and allocation. [A contraction](LocalExchange/threefractions.md) transfers the result. | [A continuous weak sector](LocalExchange/widthofastep.md) evades every test confined to a finite ladder. Explain the noise at weak inputs. |
 | Brightness and action | [Adding trains](LocalExchange/traincontrast.md) restates the noise condition. [Two brightnesses](LocalExchange/brightpair.md) and ordered information force Poisson steps. | [Different sizes](LocalExchange/hiddencount.md) can encode a count. Seek a geometric test on typical pulses. |
 | Finite precision and counting | [Ordinary addition](LocalExchange/justadd.md) suffices under bounded error and a zero lower edge. [Two amplitude changes](LocalExchange/equalchange.md) give a quantitative bound if blanks are known. | Derive the information equality or measure a failure. The step can still vary with frequency and apparatus. |
+| Recording wave geometry | [A fringe](LocalExchange/fringesum.md) bounds the amount overlap. [Three phases](LocalExchange/trinecost.md) give a sharp two-mode optimum. A [full phase circle](LocalExchange/phasecircle.md) cannot be preserved by one meter. | Close the weak three-phase loss bound. Derive a physically justified meter for a selected family. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 82K.** [Two independent readings](LocalExchange/two-readings-one-total.md) give a conditional test for a common Poisson payment at finite resolution. Seek an optical reason for preserving brightness information when the readings are added. Keep the [shifted Gaussian failure](LocalExchange/justadd.md) separate from evidence about fundamental physics.
+**Decision after 82N.** [One meter](LocalExchange/what-one-meter-keeps.md) can preserve some selected comparisons. Retire a universal equality of measured and wave overlaps. Keep the [three-phase bound](LocalExchange/phasecircle.md) as a constraint on actual records. The control fringe alone leaves payment sizes open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
 
 [Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.
 

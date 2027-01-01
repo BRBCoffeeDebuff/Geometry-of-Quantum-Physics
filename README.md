@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three coherent phases and a whole circle](LocalExchange/phasecircle.md) Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
+
 [Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.
 
 [What a sum reveals](LocalExchange/what-a-sum-reveals.md) compares [long trains](LocalExchange/traincontrast.md), [two brightness settings](LocalExchange/brightpair.md) and [several hidden sizes](LocalExchange/hiddencount.md).
