@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What does dimming tell us that phase misses?](dimming-the-light.md)**
+**[New guide · Does the meter remember the path?](what-the-meter-sees.md)**
+
+[77P](turnbefore.md) removes path sensitivity by uniform mixing. [77Q](finiteaxes.md) tests two resolved intensities. [77R](sortrays.md) cuts the list of combined settings by 64.
+
+**[Previous guide · What does dimming tell us that phase misses?](dimming-the-light.md)**
 
 [77K](fringeandblank.md) and [77L](oddprofile.md) give the exact sign-flip boundary. [77M](pairturn.md) and [77N](twolevels.md) test a quarter-turn. [77O](halfsum.md) reproduces the complete pair fringe with a threshold and tests it by dimming the total.
 
@@ -297,6 +301,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77S** · Return to the energy of one record. Test whether resolving the wave arrival history and fixing its action can force a physical count without adding a microscopic detector law.
 
 ## Replay
+
+**1 January 2027 check through 77R.** From the [77O guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4d94c824eb5b875148f7e4479c24e14813349cb6) through [77R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5238824883af96bb26515fbda3d9154a56b1fa0d), isolated replays of three programs reproduced 15 tables and three figures byte for byte. Together with previous passes this covers 1,868 tables and 461 figures at this directory level. The [independent verifier](checks/sortrays_check.py) passed all 1,572,864 shifted cells. [Guide](what-the-meter-sees.md) · [Control list](sortrays-data.csv).
 
 **1 January 2027 check through 77O.** From the [77J guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f87baef5fd5192c99a0f5e84577a233c61366df) through [77O](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e3134d64da3d1d5e247519c9b46130724ba731d5), isolated replays of five programs reproduced 25 tables and five figures byte for byte. Together with previous passes this covers 1,853 tables and 458 figures at this directory level. [Guide](dimming-the-light.md) · [Independent phase integral](oddprofile-checks.csv) · [Full fringe](halfsum-fringe.csv) · [Optical control](halfsum-data.csv).
 

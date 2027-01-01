@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Does the meter remember the path?](LocalExchange/what-the-meter-sees.md) A [peak threshold](LocalExchange/turnbefore.md) can defeat a brightness test. [Sorted intensities](LocalExchange/sortrays.md) yield a finite two-mode comparison.
+
 [What does dimming tell us that phase misses?](LocalExchange/dimming-the-light.md) A [threshold wave](LocalExchange/halfsum.md) can match the whole pair fringe. The [entanglement test](LocalExchange/oddprofile.md) requires a trusted analyzer.
 
 [Can one meter see a split?](LocalExchange/one-meter-two-ports.md) [One analog reading](LocalExchange/singlemeter.md) per trial can reveal genuine sharing. [A binary detector](LocalExchange/blankchoice.md) can be fooled by one interfering photon.
