@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two switches and a blinded meter](LocalExchange/blankchoice.md) Two fair switches give exactly 50% correct parity guesses if at most one port is occupied and changing the empty port has no effect. One interfering photon can imitate a split at 62.5%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can one meter see a split?](LocalExchange/one-meter-two-ports.md) [One analog reading](LocalExchange/singlemeter.md) per trial can reveal genuine sharing. [A binary detector](LocalExchange/blankchoice.md) can be fooled by one interfering photon.
+
 [Does it matter when the waves mix?](LocalExchange/mix-first-or-last.md) Two circuit orders can reveal [hidden nonlinear behavior](LocalExchange/changeorder.md) or bound [how well passive optics fits a quantum device](LocalExchange/unknownunitary.md).
 
 [Why measure phase to check a transfer?](LocalExchange/why-the-phase-matters.md) One phase measurement predicts [how to adjust a wave](LocalExchange/twoderivatives.md). [Two settings](LocalExchange/endpowers.md) can bound the error between them for one fixed coupling. Switching the coupling defeats the test.

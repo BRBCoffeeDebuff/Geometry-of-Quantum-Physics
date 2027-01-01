@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Does it matter when the waves mix?](mix-first-or-last.md)**
+**[New guide · Can one meter see a split?](one-meter-two-ports.md)**
+
+[77F](threescores.md) tests a common increment. [77G](randomgroup.md) and [77H](halfarray.md) change how much of an array to read. [77I](singlemeter.md) and [77J](blankchoice.md) return to the original two-port obstruction.
+
+**[Previous guide · Does it matter when the waves mix?](mix-first-or-last.md)**
 
 [77D](changeorder.md) compares mixing before and after identical devices. [77E](unknownunitary.md) tests an unknown quantum device across photon numbers.
 
@@ -289,6 +293,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77K** · Ask if a phase scan and a single binary meter together exclude an ordinary fluctuating classical pulse without assuming a fixed intensity.
 
 ## Replay
+
+**1 January 2027 check through 77J.** From the [77E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/13f185c054293dd7293942100f15a32d5fe6639a) through [77J](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c61236e8a1f6f30e2a7ba6b510f0ca54fc50269d), isolated replays of five programs reproduced 24 tables and five figures byte for byte. Together with previous passes this covers 1,828 tables and 453 figures at this directory level. The separate [sweep check](checks/singlemeter_archive.py) reproduced [its table](checks/singlemeter-archive.csv) byte for byte. [Guide](one-meter-two-ports.md) · [Independent optical sum](blankchoice-checks.csv).
 
 **1 January 2027 check through 77E.** From the [77C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e487be5be6a72e09c27cc7f5508b0f38031ee270) through [77E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5d4d523fece435fec3d37535b78696a698b2feca), isolated replays of two programs reproduced nine tables and two figures byte for byte. Together with previous passes this covers 1,804 tables and 448 figures at this directory level. [Guide](mix-first-or-last.md) · [Order comparison](changeorder-data.csv) · [Three predictions](changeorder-kerr.csv) · [Unknown device](unknownunitary-data.csv).
 
