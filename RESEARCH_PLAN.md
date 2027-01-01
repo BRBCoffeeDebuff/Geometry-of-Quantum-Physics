@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82G.** Test whether reversible mixing of temporal modes preserves the independence needed for the train argument.
+**Current assignment — Note 82H.** Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order.
 
 ## Current assessment
 
@@ -399,14 +399,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82F |
+| Criterion | Assessment after 82G |
 |---|---|
-| Proof | [82F](LocalExchange/traincontrast.md) One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. |
-| Simplicity | Reading only totals gives a simple diagnostic. Combining trains supplies no physical reason for the order. |
-| Measurable distinction | [Design](LocalExchange/traincontrast-protocol.md) and [simulations](LocalExchange/traincontrast-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82G](LocalExchange/brightpair.md) For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap. |
+| Simplicity | Two source settings replace sharp input preparations. The condition on brightness information is strong and must hold in rare tails. |
+| Measurable distinction | [Design](LocalExchange/brightpair-protocol.md) and [simulations](LocalExchange/brightpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Independent responses and comparable sharp preparations are extra assumptions. Even complete histograms of long sums can hide a changed single-pulse law.
+**Current limit.** A programmed counter also passes. No numerical action unit or independent physical reason for this information rule follows.
 
 ## Progress
 
@@ -1877,8 +1877,9 @@
 | [82D](LocalExchange/threefractions.md) | Can one reference splitter determine the laws at other angles? | One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound. |
 | [82E](LocalExchange/widthofastep.md) | How wide can the apparent action levels be when the two paths almost match? | Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
 | [82F](LocalExchange/traincontrast.md) | Does forgetting the temporal preparation explain noise proportional to action? | One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise. |
-| [82G](#from-a-wave-to-a-detector-record) | Test whether reversible mixing of temporal modes preserves the independence needed for the train argument. | Next |
-| [82H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82G](LocalExchange/brightpair.md) | Can two brightness settings force a common step without sharp inputs? | For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap. |
+| [82H](#from-a-wave-to-a-detector-record) | Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order. | Next |
+| [82I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7499,7 +7500,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82F.** Reading only totals gives a simple diagnostic. Combining trains supplies no physical reason for the order.
 
-**Next assignment, 82G.** Test whether reversible mixing of temporal modes preserves the independence needed for the train argument.
+**Decision 1416, 1 January 2027.** [82G](LocalExchange/brightpair.md) For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap. A programmed counter also passes. No numerical action unit or independent physical reason for this information rule follows.
+
+**Simplicity check after 82G.** Two source settings replace sharp input preparations. The condition on brightness information is strong and must hold in rare tails.
+
+**Next assignment, 82H.** Classify what remains under brightness sufficiency alone and ask whether an optical comparison can enforce the missing order.
 
 ## Define what light could minimize
 
@@ -10534,6 +10539,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82E · How wide can an action step be?](LocalExchange/widthofastep.md)** Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises.
 
 **[82F · What long trains forget](LocalExchange/traincontrast.md)** One bounded contrast compares noise per action across nearly equal trains, including incommensurate sizes. Its limiting order is exactly the old noise premise.
+
+**[82G · Two brightnesses and a common amount](LocalExchange/brightpair.md)** For arbitrary nonnegative readings, independent addition under brightness doubling, overlap and an ordered two-reading likelihood force a Poisson count in a single step. The proof derives the vacuum atom and the gap.
 
 ## Decide what survives
 
