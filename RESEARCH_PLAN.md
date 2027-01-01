@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81K.** Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration.
+**Current assignment — Note 81L.** Impose one spare pulse on the probes too and check whether the same sharp bound survives.
 
 ## Current assessment
 
@@ -378,14 +378,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81J |
+| Criterion | Assessment after 81K |
 |---|---|
-| Proof | [81J](LocalExchange/separateprobes.md) The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. |
-| Simplicity | Three angles suffice for a bound without reconstructing four input modes. |
-| Measurable distinction | [Design](LocalExchange/separateprobes-protocol.md) and [simulations](LocalExchange/separateprobes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81K](LocalExchange/raterestriction.md) The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it. |
+| Simplicity | Combining the two rare calibration signals excludes a false optimum. Geometry fixes an overlap cost, given the qubit and a readout. |
+| Measurable distinction | [Design](LocalExchange/raterestriction-protocol.md) and [simulations](LocalExchange/raterestriction-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A shared mode cannot attain this threshold. The fixed-rate optimum is not established.
+**Current limit.** The construction matches the target reserve law but needs excess reserves on some calibration launches. No finite-error claim at this sharper threshold.
 
 ## Progress
 
@@ -1834,8 +1834,9 @@
 | [81H](LocalExchange/oneblind.md) | Can an untested input direction hide incompatible measurements? | One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. |
 | [81I](LocalExchange/targettime.md) | How much can an arrival-time clue change the prediction test? | At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors. |
 | [81J](LocalExchange/separateprobes.md) | How similar can four different checks look to the target? | The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%. |
-| [81K](#from-a-wave-to-a-detector-record) | Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration. | Next |
-| [81L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81K](LocalExchange/raterestriction.md) | How much waveform similarity survives the correct target rates? | The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it. |
+| [81L](#from-a-wave-to-a-detector-record) | Impose one spare pulse on the probes too and check whether the same sharp bound survives. | Next |
+| [81M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7368,7 +7369,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81J.** Three angles suffice for a bound without reconstructing four input modes.
 
-**Next assignment, 81K.** Impose the target rates before optimizing mode similarity. Allow a suboptimal virtual calibration.
+**Decision 1394, 1 January 2027.** [81K](LocalExchange/raterestriction.md) The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it. The construction matches the target reserve law but needs excess reserves on some calibration launches. No finite-error claim at this sharper threshold.
+
+**Simplicity check after 81K.** Combining the two rare calibration signals excludes a false optimum. Geometry fixes an overlap cost, given the qubit and a readout.
+
+**Next assignment, 81L.** Impose one spare pulse on the probes too and check whether the same sharp bound survives.
 
 ## Define what light could minimize
 
@@ -10359,6 +10364,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81I · What a timing clue changes](LocalExchange/targettime.md)** At perfect calibration, the least target error is 14.645% times the weight in the probe mode support. A separate coincidence test gives a conservative bound with errors.
 
 **[81J · Passing every check at the wrong frequency](LocalExchange/separateprobes.md)** The mean overlap threshold 85.355% is attainable with perfect predictions and calibrations. At the threshold every receiver gives 25% on target instead of 14.645%.
+
+**[81K · Perfect guesses at the correct rates](LocalExchange/raterestriction.md)** The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it.
 
 ## Decide what survives
 
