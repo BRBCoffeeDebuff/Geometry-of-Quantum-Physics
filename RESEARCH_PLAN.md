@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79A.** Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail.
+**Current assignment — Note 79B.** Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish.
 
 ## Current assessment
 
@@ -320,14 +320,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78Z |
+| Criterion | Assessment after 79A |
 |---|---|
-| Proof | [78Z](LocalExchange/finitemeter.md) Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
-| Simplicity | The short explanation is a failure of inference. Even more calibration bins cannot replace an independent limit on what a receiver resolves. |
-| Measurable distinction | [Design](LocalExchange/finitemeter-protocol.md) and [simulations](LocalExchange/finitemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79A](LocalExchange/closepulse.md) Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. |
+| Simplicity | Two intensity samples explain the failure. The equal-coherence mixture uses the smallest common auxiliary fraction for this pair. |
+| Measurable distinction | [Design](LocalExchange/closepulse-protocol.md) and [simulations](LocalExchange/closepulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This concerns bounded single-launch calibration averages, unrestricted precision and an unverified classical input. It does not copy every timestamp or explain a fixed action.
+**Current limit.** Equal mean coherence need not give equal readings. Pooled agreement does not bind each hidden reader, and a strictly band-limited pulse has long tails.
 
 ## Progress
 
@@ -1714,8 +1714,9 @@
 | [78X](LocalExchange/privateerror.md) | What if both private paths also have unequal travel times? | The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
 | [78Y](LocalExchange/delaymenu.md) | Can a finite delay menu hide the route? | For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
 | [78Z](LocalExchange/finitemeter.md) | Can finite clock calibration certify the timing assumption? | Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
-| [79A](#from-a-wave-to-a-detector-record) | Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail. | Next |
-| [79B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79A](LocalExchange/closepulse.md) | Does limited bandwidth force similar readings for close pulses? | Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. |
+| [79B](#from-a-wave-to-a-detector-record) | Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish. | Next |
+| [79C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7000,7 +7001,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78Z.** The short explanation is a failure of inference. Even more calibration bins cannot replace an independent limit on what a receiver resolves.
 
-**Next assignment, 79A.** Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail.
+**Decision 1332, 1 January 2027.** [79A](LocalExchange/closepulse.md) Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. Equal mean coherence need not give equal readings. Pooled agreement does not bind each hidden reader, and a strictly band-limited pulse has long tails.
+
+**Simplicity check after 79A.** Two intensity samples explain the failure. The equal-coherence mixture uses the smallest common auxiliary fraction for this pair.
+
+**Next assignment, 79B.** Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish.
 
 ## Define what light could minimize
 
@@ -9867,6 +9872,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78Y · A finite menu of delays](LocalExchange/delaymenu.md)** For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison.
 
 **[78Z · When a calibrated clock gives the setting away](LocalExchange/finitemeter.md)** Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks.
+
+**[79A · Two close pulses and one detector](LocalExchange/closepulse.md)** Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair.
 
 ## Decide what survives
 
