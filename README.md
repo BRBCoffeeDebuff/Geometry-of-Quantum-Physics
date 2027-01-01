@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A two-photon probe bounds single-photon certainty](LocalExchange/secondprobe.md) An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
+
 [What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)
 
 [Choosing before the pulse ends](LocalExchange/a-choice-before-the-end.md) A [chord and a triangle](LocalExchange/thresholdcurve.md) explain what the early device can keep. [A variance](LocalExchange/memoryprice.md) measures what it loses.

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
+
 [What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)
 
 [Choosing before the pulse ends](LocalExchange/a-choice-before-the-end.md) A [chord and a triangle](LocalExchange/thresholdcurve.md) explain what the early device can keep. [A variance](LocalExchange/memoryprice.md) measures what it loses.

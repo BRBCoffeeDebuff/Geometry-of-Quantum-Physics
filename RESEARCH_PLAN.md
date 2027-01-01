@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 83E | What would advance the explanation |
+| Link in the argument | What survived through 83J | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -103,14 +103,17 @@
 | The price of forgetting | [The best final reading](LocalExchange/fullpulse.md) reduces the penalty at reference mean 64 to 2.78 wrong exclusions per million. | Check the leading asymptotic error with a qubit. |
 | Choosing before the pulse ends | [The shifted design](LocalExchange/shiftedtarget.md) meets a [matching lower bound](LocalExchange/memoryprice.md) at leading order. The exact-threshold promise changes the answer. | Check what coherence between different counts supplies and distinguish it from a physical derivation of counting. |
 | What counting erases | [Adjacent allocations](LocalExchange/twonumbers.md) can interfere. [A complete qubit instrument](LocalExchange/neighborchain.md) beats the bound for reading early number in a restricted limit. | Derive a physical distinction between integer action and an integer difference around a hidden offset. |
+| A turn and a photon | [The waveform](LocalExchange/turngain.md) fixes a gain coefficient. [Crossing amplitudes](LocalExchange/turnnoise.md) fix minimum mean emission. [Two photons](LocalExchange/secondprobe.md) bound single-count certainty. | Justify the quantum action scale and distinguish the mean response from the probabilities of a durable record. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 83E.** [Preserving phase across neighboring photon counts](LocalExchange/what-counting-erases.md) can lower the previously proved memory cost. That construction assumes discrete charges. Return to the physical status of the action step, distinguishing observed phase differences from an absolute count.
+**Decision after 83J.** [One turn](LocalExchange/a-turn-and-a-photon.md) can force a mean under calibrated bosonic assumptions. Two devices can agree on all mean fields and differ sharply on individual counts. Use an independent two-photon probe to bound that ambiguity and test the missing control on high outputs.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
 
 [What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)
 
