@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One more random sign protects the comparison](LocalExchange/masklocal.md) A common random reversal hides the target from every one of the eight switches. Arbitrary local wave shapes then allow at most twelve of sixteen checks when one path could pay for a mark. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What one switch can know](LocalExchange/one-coin-eight-paths.md) [Separate receivers](LocalExchange/pathcheck.md) remove the clock. A [random target](LocalExchange/randomsum.md) and [one common sign](LocalExchange/masklocal.md) let the switches change the wave shape.
+
 [Can the light hide a burst?](LocalExchange/can-bursts-hide.md) A [flat average](LocalExchange/eightparts.md) can hide every payment. A random interference check can expose bursts, within [specific delay and loss limits](LocalExchange/slotguard.md).
 
 [How much action can a flash borrow?](LocalExchange/paying-for-a-flash.md) [Extended payments](LocalExchange/paymentwindow.md) can overturn an instantaneous test. [Both timestamps](LocalExchange/spillpair.md) constrain even a meter that discards surplus.

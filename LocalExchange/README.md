@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the light hide a burst?](can-bursts-hide.md)**
+**[New guide · What one switch can know](one-coin-eight-paths.md)**
+
+[77W](pathcheck.md) replaces timing by separate paths. [77X](randomsum.md) allows an unknown fixed mixer. [77Y](masklocal.md) hides the target from each individual switch even with shape changes.
+
+**[Previous guide · Can the light hide a burst?](can-bursts-hide.md)**
 
 [77U](eightparts.md) gives an eight-slot interference check and a burst counterexample. [77V](slotguard.md) quantifies the delay guard and the effect of loss.
 
@@ -309,6 +313,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77Z** · Can the experiment avoid measuring tiny residual action without assuming a fixed input budget? Revisit the finite range counterexamples and try a reciprocal use of the same receivers.
 
 ## Replay
+
+**1 January 2027 check through 77Y.** From the [77V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/80fdfc3dabd151072ab153a3b06eb6b5cbd4701d) through [77Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8b359c648d0606febba00b7352a0cb75ce68d146), three isolated replays reproduced 18 tables and three figures byte for byte. Together with previous passes this covers 1,907 tables and 468 figures at this directory level. [Guide](one-coin-eight-paths.md) · [Sharp example](randomsum-example.csv) · [Two-shape counterexample](masklocal-data.csv).
 
 **1 January 2027 check through 77V.** From the [77T guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fcdb5d72cbbd287ec32bcea5f9a5fcb77d9d26b5) through [77V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7421f5511afea70646d061e1d8d71a16a27828d3), two isolated replays reproduced ten tables and two figures byte for byte. Together with previous passes this covers 1,889 tables and 465 figures at this directory level. [Guide](can-bursts-hide.md) · [Hidden bursts](eightparts-bursts.csv) · [Shifted pulses](slotguard-mesh.csv).
 
