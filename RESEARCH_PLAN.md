@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76C.** Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations.
+**Current assignment — Note 76D.** Test whether a finite reused store can hide variable deposits across many independent identical pulses. Bound the delay before correlations appear.
 
 ## Current assessment
 
@@ -254,14 +254,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76B |
+| Criterion | Assessment after 76C |
 |---|---|
-| Proof | [76B](LocalExchange/tworulers.md) Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. |
-| Simplicity | Two rotating directions give the calibration limit. Independent energy and time standards still carry the units. |
-| Measurable distinction | [Design](LocalExchange/tworulers-protocol.md) and [simulations](LocalExchange/tworulers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76C](LocalExchange/samebath.md) Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary. |
+| Simplicity | A squared change of one thermal weight replaces reversal. It still needs an independently known input energy and a complete balance. |
+| Measurable distinction | [Design](LocalExchange/samebath-protocol.md) and [simulations](LocalExchange/samebath-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Inferring a conversion under an exact law leaves its physical origin open. Small deposits and sparse times can make the fit uninformative.
+**Current limit.** An unchanged marginal can hide correlations. Unobserved light or work can carry the missing energy.
 
 ## Progress
 
@@ -1572,8 +1572,9 @@
 | [75Z](LocalExchange/spectralmatch.md) | Can three filtered preparations test an amount per spectral component? | Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference. |
 | [76A](LocalExchange/phasedates.md) | How much launch timing can survive a measured energy match? | At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount. |
 | [76B](LocalExchange/tworulers.md) | Can the same delay experiment fit two different units of action? | Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine. |
-| [76C](#from-a-wave-to-a-detector-record) | Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations. | Next |
-| [76D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76C](LocalExchange/samebath.md) | If the rest of a receiver returns to its initial state, where did the energy go? | Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary. |
+| [76D](#from-a-wave-to-a-detector-record) | Test whether a finite reused store can hide variable deposits across many independent identical pulses. Bound the delay before correlations appear. | Next |
+| [76E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6554,7 +6555,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76B.** Two rotating directions give the calibration limit. Independent energy and time standards still carry the units.
 
-**Next assignment, 76C.** Test whether autonomy, absence of an outgoing signal and recovery of the other parts of the receiver force the generator of delay to be the measured local energy. Separate local recovery from recovery of correlations.
+**Decision 1256, 1 January 2027.** [76C](LocalExchange/samebath.md) Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary. An unchanged marginal can hide correlations. Unobserved light or work can carry the missing energy.
+
+**Simplicity check after 76C.** A squared change of one thermal weight replaces reversal. It still needs an independently known input energy and a complete balance.
+
+**Next assignment, 76D.** Test whether a finite reused store can hide variable deposits across many independent identical pulses. Bound the delay before correlations appear.
 
 ## Define what light could minimize
 
@@ -9269,6 +9274,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76A · A clock limit from two random delays](LocalExchange/phasedates.md)** At 96% alignment of the measured phases, a compatible clock can identify at most 28.46% of eight equally likely dates among marks. A discrete delay grid can hide a wrong amount.
 
 **[76B · When two different action scales fit](LocalExchange/tworulers.md)** Continuous delays separate two exact action scales if nonzero energy is seen. A bound on approximate fits uses the observed energy distribution. Eight fixed dates can admit a factor of nine.
+
+**[76C · The other part of the detector can borrow energy](LocalExchange/samebath.md)** Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary.
 
 ## Decide what survives
 

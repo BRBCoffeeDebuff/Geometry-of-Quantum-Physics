@@ -1,0 +1,44 @@
+case,q,marked
+full return,0,0
+full return,1,0
+full return,2,1
+full return,3,0
+stationary,0,0
+stationary,1,0.3333333333333
+stationary,2,0.3333333333333
+stationary,3,0.3333333333333
+less exchange,0,0
+less exchange,1,0.06666666666667
+less exchange,2,0.8666666666667
+less exchange,3,0.06666666666667
+two means,0,0
+two means,1,0.15
+two means,2,0.7
+two means,3,0.15
+two means,4,0
+two means,5,0
+degenerate,0,0
+degenerate,1,0.3333333333333
+degenerate,2,0.3333333333333
+degenerate,3,0.3333333333333
+partial,0,0
+partial,1,0.1666666666667
+partial,2,0.1666666666667
+partial,3,0.1666666666667
+zero coupling,0,0
+zero coupling,1,0
+zero coupling,2,0
+zero coupling,3,0
+leak,0,0
+leak,1,1
+leak,2,0
+leak,3,0
+changed input,0,0
+changed input,1,0
+changed input,2,0
+changed input,3,1
+changed input,4,0
+changed gate,0,0
+changed gate,1,0.3333333333333
+changed gate,2,0.3333333333333
+changed gate,3,0.3333333333333
