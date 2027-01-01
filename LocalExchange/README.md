@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why measure phase to check a transfer?](why-the-phase-matters.md)**
+**[New guide · Does it matter when the waves mix?](mix-first-or-last.md)**
+
+[77D](changeorder.md) compares mixing before and after identical devices. [77E](unknownunitary.md) tests an unknown quantum device across photon numbers.
+
+**[Previous guide · Why measure phase to check a transfer?](why-the-phase-matters.md)**
 
 [76Y](edgetests.md) and [76Z](threehigh.md) ask what a finite test can miss. [77A](twoderivatives.md) and [77B](wrappedprobes.md) measure a response through phase. [77C](endpowers.md) bounds errors between two settings and breaks the bound with switched controls.
 
@@ -285,6 +289,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77F** · Screen whether an operational relation between phase, transfer and two coherent inputs can constrain the underlying action spectrum without assuming Fock space.
 
 ## Replay
+
+**1 January 2027 check through 77E.** From the [77C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e487be5be6a72e09c27cc7f5508b0f38031ee270) through [77E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5d4d523fece435fec3d37535b78696a698b2feca), isolated replays of two programs reproduced nine tables and two figures byte for byte. Together with previous passes this covers 1,804 tables and 448 figures at this directory level. [Guide](mix-first-or-last.md) · [Order comparison](changeorder-data.csv) · [Three predictions](changeorder-kerr.csv) · [Unknown device](unknownunitary-data.csv).
 
 **1 January 2027 check through 77C.** From the [76X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/314cef40849de6d14cae045da5de3e239d6058ad) through [77C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07297532766d620f4b9b0b7a5259faa003a2826e), isolated replays of five programs reproduced 21 tables and five figures byte for byte. Together with previous passes this covers 1,795 tables and 446 figures at this directory level. [Guide](why-the-phase-matters.md) · [Finite checks](edgetests-data.csv) · [Three phases](threehigh-data.csv) · [Inverse response](twoderivatives-data.csv) · [Wrapped phases](wrappedprobes-data.csv) · [Two settings](endpowers-data.csv).
 

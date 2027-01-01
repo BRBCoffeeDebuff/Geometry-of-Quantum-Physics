@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Does it matter when the waves mix?](LocalExchange/mix-first-or-last.md) Two circuit orders can reveal [hidden nonlinear behavior](LocalExchange/changeorder.md) or bound [how well passive optics fits a quantum device](LocalExchange/unknownunitary.md).
+
 [Why measure phase to check a transfer?](LocalExchange/why-the-phase-matters.md) One phase measurement predicts [how to adjust a wave](LocalExchange/twoderivatives.md). [Two settings](LocalExchange/endpowers.md) can bound the error between them for one fixed coupling. Switching the coupling defeats the test.
 
 [Can two lights prove a perfect exchange?](LocalExchange/two-lines-on-a-sphere.md) Two circles on a sphere fix the [actual transfer](LocalExchange/onefixedcoupling.md) for one exact class of interactions. [Continuous waves](LocalExchange/betweenlines.md) can pass every fixed display check with the wrong amount.

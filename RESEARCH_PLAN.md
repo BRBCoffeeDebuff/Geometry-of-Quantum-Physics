@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 77C | What would advance the explanation |
+| Link in the argument | What survived through 77E | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -52,13 +52,16 @@
 | Energy in a hidden memory | [Two exchange signs](LocalExchange/roomforlabels.md) limit memory size from below. [Returned averages](LocalExchange/firstgap.md) limit energy errors for ordered preparations. | Test the continuous action alternative and account for all work and unresolved states. |
 | Continuous action and discrete labels | [A finite response](LocalExchange/boundedresponse.md) limits hidden movement. [Two threshold circles](LocalExchange/onefixedcoupling.md) determine the transfer in an exact polynomial model. | Derive an independently testable limit on the allowed interaction. Separate true spacing from a choice of readout. |
 | Phase and amount | [Interference](LocalExchange/twoderivatives.md) measures a response to changing the total. [Two settings](LocalExchange/endpowers.md) can protect intermediate transfers for one rigid interaction. | Explain the intensity law independently. A continuously adjustable total still supplies no fixed action quantum. |
+| Mixing and the physical device | [Independent waves](LocalExchange/changeorder.md) expose a phase hidden by a blank input. [A dark comparison](LocalExchange/unknownunitary.md) bounds thermal entanglement infidelity under number conservation. | Test the assumed link between a clock step and the energy a contact actually delivers. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 77C.** Keep the [phase measurement](LocalExchange/twoderivatives.md) as a relation between two ordinary wave observations. The [uniform transfer guarantee](LocalExchange/endpowers.md) requires a special fixed interaction. Switched controls defeat it completely. Move from checking a specified contact to asking what physical composition requires of that contact.
+**Decision after 77E.** Keep the [two circuit orders](LocalExchange/mix-first-or-last.md) as a common comparison of classical and quantum optical devices. A small difference signal can certify an average response. The [quantum proof](LocalExchange/unknownunitary.md) presupposes the number gap. Return to the [clock](LocalExchange/onefrequency.md) and the [separate energy test](LocalExchange/onepush.md) to investigate the premise.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Does it matter when the waves mix?](LocalExchange/mix-first-or-last.md) Two circuit orders can reveal [hidden nonlinear behavior](LocalExchange/changeorder.md) or bound [how well passive optics fits a quantum device](LocalExchange/unknownunitary.md).
 
 [Why measure phase to check a transfer?](LocalExchange/why-the-phase-matters.md) One phase measurement predicts [how to adjust a wave](LocalExchange/twoderivatives.md). [Two settings](LocalExchange/endpowers.md) can bound the error between them for one fixed coupling. Switching the coupling defeats the test.
 
