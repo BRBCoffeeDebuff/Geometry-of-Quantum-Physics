@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Two rulers can stretch together](LocalExchange/two-rulers.md) Can energy exchange explain one universal action? A shared fluctuation survives the mixer. The answer from energy noise depends on what the instrument subtracts. [Studies and replay](LocalExchange/README.md).
+
 [A ball, a clock and the wave equation](LocalExchange/a-ball-and-a-clock.md) One set of weights minimizes field noise. Another lets a single ball size test the wave equation. A clock at the center can reproduce either average for free waves. [Studies and replay](LocalExchange/README.md).
 
 [What a detector can learn beyond pairs of waves](LocalExchange/beyond-pairs-of-waves.md) Given the Maxwell pair function and local quantum field assumptions, one hidden scale accounts for the remaining polynomial ambiguity. Sharp local measurements limit that ambiguity. [Studies and replay](LocalExchange/README.md).

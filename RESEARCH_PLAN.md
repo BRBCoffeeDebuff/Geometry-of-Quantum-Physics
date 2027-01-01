@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 71M | What would advance the explanation |
+| Link in the argument | What survived through 71P | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -22,13 +22,16 @@
 | Polarization and field correlations | [Four transverse lines](LocalExchange/fourrays.md) test exact saturation. [Six](LocalExchange/skybound.md) optimize angular coverage for a curvature trace. The [ground-state two-point matrix](LocalExchange/travelfrequency.md) follows up to scale. | Establish which detector realizes the contact law and which observables go beyond classical waves. |
 | Higher correlations and measurement | [One common scale](LocalExchange/onecenter.md) controls polynomial field fluctuations. The [weighted moment criterion](LocalExchange/sharpcriterion.md) characterizes sharp local measurements. | Determine whether [detector blindness](LocalExchange/quietalgebra.md) follows with weak locality alone. Derive a physical instrument and explain its individual records. |
 | A ball and a clock | [One weighted time recording](LocalExchange/pointwindow.md) realizes the quiet magnetic average. [Cubic weights](LocalExchange/cubicball.md) give a single-scale test for the free scalar equation. | Verify bandwidth, clock and signed field calibration. Neither average supplies the action scale or a discrete event. |
+| A common action | [Count every transfer attempt](LocalExchange/twoledgers.md) to constrain mismatch. [A local energy variance](LocalExchange/vacuumzero.md) excludes shared scale fluctuations under scalar subtraction. | Establish a physical reason for that subtraction or find a measurable work difference. No absolute scale follows. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 71M.** Keep [the spatial and temporal comparison](LocalExchange/a-ball-and-a-clock.md). The [new evidence against a domain assumption](LocalExchange/twodomains.md) restricts an earlier detector argument. The strongest positive results concern the wave law and conditional free-field measurements. Neither a physical shortcut for light nor a universal action step follows.
+**Decision after 71P.** Keep [the ball and clock](LocalExchange/a-ball-and-a-clock.md) as a way to visualize propagation. [Two rulers can stretch together](LocalExchange/two-rulers.md) separates the agreement of action scales from constancy. A field-dependent vacuum subtraction preserves the ambiguity. The available proofs already assume quantum field structure. No end-to-end derivation or physical spacetime shortcut has been established.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Two rulers can stretch together](LocalExchange/two-rulers.md) Can energy exchange explain one universal action? A shared fluctuation survives the mixer. The answer from energy noise depends on what the instrument subtracts. [Studies and replay](LocalExchange/README.md).
 
 [A ball, a clock and the wave equation](LocalExchange/a-ball-and-a-clock.md) One set of weights minimizes field noise. Another lets a single ball size test the wave equation. A clock at the center can reproduce either average for free waves. [Studies and replay](LocalExchange/README.md).
 
@@ -1520,6 +1523,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | **Why would the field attain that extremum?** | [70M–70U](LocalExchange/two-sides-of-the-light-cone.md) combine the signal cone, local field contacts and observer positivity. | Conditional two-point result only. The action scale and individual records remain open. |
 | **What is left beyond pair measurements?** | [70V–71C](LocalExchange/beyond-pairs-of-waves.md) isolate a shared scale and the role of sharp, noisy and bounded local measurements. | A domain condition remains open. Conventional free oscillators are still simpler for the vacuum calculation. |
 | **Can a recording replace a whole ball?** | [71D–71M](LocalExchange/a-ball-and-a-clock.md) connect local measurement limits to a weighted magnetic probe and one-scale wave test. | One linear average can be recovered. The exact converse needs all centers. High frequencies weaken the test. |
+| **What can force a common action?** | [71N–71P](LocalExchange/two-rulers.md) compare a mixer, a nonlinear switch and a vacuum energy reading. | Energy exchange allows common drift. A field-dependent background defeats an unrestricted variance argument. |
 | **Possible common explanation** | The same rule for composing adjacent regions predicts a phase, a causal response, a probability and a unit of action. | Write the map in both directions, identify what gets discarded, and exhibit a held-out test. Count all assumptions about the Hilbert space, probability, calibration, state, boundary clock, geometry and constants. Retire any claimed derivation that puts the answer into the encoding. |
 
 **Update after 44Z.** A prescribed waveform on a boundary and a table of chances require different data. [Minimizing the surface cost directly on the chances](OpticalStates/freerim.md) fails at 60°. Conversely, the [comb reconstruction](OpticalStates/teeth-proof.md) can determine every power while losing phase and timing information. Preserve a phase-sensitive comparison in any proposed physical encoding. [Distance and delay](OpticalStates/distance-and-delay.md) gives the worked examples.

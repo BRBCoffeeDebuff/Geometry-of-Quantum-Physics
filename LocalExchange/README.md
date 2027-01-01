@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · A ball, a clock and the wave equation](a-ball-and-a-clock.md)**
+**[New guide · Two rulers can stretch together](two-rulers.md)**
+
+Notes 71N–71P test what could force a common scale. [Mixer](mixscales.md) · [All transfers](twoledgers.md) · [Vacuum energy](vacuumzero.md)
+
+**[Previous guide · A ball, a clock and the wave equation](a-ball-and-a-clock.md)**
 
 Notes 71D–71M connect measurement assumptions to two space and time averages. [Domains](twodomains.md) · [One packet](onepacket.md) · [Three bins](threebins.md) · [Distance](meterdistance.md) · [Two balls](betweenballs.md) · [Real angles](realangle.md) · [Chord](ballprofile.md) · [Clock](pointwindow.md) · [Pair](onewindow.md) · [Cube](cubicball.md)
 
@@ -159,6 +163,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 71Q** · Screen whether an energy difference, local work measurement or gravitational coupling can distinguish the scalar and central subtractions without presuming access to an absolute vacuum energy.
 
 ## Replay
+
+**1 January 2027 check through 71P.** From the [71M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ac8854b2f4de27ba34b6b80d8750f99a44ae0ab4) through [71P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/94d5c325eb2ac7ff387d5e05a104b2e220dcece5), an isolated replay of the three new programs together reproduced 11 tables and three figures byte for byte. Together with previous passes this covers 1,118 tables and 302 figures. The [guide](two-rulers.md) distinguishes relative agreement, a constant scale and the measured zero of energy.
 
 **1 January 2027 check through 71M.** From the [71C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/daaf2d0102815d19d08b5dffd742521a53ac0a7e) through [71M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8b03a1212705213a76f307fbc0c2e40d7220572d), an isolated replay of the ten new programs together reproduced 30 tables and ten figures byte for byte. Together with previous passes this covers 1,107 tables and 299 figures. The [guide](a-ball-and-a-clock.md) separates the detector premises, the noise optimum and the wave equation test.
 
