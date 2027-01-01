@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79Z.** Turn the shrinking cap argument into a finite test with two calibrated settings and try to defeat it with a strongly sheared smooth wave.
+**Current assignment — Note 80A.** Construct or rule out a smooth area-preserving sphere reset that gives exact independence for every later split in a closed interval away from the endpoints.
 
 ## Current assessment
 
@@ -344,14 +344,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79Y |
+| Criterion | Assessment after 79Z |
 |---|---|
-| Proof | [79Y](LocalExchange/polememory.md) A smooth reversible two-mode memory with population thresholds cannot make an unequal first answer independent of every later split. A shrinking cap sees at most six histories after three balanced settings. |
-| Simplicity | A painted patch on a sphere explains the obstruction. A piecewise update succeeds by cutting the patch. |
-| Measurable distinction | [Design](LocalExchange/polememory-protocol.md) and [simulations](LocalExchange/polememory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79Z](LocalExchange/twowindows.md) At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound. |
+| Simplicity | Two circular segments replace an unknown full trajectory. Certifying the edge adds a substantial apparatus requirement. |
+| Measurable distinction | [Design](LocalExchange/twowindows-protocol.md) and [simulations](LocalExchange/twowindows-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This requires a single smooth update before the next setting. The limiting gap supplies no fixed experimental scale.
+**Current limit.** The test is conditional on a fixed area-preserving memory and calibrated readout. Independent quantum and classical ranks agree.
 
 ## Progress
 
@@ -1763,8 +1763,9 @@
 | [79W](LocalExchange/longcross.md) | Can early notice keep the cost low on every launch? | With each upcoming split known, the least sustained crossing is .114552 pulses per launch. Unlimited further knowledge of the future cannot improve it. |
 | [79X](LocalExchange/rangecontrol.md) | Can a controller act optimally on just a range of possible settings? | Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic. |
 | [79Y](LocalExchange/polememory.md) | Can a smooth two-mode wave supply the next private rank? | A smooth reversible two-mode memory with population thresholds cannot make an unequal first answer independent of every later split. A shrinking cap sees at most six histories after three balanced settings. |
-| [79Z](#from-a-wave-to-a-detector-record) | Turn the shrinking cap argument into a finite test with two calibrated settings and try to defeat it with a strongly sheared smooth wave. | Next |
-| [80A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79Z](LocalExchange/twowindows.md) | Can two finite windows expose the old label? | At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound. |
+| [80A](#from-a-wave-to-a-detector-record) | Construct or rule out a smooth area-preserving sphere reset that gives exact independence for every later split in a closed interval away from the endpoints. | Next |
+| [80B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7149,7 +7150,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79Y.** A painted patch on a sphere explains the obstruction. A piecewise update succeeds by cutting the patch.
 
-**Next assignment, 79Z.** Turn the shrinking cap argument into a finite test with two calibrated settings and try to defeat it with a strongly sheared smooth wave.
+**Decision 1357, 1 January 2027.** [79Z](LocalExchange/twowindows.md) At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound. The test is conditional on a fixed area-preserving memory and calibrated readout. Independent quantum and classical ranks agree.
+
+**Simplicity check after 79Z.** Two circular segments replace an unknown full trajectory. Certifying the edge adds a substantial apparatus requirement.
+
+**Next assignment, 80A.** Construct or rule out a smooth area-preserving sphere reset that gives exact independence for every later split in a closed interval away from the endpoints.
 
 ## Define what light could minimize
 
@@ -10066,6 +10071,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79X · One rule for a whole train of settings](LocalExchange/rangecontrol.md)** Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic.
 
 **[79Y · A rare output reveals a smooth memory](LocalExchange/polememory.md)** A smooth reversible two-mode memory with population thresholds cannot make an unequal first answer independent of every later split. A shrinking cap sees at most six histories after three balanced settings.
+
+**[79Z · Two windows and one unknown edge](LocalExchange/twowindows.md)** At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound.
 
 ## Decide what survives
 
