@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78L.** Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently.
+**Current assignment — Note 78M.** Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states.
 
 ## Current assessment
 
@@ -305,14 +305,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78K |
+| Criterion | Assessment after 78L |
 |---|---|
-| Proof | [78K](LocalExchange/privaterows.md) Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. |
-| Simplicity | A simple bound on two probability differences replaces unknown receiver regularity. The optical implementation is more complex than the conventional prediction. |
-| Measurable distinction | [Design](LocalExchange/privaterows-protocol.md) and [simulations](LocalExchange/privaterows-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78L](LocalExchange/finiteball.md) For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. |
+| Simplicity | A convex decision region gives a geometric boundary error without fitting a detector curve. |
+| Measurable distinction | [Design](LocalExchange/finiteball-protocol.md) and [simulations](LocalExchange/finiteball-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Continuous control laws, conditional independence, mode coverage and isolation are physical assumptions. A finite histogram cannot certify them for arbitrary responses.
+**Current limit.** A finite calibration does not establish the response premise in all hidden states. The controller requires tight amplitude calibration and mode isolation.
 
 ## Progress
 
@@ -1684,8 +1684,9 @@
 | [78I](LocalExchange/fixedbank.md) | Can one fixed optical network supply all ten paths with enough probability to test parity? | A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
 | [78J](LocalExchange/intercept.md) | Can we protect repeatability by stopping the same light at different stages of one interferometer? | An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
 | [78K](LocalExchange/privaterows.md) | Can a small private optical variation hide path mismatch from an arbitrarily sensitive receiver? | Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. |
-| [78L](#from-a-wave-to-a-detector-record) | Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently. | Next |
-| [78M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78L](LocalExchange/finiteball.md) | Can a finite optical controller handle receivers with a convex region of silence? | For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. |
+| [78M](#from-a-wave-to-a-detector-record) | Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states. | Next |
+| [78N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6910,7 +6911,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78K.** A simple bound on two probability differences replaces unknown receiver regularity. The optical implementation is more complex than the conventional prediction.
 
-**Next assignment, 78L.** Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently.
+**Decision 1317, 1 January 2027.** [78L](LocalExchange/finiteball.md) For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. A finite calibration does not establish the response premise in all hidden states. The controller requires tight amplitude calibration and mode isolation.
+
+**Simplicity check after 78L.** A convex decision region gives a geometric boundary error without fitting a detector curve.
+
+**Next assignment, 78M.** Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states.
 
 ## Define what light could minimize
 
@@ -9747,6 +9752,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78J · Stopping the same circuit at different stages](LocalExchange/intercept.md)** An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation.
 
 **[78K · Hiding a small setting error from a sensitive receiver](LocalExchange/privaterows.md)** Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation.
+
+**[78L · Finite settings and a convex region of silence](LocalExchange/finiteball.md)** For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error.
 
 ## Decide what survives
 

@@ -1,0 +1,6 @@
+case,tested,hits
+distinct right points,2304,2304
+left points,2304,0
+calibration silent,21,0
+between probes,1,True
+other hidden state at same probes,21,21
