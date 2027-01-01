@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81E.** Seek a rigorous bound uniform in four angular cuts. Report any unverified region or failed relaxation.
+**Current assignment — Note 81F.** Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design.
 
 ## Current assessment
 
@@ -372,14 +372,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81D |
+| Criterion | Assessment after 81E |
 |---|---|
-| Proof | [81D](LocalExchange/paircuts.md) A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness. |
-| Simplicity | Three straight lines always miss a sign word. That eliminates every cubic and higher product. |
-| Measurable distinction | [Design](LocalExchange/paircuts-protocol.md) and [simulations](LocalExchange/paircuts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81E](LocalExchange/rimwords.md) No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
+| Simplicity | Closely spaced axes agree often. Separated axes reveal a correlation with a rare sign. |
+| Measurable distinction | [Design](LocalExchange/rimwords-protocol.md) and [simulations](LocalExchange/rimwords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The regions are model inputs. Search and an upper relaxation with fixed pair data leave the global four-setting case open.
+**Current limit.** Removing rare bits arbitrarily on a radius gives a false witness. At least three unequal splits would be needed for four choices.
 
 ## Progress
 
@@ -1822,8 +1822,9 @@
 | [81B](LocalExchange/allpreloads.md) | How much must be ready on average for a free choice of analyzer? | All directions require an average of 4/3 spare pulses, attainable with fixed wiring. Twelve directions already force more than 1.1137 in the model, even when individual preloads are unlimited. |
 | [81C](LocalExchange/smallmenu.md) | What is the smallest number of axes forcing a mean reserve above one? | Three settings cost at most .959375 under some wiring. A rationally certified five-setting example costs 1.012225 on average even for the best wiring. |
 | [81D](LocalExchange/paircuts.md) | Do the six pair overlaps suffice to bound four genuine analyzer settings? | A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness. |
-| [81E](#from-a-wave-to-a-detector-record) | Seek a rigorous bound uniform in four angular cuts. Report any unverified region or failed relaxation. | Next |
-| [81F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81E](LocalExchange/rimwords.md) | Which four-setting cases can be excluded without computing all six angles? | No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
+| [81F](#from-a-wave-to-a-detector-record) | Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design. | Next |
+| [81G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7332,7 +7333,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81D.** Three straight lines always miss a sign word. That eliminates every cubic and higher product.
 
-**Next assignment, 81E.** Seek a rigorous bound uniform in four angular cuts. Report any unverified region or failed relaxation.
+**Decision 1388, 1 January 2027.** [81E](LocalExchange/rimwords.md) No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. Removing rare bits arbitrarily on a radius gives a false witness. At least three unequal splits would be needed for four choices.
+
+**Simplicity check after 81E.** Closely spaced axes agree often. Separated axes reveal a correlation with a rare sign.
+
+**Next assignment, 81F.** Extend the four-setting exclusion to unequal splits or give a certified surviving domain while retaining the five-setting design.
 
 ## Define what light could minimize
 
@@ -10311,6 +10316,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81C · Five settings suffice and three cannot](LocalExchange/smallmenu.md)** Three settings cost at most .959375 under some wiring. A rationally certified five-setting example costs 1.012225 on average even for the best wiring.
 
 **[81D · Reconstruct a menu from pairs](LocalExchange/paircuts.md)** A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness.
+
+**[81E · Two balanced directions rule out a four-setting test](LocalExchange/rimwords.md)** No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check.
 
 ## Decide what survives
 
