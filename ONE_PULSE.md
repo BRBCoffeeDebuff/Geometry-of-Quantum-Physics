@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Ten travel times and one misplaced tick](LocalExchange/ten-travel-times.md) See how [34 sums](LocalExchange/travelsum.md) and [two more differences](LocalExchange/privateerror.md) give a bound for seven ways of routing a pulse.
+
 [Two pencils on a time line](LocalExchange/two-pencils-on-a-time-line.md) [Real propagation delays](LocalExchange/twotimes.md) replace ideal phase rotations. [One time scale](LocalExchange/uncutclock.md) predicts an entire family of optimal error bounds.
 
 [When one bad launch hides two mistakes](LocalExchange/how-many-extra-reports.md) [Counting bad launches](LocalExchange/reroute.md) loses a factor of two. [Keeping the number of extra reports](LocalExchange/threecounts.md) restores the conditional bound.
