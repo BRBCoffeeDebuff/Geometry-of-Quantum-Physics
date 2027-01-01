@@ -8,7 +8,7 @@ Imagine we can put a label on the wave **before** amplifying it. Take two paths.
 
 ![The histograms agree exactly. A separate, reliable reference tightens the limit on disagreement.](samebins.png)
 
-There is a useful distinction here. If each path just attaches a predetermined label, with the rest of the wave unchanged, the labels coincide or they are orthogonal. The exit gets zero or half the signal. Beating half excludes this particular account. Ordinary coherent wave mechanics explains two thirds. An uncontrolled phase between the paths can produce a false positive even with identical labels.
+There is a useful distinction here. If each path just attaches a predetermined label, with the rest of the wave unchanged, the labels coincide or they are orthogonal. The exit gets zero or half the signal. Beating half excludes this particular account. Ordinary coherent wave mechanics explains two thirds. An uncontrolled phase between the paths can produce a false positive even with identical labels. If the energy and clock projectors commute, they already have a positive joint table and cannot exceed half. The example uses incompatible tests.
 
 The [previous test](missinghalf.md) needed a specific splitter and a calibrated sum of frequencies. Here a companion reading can be any tag obtained before choosing a test. If the tag predicts both answers exactly and they agree, the two labelling operations must agree on the prepared wave. A poorly predictive tag may tell us very little. The test assumes access to the coherent operations themselves. Reading two ordinary calorimeters does not implement it.
 
