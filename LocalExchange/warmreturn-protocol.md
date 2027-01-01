@@ -16,6 +16,10 @@ Use the four rates from the two hidden partitions at equal mean in [75T](samefla
 
 Set the sample count after evaluating the rate scale and before synthetic sampling. Use the smaller receiver for a single prospective comparison, 20,000 repetitions and seed 75021. Independent binomial rates, all trials, one-sided family risk .001. Include a nonfactorizing calibration control, losses and rare or zero counts. Any additional temperature choice is exploratory.
 
+## Design fixed from the rate scale
+
+In the minimal example each store has energies $0,.25,.5,.75$ in units of the input. At the coldest pair the predicted return rate is .005601. Use 65,536 trials per cell, about 367 cold returns before inefficiency. Use a one-sided Clopper–Pearson endpoint for each rate with tail .00025. Multiply the lower off-diagonal bounds, divide by the product of upper diagonal bounds, and reject constancy only when this lower limit exceeds $\exp(.04)$. Allow absolute log distortion .01 in each cell beyond arbitrary separable positive rate factors. Record raw trial totals including misses. The guarantee is conditional on that calibration. Use a separate upper interval only as an exploratory precision calculation. Simulate factorized loss, adverse errors, a distorted table, the long memory at the same and larger sample count, and a rare-count case. No pooling across variants.
+
 ## Search log
 
 ~~~text
