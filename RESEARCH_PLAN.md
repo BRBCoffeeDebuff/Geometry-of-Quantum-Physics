@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78I.** Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample.
+**Current assignment — Note 78J.** Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained.
 
 ## Current assessment
 
@@ -302,14 +302,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78H |
+| Criterion | Assessment after 78I |
 |---|---|
-| Proof | [78H](LocalExchange/lostone.md) For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
-| Simplicity | A small deck explains why inspecting additional labels cannot overcome uniform loss in this example. The usual projection rule still predicts more with fewer assumptions. |
-| Measurable distinction | [Design](LocalExchange/lostone-protocol.md) and [simulations](LocalExchange/lostone-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78I](LocalExchange/fixedbank.md) A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
+| Simplicity | Counting uses of each tap explains the failure. A finite lossless network attains the bound. |
+| Measurable distinction | [Design](LocalExchange/fixedbank-protocol.md) and [simulations](LocalExchange/fixedbank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a coupling of alternatives for one preparation. The disagreement is not a directly measured frequency or a claim about what a photon does.
+**Current limit.** This covers terminal selection, excluding subsequent coherent reuse. It bounds classical action but does not convert action to a mark.
 
 ## Progress
 
@@ -1678,8 +1678,9 @@
 | [78F](LocalExchange/softlamp.md) | Can identical probabilistic receivers beat the three-counter bound? | The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection. |
 | [78G](LocalExchange/samerow.md) | Can we reuse the same physical detector for each repeated path without assuming a threshold? | The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison. |
 | [78H](LocalExchange/lostone.md) | Can a prewritten list reproduce the entire lossy photon record at six sevenths efficiency? | For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
-| [78I](#from-a-wave-to-a-detector-record) | Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample. | Next |
-| [78J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78I](LocalExchange/fixedbank.md) | Can one fixed optical network supply all ten paths with enough probability to test parity? | A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
+| [78J](#from-a-wave-to-a-detector-record) | Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained. | Next |
+| [78K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6892,7 +6893,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78H.** A small deck explains why inspecting additional labels cannot overcome uniform loss in this example. The usual projection rule still predicts more with fewer assumptions.
 
-**Next assignment, 78I.** Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample.
+**Decision 1314, 1 January 2027.** [78I](LocalExchange/fixedbank.md) A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. This covers terminal selection, excluding subsequent coherent reuse. It bounds classical action but does not convert action to a mark.
+
+**Simplicity check after 78I.** Counting uses of each tap explains the failure. A finite lossless network attains the bound.
+
+**Next assignment, 78J.** Test coherent reuse in a fixed interferometer whose only setting is the location of an absorbing observation surface. Identify which physical identities can actually be retained.
 
 ## Define what light could minimize
 
@@ -9723,6 +9728,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78G · The same path to the same receiver](LocalExchange/samerow.md)** The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison.
 
 **[78H · Fourteen cards reproduce every label](LocalExchange/lostone.md)** For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6.
+
+**[78I · The cost of opening shutters late](LocalExchange/fixedbank.md)** A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven.
 
 ## Decide what survives
 

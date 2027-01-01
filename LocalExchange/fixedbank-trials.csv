@@ -1,0 +1,4 @@
+case,success,n,cut,small_tail,log10_probability
+ideal bank,0.2857142857143,2048,1814,pass,-706.628711805
+95 percent receivers,0.2714285714286,2048,1814,pass,-745.0272683443
+active 95 percent,0.95,2048,1814,fail,-30.53583696892
