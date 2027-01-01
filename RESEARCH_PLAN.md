@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75G.** Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations.
+**Current assignment — Note 75H.** Test whether two individually admissible phase readings at different stops fit any common ensemble of forward half-turns.
 
 ## Current assessment
 
@@ -245,14 +245,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75F |
+| Criterion | Assessment after 75G |
 |---|---|
-| Proof | [75F](LocalExchange/pairclock.md) With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. |
-| Simplicity | Two planar wave components and one comparison replace the fixed-leader assumption. No hidden path is required. |
-| Measurable distinction | [Design](LocalExchange/pairclock-protocol.md) and [simulations](LocalExchange/pairclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75G](LocalExchange/clockbypass.md) Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state. |
+| Simplicity | A dot product and a signed area replace the pure-input calculation. The procedure uses four analyzer combinations. |
+| Measurable distinction | [Design](LocalExchange/clockbypass-protocol.md) and [simulations](LocalExchange/clockbypass-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test assumes a calibrated pure pair and independent scheduling. It does not infer absolute time, a universal action or an individual outcome.
+**Current limit.** There is no timing estimate at zero contrast. Pulse-dependent preparation or extra dephasing can still mimic timing noise.
 
 ## Progress
 
@@ -1541,8 +1541,9 @@
 | [75D](LocalExchange/turnschedule.md) | If both paths have the shortest possible length, how many changes can fit between timing checks? | Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each. |
 | [75E](LocalExchange/turnjitter.md) | Can two joint readings rule out a repeatable shortest turn? | At 10% disagreement any fixed forward program with Alice always leading or tied gives at least 66.81% positive products to two decimal places. An intermittent delay gives 56.37%. |
 | [75F](LocalExchange/pairclock.md) | Can the same two analyzers check timing without knowing which clock leads? | With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. |
-| [75G](#from-a-wave-to-a-detector-record) | Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations. | Next |
-| [75H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75G](LocalExchange/clockbypass.md) | Can timing variation be separated from an imperfect source without an absolute phase reference? | Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state. |
+| [75H](#from-a-wave-to-a-detector-record) | Test whether two individually admissible phase readings at different stops fit any common ensemble of forward half-turns. | Next |
+| [75I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6435,7 +6436,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75F.** Two planar wave components and one comparison replace the fixed-leader assumption. No hidden path is required.
 
-**Next assignment, 75G.** Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations.
+**Decision 1234, 1 January 2027.** [75G](LocalExchange/clockbypass.md) Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state. There is no timing estimate at zero contrast. Pulse-dependent preparation or extra dephasing can still mimic timing noise.
+
+**Simplicity check after 75G.** A dot product and a signed area replace the pure-input calculation. The procedure uses four analyzer combinations.
+
+**Next assignment, 75H.** Test whether two individually admissible phase readings at different stops fit any common ensemble of forward half-turns.
 
 ## Define what light could minimize
 
@@ -9106,6 +9111,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75E · Two readings can expose an intermittent delay](LocalExchange/turnjitter.md)** At 10% disagreement any fixed forward program with Alice always leading or tied gives at least 66.81% positive products to two decimal places. An intermittent delay gives 56.37%.
 
 **[75F · Two launches remove the need to know which clock leads](LocalExchange/pairclock.md)** With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely.
+
+**[75G · The undriven source supplies its own reference](LocalExchange/clockbypass.md)** Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state.
 
 ## Decide what survives
 
