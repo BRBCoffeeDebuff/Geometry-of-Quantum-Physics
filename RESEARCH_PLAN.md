@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73X.** Screen whether a mixed response of two consecutive independently controlled forks forces whole amounts under a local routing model. Test hidden memory, small leakage and the role of the common phase.
+**Current assignment — Note 73Y.** Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term.
 
 ## Current assessment
 
@@ -229,14 +229,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73W |
+| Criterion | Assessment after 73X |
 |---|---|
-| Proof | [73W](LocalExchange/equaltilts.md) At balance two coherent preparations match every angle and phase inner product and nearby mean intensities with joint control. One source gives fractional totals on every launch. Local routing already matches all the tangents and individual tilt tests. |
-| Simplicity | A simple mixture explains the ambiguity. Only the first two moments enter this geometry. |
-| Measurable distinction | [Design](LocalExchange/equaltilts-protocol.md) and [simulations](LocalExchange/equaltilts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73X](LocalExchange/mixedfork.md) Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. |
+| Simplicity | Two turns can read the third comparison if the stage probabilities factor. Direct totals need much less data in the tested models. |
+| Measurable distinction | [Design](LocalExchange/mixedfork-protocol.md) and [simulations](LocalExchange/mixedfork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The example assumes local phase generators, without imposing a closed optical phase circle for every output. No fractional photons are observed.
+**Current limit.** A shared hidden sign defeats the response inference. The scale and control law remain assumptions.
 
 ## Progress
 
@@ -1490,8 +1490,9 @@
 | [73U](LocalExchange/splitdepth.md) | Can a finite tree of balanced differences force a discrete total? | Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. |
 | [73V](LocalExchange/forkscore.md) | Can one continuous reading expose every forbidden total? | One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32. |
 | [73W](LocalExchange/equaltilts.md) | Can the entire local angle and phase geometry force whole deposits? | At balance two coherent preparations match every angle and phase inner product and nearby mean intensities with joint control. One source gives fractional totals on every launch. Local routing already matches all the tangents and individual tilt tests. |
-| [73X](#from-a-wave-to-a-detector-record) | Screen whether a mixed response of two consecutive independently controlled forks forces whole amounts under a local routing model. Test hidden memory, small leakage and the role of the common phase. | Next |
-| [73Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73X](LocalExchange/mixedfork.md) | When can turning two controls together force a unit deposit? | Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. |
+| [73Y](#from-a-wave-to-a-detector-record) | Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term. | Next |
+| [73Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6244,7 +6245,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73W.** A simple mixture explains the ambiguity. Only the first two moments enter this geometry.
 
-**Next assignment, 73X.** Screen whether a mixed response of two consecutive independently controlled forks forces whole amounts under a local routing model. Test hidden memory, small leakage and the role of the common phase.
+**Decision 1199, 1 January 2027.** [73X](LocalExchange/mixedfork.md) Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. A shared hidden sign defeats the response inference. The scale and control law remain assumptions.
+
+**Simplicity check after 73X.** Two turns can read the third comparison if the stage probabilities factor. Direct totals need much less data in the tested models.
+
+**Next assignment, 73Y.** Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term.
 
 ## Define what light could minimize
 
@@ -8845,6 +8850,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73V · A continuous score for four meters](LocalExchange/forkscore.md)** One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32.
 
 **[73W · All small turns agree, yet the amounts differ](LocalExchange/equaltilts.md)** At balance two coherent preparations match every angle and phase inner product and nearby mean intensities with joint control. One source gives fractional totals on every launch. Local routing already matches all the tangents and individual tilt tests.
+
+**[73X · A sharp ceiling for two successive turns](LocalExchange/mixedfork.md)** Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling.
 
 ## Decide what survives
 
