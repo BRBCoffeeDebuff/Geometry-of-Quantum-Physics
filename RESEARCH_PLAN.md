@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74E.** Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it.
+**Current assignment — Note 74F.** Screen a calibration of the action ruler by changing optical frequency while holding the physical clock and detector fixed. Compare one universal action with ordinary frequency-dependent meter response and find the smallest independent control that separates them.
 
 ## Current assessment
 
@@ -233,14 +233,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74D |
+| Criterion | Assessment after 74E |
 |---|---|
-| Proof | [74D](LocalExchange/phasemin.md) At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. |
-| Simplicity | The triangle of three phases gives a simple inverse calculation. Ordinary fixed pulses need no minimum principle. |
-| Measurable distinction | [Design](LocalExchange/phasemin-protocol.md) and [simulations](LocalExchange/phasemin-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74E](LocalExchange/doubleturn.md) Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting. |
+| Simplicity | Two readings and a mean replace tuning to a preferred angle. The scalar moment minimum is established prior work. |
+| Measurable distinction | [Design](LocalExchange/doubleturn-protocol.md) and [simulations](LocalExchange/doubleturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The probe supplies the dimensional scale. Minimizing separately at each strength fails for one unchanged source.
+**Current limit.** The model still assumes a calibrated phase coupling. Neither the scale nor reaching the minimum follows from the geometry.
 
 ## Progress
 
@@ -1501,8 +1501,9 @@
 | [74B](LocalExchange/onecontrast.md) | Can one finite phase contrast certify both a common amount and one destination? | With a calibrated phase proportional to the difference of two nonnegative deposits, saturation of a sharp cosine bound at known mean forces each trial to be blank or put one candidate unit into one meter. |
 | [74C](LocalExchange/onetag.md) | How reliably do finite turns measure the action reaching the first port? | The same complex phase and mean total can hide a routing ambiguity proportional to the square root of the deficit. One extra real reading reduces it to a sharp linear bound without a ceiling. |
 | [74D](LocalExchange/phasemin.md) | Does minimizing delivered action at a fixed interference reading select a universal unit? | At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. |
-| [74E](#from-a-wave-to-a-detector-record) | Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it. | Next |
-| [74F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74E](LocalExchange/doubleturn.md) | Can a regular and a doubled phase turn determine an unknown active amount? | Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting. |
+| [74F](#from-a-wave-to-a-detector-record) | Screen a calibration of the action ruler by changing optical frequency while holding the physical clock and detector fixed. Compare one universal action with ordinary frequency-dependent meter response and find the smallest independent control that separates them. | Next |
+| [74G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6283,7 +6284,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74D.** The triangle of three phases gives a simple inverse calculation. Ordinary fixed pulses need no minimum principle.
 
-**Next assignment, 74E.** Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it.
+**Decision 1206, 1 January 2027.** [74E](LocalExchange/doubleturn.md) Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting. The model still assumes a calibrated phase coupling. Neither the scale nor reaching the minimum follows from the geometry.
+
+**Simplicity check after 74E.** Two readings and a mean replace tuning to a preferred angle. The scalar moment minimum is established prior work.
+
+**Next assignment, 74F.** Screen a calibration of the action ruler by changing optical frequency while holding the physical clock and detector fixed. Compare one universal action with ordinary frequency-dependent meter response and find the smallest independent control that separates them.
 
 ## Define what light could minimize
 
@@ -8898,6 +8903,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74C · One extra tag measures where the action went](LocalExchange/onetag.md)** The same complex phase and mean total can hide a routing ambiguity proportional to the square root of the deficit. One extra real reading reduces it to a sharp linear bound without a ceiling.
 
 **[74D · What changes when we turn the phase dial?](LocalExchange/phasemin.md)** At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength.
+
+**[74E · Two turns can reveal an unknown amount](LocalExchange/doubleturn.md)** Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting.
 
 ## Decide what survives
 
