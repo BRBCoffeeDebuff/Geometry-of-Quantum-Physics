@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75F.** Screen a comparison of two independent launches at the same angle. Test timing repeatability even when the lead changes sign.
+**Current assignment — Note 75G.** Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations.
 
 ## Current assessment
 
@@ -242,14 +242,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75E |
+| Criterion | Assessment after 75F |
 |---|---|
-| Proof | [75E](LocalExchange/turnjitter.md) At 10% disagreement any fixed forward program with Alice always leading or tied gives at least 66.81% positive products to two decimal places. An intermittent delay gives 56.37%. |
-| Simplicity | The timing test uses just two ordinary joint probabilities. Hidden trajectories add nothing to the prediction. |
-| Measurable distinction | [Design](LocalExchange/turnjitter-protocol.md) and [simulations](LocalExchange/turnjitter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75F](LocalExchange/pairclock.md) With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. |
+| Simplicity | Two planar wave components and one comparison replace the fixed-leader assumption. No hidden path is required. |
+| Measurable distinction | [Design](LocalExchange/pairclock-protocol.md) and [simulations](LocalExchange/pairclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Changing which lab leads can mimic jitter. All these results use the calibrated pair response.
+**Current limit.** The test assumes a calibrated pure pair and independent scheduling. It does not infer absolute time, a universal action or an individual outcome.
 
 ## Progress
 
@@ -1537,8 +1537,9 @@
 | [75C](LocalExchange/turnbound.md) | Can one joint reading bound the whole movement even when phases reverse the current? | A midpoint disagreement rate of 1% limits the mean number of minimal changes per arm to 0.199 in a matched pulse, even with arbitrary supply phases. Reversals separate that mean from parity. |
 | [75D](LocalExchange/turnschedule.md) | If both paths have the shortest possible length, how many changes can fit between timing checks? | Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each. |
 | [75E](LocalExchange/turnjitter.md) | Can two joint readings rule out a repeatable shortest turn? | At 10% disagreement any fixed forward program with Alice always leading or tied gives at least 66.81% positive products to two decimal places. An intermittent delay gives 56.37%. |
-| [75F](#from-a-wave-to-a-detector-record) | Screen a comparison of two independent launches at the same angle. Test timing repeatability even when the lead changes sign. | Next |
-| [75G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75F](LocalExchange/pairclock.md) | Can the same two analyzers check timing without knowing which clock leads? | With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. |
+| [75G](#from-a-wave-to-a-detector-record) | Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations. | Next |
+| [75H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6427,7 +6428,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75E.** The timing test uses just two ordinary joint probabilities. Hidden trajectories add nothing to the prediction.
 
-**Next assignment, 75F.** Screen a comparison of two independent launches at the same angle. Test timing repeatability even when the lead changes sign.
+**Decision 1233, 1 January 2027.** [75F](LocalExchange/pairclock.md) With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. The test assumes a calibrated pure pair and independent scheduling. It does not infer absolute time, a universal action or an individual outcome.
+
+**Simplicity check after 75F.** Two planar wave components and one comparison replace the fixed-leader assumption. No hidden path is required.
+
+**Next assignment, 75G.** Separate clock jitter from an imperfect optical source. Screen reference-free controls and derive which distinctions can be made from repeated preparations.
 
 ## Define what light could minimize
 
@@ -9096,6 +9101,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75D · How much motion can hide between checks?](LocalExchange/turnschedule.md)** Two shortest turns can meet at every planned angle and still disagree in between. The exact maximum mean is 0.586 changes per arm for four equal intervals, attainable for Alice by letting her lead in each.
 
 **[75E · Two readings can expose an intermittent delay](LocalExchange/turnjitter.md)** At 10% disagreement any fixed forward program with Alice always leading or tied gives at least 66.81% positive products to two decimal places. An intermittent delay gives 56.37%.
+
+**[75F · Two launches remove the need to know which clock leads](LocalExchange/pairclock.md)** With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely.
 
 ## Decide what survives
 
