@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76Y.** Seek a quantitative finite-precision test with a fixed degree and independently bounded interaction. Contrast a single total with multiple totals and retain the analytic control.
+**Current assignment — Note 76Z.** Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation.
 
 ## Current assessment
 
@@ -269,14 +269,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76X |
+| Criterion | Assessment after 76Y |
 |---|---|
-| Proof | [76X](LocalExchange/onefixedcoupling.md) For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator. |
-| Simplicity | A latitude, a return period and its swept area remove every higher polynomial term except common phase. |
-| Measurable distinction | [Design](LocalExchange/onefixedcoupling-protocol.md) and [simulations](LocalExchange/onefixedcoupling-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76Y](LocalExchange/edgetests.md) A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
+| Simplicity | Removing the common phase leaves 11 relative coefficients. A speed that varies with total action explains the alias. |
+| Measurable distinction | [Design](LocalExchange/edgetests-protocol.md) and [simulations](LocalExchange/edgetests-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A single analytic Hamiltonian passes the labels with a wrong amount. Unbounded polynomial degrees approximate it, so finite tests need a stronger premise.
+**Current limit.** A comparator alone cannot verify equality. The stability constants are unknown and the model class remains an assumption.
 
 ## Progress
 
@@ -1609,8 +1609,9 @@
 | [76V](LocalExchange/betweenlines.md) | How much continuous action can perfect level readings miss? | Two fixed scales can report perfect exchange while continuous action errors approach one sixth of the squared bin width. Smooth conservative flows approach that sharp limit. |
 | [76W](LocalExchange/boundedresponse.md) | What if the apparatus cannot make arbitrarily sharp changes? | A gain limit of three lowers the hidden root mean square ceiling from 40.82% to 27.22% of a bin width for an interior pair with correct neighboring labels. |
 | [76X](LocalExchange/onefixedcoupling.md) | Can one fixed coupling hide motion between perfectly exchanged labels? | For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator. |
-| [76Y](#from-a-wave-to-a-detector-record) | Seek a quantitative finite-precision test with a fixed degree and independently bounded interaction. Contrast a single total with multiple totals and retain the analytic control. | Next |
-| [76Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76Y](LocalExchange/edgetests.md) | How many exact preparations replace a continuum of threshold tests? | A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
+| [76Z](#from-a-wave-to-a-detector-record) | Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation. | Next |
+| [77A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6679,7 +6680,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76X.** A latitude, a return period and its swept area remove every higher polynomial term except common phase.
 
-**Next assignment, 76Y.** Seek a quantitative finite-precision test with a fixed degree and independently bounded interaction. Contrast a single total with multiple totals and retain the analytic control.
+**Decision 1278, 1 January 2027.** [76Y](LocalExchange/edgetests.md) A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. A comparator alone cannot verify equality. The stability constants are unknown and the model class remains an assumption.
+
+**Simplicity check after 76Y.** Removing the common phase leaves 11 relative coefficients. A speed that varies with total action explains the alias.
+
+**Next assignment, 76Z.** Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation.
 
 ## Define what light could minimize
 
@@ -9438,6 +9443,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76W · How much response does hidden motion need?](LocalExchange/boundedresponse.md)** A gain limit of three lowers the hidden root mean square ceiling from 40.82% to 27.22% of a bin width for an interior pair with correct neighboring labels.
 
 **[76X · One autonomous coupling and two threshold readings](LocalExchange/onefixedcoupling.md)** For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator.
+
+**[76Y · Twelve exact pairs and a grid that fails](LocalExchange/edgetests.md)** A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision.
 
 ## Decide what survives
 
