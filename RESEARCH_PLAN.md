@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74W.** Screen what entanglement does to the least local traffic compatible with the joint currents. Determine what can be recorded without a dependence on a remote choice.
+**Current assignment — Note 74X.** Screen how much information about a switch phase could survive in a physical setting-independent local readout. Check finitely many remote angles and noisy records.
 
 ## Current assessment
 
@@ -239,14 +239,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74V |
+| Criterion | Assessment after 74W |
 |---|---|
-| Proof | [74V](LocalExchange/ringcurrent.md) On a long ring, preserving the population changes under distant cuts forces the wave current. The shortest motion from intensities alone can be zero. |
-| Simplicity | Local cuts explain the need for a circulating current. The familiar minimal jumps for a given current are prior work. |
-| Measurable distinction | [Design](LocalExchange/ringcurrent-protocol.md) and [simulations](LocalExchange/ringcurrent-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74W](LocalExchange/hiddenorbit.md) A marker can stay still or change with certainty under different remote choices despite identical local snapshots. The sharp tradeoff with extra motion reaches the known Bell limit at .68146 changes per half turn. |
+| Simplicity | One interval bounds every path law, including those with arbitrary memory. Quantum mechanics predicts the measured probabilities directly. |
+| Measurable distinction | [Design](LocalExchange/hiddenorbit-protocol.md) and [simulations](LocalExchange/hiddenorbit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Opening the ring tests a phase response. No hidden trajectory or payment follows from that observation.
+**Current limit.** A genuine pair of measurements disturbs the path. No setting dependence of observable local data is predicted by standard physics.
 
 ## Progress
 
@@ -1525,8 +1525,9 @@
 | [74T](LocalExchange/endpoints.md) | Can one triple of local timers cover all three inputs at once? | A shuffled ruler covers every three-arm input with one report up to a sharp stop delay, 27.134% of the gate for the specified rotation clock. |
 | [74U](LocalExchange/shutter.md) | Can a shutter rule out every timer that only reacts to its own intensity until the first report? | Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half. |
 | [74V](LocalExchange/ringcurrent.md) | Can least motion and a local response to cuts select the same path for one transported marker? | On a long ring, preserving the population changes under distant cuts forces the wave current. The shortest motion from intensities alone can be zero. |
-| [74W](#from-a-wave-to-a-detector-record) | Screen what entanglement does to the least local traffic compatible with the joint currents. Determine what can be recorded without a dependence on a remote choice. | Next |
-| [74X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74W](LocalExchange/hiddenorbit.md) | What would the motion of one marker reveal about a distant analyzer? | A marker can stay still or change with certainty under different remote choices despite identical local snapshots. The sharp tradeoff with extra motion reaches the known Bell limit at .68146 changes per half turn. |
+| [74X](#from-a-wave-to-a-detector-record) | Screen how much information about a switch phase could survive in a physical setting-independent local readout. Check finitely many remote angles and noisy records. | Next |
+| [74Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6379,7 +6380,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74V.** Local cuts explain the need for a circulating current. The familiar minimal jumps for a given current are prior work.
 
-**Next assignment, 74W.** Screen what entanglement does to the least local traffic compatible with the joint currents. Determine what can be recorded without a dependence on a remote choice.
+**Decision 1224, 1 January 2027.** [74W](LocalExchange/hiddenorbit.md) A marker can stay still or change with certainty under different remote choices despite identical local snapshots. The sharp tradeoff with extra motion reaches the known Bell limit at .68146 changes per half turn. A genuine pair of measurements disturbs the path. No setting dependence of observable local data is predicted by standard physics.
+
+**Simplicity check after 74W.** One interval bounds every path law, including those with arbitrary memory. Quantum mechanics predicts the measured probabilities directly.
+
+**Next assignment, 74X.** Screen how much information about a switch phase could survive in a physical setting-independent local readout. Check finitely many remote angles and noisy records.
 
 ## Define what light could minimize
 
@@ -9030,6 +9035,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74U · What a shutter reveals](LocalExchange/shutter.md)** Among three readers the rise in any-report probability is at most one third when half illumination fixes the local history up to a shared seed. An ideal photon gives one half.
 
 **[74V · When the shortest route stands still](LocalExchange/ringcurrent.md)** On a long ring, preserving the population changes under distant cuts forces the wave current. The shortest motion from intensities alone can be zero.
+
+**[74W · Why the least motion cannot be read out](LocalExchange/hiddenorbit.md)** A marker can stay still or change with certainty under different remote choices despite identical local snapshots. The sharp tradeoff with extra motion reaches the known Bell limit at .68146 changes per half turn.
 
 ## Decide what survives
 
