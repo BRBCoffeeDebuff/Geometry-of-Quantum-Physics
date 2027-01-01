@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83I.** Screen the quantum noise required if the same controller reproduces the mean fields. Test whether a full turn forces a definite photon, an average, or neither.
+**Current assignment — Note 83J.** Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number.
 
 ## Current assessment
 
@@ -426,14 +426,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83H |
+| Criterion | Assessment after 83I |
 |---|---|
-| Proof | [83H](LocalExchange/turnspeed.md) For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%. |
-| Simplicity | The signed-frequency shortcut fails when the two senses of rotation mix. A two-component rational pulse suffices. |
-| Measurable distinction | [Design](LocalExchange/turnspeed-protocol.md) and [simulations](LocalExchange/turnspeed-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83I](LocalExchange/turnnoise.md) The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
+| Simplicity | A pair of projections gives the sharp cost. Their squared distance gives a weaker extension bound. |
+| Measurable distinction | [Design](LocalExchange/turnnoise-protocol.md) and [simulations](LocalExchange/turnnoise-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison concerns energy in two classical fields. Emission by a quantum controller requires separate assumptions.
+**Current limit.** This requires a bosonic vacuum and calibrated commutators. The minimum plus weak response does not fix individual counts. Exact one fails the next response test.
 
 ## Progress
 
@@ -1932,8 +1932,9 @@
 | [83F](LocalExchange/windowturn.md) | What does one turn reveal about the amount in a time interval? | Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. |
 | [83G](LocalExchange/turngain.md) | Can a local mark on the incident wave preserve action at bounded energy gain? | For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain. |
 | [83H](LocalExchange/turnspeed.md) | Does the fastest turn fix the most work per unit action? | For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%. |
-| [83I](#from-a-wave-to-a-detector-record) | Screen the quantum noise required if the same controller reproduces the mean fields. Test whether a full turn forces a definite photon, an average, or neither. | Next |
-| [83J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83I](LocalExchange/turnnoise.md) | Does one prescribed turn of the mean field require one photon? | The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
+| [83J](#from-a-wave-to-a-detector-record) | Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number. | Next |
+| [83K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7666,7 +7667,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83H.** The signed-frequency shortcut fails when the two senses of rotation mix. A two-component rational pulse suffices.
 
-**Next assignment, 83I.** Screen the quantum noise required if the same controller reproduces the mean fields. Test whether a full turn forces a definite photon, an average, or neither.
+**Decision 1444, 1 January 2027.** [83I](LocalExchange/turnnoise.md) The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. This requires a bosonic vacuum and calibrated commutators. The minimum plus weak response does not fix individual counts. Exact one fails the next response test.
+
+**Simplicity check after 83I.** A pair of projections gives the sharp cost. Their squared distance gives a weaker extension bound.
+
+**Next assignment, 83J.** Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number.
 
 ## Define what light could minimize
 
@@ -10757,6 +10762,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83G · What a turn costs the wave](LocalExchange/turngain.md)** For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain.
 
 **[83H · A smooth reversal beats the peak-speed rule](LocalExchange/turnspeed.md)** For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%.
+
+**[83I · What one turn costs on vacuum](LocalExchange/turnnoise.md)** The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average.
 
 ## Decide what survives
 
