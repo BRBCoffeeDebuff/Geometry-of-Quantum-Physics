@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81Q.** Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount.
+**Current assignment — Note 81R.** Test whether repeated conservation with finite storage can force equal payments and identify how much predictability a variable payment would require.
 
 ## Current assessment
 
@@ -384,14 +384,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81P |
+| Criterion | Assessment after 81Q |
 |---|---|
-| Proof | [81P](LocalExchange/fourtilts.md) At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
-| Simplicity | Only one blind, weighted difference of scores is needed for the line at the chosen calibration point. |
-| Measurable distinction | [Design](LocalExchange/fourtilts-protocol.md) and [simulations](LocalExchange/fourtilts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81Q](LocalExchange/lightestfirst.md) Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments. |
+| Simplicity | One overlap and sorting replace a fixed total. An ordinary qubit measurement can attain the bound for any prescribed normalized probe histogram. |
+| Measurable distinction | [Design](LocalExchange/lightestfirst-protocol.md) and [simulations](LocalExchange/lightestfirst-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** These measured equalities do not imply the full qubit law. The dial is still bounded by design.
+**Current limit.** Mean calibration allows arbitrary bursts. Actual transfer, available energy and a universal unit still need a physical law.
 
 ## Progress
 
@@ -1846,8 +1846,9 @@
 | [81N](LocalExchange/otherquestion.md) | What happens when we score the other setting too? | The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
 | [81O](LocalExchange/pursemeter.md) | Can an unknown qubit tell a meter how to divide one payment? | Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
 | [81P](LocalExchange/fourtilts.md) | How many additional mixtures would test the middle readings? | At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
-| [81Q](#from-a-wave-to-a-detector-record) | Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount. | Next |
-| [81R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81Q](LocalExchange/lightestfirst.md) | If the payment fluctuates, how often can two pads share it? | Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments. |
+| [81R](#from-a-wave-to-a-detector-record) | Test whether repeated conservation with finite storage can force equal payments and identify how much predictability a variable payment would require. | Next |
+| [81S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7404,7 +7405,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81P.** Only one blind, weighted difference of scores is needed for the line at the chosen calibration point.
 
-**Next assignment, 81Q.** Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount.
+**Decision 1400, 1 January 2027.** [81Q](LocalExchange/lightestfirst.md) Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments. Mean calibration allows arbitrary bursts. Actual transfer, available energy and a universal unit still need a physical law.
+
+**Simplicity check after 81Q.** One overlap and sorting replace a fixed total. An ordinary qubit measurement can attain the bound for any prescribed normalized probe histogram.
+
+**Next assignment, 81R.** Test whether repeated conservation with finite storage can force equal payments and identify how much predictability a variable payment would require.
 
 ## Define what light could minimize
 
@@ -10407,6 +10412,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81O · How often can the dial stop in the middle?](LocalExchange/pursemeter.md)** Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply.
 
 **[81P · Four pairs of intersecting chords](LocalExchange/fourtilts.md)** At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input.
+
+**[81Q · Sort the smallest payments first](LocalExchange/lightestfirst.md)** Perfect dark ports force exclusive nonempty deposits while leaving their sizes free. At 5% aggregate pole error the sharp 25⅓% energy limit can allow 50.22% shared launches for half-size and one-and-a-half-size payments.
 
 ## Decide what survives
 
