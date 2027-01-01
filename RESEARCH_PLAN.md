@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 80M | What would advance the explanation |
+| Link in the argument | What survived through 80P | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -81,13 +81,16 @@
 | Distance and a two-reading clock | [Uniform endpoints](LocalExchange/angularbudget.md) need 30 degrees. [Uniform motion throughout](LocalExchange/middlecap.md) needs 60 degrees. [Smooth control](LocalExchange/smoothturn.md) approaches that cost with fine phase variation. | Bound the stretching of nearby states independently and look for a quantitative increase in the required time. |
 | Monitoring the equator | [Speed and variation](LocalExchange/equatorflow.md) limit the total number of changed answers. [Short probes](LocalExchange/shortprobes.md) require faithful replay. | Compare the minimum disturbance needed for an actual projective measurement with closed Hamiltonian motion. |
 | Successive measurements | [A cheap first update](LocalExchange/readturn.md) fails on repetition. [A universal update](LocalExchange/mandatory.md) must redraw the arrow. | Determine what extra information would allow cheaper movement, and whether it has a physical source. |
+| Preparation memory | [Average information](LocalExchange/memoryangle.md) and [finite options](LocalExchange/menucost.md) constrain movement differently. The [conditional curve](LocalExchange/rim.md) rules out any fixed finite menu at the limiting angle. | Bound the motion when the last axis is freely chosen after the first outcome. Require a mechanism independent of the target table. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 80M.** Retire repeated use of the [minimum turn](LocalExchange/readturn.md). The [independent redraw](LocalExchange/mandatory.md) is forced for a universal single-arrow sign model. [Randomized returns](LocalExchange/returncost.md) and [six preparations](LocalExchange/sixarrows.md) test narrower cost claims. Quantify the effect of preparation memory.
+**Decision after 80P.** Keep the [one-bit comparison](LocalExchange/menucost.md) as a conditional apparatus test. Retain the [45° endpoint theorem](LocalExchange/rim.md) as mathematics. Reject the proposed precision study as impractical. The successful codes import the conditional probability. Test a freely chosen last axis next.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can one bit buy?](LocalExchange/what-a-bit-buys.md) [Two options](LocalExchange/menucost.md) can miss the required rate even with extra information. At the [limiting angle](LocalExchange/rim.md) no finite menu fits every preparation.
 
 [How much must a measurement change?](LocalExchange/the-second-reading.md) The [shortest update tried](LocalExchange/readturn.md) fails when repeated. [Six preparations](LocalExchange/sixarrows.md) can probe average movement under explicit assumptions.
 

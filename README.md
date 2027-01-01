@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When the angle limit cannot be attained](LocalExchange/rim.md) No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can one bit buy?](LocalExchange/what-a-bit-buys.md) [Two options](LocalExchange/menucost.md) can miss the required rate even with extra information. At the [limiting angle](LocalExchange/rim.md) no finite menu fits every preparation.
+
 [How much must a measurement change?](LocalExchange/the-second-reading.md) The [shortest update tried](LocalExchange/readturn.md) fails when repeated. [Six preparations](LocalExchange/sixarrows.md) can probe average movement under explicit assumptions.
 
 [What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
