@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78T.** Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows.
+**Current assignment — Note 78U.** Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver.
 
 ## Current assessment
 
@@ -311,14 +311,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78S |
+| Criterion | Assessment after 78T |
 |---|---|
-| Proof | [78S](LocalExchange/clockgraph.md) For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. |
-| Simplicity | An interval picture identifies what a marginal analysis loses and distinguishes physical endpoints from a phase circle. |
-| Measurable distinction | [Design](LocalExchange/clockgraph-protocol.md) and [simulations](LocalExchange/clockgraph-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78T](LocalExchange/countends.md) With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. |
+| Simplicity | A count of connected components replaces repeated matching optimizations. The proof uses the integer change when the time window grows by one cell. |
+| Measurable distinction | [Design](LocalExchange/countends-protocol.md) and [simulations](LocalExchange/countends-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Rounding actual delay errors to a grid is unjustified for unlimited time resolution. A zero counting cost alone does not imply the full photon law.
+**Current limit.** The formula concerns an optimal local imitation of counts. It assumes exact repeatability at A and a common time unit elsewhere.
 
 ## Progress
 
@@ -1698,8 +1698,9 @@
 | [78Q](LocalExchange/threecounts.md) | Does the size of a counting mistake restore the test with just one private phase? | Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. |
 | [78R](LocalExchange/twotimes.md) | Can real delay lines replace ideal phase rotations for a finite pulse? | Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference. |
 | [78S](LocalExchange/clockgraph.md) | Does one physical clock allow every set of marginal firing rates? | For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. |
-| [78T](#from-a-wave-to-a-detector-record) | Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows. | Next |
-| [78U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78T](LocalExchange/countends.md) | Can a count of connected groups replace the whole timing optimization? | With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. |
+| [78U](#from-a-wave-to-a-detector-record) | Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver. | Next |
+| [78V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6956,7 +6957,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78S.** An interval picture identifies what a marginal analysis loses and distinguishes physical endpoints from a phase circle.
 
-**Next assignment, 78T.** Seek an exact count of unpaired time intervals from the graph components and test stabilization as the window grows.
+**Decision 1325, 1 January 2027.** [78T](LocalExchange/countends.md) With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. The formula concerns an optimal local imitation of counts. It assumes exact repeatability at A and a common time unit elsewhere.
+
+**Simplicity check after 78T.** A count of connected components replaces repeated matching optimizations. The proof uses the integer change when the time window grows by one cell.
+
+**Next assignment, 78U.** Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver.
 
 ## Define what light could minimize
 
@@ -9809,6 +9814,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78R · Use two independent arrival times](LocalExchange/twotimes.md)** Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference.
 
 **[78S · Which arrivals can share an answer?](LocalExchange/clockgraph.md)** For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound.
+
+**[78T · One time scale for every window](LocalExchange/countends.md)** With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7.
 
 ## Decide what survives
 
