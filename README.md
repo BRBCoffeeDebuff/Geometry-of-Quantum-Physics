@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Just add the two readings](LocalExchange/justadd.md) Ordinary addition preserving brightness information forces silence or one Poisson step at least twice the error width under intensity doubling, a zero lower edge and continuous bounded error. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Two readings, one total](LocalExchange/two-readings-one-total.md) asks when the sum of two noisy readings contains all the information about a brightness setting. [Ordinary addition](LocalExchange/justadd.md) can then force equal payments under explicit meter assumptions.
+
 [What a sum reveals](LocalExchange/what-a-sum-reveals.md) compares [long trains](LocalExchange/traincontrast.md), [two brightness settings](LocalExchange/brightpair.md) and [several hidden sizes](LocalExchange/hiddencount.md).
 
 [Two paths, one step](LocalExchange/two-paths-one-step.md) connects [the two-path proof](LocalExchange/oneturntwice.md) to [other angles](LocalExchange/threefractions.md) and [the counterexample at weak inputs](LocalExchange/widthofastep.md).
