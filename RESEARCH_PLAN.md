@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78H.** Test whether the full seven-setting photon record admits a preassigned model at the parity efficiency boundary, including labels and blank events.
+**Current assignment — Note 78I.** Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample.
 
 ## Current assessment
 
@@ -299,14 +299,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78G |
+| Criterion | Assessment after 78H |
 |---|---|
-| Proof | [78G](LocalExchange/samerow.md) The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison. |
-| Simplicity | Parity removes the response-shape and independent-noise assumptions, with a fixed path state and a stronger requirement on identical local inputs. |
-| Measurable distinction | [Design](LocalExchange/samerow-protocol.md) and [simulations](LocalExchange/samerow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78H](LocalExchange/lostone.md) For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
+| Simplicity | A small deck explains why inspecting additional labels cannot overcome uniform loss in this example. The usual projection rule still predicts more with fewer assumptions. |
+| Measurable distinction | [Design](LocalExchange/lostone-protocol.md) and [simulations](LocalExchange/lostone-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Tiny setting leaks can defeat the test with unrestricted responses. Context-independent answers cannot be inferred from observed marginal frequencies.
+**Current limit.** This is a coupling of alternatives for one preparation. The disagreement is not a directly measured frequency or a claim about what a photon does.
 
 ## Progress
 
@@ -1674,8 +1674,9 @@
 | [78E](LocalExchange/sixdials.md) | How many possible positions of each optical dial suffice for the three-counter test? | On an ideal triangular mesh, 14 independent random bits per dial plus a stated calibration margin change any three-flag probability by at most .002332. Correct individual histograms can still fail together. |
 | [78F](LocalExchange/softlamp.md) | Can identical probabilistic receivers beat the three-counter bound? | The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection. |
 | [78G](LocalExchange/samerow.md) | Can we reuse the same physical detector for each repeated path without assuming a threshold? | The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison. |
-| [78H](#from-a-wave-to-a-detector-record) | Test whether the full seven-setting photon record admits a preassigned model at the parity efficiency boundary, including labels and blank events. | Next |
-| [78I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78H](LocalExchange/lostone.md) | Can a prewritten list reproduce the entire lossy photon record at six sevenths efficiency? | For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
+| [78I](#from-a-wave-to-a-detector-record) | Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample. | Next |
+| [78J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6884,7 +6885,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78G.** Parity removes the response-shape and independent-noise assumptions, with a fixed path state and a stronger requirement on identical local inputs.
 
-**Next assignment, 78H.** Test whether the full seven-setting photon record admits a preassigned model at the parity efficiency boundary, including labels and blank events.
+**Decision 1313, 1 January 2027.** [78H](LocalExchange/lostone.md) For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. This is a coupling of alternatives for one preparation. The disagreement is not a directly measured frequency or a claim about what a photon does.
+
+**Simplicity check after 78H.** A small deck explains why inspecting additional labels cannot overcome uniform loss in this example. The usual projection rule still predicts more with fewer assumptions.
+
+**Next assignment, 78I.** Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample.
 
 ## Define what light could minimize
 
@@ -9713,6 +9718,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78F · A counter that sometimes fires](LocalExchange/softlamp.md)** The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection.
 
 **[78G · The same path to the same receiver](LocalExchange/samerow.md)** The known seven-setting parity proof can use four fixed receiver addresses. A preassigned answer table misses at least one setting. A single wiring change can defeat the comparison.
+
+**[78H · Fourteen cards reproduce every label](LocalExchange/lostone.md)** For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6.
 
 ## Decide what survives
 
