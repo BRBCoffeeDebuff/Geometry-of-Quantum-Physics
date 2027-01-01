@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71D.** Screen whether the extra domain assumption can be removed or broken by a local apparatus with product locality alone. Seek a direct implication for the simplest detector coupling.
+**Current assignment — Note 71E.** Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71C |
+| Criterion | Assessment after 71D |
 |---|---|
-| Proof | [71C](LocalExchange/quietalgebra.md) Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag. |
-| Simplicity | A bounded detector response could rule out whole classes of ambiguous field models under this extra domain condition. |
-| Measurable distinction | [Design](LocalExchange/quietalgebra-protocol.md) and [simulations](LocalExchange/quietalgebra-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71D](LocalExchange/twodomains.md) Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. |
+| Simplicity | The zero flag breaks the implication using just a Gram bound. Enlarging the domain introduces an extension choice. |
+| Measurable distinction | [Design](LocalExchange/twodomains-protocol.md) and [simulations](LocalExchange/twodomains-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Preservation of the minimal closed scale domain is stronger than weak spacelike commutation. It has not been derived from detector dynamics.
+**Current limit.** The counterexample cannot distinguish active excitations. It does not settle full detector blindness with only weak locality.
 
 ## Progress
 
@@ -1384,8 +1384,9 @@
 | [71A](LocalExchange/onemeter.md) | Can one noisy local probe force the sharp field criterion? | One translated local meter with vector second-moment calibration and finite vacuum fourth moment suffices for the sharp field criterion under product locality. A blind generator matches all untagged vacuum readings. |
 | [71B](LocalExchange/onebit.md) | Can one bounded yes or no observation replace meter calibration? | Different spatially averaged hit rates for two specified field preparations force all weighted scale problems to be determinate. A zero-only projection defeats the comparison with vacuum alone. |
 | [71C](LocalExchange/quietalgebra.md) | Can a local apparatus respond to excitations at unchanged scale? | Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag. |
-| [71D](#from-a-wave-to-a-detector-record) | Screen whether the extra domain assumption can be removed or broken by a local apparatus with product locality alone. Seek a direct implication for the simplest detector coupling. | Next |
-| [71E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71D](LocalExchange/twodomains.md) | Does local commutation preserve the domain of the scale operator? | Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. |
+| [71E](#from-a-wave-to-a-detector-record) | Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain. | Next |
+| [71F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5843,7 +5844,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71C.** A bounded detector response could rule out whole classes of ambiguous field models under this extra domain condition.
 
-**Next assignment, 71D.** Screen whether the extra domain assumption can be removed or broken by a local apparatus with product locality alone. Seek a direct implication for the simplest detector coupling.
+**Decision 1127, 1 January 2027.** [71D](LocalExchange/twodomains.md) Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. The counterexample cannot distinguish active excitations. It does not settle full detector blindness with only weak locality.
+
+**Simplicity check after 71D.** The zero flag breaks the implication using just a Gram bound. Enlarging the domain introduces an extension choice.
+
+**Next assignment, 71E.** Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain.
 
 ## Define what light could minimize
 
@@ -8300,6 +8305,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71B · One bit that distinguishes two positive scales](LocalExchange/onebit.md)** Different spatially averaged hit rates for two specified field preparations force all weighted scale problems to be determinate. A zero-only projection defeats the comparison with vacuum alone.
 
 **[71C · When a meter would have to be blind](LocalExchange/quietalgebra.md)** Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag.
+
+**[71D · Two domains for the same scale](LocalExchange/twodomains.md)** Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain.
 
 ## Decide what survives
 
