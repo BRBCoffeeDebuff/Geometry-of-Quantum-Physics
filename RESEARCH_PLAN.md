@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 78X | What would advance the explanation |
+| Link in the argument | What survived through 78Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -67,13 +67,16 @@
 | Time and coincidence records | [One extra unit for a triple](LocalExchange/how-many-extra-reports.md) recovers a sharp comparison with one private angle. | Test whether random propagation times work for finite pulses observed in fixed gates. |
 | Travel time and endpoints | [Two independent arrival times](LocalExchange/two-pencils-on-a-time-line.md) replace scalar phases. [Equal loop sums](LocalExchange/clockgraph.md) can leave different numbers of unpaired arrivals. | Establish the stability of the timing prediction with realistic calibration. Derive a physical mechanism for the assumed controls. |
 | Reading the ends of a pulse window | [34 sums](LocalExchange/travelsum.md) reduce a continuum of decisions to three ranges. [Two more timing differences](LocalExchange/privateerror.md) allow imperfect private paths. | Replace the two uniform physical times by a controller with measurable errors. Test information visible outside the intended channels. |
+| What finite calibration misses | [Physical jitter](LocalExchange/delaymenu.md) can hide the grid. [Smooth peaks](LocalExchange/finitemeter.md) can pass the same finite calibration and expose the setting. | Derive or independently test a bound on how well a reader can distinguish nearby pulses. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 78X.** [Ten timing differences](LocalExchange/ten-travel-times.md) determine the lowest attainable error count in the sense of an infimum for the two uniform clocks. The location of a private timing error matters.
+**Decision after 78Z.** [Inside a clock tick](LocalExchange/inside-a-clock-tick.md) shows why a finite list of timing averages cannot certify the seven-setting comparison against unrestricted readers. Retain the conditional bound for a known physical law. Retire the inference from those calibration averages alone.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What a clock hides inside one tick](LocalExchange/inside-a-clock-tick.md) A [finite clock menu](LocalExchange/delaymenu.md) can hide the path under a specified law. [A smooth counterexample](LocalExchange/finitemeter.md) passes finite timing checks and copies all seven spatial flag distributions.
 
 [Ten travel times and one misplaced tick](LocalExchange/ten-travel-times.md) See how [34 sums](LocalExchange/travelsum.md) and [two more differences](LocalExchange/privateerror.md) give a bound for seven ways of routing a pulse.
 

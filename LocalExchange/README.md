@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Ten travel times and one misplaced tick](ten-travel-times.md)**
+**[New guide · What a clock hides inside one tick](inside-a-clock-tick.md)**
+
+[78Y](delaymenu.md) bounds the information from a finite delay menu. [78Z](finitemeter.md) explains why finite timing calibration alone cannot justify that bound.
+
+**[Previous guide · Ten travel times and one misplaced tick](ten-travel-times.md)**
 
 [78V](clockerror.md) controls calibration error. [78W](travelsum.md) gives a sharper bound from a short list of sums. [78X](privateerror.md) restores the two private differences and shows why their location matters.
 
@@ -345,6 +349,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 79A** · Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail.
 
 ## Replay
+
+**1 January 2027 check through 78Z.** From the [78X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2a3cc1b402806a0e24ab576e47ead24f7b4cd158) through [78Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5840b0dd5b234581ade0a5d68d470eafde8750a4), an isolated replay of the two new optical timing programs reproduced 12 tables and two figures byte for byte. Together with the earlier checks this covers 2,064 tables and 495 figures. [Guide](inside-a-clock-tick.md).
 
 **1 January 2027 check through 78X.** From the [78U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/733f0cbfc33add88401112a115494e94fba012e0) through [78X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1191eb2624065f81fda2313cf18d6457ae19d1c0), an isolated replay of all seven timing programs reproduced 31 tables and seven figures byte for byte, including 13 tables and three figures new to this checkpoint. Together with the earlier checks this covers 2,052 tables and 493 figures. [Guide](ten-travel-times.md).
 

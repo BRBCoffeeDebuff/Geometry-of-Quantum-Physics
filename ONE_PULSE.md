@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a clock hides inside one tick](LocalExchange/inside-a-clock-tick.md) A [finite clock menu](LocalExchange/delaymenu.md) can hide the path under a specified law. [A smooth counterexample](LocalExchange/finitemeter.md) passes finite timing checks and copies all seven spatial flag distributions.
+
 [Ten travel times and one misplaced tick](LocalExchange/ten-travel-times.md) See how [34 sums](LocalExchange/travelsum.md) and [two more differences](LocalExchange/privateerror.md) give a bound for seven ways of routing a pulse.
 
 [Two pencils on a time line](LocalExchange/two-pencils-on-a-time-line.md) [Real propagation delays](LocalExchange/twotimes.md) replace ideal phase rotations. [One time scale](LocalExchange/uncutclock.md) predicts an entire family of optimal error bounds.
