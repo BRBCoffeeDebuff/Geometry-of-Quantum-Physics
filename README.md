@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One autonomous coupling and two threshold readings](LocalExchange/onefixedcoupling.md) For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can two lights prove a perfect exchange?](LocalExchange/two-lines-on-a-sphere.md) Two circles on a sphere fix the [actual transfer](LocalExchange/onefixedcoupling.md) for one exact class of interactions. [Continuous waves](LocalExchange/betweenlines.md) can pass every fixed display check with the wrong amount.
+
 [Where does the old energy go?](LocalExchange/where-energy-goes.md) With two levels, [one counter](LocalExchange/readtheotherport.md) can read a hidden error. At many levels, [the lowest gap and the mean](LocalExchange/firstgap.md) set the weights.
 
 [Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.

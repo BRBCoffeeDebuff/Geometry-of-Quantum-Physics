@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Where does the old energy go?](where-energy-goes.md)**
+**[New guide · Can two lights prove a perfect exchange?](two-lines-on-a-sphere.md)**
+
+Notes 76V–76W ask how much action can move [inside a meter bin](betweenlines.md) under [finite response](boundedresponse.md). [76X](onefixedcoupling.md) gives a sphere proof and an analytic counterexample to a broader claim.
+
+**[Previous guide · Where does the old energy go?](where-energy-goes.md)**
 
 Notes 76Q–76R connect [the memory size](roomforlabels.md) to [the energy it must receive](wheretheenergywent.md).
 
@@ -278,6 +282,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 
 ## Replay
 
+**1 January 2027 check through 76X.** From the [76U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0e6783a8f8ec089078f3b207d3d75cb45b294870) through the [76X diagram](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f0d216c6f944e71799a2fa8cd68be6bc00938b4), isolated replays of three programs reproduced 12 tables and four figures byte for byte. Together with previous passes this covers 1,774 tables and 441 figures at this directory level. [Guide](two-lines-on-a-sphere.md) · [Smooth examples](betweenlines-data.csv) · [Response](boundedresponse-data.csv) · [Oscillators](onefixedcoupling-data.csv).
+
 **1 January 2027 check through 76U.** From the [76P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b74242ab7fc63331eb09160296615b0bb6b3727) through [76U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/23c4c065bb85a383559be023610f7ca6874afeb9), isolated replays of five programs reproduced 18 tables and five figures byte for byte. Together with previous passes this covers 1,762 tables and 437 figures at this directory level. [Guide](where-energy-goes.md) · [Capacity](roomforlabels-data.csv) · [One counter](readtheotherport-trials.csv) · [Optimal weights](firstgap-optimum.csv).
 
 **1 January 2027 check through 76P.** From the [76K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c791aa792ab9fcc3cbb8ca5f55cf86164021c45a) through [76P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce86d0cfdb3c1b4ecd667ea15766beac13e63705), isolated replays of five programs reproduced 22 tables and five figures byte for byte. Together with previous passes this covers 1,744 tables and 432 figures at this directory level. [Guide](where-the-sign-hides.md) · [Repetition](repeatrange-data.csv) · [Copying](latemirror-data.csv) · [Supplies](swapsupply-trials.csv) · [Range](flagbudget-data.csv).
@@ -403,7 +409,7 @@ python3 -m pip install -r LocalExchange/requirements.txt
 python3 -B LocalExchange/verify.py
 ~~~
 
-The [checker](verify.py) copies the programs into temporary storage and compares 1774 tables and 440 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
+The [checker](verify.py) copies the programs into temporary storage and compares 1774 tables and 441 figures byte for byte. Different fonts, numerical libraries or processor architectures can change final bytes. For a single study in a disposable copy, run `OPENBLAS_NUM_THREADS=1 python3 -B LocalExchange/fork.py` with the program linked from its entry.
 
 Each note gives its own design and prior search, code, data, controls, tolerances and decision. Scripts share output conventions in [common.py](common.py). For 62E generate [62D's designs](late.py) first. For 62C and 62D first generate [62B's detuned couplings](detuned.py). For 61F, run [61E](open.py) first to generate the [exact inputs](open-cells.csv) for [61F](exceptions.py). The checker does this automatically. Time evolutions use the stated inverse angular frequency. In the later studies the meter reading is calibrated independently from the time generator. Grid points are deterministic. The hypotheses concern unitary models and assume the Born readout. Statistical rules below are alternative, individually specified experiments. Choose the test before collecting data. If running several for a single claim, divide the desired family error by the number of tests and recalculate the stated sample sizes. Include missing records in the worst direction. Calibration failures require a separate error allocation.
 

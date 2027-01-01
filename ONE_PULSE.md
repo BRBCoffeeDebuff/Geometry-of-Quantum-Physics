@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can two lights prove a perfect exchange?](LocalExchange/two-lines-on-a-sphere.md) Two circles on a sphere fix the [actual transfer](LocalExchange/onefixedcoupling.md) for one exact class of interactions. [Continuous waves](LocalExchange/betweenlines.md) can pass every fixed display check with the wrong amount.
+
 [Where does the old energy go?](LocalExchange/where-energy-goes.md) With two levels, [one counter](LocalExchange/readtheotherport.md) can read a hidden error. At many levels, [the lowest gap and the mean](LocalExchange/firstgap.md) set the weights.
 
 [Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.
