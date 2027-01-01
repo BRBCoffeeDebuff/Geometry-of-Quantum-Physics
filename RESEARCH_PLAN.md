@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81N | What would advance the explanation |
+| Link in the argument | What survived through 81Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -89,14 +89,17 @@
 | A private preparation | [The exact calibration cost](LocalExchange/oneblind.md) limits a recorded prediction without trusting the receiver. [The stores](LocalExchange/priceofchoice.md) provide one concrete predictor. | Quantify what an extra input label, such as a weak timing difference, could explain. |
 | A clue in the wave | [Pulse overlap](LocalExchange/targettime.md) controls prediction errors. [The exact ceiling with correct rates](LocalExchange/raterestriction.md) is 83.1554% under perfect calibration and prediction. | Keep one spare pulse on all launches. Use the [finite-error comparison](LocalExchange/separateprobes.md) for imperfect data. |
 | What the checks leave out | [Three paid answers](LocalExchange/threeanswers.md) attain the restricted calibration optimum. [The remaining settings](LocalExchange/otherquestion.md) rule out the whole fixed-credit proposal. | Test whether an unlabelled physical signal can supply the conditional drive without first encoding the outcome. |
+| Energy or number of launches | [Two calibrated means](LocalExchange/pursemeter.md) fix the ideal bounded dial. [Variable payments](LocalExchange/lightestfirst.md) separate sharing by energy from sharing by count. | Find a physical limit on changes in the amount from launch to launch. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81N.** [Ask the other question](LocalExchange/ask-the-other-question.md). The all-launch payment law fails with fixed credits even when the preparation label is known. At the opposite pole the minimum mean extra is a quarter pulse. A state-dependent drive relocates the difficulty to the incoming split.
+**Decision after 81Q.** A bounded dial on one qubit cannot supply an arbitrary decimal command. [Equal mixtures](LocalExchange/fourtilts.md) explain one sharp test. [Raw amounts](LocalExchange/lightestfirst.md) allow random flash sizes despite perfect routing. Examine repeated conservation and the role of the detector's memory.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How much or how often?](LocalExchange/how-much-or-how-often.md) explains why 25.33% of the energy can belong to 50.22% of the launches. It links the [four mixture checks](LocalExchange/fourtilts.md) and the [raw energy proof](LocalExchange/lightestfirst.md).
 
 [Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.
 

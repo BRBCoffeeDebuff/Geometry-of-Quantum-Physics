@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much or how often?](LocalExchange/how-much-or-how-often.md) explains why 25.33% of the energy can belong to 50.22% of the launches. It links the [four mixture checks](LocalExchange/fourtilts.md) and the [raw energy proof](LocalExchange/lightestfirst.md).
+
 [Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.
 
 [A clue in the wave](LocalExchange/a-clue-in-the-wave.md) [Pulse shapes](LocalExchange/targettime.md) can reveal the preparation even at equal travel times. [Four ports](LocalExchange/raterestriction.md) attain the exact overlap limit with the requested target rates.
