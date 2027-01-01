@@ -16,6 +16,10 @@ Derive an elementary formula component by component under the stated preparation
 
 Use the saved 256 sign patterns in 78S as external regression values, without importing its solver. Sweep integer widths through at least 24, and compare against an independently built bipartite assignment on all small widths and selected signed profiles. Check at least 100 further integer profiles with shifts up to three cells and zero, testing stability beyond the claimed threshold and holding a substantially larger width out. Exact integer agreement is required. Include a noninteger width and Monte Carlo over the continuous within-cell coordinate (seed 78020, tolerance .005 on average cost for 100,000 draws). Remove an endpoint rule as a broken control. No extra experimental decision, use 78R for the calibration comparison.
 
+## Follow-up prior work during the proof
+
+The first finite scans suggested a shorter approach than controlling the size of a boundary layer by an edge-balanced walk. [Levit and Mandrescu, Theorem 1.3(i)](https://arxiv.org/pdf/1102.1138#page=3), 2011 preprint, record supermodularity of Hall deficiency. [The Mendelsohn–Dulmage matching result, §1](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1971/Archive/ERL-m-328.pdf#page=4) combines two matchings to cover required vertices on both sides. Use these established results for moving finite windows. Queries 24–30 below were added after preliminary scans of short windows. The original test criteria are unchanged.
+
 ## Search log
 
 ~~~text
@@ -42,4 +46,11 @@ site:arxiv.org local limit abelian graph lift components translation loops unimo
 "Abelian girth" theta graph neutral shortest walk lemma arxiv DOI
 site:arxiv.org "edge-neutral" theta Abelian girth minimum non-backtracking length
 "Maximum Bipartite Matching Size" Kanizo Keslassy 2013 "IEEE" DOI Cuckoo Hashing
+site:arxiv.org Hall deficiency function interval translation supermodular maximal matching neighborhood set sizes convexity deficiency graph windows
+site:arxiv.org matching deficiency supermodular function critical set union intersection Hall theorem bipartite critical independent sets maximum
+site:arxiv.org transversal matroid rank submodular matching prescribed covered vertices two matchings cover both bipartite Dulmage Mendelsohn
+site:arxiv.org supermodularity max flow matching Hall's marriage convex interval length translated windows
+site:arxiv.org interval graph matching boundary shift translation convex sequence Hall deficiency sum maximal matching expected matching time expanding windows
+site:arxiv.org max matching convex deficiency increasing interval periodic graph finite strip optical timing placements 2026
+"matching" "both" bipartite graph saturates subsets two sides theorem Dulmage Mendelsohn simple proof union matchings
 ~~~
