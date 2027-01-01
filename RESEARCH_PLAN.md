@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83A.** Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains.
+**Current assignment — Note 83B.** Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory.
 
 ## Current assessment
 
@@ -420,14 +420,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82Z |
+| Criterion | Assessment after 83A |
 |---|---|
-| Proof | [82Z](LocalExchange/brighter.md) For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. |
-| Simplicity | One explicit change of weight replaces the search to leading order. The proof keeps the integer rounding of the last fallible count. |
-| Measurable distinction | [Design](LocalExchange/brighter-protocol.md) and [simulations](LocalExchange/brighter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83A](LocalExchange/thresholdcurve.md) A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. |
+| Simplicity | One strictly convex curve classifies the early maps. Chords and triangles represent complete instruments. |
+| Measurable distinction | [Design](LocalExchange/thresholdcurve-protocol.md) and [simulations](LocalExchange/thresholdcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The expansion is nonuniform for vanishing late light. Dim signals retain a gap for this device. No large-power experiment can resolve these tiny absolute errors at the assumed precision.
+**Current limit.** This classification assumes an exact threshold promise, with pure product triples and no other link. A discrete count can overshoot that threshold.
 
 ## Progress
 
@@ -1918,8 +1918,9 @@
 | [82X](LocalExchange/weightspectrum.md) | Can one weighted spectrum determine the best phase exclusion measurement? | For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
 | [82Y](LocalExchange/fullpulse.md) | Does optimizing only the final reading recover practical precision? | Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%. |
 | [82Z](LocalExchange/brighter.md) | Does the relative cost of a qubit vanish for bright references? | For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions. |
-| [83A](#from-a-wave-to-a-detector-record) | Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains. | Next |
-| [83B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83A](LocalExchange/thresholdcurve.md) | Which qubit instruments preserve perfect exclusion at the threshold? | A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. |
+| [83B](#from-a-wave-to-a-detector-record) | Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory. | Next |
+| [83C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7620,7 +7621,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82Z.** One explicit change of weight replaces the search to leading order. The proof keeps the integer rounding of the last fallible count.
 
-**Next assignment, 83A.** Screen whether keeping perfect exclusion at the threshold forces the early two-level instrument and find how much freedom remains.
+**Decision 1436, 1 January 2027.** [83A](LocalExchange/thresholdcurve.md) A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. This classification assumes an exact threshold promise, with pure product triples and no other link. A discrete count can overshoot that threshold.
+
+**Simplicity check after 83A.** One strictly convex curve classifies the early maps. Chords and triangles represent complete instruments.
+
+**Next assignment, 83B.** Screen how much the exact-boundary optimality claim survives when only integer photon totals must be handled. Seek a counterexample before using it to price memory.
 
 ## Define what light could minimize
 
@@ -10695,6 +10700,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82Y · Reading the same qubit more accurately](LocalExchange/fullpulse.md)** Changing only the last measurement cuts the extra wrong exclusions at reference mean 64 from 102.61 to 2.78 per million. At 256 the excess is 0.090 and power is 99.414%.
 
 **[82Z · When a single correction suffices](LocalExchange/brighter.md)** For fixed nonzero portions and signal above the perfect-exclusion threshold, a corrected qubit reading and the optimized last reading both have relative penalty of order one over reference power. The old reading retains a 66.79% penalty for equal portions.
+
+**[83A · A chord for perfection and a triangle for accuracy](LocalExchange/thresholdcurve.md)** A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class.
 
 ## Decide what survives
 

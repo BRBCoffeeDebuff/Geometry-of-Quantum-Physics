@@ -1,0 +1,3 @@
+setting,angle,model,seed,launches,adverse,reject_two,reps,observed
+half,30,ideal,83001,2008,2e-05,0.0007847738311091,30000,0.0008
+half,30,misaligned,83001,2008,0.00330223702646,0.9900161341064,30000,0.9894666666667
