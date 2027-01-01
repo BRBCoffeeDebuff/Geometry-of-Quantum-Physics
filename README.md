@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How often can the dial stop in the middle?](LocalExchange/pursemeter.md) Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Four pairs of intersecting chords](LocalExchange/fourtilts.md) At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.
 
@@ -1542,6 +1542,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [81M · How similar can all five waves be with only three affordable answers?](LocalExchange/threeanswers.md) | The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs. |
 | [81N · What happens when we score the other setting too?](LocalExchange/otherquestion.md) | The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
 | [81O · Can an unknown qubit tell a meter how to divide one payment?](LocalExchange/pursemeter.md) | Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
+| [81P · How many additional mixtures would test the middle readings?](LocalExchange/fourtilts.md) | At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

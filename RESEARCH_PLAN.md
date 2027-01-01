@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81P.** Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state.
+**Current assignment — Note 81Q.** Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount.
 
 ## Current assessment
 
@@ -384,14 +384,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81O |
+| Criterion | Assessment after 81P |
 |---|---|
-| Proof | [81O](LocalExchange/pursemeter.md) Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
-| Simplicity | A calibrated projector already gives the ideal law. Supplying a private decimal command adds a physical resource. |
-| Measurable distinction | [Design](LocalExchange/pursemeter-protocol.md) and [simulations](LocalExchange/pursemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81P](LocalExchange/fourtilts.md) At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
+| Simplicity | Only one blind, weighted difference of scores is needed for the line at the chosen calibration point. |
+| Measurable distinction | [Design](LocalExchange/fourtilts-protocol.md) and [simulations](LocalExchange/fourtilts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The qubit, fixed measurement and one available unit remain assumptions.
+**Current limit.** These measured equalities do not imply the full qubit law. The dial is still bounded by design.
 
 ## Progress
 
@@ -1845,8 +1845,9 @@
 | [81M](LocalExchange/threeanswers.md) | How similar can all five waves be with only three affordable answers? | The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs. |
 | [81N](LocalExchange/otherquestion.md) | What happens when we score the other setting too? | The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
 | [81O](LocalExchange/pursemeter.md) | Can an unknown qubit tell a meter how to divide one payment? | Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
-| [81P](#from-a-wave-to-a-detector-record) | Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state. | Next |
-| [81Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81P](LocalExchange/fourtilts.md) | How many additional mixtures would test the middle readings? | At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. |
+| [81Q](#from-a-wave-to-a-detector-record) | Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount. | Next |
+| [81R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7399,7 +7400,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81O.** A calibrated projector already gives the ideal law. Supplying a private decimal command adds a physical resource.
 
-**Next assignment, 81P.** Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state.
+**Decision 1399, 1 January 2027.** [81P](LocalExchange/fourtilts.md) At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input. These measured equalities do not imply the full qubit law. The dial is still bounded by design.
+
+**Simplicity check after 81P.** Only one blind, weighted difference of scores is needed for the line at the chosen calibration point.
+
+**Next assignment, 81Q.** Remove the fixed total and separate what dark-port calibration determines about routing from what it determines about the amount.
 
 ## Define what light could minimize
 
@@ -10400,6 +10405,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81N · The question the calibration left out](LocalExchange/otherquestion.md)** The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label.
 
 **[81O · How often can the dial stop in the middle?](LocalExchange/pursemeter.md)** Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply.
+
+**[81P · Four pairs of intersecting chords](LocalExchange/fourtilts.md)** At 5% pole error one center comparison permits 40% middle readings. Four specific mixture scores recover the sharp 25⅓% bound on a balanced input.
 
 ## Decide what survives
 
