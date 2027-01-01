@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73A.** Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn.
+**Current assignment — Note 73B.** Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions.
 
 ## Current assessment
 
@@ -215,14 +215,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72Z |
+| Criterion | Assessment after 73A |
 |---|---|
-| Proof | [72Z](LocalExchange/onealarm.md) A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. |
-| Simplicity | One bit per launch and a bounded range of random rotations suffice under a calibrated equilibrium model. |
-| Measurable distinction | [Design](LocalExchange/onealarm-protocol.md) and [simulations](LocalExchange/onealarm-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73A](LocalExchange/unknownreceiver.md) Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law. |
+| Simplicity | The test drops the assumed oscillator and exchange strengths. Its geometric coordinate counts how many transfers can be reversed. |
+| Measurable distinction | [Design](LocalExchange/unknownreceiver-protocol.md) and [simulations](LocalExchange/unknownreceiver-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Rare transitions can still dominate energy costs. The reference gap and exchange dynamics are supplied.
+**Current limit.** Near certainty is a strong input. A finite receiver can pass, and the reference still supplies the energy unit.
 
 ## Progress
 
@@ -1453,8 +1453,9 @@
 | [72X](LocalExchange/manycolors.md) | Can one pulse test a common action across different frequencies? | Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction. |
 | [72Y](LocalExchange/atomcheck.md) | Can one mean work test control an oscillator's entire thermal state, including hidden correlations? | Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
 | [72Z](LocalExchange/onealarm.md) | Can a single yes or no about the total energy bound the error in the whole state? | A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. |
-| [73A](#from-a-wave-to-a-detector-record) | Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn. | Next |
-| [73B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73A](LocalExchange/unknownreceiver.md) | Can a successful energy transfer reveal a ladder in a receiver of unknown structure? | Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law. |
+| [73B](#from-a-wave-to-a-detector-record) | Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions. | Next |
+| [73C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6115,7 +6116,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72Z.** One bit per launch and a bounded range of random rotations suffice under a calibrated equilibrium model.
 
-**Next assignment, 73A.** Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn.
+**Decision 1176, 1 January 2027.** [73A](LocalExchange/unknownreceiver.md) Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law. Near certainty is a strong input. A finite receiver can pass, and the reference still supplies the energy unit.
+
+**Simplicity check after 73A.** The test drops the assumed oscillator and exchange strengths. Its geometric coordinate counts how many transfers can be reversed.
+
+**Next assignment, 73B.** Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions.
 
 ## Define what light could minimize
 
@@ -8670,6 +8675,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72Y · How much can a thermal atom miss?](LocalExchange/atomcheck.md)** Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy.
 
 **[72Z · One alarm for the whole thermal state](LocalExchange/onealarm.md)** A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero.
+
+**[73A · A ladder from the ability to accept an excitation](LocalExchange/unknownreceiver.md)** Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law.
 
 ## Decide what survives
 
