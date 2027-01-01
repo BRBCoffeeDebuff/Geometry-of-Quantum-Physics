@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76L.** Find the exact range of repetition away from the maximum. Determine which aspects require the positive square-root update.
+**Current assignment — Note 76M.** Measure coherent sums of histories directly and test how far the projection assumption can be removed.
 
 ## Current assessment
 
@@ -260,14 +260,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76K |
+| Criterion | Assessment after 76L |
 |---|---|
-| Proof | [76K](LocalExchange/reflectedbins.md) At maximum disagreement two positive square-root measurements with at least three labels reduce to reflected bases on the occupied branches. For three labels they repeat with probability 1/9. |
-| Simplicity | A single extremum fixes the transition table without source tomography. The proof is a sum of squared lengths. |
-| Measurable distinction | [Design](LocalExchange/reflectedbins-protocol.md) and [simulations](LocalExchange/reflectedbins-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76L](LocalExchange/repeatrange.md) Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable. |
+| Simplicity | Two squared lengths give a tight interval. The earlier general bound cannot resolve this example at the same trial count. |
+| Measurable distinction | [Design](LocalExchange/repeatrange-protocol.md) and [simulations](LocalExchange/repeatrange-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One unknown phase reproduces the interference maximum while giving perfect repetition.
+**Current limit.** Even one unsharp measurement can violate the sharp upper limit with positive amplitudes.
 
 ## Progress
 
@@ -1587,8 +1587,9 @@
 | [76I](LocalExchange/missinghalf.md) | Can the other port tell us which frequencies reached the energy meter? | A known frequency sum and vacuum at a passive splitter let opposite meters test the occupied one-particle energy law. Correlated exits can hide equal and opposite errors. |
 | [76J](LocalExchange/samebins.md) | How different can two meters be if their histograms agree? | The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port. |
 | [76K](LocalExchange/reflectedbins.md) | Can one interference reading predict what two measurements in sequence will do? | At maximum disagreement two positive square-root measurements with at least three labels reduce to reflected bases on the occupied branches. For three labels they repeat with probability 1/9. |
-| [76L](#from-a-wave-to-a-detector-record) | Find the exact range of repetition away from the maximum. Determine which aspects require the positive square-root update. | Next |
-| [76M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76L](LocalExchange/repeatrange.md) | Exactly how much repetition is compatible with a fringe? | Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable. |
+| [76M](#from-a-wave-to-a-detector-record) | Measure coherent sums of histories directly and test how far the projection assumption can be removed. | Next |
+| [76N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6605,7 +6606,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76K.** A single extremum fixes the transition table without source tomography. The proof is a sum of squared lengths.
 
-**Next assignment, 76L.** Find the exact range of repetition away from the maximum. Determine which aspects require the positive square-root update.
+**Decision 1265, 1 January 2027.** [76L](LocalExchange/repeatrange.md) Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable. Even one unsharp measurement can violate the sharp upper limit with positive amplitudes.
+
+**Simplicity check after 76L.** Two squared lengths give a tight interval. The earlier general bound cannot resolve this example at the same trial count.
+
+**Next assignment, 76M.** Measure coherent sums of histories directly and test how far the projection assumption can be removed.
 
 ## Define what light could minimize
 
@@ -9338,6 +9343,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76J · Two identical histograms can hide a reflection](LocalExchange/samebins.md)** The full interval of coherent disagreement follows from two centered covariance matrices. Identical three-bin histograms permit two thirds of the signal in the nominally dark port.
 
 **[76K · One interference reading predicts a sequence](LocalExchange/reflectedbins.md)** At maximum disagreement two positive square-root measurements with at least three labels reduce to reflected bases on the occupied branches. For three labels they repeat with probability 1/9.
+
+**[76L · The exact range of repeated labels](LocalExchange/repeatrange.md)** Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable.
 
 ## Decide what survives
 
