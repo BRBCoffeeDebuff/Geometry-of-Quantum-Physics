@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When an early record would be too accurate](LocalExchange/oneblind.md) One pure qubit target suffices to force compatibility under perfect prediction. For two perpendicular analyzers the sharp sum of calibration and prediction errors is at least 7.612%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What would an early clue tell us?](LocalExchange/an-early-clue.md) The [energy reading](LocalExchange/priceofchoice.md) can be a prediction. [One target and four checks](LocalExchange/oneblind.md) test its accuracy with an arbitrary receiver.
+
 [How many questions test the stores?](LocalExchange/how-many-questions.md) [Five choices](LocalExchange/smallmenu.md) suffice. [Two balanced directions](LocalExchange/rimwords.md) exclude a large class of four-question proposals.
 
 [Can the same point choose and pay?](LocalExchange/can-the-point-pay.md) A [single chord](LocalExchange/stretchdisk.md) carries both the decision and a [planar reserve](LocalExchange/balanceaxis.md). [Changing planes](LocalExchange/unequalpads.md) challenges their identification. [All directions](LocalExchange/allpreloads.md) require 4/3 spare pulses on average.
