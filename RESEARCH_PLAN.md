@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82E.** Test whether approximate path equality and noisy variance ordering at the reference still enforce a common action scale.
+**Current assignment — Note 82F.** Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand.
 
 ## Current assessment
 
@@ -396,14 +396,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82D |
+| Criterion | Assessment after 82E |
 |---|---|
-| Proof | [82D](LocalExchange/threefractions.md) One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound. |
-| Simplicity | An equal-path comparison determines the whole law at each tested fraction without assuming the new meter has integer outputs. |
-| Measurable distinction | [Design](LocalExchange/threefractions-protocol.md) and [simulations](LocalExchange/threefractions-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82E](LocalExchange/widthofastep.md) Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
+| Simplicity | The mean estimate is short. The allocation certificates and sampling cost make direct calibrated counts simpler in practice. |
+| Measurable distinction | [Design](LocalExchange/widthofastep-protocol.md) and [simulations](LocalExchange/widthofastep-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The reference must be calibrated. A hidden tag can defeat a comparison that assumes scalar reuse. No physical step is fixed.
+**Current limit.** A hidden continuum of weak inputs passes every test restricted to a finite ladder. Uniform noise ordering and exact closure remain essential.
 
 ## Progress
 
@@ -1872,8 +1872,9 @@
 | [82B](LocalExchange/thirdturn.md) | Can a bounded circle reading replace the exponential test? | For known initial charge, storage below a third of the candidate unit makes cumulative circle readings sensitive to nonwhole iid arrivals. With spatial symmetry and a bound on the diffuse part, the same threshold and measured noise force equal amounts even for correlated profiles. |
 | [82C](LocalExchange/oneturntwice.md) | Can an equal-path comparison determine both the step and destination law? | Matching the marginal laws on two equal-intensity paths, scalar reuse and nonincreasing variance per amount force either smooth deterministic division or a common step with binomial routing at one setting. |
 | [82D](LocalExchange/threefractions.md) | Can one reference splitter determine the laws at other angles? | One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound. |
-| [82E](#from-a-wave-to-a-detector-record) | Test whether approximate path equality and noisy variance ordering at the reference still enforce a common action scale. | Next |
-| [82F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82E](LocalExchange/widthofastep.md) | How wide can the apparent action levels be when the two paths almost match? | Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. |
+| [82F](#from-a-wave-to-a-detector-record) | Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand. | Next |
+| [82G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7486,7 +7487,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82D.** An equal-path comparison determines the whole law at each tested fraction without assuming the new meter has integer outputs.
 
-**Next assignment, 82E.** Test whether approximate path equality and noisy variance ordering at the reference still enforce a common action scale.
+**Decision 1414, 1 January 2027.** [82E](LocalExchange/widthofastep.md) Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises. A hidden continuum of weak inputs passes every test restricted to a finite ladder. Uniform noise ordering and exact closure remain essential.
+
+**Simplicity check after 82E.** The mean estimate is short. The allocation certificates and sampling cost make direct calibrated counts simpler in practice.
+
+**Next assignment, 82F.** Look for a physical reason to constrain noise at weak sharp inputs without inserting a minimum action by hand.
 
 ## Define what light could minimize
 
@@ -10517,6 +10522,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82C · One diversion and two transmissions](LocalExchange/oneturntwice.md)** Matching the marginal laws on two equal-intensity paths, scalar reuse and nonincreasing variance per amount force either smooth deterministic division or a common step with binomial routing at one setting.
 
 **[82D · Three fractions can settle a balanced split](LocalExchange/threefractions.md)** One reference splitter extends the smooth or binomial law to other fractions by a contraction. Three comparisons close for a half and 30 for 70/30, with a quantitative error bound.
+
+**[82E · How wide can an action step be?](LocalExchange/widthofastep.md)** Uniform errors of 0.1% in the path comparison and 0.5% in the noise ordering allow a terminal band less than 0.83% wide. Certified allocation bounds weaken as the number of steps rises.
 
 ## Decide what survives
 
