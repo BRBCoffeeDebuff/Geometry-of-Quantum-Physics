@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80H.** Use the angular speed and variation of the normal velocity along the equator to bound exchanged area directly. Compare its calibration and power with the stretch test.
+**Current assignment — Note 80I.** Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost.
 
 ## Current assessment
 
@@ -353,14 +353,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80G |
+| Criterion | Assessment after 80H |
 |---|---|
-| Proof | [80G](LocalExchange/equatorgap.md) A bound on the stretching of both halves forces additional agreement beyond the protected polar caps. For stretch at most two, this argument raises the 60 degree requirement to about 60.085 degrees. |
-| Simplicity | A single equator crossing proves a strict gap even without differentiable boundaries. The estimated effect is small. |
-| Measurable distinction | [Design](LocalExchange/equatorgap-protocol.md) and [simulations](LocalExchange/equatorgap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80H](LocalExchange/equatorflow.md) An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. |
+| Simplicity | Gross crossing rate replaces an entire sphere of trajectories. Counting a recrossing twice can overstate the net transport. |
+| Measurable distinction | [Design](LocalExchange/equatorflow-protocol.md) and [simulations](LocalExchange/equatorflow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The conservative design takes roughly 285 million calibrated pairs. The bound is sufficient for exclusion and does not determine the optimum at finite stretch.
+**Current limit.** The angular variation must be independently certified. A peak alone does not imply this stronger inequality.
 
 ## Progress
 
@@ -1780,8 +1780,9 @@
 | [80E](LocalExchange/middlecap.md) | What changes if the sphere must stay uniformly covered during the whole motion? | Uniform area throughout a balanced reset raises the necessary angular budget from 30 to 60 degrees. An intermediate cap gives the exact lower bound for generalized paths at all split pairs. |
 | [80F](LocalExchange/smoothturn.md) | Is sixty degrees a true minimum for a smooth memory, or just a limit? | For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels. |
 | [80G](LocalExchange/equatorgap.md) | What can a bound on stretching add to the sixty-degree test? | A bound on the stretching of both halves forces additional agreement beyond the protected polar caps. For stretch at most two, this argument raises the 60 degree requirement to about 60.085 degrees. |
-| [80H](#from-a-wave-to-a-detector-record) | Use the angular speed and variation of the normal velocity along the equator to bound exchanged area directly. Compare its calibration and power with the stretch test. | Next |
-| [80I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80H](LocalExchange/equatorflow.md) | How much area can the wave actually send across the equator? | An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. |
+| [80I](#from-a-wave-to-a-detector-record) | Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost. | Next |
+| [80J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7198,7 +7199,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80G.** A single equator crossing proves a strict gap even without differentiable boundaries. The estimated effect is small.
 
-**Next assignment, 80H.** Use the angular speed and variation of the normal velocity along the equator to bound exchanged area directly. Compare its calibration and power with the stretch test.
+**Decision 1365, 1 January 2027.** [80H](LocalExchange/equatorflow.md) An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator. The angular variation must be independently certified. A peak alone does not imply this stronger inequality.
+
+**Simplicity check after 80H.** Gross crossing rate replaces an entire sphere of trajectories. Counting a recrossing twice can overstate the net transport.
+
+**Next assignment, 80I.** Design a direct randomized calibration of one-way angular flux. Test whether the derivative assumption can be removed, and what rare unmeasured peaks would cost.
 
 ## Define what light could minimize
 
@@ -10131,6 +10136,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80F · Sixty degrees is a limit](LocalExchange/smoothturn.md)** For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels.
 
 **[80G · A finite stretch requires extra time](LocalExchange/equatorgap.md)** A bound on the stretching of both halves forces additional agreement beyond the protected polar caps. For stretch at most two, this argument raises the 60 degree requirement to about 60.085 degrees.
+
+**[80H · A speed measurement on one circle](LocalExchange/equatorflow.md)** An equatorial speed ceiling with unit relative slope forces at least .32153 AA under a 60 degree normal budget. A pure sine needs at least 90 degrees even with nonlinear twisting away from the equator.
 
 ## Decide what survives
 
