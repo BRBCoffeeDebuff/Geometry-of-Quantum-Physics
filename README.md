@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How far can four questions go?](LocalExchange/splitfilter.md) A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [What the stores know before the choice](LocalExchange/priceofchoice.md) Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. [Limits and next step](LocalExchange/README.md#research-record)
 
 [How many questions test the stores?](LocalExchange/how-many-questions.md) [Five choices](LocalExchange/smallmenu.md) suffice. [Two balanced directions](LocalExchange/rimwords.md) exclude a large class of four-question proposals.
 
@@ -1527,6 +1527,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [81D · Do the six pair overlaps suffice to bound four genuine analyzer settings?](LocalExchange/paircuts.md) | A planar case of the Varchenko–Gel'fand theorem recovers all region weights from known support and single and pair areas. The independent calculation confirms the five-setting witness. |
 | [81E · Which four-setting cases can be excluded without computing all six angles?](LocalExchange/rimwords.md) | No four-setting test with two balanced choices forces mean reserve above one. The proof covers arbitrary other splits by an angular correlation bound and an integer polynomial check. |
 | [81F · Which four-setting proposals fail using the split fractions alone?](LocalExchange/splitfilter.md) | A split-only upper bound limits the possible excess to 183/4316 of a pulse. Its maximizing table has a cheap wiring. |
+| [81G · Can two settings reveal what the initial stores know?](LocalExchange/priceofchoice.md) | Two measured rates and perfect payment force 1.7071 spare pulses for an isolated calibrated qubit. A conditional score tests imperfect records. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
