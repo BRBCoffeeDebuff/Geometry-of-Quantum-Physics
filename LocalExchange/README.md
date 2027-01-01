@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What does a detector mark tell us?](what-the-mark-keeps.md)**
+**[New guide · Can a detector borrow energy?](borrowing-energy.md)**
+
+Notes 76A–76B test [time information](phasedates.md) and [scale calibration](tworulers.md) with a shared readout.
+
+Notes 76C–76F follow a [hidden store](samebath.md) across [repeated writes](borrowed.md), infer the [incoming spread](trainlaw.md) and test a [common conversion](bandspread.md).
+
+**[Previous guide · What does a detector mark tell us?](what-the-mark-keeps.md)**
 
 Notes 75T–75X separate the [arm mark from the stored energy](sameflag.md) and test that energy with [thermal references](localcopy.md).
 
@@ -253,6 +259,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 76G** · Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states.
 
 ## Replay
+
+**1 January 2027 check through 76F.** From the [75Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/55d123d1eb64f32297a6143b5b1cc8a54f444cf7) through [76F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66e620220958698f47735bc5898fcc1cb2ca1b47), isolated replays of six programs reproduced 21 tables and six figures byte for byte. Together with previous passes this covers 1,700 tables and 422 figures at this directory level. [Guide](borrowing-energy.md) · [Borrowing](borrowed-trials.csv) · [Source](trainlaw-trials.csv) · [Mixtures](bandspread-data.csv).
 
 **1 January 2027 check through 75Z.** From the [75S guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0fc8c535fa6257fde5e4337b94fdd62e2754f1cc) through [75Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e87366f5a5c38fdd0ad416ae039fb161a4fd81ef), isolated replays of seven programs reproduced 27 tables and seven figures byte for byte. Together with previous passes this covers 1,679 tables and 416 figures at this directory level. [Guide](what-the-mark-keeps.md) · [Two pulses](fractionalspread-data.csv) · [Energy test](spectralmatch-trials.csv).
 

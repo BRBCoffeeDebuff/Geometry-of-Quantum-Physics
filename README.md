@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Separating bandwidth from variable action](LocalExchange/bandspread.md) Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.
+
 [What does a detector mark tell us?](LocalExchange/what-the-mark-keeps.md) [Two similar flashes](LocalExchange/fractionalspread.md) cannot always leave distinct sharp amounts. [Three filtered preparations](LocalExchange/spectralmatch.md) test the energy associated with the frequencies inside a pulse.
 
 [Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.

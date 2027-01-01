@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.
+
 [What does a detector mark tell us?](LocalExchange/what-the-mark-keeps.md) [Two similar flashes](LocalExchange/fractionalspread.md) cannot always leave distinct sharp amounts. [Three filtered preparations](LocalExchange/spectralmatch.md) test the energy associated with the frequencies inside a pulse.
 
 [Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.
