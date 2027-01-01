@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A finite but weak right-angle test](LocalExchange/wedge.md) An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A two-detector test with one fixed preparation](LocalExchange/onepair.md) One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What can one bit buy?](LocalExchange/what-a-bit-buys.md) [Two options](LocalExchange/menucost.md) can miss the required rate even with extra information. At the [limiting angle](LocalExchange/rim.md) no finite menu fits every preparation.
 
@@ -1505,6 +1505,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [80P · Can finitely many extra states fit the whole return curve at 45°?](LocalExchange/rim.md) | No finite number of extra messages fits every matched return probability at 45°. A finite menu suffices with any positive slack. Unbounded messages of finite expected length work at equality. |
 | [80Q · With full preparation knowledge, how far must an arrow move to pass every later sign test?](LocalExchange/freeaxis.md) | With full preparation knowledge the least uniform turn limit for two ideal projective signs is 102.547° in the cosine arrow model. A rare branch sets the bound. |
 | [80R · Can finitely many last signs rule out a right-angle cap?](LocalExchange/wedge.md) | An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. |
+| [80S · How much movement can a single pair of axes require?](LocalExchange/onepair.md) | One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
