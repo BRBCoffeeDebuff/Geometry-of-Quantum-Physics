@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74A.** Screen whether only the part of a stored change that affects a later meter can be measured by interfering histories, without resetting the memory. Compare direct mixed response measurements.
+**Current assignment — Note 74B.** Screen a single finite phase comparison and a measured mean as a test of both a common action and one destination. Challenge the assignment of phase generators and compare speed-limit results.
 
 ## Current assessment
 
@@ -230,14 +230,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73Z |
+| Criterion | Assessment after 74A |
 |---|---|
-| Proof | [73Z](LocalExchange/echoangle.md) A single full return at known generator width gives a sharp interval for the squared speed. With a slope and second moment it can expose an unobserved rotation. |
-| Simplicity | A finite return replaces a vanishing-step limit for this calibration and requires a coherent inverse. |
-| Measurable distinction | [Design](LocalExchange/echoangle-protocol.md) and [simulations](LocalExchange/echoangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74A](LocalExchange/signedpath.md) A signed forward measurement isolates the part of an early change that reaches a chosen meter. With both spectral endpoints present, a three-arm instrument minimizes the label variance at the smallest score cap. |
+| Simplicity | The test avoids reversal of hidden memory. For two opposite eigenvalues the reference reduces to an ordinary two-outcome measurement. |
+| Measurable distinction | [Design](LocalExchange/signedpath-protocol.md) and [simulations](LocalExchange/signedpath-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A visible return can miss the stored rotation. Even the entire first-stage return cannot tell whether a later meter uses it.
+**Current limit.** A null tests one observed component. Discrete reference labels do not imply discrete action.
 
 ## Progress
 
@@ -1494,8 +1494,9 @@
 | [73X](LocalExchange/mixedfork.md) | When can turning two controls together force a unit deposit? | Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. |
 | [73Y](LocalExchange/ordertrace.md) | Can a phase turn before and after a divider measure the missing response? | A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors. |
 | [73Z](LocalExchange/echoangle.md) | Can one finite return expose an angle change hidden inside a divider? | A single full return at known generator width gives a sharp interval for the squared speed. With a slope and second moment it can expose an unobserved rotation. |
-| [74A](#from-a-wave-to-a-detector-record) | Screen whether only the part of a stored change that affects a later meter can be measured by interfering histories, without resetting the memory. Compare direct mixed response measurements. | Next |
-| [74B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74A](LocalExchange/signedpath.md) | Can a forward reference isolate the part of storage a later meter uses? | A signed forward measurement isolates the part of an early change that reaches a chosen meter. With both spectral endpoints present, a three-arm instrument minimizes the label variance at the smallest score cap. |
+| [74B](#from-a-wave-to-a-detector-record) | Screen a single finite phase comparison and a measured mean as a test of both a common action and one destination. Challenge the assignment of phase generators and compare speed-limit results. | Next |
+| [74C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6260,7 +6261,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73Z.** A finite return replaces a vanishing-step limit for this calibration and requires a coherent inverse.
 
-**Next assignment, 74A.** Screen whether only the part of a stored change that affects a later meter can be measured by interfering histories, without resetting the memory. Compare direct mixed response measurements.
+**Decision 1202, 1 January 2027.** [74A](LocalExchange/signedpath.md) A signed forward measurement isolates the part of an early change that reaches a chosen meter. With both spectral endpoints present, a three-arm instrument minimizes the label variance at the smallest score cap. A null tests one observed component. Discrete reference labels do not imply discrete action.
+
+**Simplicity check after 74A.** The test avoids reversal of hidden memory. For two opposite eigenvalues the reference reduces to an ordinary two-outcome measurement.
+
+**Next assignment, 74B.** Screen a single finite phase comparison and a measured mean as a test of both a common action and one destination. Challenge the assignment of phase generators and compare speed-limit results.
 
 ## Define what light could minimize
 
@@ -8867,6 +8872,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73Y · The direction of a difference between two histories](LocalExchange/ordertrace.md)** A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors.
 
 **[73Z · Which part of the apparatus came back?](LocalExchange/echoangle.md)** A single full return at known generator width gives a sharp interval for the squared speed. With a slope and second moment it can expose an unobserved rotation.
+
+**[74A · A forward reference for a stored change](LocalExchange/signedpath.md)** A signed forward measurement isolates the part of an early change that reaches a chosen meter. With both spectral endpoints present, a three-arm instrument minimizes the label variance at the smallest score cap.
 
 ## Decide what survives
 
