@@ -1,0 +1,7 @@
+case,n,log_cut,observed_rejection,miss_A,expectation_min
+threshold optimum,220000,6.907755278982,0,1,0.7826086956522
+equal reference,220000,6.907755278982,1,0,0.82
+harm to A,220000,6.907755278982,0.99997,3e-05,0.813
+unequal reference,220000,6.907755278982,0,1,0.72
+random easiest,220000,6.907755278982,1,0,1
+static mismatch,220000,6.907755278982,0,0,0
