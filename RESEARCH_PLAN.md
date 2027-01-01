@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 73N | What would advance the explanation |
+| Link in the argument | What survived through 73Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -34,16 +34,17 @@
 | Recovering phase after absorption | [The physical blank space](LocalExchange/blankspace.md) matters. [Two measured rates](LocalExchange/blankmode.md) suffice if the entire output can be tested. | Derive or bound the unseen part of a finite boundary recording. Separate reversible storage from a durable event. |
 | How long to watch | [A random interval](LocalExchange/movinggate.md) tests a complete recording. [A mean delay](LocalExchange/lastarrival.md) cannot generally be verified with finite samples. [Testing the residual emitter](LocalExchange/earlyreturn.md) avoids both clock assumptions. | Justify isolation and measure the cost of the fresh replacement including spectators. |
 | What the receiver can return | [Reversing a write](LocalExchange/threeblanks.md) and [using an optimal decoder](LocalExchange/oneexit.md) give different guarantees. [Separate site counts](LocalExchange/manyexits.md) can force a shared wave. | Determine whether the observed sites really contain the whole code and control the initial mixing. |
-| Who can know the route | [Two independent launches](LocalExchange/signswap.md) measure local phase recovery. [The two ports together](LocalExchange/routecopy.md) constrain an external record even with unknown internal modes. | Replace the independence requirement with a test of a separate reference and bound its errors. |
+| Who can know the route | [Two independent launches](LocalExchange/signswap.md) measure local phase recovery. [The two ports together](LocalExchange/routecopy.md) constrain an external record even with unknown internal modes. | Keep the shared-phase failure as a control when testing the reference. |
+| How many excitations | [One bypass](LocalExchange/darkreference.md) measures the squared mismatch. [Threshold records](LocalExchange/manyclicks.md) constrain a separate reader. [Two finite matrices](LocalExchange/onebright.md) bound the weight outside vacuum and the matched one-photon space. | Account for unobserved modes. Test whether an independent measurement of deposited energy is necessary. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 73N.** Keep the [angle bound on a hidden record](LocalExchange/where-the-phase-goes.md). It requires independent comparisons to one common empty state. A shared phase error can make two signals look coherent while a separate system remembers the route perfectly. The next test uses a reference outside the device. A unique irreversible outcome, a universal action scale, any extra time direction and gravitational holography remain open.
+**Decision after 73Q.** Keep the [single-launch test](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job). The difference output measures a squared distance and a coincidence probes multiple occupation. This can certify a shared one-photon component without truncating the input in standard quantum optics. It requires a calibrated counter law. The action deposited in one record, the physical origin of that record, an extra time direction and gravitational holography remain open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
 
-[Where does the phase go?](LocalExchange/where-the-phase-goes.md) Two local phase readings limit how well a hidden device can tell which way the signal went. [Studies and replay](LocalExchange/README.md).
+[Where does the phase go?](LocalExchange/where-the-phase-goes.md) Follow [one launch](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job) from a measurable distance to a test of how many excitations share the paths. [Studies and replay](LocalExchange/README.md).
 
 [What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 

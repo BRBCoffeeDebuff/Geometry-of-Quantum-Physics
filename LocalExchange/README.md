@@ -6,6 +6,8 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · Where does the phase go?](where-the-phase-goes.md)**
 
+Notes 73O–73Q ask how many photons could pass both tests. [One bypass](darkreference.md) · [Threshold detectors](manyclicks.md) · [One shared excitation](onebright.md)
+
 Notes 73J–73N study the location of phase information. [Reversal](threeblanks.md) · [Best decoder](oneexit.md) · [Site counts](manyexits.md) · [Two independent launches](signswap.md) · [Outside record](routecopy.md)
 
 **[Previous guide · What is left when the signal disappears?](when-the-output-is-blank.md)**
@@ -191,6 +193,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73R** · Screen whether the same path and click evidence places any upper bound on mean action or on action per registered trial. Test rare bright pulses and identify what an independent energy measurement must add.
 
 ## Replay
+
+**1 January 2027 check through 73Q.** From the [73I checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/168c376db847926c0c0b93d560d4cb3bb31e7874) through [73Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b34032a1053ad878c188362a9965611251229b59), an isolated replay of all eight added programs reproduced 44 tables and eight figures byte for byte. Including prior passes covers 1,360 tables and 355 figures. [Reader guide](where-the-phase-goes.md#can-the-readings-themselves-establish-a-single-excitation) · [Exact certificate](onebright-exact.csv) · [Trial table](onebright-trials.csv).
 
 **1 January 2027 check through 73N.** From the [73I checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/168c376db847926c0c0b93d560d4cb3bb31e7874) through [73N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b183847ee3d5a3043ee0529e8f4527f4b351939b), an isolated replay of the five new programs reproduced 28 tables and five figures byte for byte. Including prior passes covers 1,344 tables and 352 figures. [Reader guide](where-the-phase-goes.md) · [Outside reader](routecopy-trials.csv) · [Power](routecopy-power.csv).
 

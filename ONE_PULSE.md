@@ -4,7 +4,7 @@
 
 ## Recent questions
 
-[Where does the phase go?](LocalExchange/where-the-phase-goes.md) Two local phase readings limit how well a hidden device can tell which way the signal went. [Studies and replay](LocalExchange/README.md).
+[Where does the phase go?](LocalExchange/where-the-phase-goes.md) Follow [one launch](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job) from a measurable distance to a test of how many excitations share the paths. [Studies and replay](LocalExchange/README.md).
 
 [What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 
