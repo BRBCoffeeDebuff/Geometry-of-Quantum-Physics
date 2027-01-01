@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77A.** Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample.
+**Current assignment — Note 77B.** Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action.
 
 ## Current assessment
 
@@ -269,14 +269,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76Z |
+| Criterion | Assessment after 77A |
 |---|---|
-| Proof | [76Z](LocalExchange/threehigh.md) Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
-| Simplicity | Three equally spaced directions minimize the largest possible tilt in a one-sided latitude test. |
-| Measurable distinction | [Design](LocalExchange/threehigh-protocol.md) and [simulations](LocalExchange/threehigh-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77A](LocalExchange/twoderivatives.md) For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. |
+| Simplicity | One symplectic pairing replaces two separate derivative laws. An output reference is required. |
+| Measurable distinction | [Design](LocalExchange/twoderivatives-protocol.md) and [simulations](LocalExchange/twoderivatives-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A faster mixer passes every grid check and can be completely wrong midway. The assumed budgets require independent physics.
+**Current limit.** A finite phase difference can wrap, and a local derivative gives no global guarantee.
 
 ## Progress
 
@@ -1611,8 +1611,9 @@
 | [76X](LocalExchange/onefixedcoupling.md) | Can one fixed coupling hide motion between perfectly exchanged labels? | For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator. |
 | [76Y](LocalExchange/edgetests.md) | How many exact preparations replace a continuum of threshold tests? | A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
 | [76Z](LocalExchange/threehigh.md) | How much can three yes answers certify? | Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
-| [77A](#from-a-wave-to-a-detector-record) | Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample. | Next |
-| [77B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77A](LocalExchange/twoderivatives.md) | Can an interference reading measure a change in the transfer with total action? | For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. |
+| [77B](#from-a-wave-to-a-detector-record) | Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action. | Next |
+| [77C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6689,7 +6690,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76Z.** Three equally spaced directions minimize the largest possible tilt in a one-sided latitude test.
 
-**Next assignment, 77A.** Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample.
+**Decision 1280, 1 January 2027.** [77A](LocalExchange/twoderivatives.md) For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. A finite phase difference can wrap, and a local derivative gives no global guarantee.
+
+**Simplicity check after 77A.** One symplectic pairing replaces two separate derivative laws. An output reference is required.
+
+**Next assignment, 77B.** Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action.
 
 ## Define what light could minimize
 
@@ -9452,6 +9457,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76Y · Twelve exact pairs and a grid that fails](LocalExchange/edgetests.md)** A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision.
 
 **[76Z · Three highs can bound the transfer error](LocalExchange/threehigh.md)** Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold.
+
+**[77A · A phase slope predicts the required input split](LocalExchange/twoderivatives.md)** For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test.
 
 ## Decide what survives
 
