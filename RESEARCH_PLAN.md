@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78K.** Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity.
+**Current assignment — Note 78L.** Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently.
 
 ## Current assessment
 
@@ -302,14 +302,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78J |
+| Criterion | Assessment after 78K |
 |---|---|
-| Proof | [78J](LocalExchange/intercept.md) An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
-| Simplicity | Conservation of probability at each mixer explains when a route model of the separate measurements exists. |
-| Measurable distinction | [Design](LocalExchange/intercept-protocol.md) and [simulations](LocalExchange/intercept-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78K](LocalExchange/privaterows.md) Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. |
+| Simplicity | A simple bound on two probability differences replaces unknown receiver regularity. The optical implementation is more complex than the conventional prediction. |
+| Measurable distinction | [Design](LocalExchange/privaterows-protocol.md) and [simulations](LocalExchange/privaterows-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The coupling is input dependent and does not describe an intervening measurement or equate a reconstructed path with the original wire.
+**Current limit.** Continuous control laws, conditional independence, mode coverage and isolation are physical assumptions. A finite histogram cannot certify them for arbitrary responses.
 
 ## Progress
 
@@ -1680,8 +1680,9 @@
 | [78H](LocalExchange/lostone.md) | Can a prewritten list reproduce the entire lossy photon record at six sevenths efficiency? | For the seven specified settings, a fixed-answer mixture reproduces the full one-photon and blank record exactly up to six sevenths efficiency. Above it the minimum probability of a conflicting pair on a hypothetical list is 7η−6. |
 | [78I](LocalExchange/fixedbank.md) | Can one fixed optical network supply all ten paths with enough probability to test parity? | A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven. |
 | [78J](LocalExchange/intercept.md) | Can we protect repeatability by stopping the same light at different stages of one interferometer? | An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
-| [78K](#from-a-wave-to-a-detector-record) | Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity. | Next |
-| [78L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78K](LocalExchange/privaterows.md) | Can a small private optical variation hide path mismatch from an arbitrarily sensitive receiver? | Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. |
+| [78L](#from-a-wave-to-a-detector-record) | Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently. | Next |
+| [78M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6902,7 +6903,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78J.** Conservation of probability at each mixer explains when a route model of the separate measurements exists.
 
-**Next assignment, 78K.** Test whether independent small random changes of active optical rows can bound receiver disagreement without assuming detector continuity.
+**Decision 1316, 1 January 2027.** [78K](LocalExchange/privaterows.md) Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. Continuous control laws, conditional independence, mode coverage and isolation are physical assumptions. A finite histogram cannot certify them for arbitrary responses.
+
+**Simplicity check after 78K.** A simple bound on two probability differences replaces unknown receiver regularity. The optical implementation is more complex than the conventional prediction.
+
+**Next assignment, 78L.** Determine which restrictions on detector resolution would let finite control settings preserve the comparison, and whether those restrictions can be checked independently.
 
 ## Define what light could minimize
 
@@ -9737,6 +9742,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78I · The cost of opening shutters late](LocalExchange/fixedbank.md)** A fixed terminal bank of ten paths has a sharp two-in-seven ceiling for successful one-photon transmission. The parity comparison needs more than six in seven.
 
 **[78J · Stopping the same circuit at different stages](LocalExchange/intercept.md)** An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation.
+
+**[78K · Hiding a small setting error from a sensitive receiver](LocalExchange/privaterows.md)** Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation.
 
 ## Decide what survives
 
