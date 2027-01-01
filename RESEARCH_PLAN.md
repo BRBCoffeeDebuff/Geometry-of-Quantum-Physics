@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72B.** Screen a gap-free result for the energy distribution of the actual input at finite resolution. Compare a Fourier clock with the original meter.
+**Current assignment — Note 72C.** Revisit 71C. Screen whether locality for bounded apparatus products alone forces an ambiguous scale to be invisible to excitation measurements.
 
 ## Current assessment
 
@@ -204,14 +204,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72A |
+| Criterion | Assessment after 72B |
 |---|---|
-| Proof | [72A](LocalExchange/rawdelay.md) A finite range of positive waits bounds unrounded calibration tails at known spectral separation. Without the gap, a coherent sum can hide a 50% error on separate levels. |
-| Simplicity | A common random wait is cheaper in trials than the conservative single-delay bound. Both have an explicit time cost. |
-| Measurable distinction | [Design](LocalExchange/rawdelay-protocol.md) and [simulations](LocalExchange/rawdelay-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72B](LocalExchange/blurclock.md) A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption. |
+| Simplicity | Two unit vectors and one Fourier transform replace a list of reference levels. |
+| Measurable distinction | [Design](LocalExchange/blurclock-protocol.md) and [simulations](LocalExchange/blurclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The target is a weighted test on reference levels. Close frequencies defeat a fixed-time claim about them.
+**Current limit.** Even a tiny shift can separate exact histograms completely. A controlled delay, a fixed action and a quantum readout are assumed.
 
 ## Progress
 
@@ -1417,8 +1417,9 @@
 | [71Y](LocalExchange/binerror.md) | Can one stationary mixture bound a meter’s worst error on entangled inputs? | A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. |
 | [71Z](LocalExchange/delaycheck.md) | Can a delayed wave and its energy reading check one another on a coherent input? | A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds. |
 | [72A](LocalExchange/rawdelay.md) | Can a bounded positive wait certify unrounded energy readings on a coherent pulse? | A finite range of positive waits bounds unrounded calibration tails at known spectral separation. Without the gap, a coherent sum can hide a 50% error on separate levels. |
-| [72B](#from-a-wave-to-a-detector-record) | Screen a gap-free result for the energy distribution of the actual input at finite resolution. Compare a Fourier clock with the original meter. | Next |
-| [72C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72B](LocalExchange/blurclock.md) | What can finite time certify with no frequency gap at all? | A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption. |
+| [72C](#from-a-wave-to-a-detector-record) | Revisit 71C. Screen whether locality for bounded apparatus products alone forces an ambiguous scale to be invisible to excitation measurements. | Next |
+| [72D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5975,7 +5976,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72A.** A common random wait is cheaper in trials than the conservative single-delay bound. Both have an explicit time cost.
 
-**Next assignment, 72B.** Screen a gap-free result for the energy distribution of the actual input at finite resolution. Compare a Fourier clock with the original meter.
+**Decision 1151, 1 January 2027.** [72B](LocalExchange/blurclock.md) A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption. Even a tiny shift can separate exact histograms completely. A controlled delay, a fixed action and a quantum readout are assumed.
+
+**Simplicity check after 72B.** Two unit vectors and one Fourier transform replace a list of reference levels.
+
+**Next assignment, 72C.** Revisit 71C. Screen whether locality for bounded apparatus products alone forces an ambiguous scale to be invisible to excitation measurements.
 
 ## Define what light could minimize
 
@@ -8480,6 +8485,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71Z · Checking energy by undoing a delay](LocalExchange/delaycheck.md)** A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds.
 
 **[72A · How long the clock must run](LocalExchange/rawdelay.md)** A finite range of positive waits bounds unrounded calibration tails at known spectral separation. Without the gap, a coherent sum can hide a 50% error on separate levels.
+
+**[72B · Two spectra through one clock](LocalExchange/blurclock.md)** A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption.
 
 ## Decide what survives
 
