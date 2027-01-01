@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can three counters tell us?](the-cost-of-silence.md)**
+**[New guide · Can imperfect counters pass the test?](three-imperfect-counters.md)**
+
+[78C](lastlamp.md) saves the labels. [78D](dimonce.md) uses one dimming bit. [78E](sixdials.md) bounds the error of finite settings and breaks a shortcut using correlated controls.
+
+**[Previous guide · What can three counters tell us?](the-cost-of-silence.md)**
 
 [77Z](priceofquiet.md) prices hidden light. [78A](threeports.md) bounds single marks. [78B](quietpair.md) gives the full tradeoff with blank and multiple gates.
 
@@ -317,6 +321,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 78F** · Test whether identical independent stochastic receivers retain the three-port obstruction without a hard threshold.
 
 ## Replay
+
+**1 January 2027 check through 78E.** From the [78B guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/035de6510a319c8df489c706a1590ec532a7a301) through [78E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a192ed735514ae47f5e8354e4584fd0ddeaa8d71), three programs in an isolated copy reproduced 16 tables and three figures byte for byte. Together with earlier checks the directory now contains 1,943 tables and 474 figures. [Guide](three-imperfect-counters.md).
 
 **1 January 2027 check through 78B.** From the [77Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9f7822f05d59a2fccc8fe0f4504df4e9fbdbce68) through [78B](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/91931eb17bf364abb0e20dad2777aaa00777a554), three isolated replays reproduced 20 tables and three figures byte for byte. Together with previous passes this covers 1,927 tables and 471 figures at this directory level. [Guide](the-cost-of-silence.md).
 
