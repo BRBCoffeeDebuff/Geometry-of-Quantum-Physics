@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A cosine that fails when squared](LocalExchange/compressedcos.md) One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Two signs without a gain dial](LocalExchange/twosigns.md) A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).
 
@@ -1186,6 +1186,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [72E · What is lost when a distant packet is added and removed from a measurement test?](LocalExchange/spectator.md) | Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
 | [72F · Do a pair and a quartet suffice in place of the original domain assumption?](LocalExchange/twopackets.md) | If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag. |
 | [72G · Can one weakly local cosine fail locality when squared?](LocalExchange/compressedcos.md) | One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate. |
+| [72H · Can two raw field signs replace knowledge of the gain?](LocalExchange/twosigns.md) | A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

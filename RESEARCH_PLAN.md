@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72H.** Screen a joint sign reading of two raw local fields that cancels the unknown positive gain.
+**Current assignment — Note 72I.** Screen a single noisy threshold meter with bounded settings for reconstructing a joint sign test by linear combinations.
 
 ## Current assessment
 
@@ -204,14 +204,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72G |
+| Criterion | Assessment after 72H |
 |---|---|
-| Proof | [72G](LocalExchange/compressedcos.md) One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate. |
-| Simplicity | The nested projections give a test with a single operation and no separate spectator assumption. |
-| Measurable distinction | [Design](LocalExchange/compressedcos-protocol.md) and [simulations](LocalExchange/compressedcos-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72H](LocalExchange/twosigns.md) A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
+| Simplicity | Two orthogonal packets and zero thresholds replace the scale controller. A smooth threshold still fails in a certified example. |
+| Measurable distinction | [Design](LocalExchange/twosigns-protocol.md) and [simulations](LocalExchange/twosigns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The controller needs the scale and the finite projection test is ordinary wave or quantum physics.
+**Current limit.** The compressed joint observable and the product law are premises. Sign counts alone cannot test the operator square.
 
 ## Progress
 
@@ -1423,8 +1423,9 @@
 | [72E](LocalExchange/spectator.md) | What is lost when a distant packet is added and removed from a measurement test? | Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
 | [72F](LocalExchange/twopackets.md) | Do a pair and a quartet suffice in place of the original domain assumption? | If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag. |
 | [72G](LocalExchange/compressedcos.md) | Can one weakly local cosine fail locality when squared? | One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate. |
-| [72H](#from-a-wave-to-a-detector-record) | Screen a joint sign reading of two raw local fields that cancels the unknown positive gain. | Next |
-| [72I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72H](LocalExchange/twosigns.md) | Can two raw field signs replace knowledge of the gain? | A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. |
+| [72I](#from-a-wave-to-a-detector-record) | Screen a single noisy threshold meter with bounded settings for reconstructing a joint sign test by linear combinations. | Next |
+| [72J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6005,7 +6006,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72G.** The nested projections give a test with a single operation and no separate spectator assumption.
 
-**Next assignment, 72H.** Screen a joint sign reading of two raw local fields that cancels the unknown positive gain.
+**Decision 1157, 1 January 2027.** [72H](LocalExchange/twosigns.md) A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models. The compressed joint observable and the product law are premises. Sign counts alone cannot test the operator square.
+
+**Simplicity check after 72H.** Two orthogonal packets and zero thresholds replace the scale controller. A smooth threshold still fails in a certified example.
+
+**Next assignment, 72I.** Screen a single noisy threshold meter with bounded settings for reconstructing a joint sign test by linear combinations.
 
 ## Define what light could minimize
 
@@ -8522,6 +8527,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72F · When a pair and a quartet suffice](LocalExchange/twopackets.md)** If a distant pair and quartet remain recoverable for every vacuum scale weight and local product, an ambiguous scale law permits only a constant response and a possible silent flag.
 
 **[72G · A cosine that fails when squared](LocalExchange/compressedcos.md)** One compressed cosine passes the distant field test. Its square passes the vacuum scale identity exactly when all weighted moment problems are determinate.
+
+**[72H · Two signs without a gain dial](LocalExchange/twosigns.md)** A joint sign agreement reading removes gain normalization. Its compressed square obeys the remote scale test exactly for the weighted determinate models.
 
 ## Decide what survives
 
