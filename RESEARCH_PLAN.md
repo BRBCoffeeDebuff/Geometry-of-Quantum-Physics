@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 76X | What would advance the explanation |
+| Link in the argument | What survived through 77C | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -51,13 +51,16 @@
 | Phase and hidden records | [One local reading](LocalExchange/endcoherence.md) can certify a specific energy coherence. A [finite energy range](LocalExchange/flagbudget.md) limits how much a hidden sign can be suppressed. | Test reuse with finite space for both information and energy, and charge for preparing a fresh independent store. |
 | Energy in a hidden memory | [Two exchange signs](LocalExchange/roomforlabels.md) limit memory size from below. [Returned averages](LocalExchange/firstgap.md) limit energy errors for ordered preparations. | Test the continuous action alternative and account for all work and unresolved states. |
 | Continuous action and discrete labels | [A finite response](LocalExchange/boundedresponse.md) limits hidden movement. [Two threshold circles](LocalExchange/onefixedcoupling.md) determine the transfer in an exact polynomial model. | Derive an independently testable limit on the allowed interaction. Separate true spacing from a choice of readout. |
+| Phase and amount | [Interference](LocalExchange/twoderivatives.md) measures a response to changing the total. [Two settings](LocalExchange/endpowers.md) can protect intermediate transfers for one rigid interaction. | Explain the intensity law independently. A continuously adjustable total still supplies no fixed action quantum. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 76X.** Keep the [sphere argument](LocalExchange/onefixedcoupling.md) as an exact theorem. Smooth classical action can [imitate the fixed scales](LocalExchange/betweenlines.md). The theorem loses uniform predictive power over unbounded polynomial degrees. Check what a limited interaction permits at finite precision and retain the [two shifted scales](LocalExchange/betweenlines.md#how-to-reveal-it) as an independent amount test.
+**Decision after 77C.** Keep the [phase measurement](LocalExchange/twoderivatives.md) as a relation between two ordinary wave observations. The [uniform transfer guarantee](LocalExchange/endpowers.md) requires a special fixed interaction. Switched controls defeat it completely. Move from checking a specified contact to asking what physical composition requires of that contact.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Why measure phase to check a transfer?](LocalExchange/why-the-phase-matters.md) One phase measurement predicts [how to adjust a wave](LocalExchange/twoderivatives.md). [Two settings](LocalExchange/endpowers.md) can bound the error between them for one fixed coupling. Switching the coupling defeats the test.
 
 [Can two lights prove a perfect exchange?](LocalExchange/two-lines-on-a-sphere.md) Two circles on a sphere fix the [actual transfer](LocalExchange/onefixedcoupling.md) for one exact class of interactions. [Continuous waves](LocalExchange/betweenlines.md) can pass every fixed display check with the wrong amount.
 

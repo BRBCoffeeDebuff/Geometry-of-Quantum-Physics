@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What can happen between two perfect exchanges?](LocalExchange/endpowers.md) For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8). [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why measure phase to check a transfer?](LocalExchange/why-the-phase-matters.md) One phase measurement predicts [how to adjust a wave](LocalExchange/twoderivatives.md). [Two settings](LocalExchange/endpowers.md) can bound the error between them for one fixed coupling. Switching the coupling defeats the test.
+
 [Can two lights prove a perfect exchange?](LocalExchange/two-lines-on-a-sphere.md) Two circles on a sphere fix the [actual transfer](LocalExchange/onefixedcoupling.md) for one exact class of interactions. [Continuous waves](LocalExchange/betweenlines.md) can pass every fixed display check with the wrong amount.
 
 [Where does the old energy go?](LocalExchange/where-energy-goes.md) With two levels, [one counter](LocalExchange/readtheotherport.md) can read a hidden error. At many levels, [the lowest gap and the mean](LocalExchange/firstgap.md) set the weights.

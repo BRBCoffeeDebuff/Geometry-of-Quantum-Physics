@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can two lights prove a perfect exchange?](two-lines-on-a-sphere.md)**
+**[New guide · Why measure phase to check a transfer?](why-the-phase-matters.md)**
+
+[76Y](edgetests.md) and [76Z](threehigh.md) ask what a finite test can miss. [77A](twoderivatives.md) and [77B](wrappedprobes.md) measure a response through phase. [77C](endpowers.md) bounds errors between two settings and breaks the bound with switched controls.
+
+**[Previous guide · Can two lights prove a perfect exchange?](two-lines-on-a-sphere.md)**
 
 Notes 76V–76W ask how much action can move [inside a meter bin](betweenlines.md) under [finite response](boundedresponse.md). [76X](onefixedcoupling.md) gives a sphere proof and an analytic counterexample to a broader claim.
 
@@ -281,6 +285,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 77D** · Check whether coherent composition constrains the dependence of a local transfer law on total action. Compare direct sums with independent systems.
 
 ## Replay
+
+**1 January 2027 check through 77C.** From the [76X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/314cef40849de6d14cae045da5de3e239d6058ad) through [77C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/07297532766d620f4b9b0b7a5259faa003a2826e), isolated replays of five programs reproduced 21 tables and five figures byte for byte. Together with previous passes this covers 1,795 tables and 446 figures at this directory level. [Guide](why-the-phase-matters.md) · [Finite checks](edgetests-data.csv) · [Three phases](threehigh-data.csv) · [Inverse response](twoderivatives-data.csv) · [Wrapped phases](wrappedprobes-data.csv) · [Two settings](endpowers-data.csv).
 
 **1 January 2027 check through 76X.** From the [76U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0e6783a8f8ec089078f3b207d3d75cb45b294870) through the [76X diagram](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3f0d216c6f944e71799a2fa8cd68be6bc00938b4), isolated replays of three programs reproduced 12 tables and four figures byte for byte. Together with previous passes this covers 1,774 tables and 441 figures at this directory level. [Guide](two-lines-on-a-sphere.md) · [Smooth examples](betweenlines-data.csv) · [Response](boundedresponse-data.csv) · [Oscillators](onefixedcoupling-data.csv).
 
