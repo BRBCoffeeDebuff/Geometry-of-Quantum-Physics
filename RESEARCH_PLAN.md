@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72Z.** Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption?
+**Current assignment — Note 73A.** Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn.
 
 ## Current assessment
 
@@ -214,14 +214,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72Y |
+| Criterion | Assessment after 72Z |
 |---|---|
-| Proof | [72Y](LocalExchange/atomcheck.md) Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
-| Simplicity | One total work average replaces a reverse exponential average and a separate clock measurement. It adds a thermal reference and a calibrated exchange. |
-| Measurable distinction | [Design](LocalExchange/atomcheck-protocol.md) and [simulations](LocalExchange/atomcheck-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72Z](LocalExchange/onealarm.md) A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. |
+| Simplicity | One bit per launch and a bounded range of random rotations suffice under a calibrated equilibrium model. |
+| Measurable distinction | [Design](LocalExchange/onealarm-protocol.md) and [simulations](LocalExchange/onealarm-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The work variance needs separate control. The gap of the reference and the oscillator exchange rule are inputs.
+**Current limit.** Rare transitions can still dominate energy costs. The reference gap and exchange dynamics are supplied.
 
 ## Progress
 
@@ -1451,8 +1451,9 @@
 | [72W](LocalExchange/onepush.md) | Can a single finite push certify the physical energy per clock step? | Equality in a work and clock comparison for one nonzero displacement fixes the physical energy spacing throughout the visible oscillator, under equilibrium and clock symmetry. An extra register can change the mean cost without changing any visible clock data. |
 | [72X](LocalExchange/manycolors.md) | Can one pulse test a common action across different frequencies? | Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction. |
 | [72Y](LocalExchange/atomcheck.md) | Can one mean work test control an oscillator's entire thermal state, including hidden correlations? | Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
-| [72Z](#from-a-wave-to-a-detector-record) | Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption? | Next |
-| [73A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72Z](LocalExchange/onealarm.md) | Can a single yes or no about the total energy bound the error in the whole state? | A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. |
+| [73A](#from-a-wave-to-a-detector-record) | Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn. | Next |
+| [73B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6109,7 +6110,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72Y.** One total work average replaces a reverse exponential average and a separate clock measurement. It adds a thermal reference and a calibrated exchange.
 
-**Next assignment, 72Z.** Screen bounded work and fidelity comparisons. Can finite-resolution energy differences and a finite range of pulse areas give a state bound with no energy-variance assumption?
+**Decision 1175, 1 January 2027.** [72Z](LocalExchange/onealarm.md) A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. Rare transitions can still dominate energy costs. The reference gap and exchange dynamics are supplied.
+
+**Simplicity check after 72Z.** One bit per launch and a bounded range of random rotations suffice under a calibrated equilibrium model.
+
+**Next assignment, 73A.** Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn.
 
 ## Define what light could minimize
 
@@ -8662,6 +8667,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72X · One pulse at several frequencies](LocalExchange/manycolors.md)** Under Gibbs equilibrium, an exact work and clock comparison fixes one candidate action on every distinct illuminated frequency. Equal frequencies can hide a whole orthogonal direction.
 
 **[72Y · How much can a thermal atom miss?](LocalExchange/atomcheck.md)** Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy.
+
+**[72Z · One alarm for the whole thermal state](LocalExchange/onealarm.md)** A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero.
 
 ## Decide what survives
 
