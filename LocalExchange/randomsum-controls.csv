@@ -1,0 +1,5 @@
+case,checks,direct
+hidden combination from 77W,1,1
+mode carries output label,8,1
+matched reference envelope as continuous input,8,0
+shifted code table on same envelope,0,0
