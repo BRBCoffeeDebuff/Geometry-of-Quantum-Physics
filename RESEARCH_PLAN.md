@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73H.** Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable.
+**Current assignment — Note 73I.** Screen whether a single test of remaining excitation at a finite stop can replace both the last-arrival assumption and the delay budget. Identify exactly what future drive or hidden channel breaks that inference.
 
 ## Current assessment
 
@@ -220,14 +220,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73G |
+| Criterion | Assessment after 73H |
 |---|---|
-| Proof | [73G](LocalExchange/movinggate.md) An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. |
-| Simplicity | The worst one-photon response fixes the sharp coverage guarantee for all photon numbers. |
-| Measurable distinction | [Design](LocalExchange/movinggate-protocol.md) and [simulations](LocalExchange/movinggate-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73H](LocalExchange/lastarrival.md) Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone. |
+| Simplicity | A coin and a random stop suffice. The external mean bound is a substantial extra premise. |
+| Measurable distinction | [Design](LocalExchange/lastarrival-protocol.md) and [simulations](LocalExchange/lastarrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A common recording frame and a trusted counter remain physical inputs. A late pulse or an omitted polarization can carry a complete label.
+**Current limit.** Inferring a delay budget from the same censored pulses fails. The test remains conditional on complete optical coverage.
 
 ## Progress
 
@@ -1465,8 +1465,9 @@
 | [73E](LocalExchange/blankspace.md) | What can a blank output guarantee about the quantum information left in a receiver? | With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
 | [73F](LocalExchange/blankmode.md) | Can two measured frequencies replace a bound on the number of unresolved output states? | If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. |
 | [73G](LocalExchange/movinggate.md) | Can one short observation certify the whole outgoing vacuum for the reversal test? | An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. |
-| [73H](#from-a-wave-to-a-detector-record) | Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable. | Next |
-| [73I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73H](LocalExchange/lastarrival.md) | Can independently bounded mean delay replace a hard last arrival, and can we certify the bound? | Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone. |
+| [73I](#from-a-wave-to-a-detector-record) | Screen whether a single test of remaining excitation at a finite stop can replace both the last-arrival assumption and the delay budget. Identify exactly what future drive or hidden channel breaks that inference. | Next |
+| [73J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6155,7 +6156,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73G.** The worst one-photon response fixes the sharp coverage guarantee for all photon numbers.
 
-**Next assignment, 73H.** Screen a way to replace a hard last arrival by an independently bounded temporal moment. Seek the best randomized listening schedule under a fixed mean duration, and test whether the moment is actually measurable.
+**Decision 1183, 1 January 2027.** [73H](LocalExchange/lastarrival.md) Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone. Inferring a delay budget from the same censored pulses fails. The test remains conditional on complete optical coverage.
+
+**Simplicity check after 73H.** A coin and a random stop suffice. The external mean bound is a substantial extra premise.
+
+**Next assignment, 73I.** Screen whether a single test of remaining excitation at a finite stop can replace both the last-arrival assumption and the delay budget. Identify exactly what future drive or hidden channel breaks that inference.
 
 ## Define what light could minimize
 
@@ -8724,6 +8729,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73F · What two rates say about a missing signal](LocalExchange/blankmode.md)** If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound.
 
 **[73G · A short window on the outgoing wave](LocalExchange/movinggate.md)** An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays.
+
+**[73H · When to stop listening for a delayed pulse](LocalExchange/lastarrival.md)** Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone.
 
 ## Decide what survives
 
