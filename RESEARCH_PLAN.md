@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76F.** Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response.
+**Current assignment — Note 76G.** Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states.
 
 ## Current assessment
 
@@ -254,14 +254,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76E |
+| Criterion | Assessment after 76F |
 |---|---|
-| Proof | [76E](LocalExchange/trainlaw.md) With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
-| Simplicity | The width bound and the variance of a sum are sufficient. Full recovery via exponential averages can be impractical. |
-| Measurable distinction | [Design](LocalExchange/trainlaw-protocol.md) and [simulations](LocalExchange/trainlaw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76F](LocalExchange/bandspread.md) Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. |
+| Simplicity | The squared distance to a line is enough. Independent spectral preparation and a complete energy account remain inputs. |
+| Measurable distinction | [Design](LocalExchange/bandspread-protocol.md) and [simulations](LocalExchange/bandspread-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unknown resets imitate a broad source. Correlated inputs can hide their spread. This does not establish a numerical action constant.
+**Current limit.** The test concerns incident energy. It neither selects a numerical scale nor explains why a local detector retains one amount.
 
 ## Progress
 
@@ -1575,8 +1575,9 @@
 | [76C](LocalExchange/samebath.md) | If the rest of a receiver returns to its initial state, where did the energy go? | Returning the auxiliary state once permits one, two or three units from a two-unit input. Two thermal preparations can certify zero energy exchange with that auxiliary. |
 | [76D](LocalExchange/borrowed.md) | How long can a reused store hide correlations between deposits? | For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit. |
 | [76E](LocalExchange/trainlaw.md) | What can the total deposit tell us about the incoming pulse? | With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks. |
-| [76F](#from-a-wave-to-a-detector-record) | Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response. | Next |
-| [76G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76F](LocalExchange/bandspread.md) | Can total readings separate bandwidth from a fluctuating action? | Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. |
+| [76G](#from-a-wave-to-a-detector-record) | Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states. | Next |
+| [76H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6569,7 +6570,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76E.** The width bound and the variance of a sum are sufficient. Full recovery via exponential averages can be impractical.
 
-**Next assignment, 76F.** Separate bandwidth from variation in action using train totals with independently calibrated spectral preparation. Challenge the assumption of a single spectral response.
+**Decision 1259, 1 January 2027.** [76F](LocalExchange/bandspread.md) Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly. The test concerns incident energy. It neither selects a numerical scale nor explains why a local detector retains one amount.
+
+**Simplicity check after 76F.** The squared distance to a line is enough. Independent spectral preparation and a complete energy account remain inputs.
+
+**Next assignment, 76G.** Use a single randomized source log and cumulative energy to test the conversion without changing the hidden preparation. Quantify the effect of store width and repeated hidden states.
 
 ## Define what light could minimize
 
@@ -9290,6 +9295,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76D · How long a store can hide borrowing](LocalExchange/borrowed.md)** For a fully absorbed sharp input and a finite reused store, uncorrelated deposits must be constant. At width one and variance one eighth, negative covariance is required by lag eight. A receiver attains the limit.
 
 **[76E · What the sum reveals about the source](LocalExchange/trainlaw.md)** With independent pulses and finite unmeasured storage, the variance per pulse of the total deposit converges to the incoming variance. A bounded cosine test detects source variation without reading individual marks.
+
+**[76F · Separating bandwidth from variable action](LocalExchange/bandspread.md)** Two frequency mixtures and a train variance can test all proportional conversions at once. A change of hidden preparation can reproduce both energy histograms exactly.
 
 ## Decide what survives
 
