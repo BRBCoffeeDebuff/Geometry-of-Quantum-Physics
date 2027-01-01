@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75L.** Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case.
+**Current assignment — Note 75M.** Turn the three-stop obstruction into a robust test of pure motion under segment speed limits. Compare with an explicit coherent ancillary system.
 
 ## Current assessment
 
@@ -245,14 +245,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75K |
+| Criterion | Assessment after 75L |
 |---|---|
-| Proof | [75K](LocalExchange/longerturn.md) A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. |
-| Simplicity | A one-angle maximum gives the sharp cost even for mixtures. The distance equals integrated energy uncertainty in units of the assumed action scale. |
-| Measurable distinction | [Design](LocalExchange/longerturn-protocol.md) and [simulations](LocalExchange/longerturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75L](LocalExchange/mixedturn.md) Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths. |
+| Simplicity | The qubit fidelity hemisphere and one perpendicular direction remove the visible purity assumption. |
+| Measurable distinction | [Design](LocalExchange/mixedturn-protocol.md) and [simulations](LocalExchange/mixedturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Energy uncertainty is not a deposit. The endpoints, metric and purity must be justified.
+**Current limit.** A fixed channel and calibrated endpoints remain necessary. Discarding just 6.25% of all launches selectively can fake a score of 1.2 on a shortest path.
 
 ## Progress
 
@@ -1546,8 +1546,9 @@
 | [75I](LocalExchange/onecrest.md) | Can every pair of stops look right while the whole motion is impossible? | Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates. |
 | [75J](LocalExchange/freeazimuth.md) | Can interference alone exclude every shortest route, even when each launch chooses its own meridian? | For pole-to-pole two-mode rays, a pair of axes 120 degrees apart gives a sharp sum ceiling of one on every ensemble of shortest paths. A phase change reaches 1.126 even though every fixed projection passes. |
 | [75K](LocalExchange/longerturn.md) | How much extra state-space length do two interference readings force? | A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much. |
-| [75L](#from-a-wave-to-a-detector-record) | Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case. | Next |
-| [75M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75L](LocalExchange/mixedturn.md) | Can an invisible system lower the distance cost of the two measured projections? | Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths. |
+| [75M](#from-a-wave-to-a-detector-record) | Turn the three-stop obstruction into a robust test of pure motion under segment speed limits. Compare with an explicit coherent ancillary system. | Next |
+| [75N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6460,7 +6461,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75K.** A one-angle maximum gives the sharp cost even for mixtures. The distance equals integrated energy uncertainty in units of the assumed action scale.
 
-**Next assignment, 75L.** Allow hidden systems and partially mixed signals. Check the sharp length test under a fixed channel to the observed arms and find the first failure case.
+**Decision 1239, 1 January 2027.** [75L](LocalExchange/mixedturn.md) Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths. A fixed channel and calibrated endpoints remain necessary. Discarding just 6.25% of all launches selectively can fake a score of 1.2 on a shortest path.
+
+**Simplicity check after 75L.** The qubit fidelity hemisphere and one perpendicular direction remove the visible purity assumption.
+
+**Next assignment, 75M.** Turn the three-stop obstruction into a robust test of pure motion under segment speed limits. Compare with an explicit coherent ancillary system.
 
 ## Define what light could minimize
 
@@ -9141,6 +9146,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75J · Two views exclude every shortest meridian](LocalExchange/freeazimuth.md)** For pole-to-pole two-mode rays, a pair of axes 120 degrees apart gives a sharp sum ceiling of one on every ensemble of shortest paths. A phase change reaches 1.126 even though every fixed projection passes.
 
 **[75K · How far beyond the shortest path?](LocalExchange/longerturn.md)** A score of 1.125833 requires at least 0.01753 extra radians of mean ray length between the poles. An equatorial estimate would demand over four times as much.
+
+**[75L · A hidden partner cannot shorten the two-reading bound](LocalExchange/mixedturn.md)** Two pure paths suffice to reproduce both visible density matrices with unchanged segment distances. At three mixed stops this replacement can fail even with upper bounds on the segment lengths.
 
 ## Decide what survives
 
