@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73P.** Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection.
+**Current assignment — Note 73Q.** Screen whether exact dark outputs and a complete count of coincidences can force one excitation in the occupied input without a brightness assumption. Seek a robust version under loss and small leakage.
 
 ## Current assessment
 
@@ -225,14 +225,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73O |
+| Criterion | Assessment after 73P |
 |---|---|
-| Proof | [73O](LocalExchange/darkreference.md) A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. |
-| Simplicity | One completed square replaces the two-copy phase comparison. A matched bypass reaches the same 73.7622% ceiling in the 70/30 example. |
-| Measurable distinction | [Design](LocalExchange/darkreference-protocol.md) and [simulations](LocalExchange/darkreference-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73P](LocalExchange/manyclicks.md) A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five. |
+| Simplicity | One inequality on single-photon amplitudes and an ordering of missed detections give a test for arbitrarily bright pulses. |
+| Measurable distinction | [Design](LocalExchange/manyclicks-protocol.md) and [simulations](LocalExchange/manyclicks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Revealing the choice early defeats the limit. The test assumes calibrated path measurements and at most one excitation.
+**Current limit.** This predicts click patterns given an optical counter law. A click does not measure a fixed amount of action. The conservative coefficient above the efficiency cap can be loose.
 
 ## Progress
 
@@ -1478,8 +1478,9 @@
 | [73M](LocalExchange/signswap.md) | Can two independent launches measure the best phase recovery of a port with unresolved internal modes? | For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes. |
 | [73N](LocalExchange/routecopy.md) | Do local phase readings constrain the best route record outside all the ports? | For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. |
 | [73O](LocalExchange/darkreference.md) | Can a single launch test an outside route record even with a drifting reference? | A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. |
-| [73P](#from-a-wave-to-a-detector-record) | Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection. | Next |
-| [73Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73P](LocalExchange/manyclicks.md) | Can on/off detectors bound a hidden record without a limit on photon number? | A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five. |
+| [73Q](#from-a-wave-to-a-detector-record) | Screen whether exact dark outputs and a complete count of coincidences can force one excitation in the occupied input without a brightness assumption. Seek a robust version under loss and small leakage. | Next |
+| [73R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6200,7 +6201,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73O.** One completed square replaces the two-copy phase comparison. A matched bypass reaches the same 73.7622% ceiling in the 70/30 example.
 
-**Next assignment, 73P.** Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection.
+**Decision 1191, 1 January 2027.** [73P](LocalExchange/manyclicks.md) A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five. This predicts click patterns given an optical counter law. A click does not measure a fixed amount of action. The conservative coefficient above the efficiency cap can be loose.
+
+**Simplicity check after 73P.** One inequality on single-photon amplitudes and an ordering of missed detections give a test for arbitrarily bright pulses.
+
+**Next assignment, 73Q.** Screen whether exact dark outputs and a complete count of coincidences can force one excitation in the occupied input without a brightness assumption. Seek a robust version under loss and small leakage.
 
 ## Define what light could minimize
 
@@ -8785,6 +8790,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73N · Can another system know the route?](LocalExchange/routecopy.md)** For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms.
 
 **[73O · One bypass can replace a second launch](LocalExchange/darkreference.md)** A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift.
+
+**[73P · One click can hide many photons](LocalExchange/manyclicks.md)** A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five.
 
 ## Decide what survives
 
