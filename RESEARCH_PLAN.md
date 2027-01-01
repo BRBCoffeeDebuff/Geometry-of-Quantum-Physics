@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79U.** Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances.
+**Current assignment — Note 79V.** Calculate what the next setting is worth if a controller learns it early or only knows a range. Keep a strict distinction between time ordering and physical retrocausation.
 
 ## Current assessment
 
@@ -338,14 +338,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79T |
+| Criterion | Assessment after 79U |
 |---|---|
-| Proof | [79T](LocalExchange/thirdload.md) A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts. |
-| Simplicity | Rotating a running balance around the unit circle explains both the mean and the memory. |
-| Measurable distinction | [Design](LocalExchange/thirdload-protocol.md) and [simulations](LocalExchange/thirdload-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79U](LocalExchange/resetprice.md) With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost. |
+| Simplicity | Two labels and one split give the entire ideal lower bound. The reset needs no new random number in exact continuous arithmetic. |
+| Measurable distinction | [Design](LocalExchange/resetprice-protocol.md) and [simulations](LocalExchange/resetprice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test requires actual energy decrements and no exchange for a full burst. An independent reset or a store prepared with the first setting can pass.
+**Current limit.** Which split is known when the stores move changes the price. The energy unit and the controls are imposed.
 
 ## Progress
 
@@ -1752,8 +1752,9 @@
 | [79R](LocalExchange/capwindow.md) | Do mixed pulses pass the four readings, and can small angular neighborhoods close the gap? | Mixed pulses can pass all four old summaries with 76% alignment. Two small angular regions restore a bound with optimal cube-root order in the discrepancy when the ordinary scan is ideal. |
 | [79S](LocalExchange/conefill.md) | How much has to be waiting before the two pads can exchange energy? | A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform. |
 | [79T](LocalExchange/thirdload.md) | Does one spare pulse keep working on the next two launches? | A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts. |
-| [79U](#from-a-wave-to-a-detector-record) | Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances. | Next |
-| [79V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79U](LocalExchange/resetprice.md) | How much energy has to cross to make consecutive answers look fresh? | With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost. |
+| [79V](#from-a-wave-to-a-detector-record) | Calculate what the next setting is worth if a controller learns it early or only knows a range. Keep a strict distinction between time ordering and physical retrocausation. | Next |
+| [79W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7118,7 +7119,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79T.** Rotating a running balance around the unit circle explains both the mean and the memory.
 
-**Next assignment, 79U.** Allow exchange between launches. Determine the minimum traffic that recovers independent answers and how to measure it without observing the hidden balances.
+**Decision 1352, 1 January 2027.** [79U](LocalExchange/resetprice.md) With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost. Which split is known when the stores move changes the price. The energy unit and the controls are imposed.
+
+**Simplicity check after 79U.** Two labels and one split give the entire ideal lower bound. The reset needs no new random number in exact continuous arithmetic.
+
+**Next assignment, 79V.** Calculate what the next setting is worth if a controller learns it early or only knows a range. Keep a strict distinction between time ordering and physical retrocausation.
 
 ## Define what light could minimize
 
@@ -10025,6 +10030,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79S · One third spent, one whole pulse waiting](LocalExchange/conefill.md)** A full early payment at every split with the ideal rates needs one pulse of usable energy prepositioned on average across the two pads. At minimum the local amounts are complementary and uniform.
 
 **[79T · One random split and two equal splits](LocalExchange/thirdload.md)** A single reserve reproduces the individual probabilities and forces correlations. With a 1.03-unit cap and .99 payments the last two lamps can agree on at most 8% of fully credited bursts, scored over all attempts.
+
+**[79U · What independent answers cost in energy traffic](LocalExchange/resetprice.md)** With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost.
 
 ## Decide what survives
 
