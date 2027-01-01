@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74Q.** Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement.
+**Current assignment — Note 74R.** Screen the least possible failure of autonomous local triggers at three or more arms, allowing arbitrary shared randomness. Test what a finite time to inhibit later records costs.
 
 ## Current assessment
 
@@ -236,14 +236,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74P |
+| Criterion | Assessment after 74Q |
 |---|---|
-| Proof | [74P](LocalExchange/stillcenter.md) A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. |
-| Simplicity | The label needs no sweep or reset. At least 84% of the action stays at the center. |
-| Measurable distinction | [Design](LocalExchange/stillcenter-protocol.md) and [simulations](LocalExchange/stillcenter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74Q](LocalExchange/turnclock.md) The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes. |
+| Simplicity | The original wave enters a mode rotation directly. A prescribed clock and reference distribution replace programming frequencies for each input. |
+| Measurable distinction | [Design](LocalExchange/turnclock-protocol.md) and [simulations](LocalExchange/turnclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An exact comparator, the encoded gains and an independent mechanism for an exclusive deposit remain assumptions.
+**Current limit.** The trigger is still a comparison. Continuing it can produce extra records and supplies no fixed action unit.
 
 ## Progress
 
@@ -1516,8 +1516,9 @@
 | [74N](LocalExchange/gaincurve.md) | Can an exact pair of finite-time deposits reveal the remote basis? | For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors. |
 | [74O](LocalExchange/localcopies.md) | Can any fixed local quantum measurement reproduce the pair of deposits? | At finite duration the exact two-reading laws are singular to any fixed quantum readout for all but countably many gains. Even common additive noise cannot give exact agreement for a finite copy budget. |
 | [74P](LocalExchange/stillcenter.md) | Can a short pulse put the branches in exactly the right order? | A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. |
-| [74Q](#from-a-wave-to-a-detector-record) | Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement. | Next |
-| [74R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74Q](LocalExchange/turnclock.md) | Which records of a rotating threshold experiment can a fixed quantum meter reproduce? | The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes. |
+| [74R](#from-a-wave-to-a-detector-record) | Screen the least possible failure of autonomous local triggers at three or more arms, allowing arbitrary shared randomness. Test what a finite time to inhibit later records costs. | Next |
+| [74S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6346,7 +6347,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74P.** The label needs no sweep or reset. At least 84% of the action stays at the center.
 
-**Next assignment, 74Q.** Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement.
+**Decision 1218, 1 January 2027.** [74Q](LocalExchange/turnclock.md) The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes. The trigger is still a comparison. Continuing it can produce extra records and supplies no fixed action unit.
+
+**Simplicity check after 74Q.** The original wave enters a mode rotation directly. A prescribed clock and reference distribution replace programming frequencies for each input.
+
+**Next assignment, 74R.** Screen the least possible failure of autonomous local triggers at three or more arms, allowing arbitrary shared randomness. Test what a finite time to inhibit later records costs.
 
 ## Define what light could minimize
 
@@ -8985,6 +8990,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74O · What a receiver can learn without the gain label](LocalExchange/localcopies.md)** At finite duration the exact two-reading laws are singular to any fixed quantum readout for all but countably many gains. Even common additive noise cannot give exact agreement for a finite copy budget.
 
 **[74P · A fixed center orders every branch in one time unit](LocalExchange/stillcenter.md)** A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign.
+
+**[74Q · A rotation replaces the frequency encoder](LocalExchange/turnclock.md)** The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes.
 
 ## Decide what survives
 
