@@ -10,7 +10,7 @@ If 96% of the marked intensity lines up after this correction, the best possible
 
 The right panel gives a warning. With equally spaced times an energy mistake can produce an extra whole turn at every step. Testing delays throughout the interval exposes that mistake. A nearly perfect score needs its own uncertainty calculation.
 
-This is a version of [known interference and path information bounds](phasedates-protocol.md). Its practical feature is that we do not need to reconstruct the whole detector, prepare a thermal copy, or assume that it responds independently to each frequency.
+[64Y](datepairs.md) already implements this comparison for equally likely orthogonal dates with a complete readout. Its phase sign uses the opposite convention for delay. The present version of [known interference and path information bounds](phasedates-protocol.md) allows overlapping inputs, arbitrary delay distributions, continuous windows and date-dependent loss. On a delay interval we can also ask what an exact score implies about the spectral law.
 
 ## Two types of launch
 
