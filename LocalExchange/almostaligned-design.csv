@@ -1,0 +1,2 @@
+eta,c,readings_A,readings_score,alignment_allowance,score_allowance,threshold_score,bound,label_term,alpha_alignment,alpha_score
+0.0001,0.03912495233251,2000000,30000000,1e-05,0.00025,0.4944303273683,0.4956803273683,0.1649277798963,0.0003354626279025,0.00127263380134
