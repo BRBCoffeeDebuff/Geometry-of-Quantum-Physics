@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71W.** Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse.
+**Current assignment — Note 71X.** Screen whether the three settings still measure a square for coherent inputs and a phase-sensitive meter.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71V |
+| Criterion | Assessment after 71W |
 |---|---|
-| Proof | [71V](LocalExchange/balancedquiet.md) A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. |
-| Simplicity | One generating function handles any incoming photon number. Source stability is replaced by a matched spectral response and fresh settings. |
-| Measurable distinction | [Design](LocalExchange/balancedquiet-protocol.md) and [simulations](LocalExchange/balancedquiet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71W](LocalExchange/subsets.md) Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total. |
+| Simplicity | One score handles arbitrary finite occupations and nonadditive response under independent routing. |
+| Measurable distinction | [Design](LocalExchange/subsets-protocol.md) and [simulations](LocalExchange/subsets-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A wrong counter efficiency can imitate the effect. Opposite changes can cancel and one-photon inputs have zero curvature.
+**Current limit.** A switch-dependent response can give a negative score. General coherent inputs need an operator check.
 
 ## Progress
 
@@ -1409,8 +1409,9 @@
 | [71T](LocalExchange/workdrive.md) | What happens if the knobs set energy couplings instead of phase coefficients? | A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm. |
 | [71U](LocalExchange/onecalorimeter.md) | Can one energy meter expose a fluctuating response without counting individual quanta? | A reciprocal score on two sums tests equality of the whole conditional signal law under independent resets and a conditional convolution law. A drifting source also gives a positive result. |
 | [71V](LocalExchange/balancedquiet.md) | Can a random split cancel arbitrary source brightness in a test of one action? | A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. |
-| [71W](#from-a-wave-to-a-detector-record) | Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse. | Next |
-| [71X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71W](LocalExchange/subsets.md) | Can three paths test the energy of each retained part of a pulse? | Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total. |
+| [71X](#from-a-wave-to-a-detector-record) | Screen whether the three settings still measure a square for coherent inputs and a phase-sensitive meter. | Next |
+| [71Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5946,7 +5947,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71V.** One generating function handles any incoming photon number. Source stability is replaced by a matched spectral response and fresh settings.
 
-**Next assignment, 71W.** Screen a three-setting square of two total energy scores after independent thinning. Seek sensitivity to every single mark, including opposite changes in one pulse.
+**Decision 1146, 1 January 2027.** [71W](LocalExchange/subsets.md) Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total. A switch-dependent response can give a negative score. General coherent inputs need an operator check.
+
+**Simplicity check after 71W.** One score handles arbitrary finite occupations and nonadditive response under independent routing.
+
+**Next assignment, 71X.** Screen whether the three settings still measure a square for coherent inputs and a phase-sensitive meter.
 
 ## Define what light could minimize
 
@@ -8441,6 +8446,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71U · A single calorimeter and four fresh launches](LocalExchange/onecalorimeter.md)** A reciprocal score on two sums tests equality of the whole conditional signal law under independent resets and a conditional convolution law. A drifting source also gives a positive result.
 
 **[71V · Match a quiet port to an energy meter](LocalExchange/balancedquiet.md)** A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon.
+
+**[71W · Weighing random parts of a pulse](LocalExchange/subsets.md)** Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total.
 
 ## Decide what survives
 
