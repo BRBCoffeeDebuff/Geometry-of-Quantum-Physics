@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Choosing before the pulse ends](LocalExchange/a-choice-before-the-end.md) A [chord and a triangle](LocalExchange/thresholdcurve.md) explain what the early device can keep. [A variance](LocalExchange/memoryprice.md) measures what it loses.
+
 [The price of forgetting](LocalExchange/the-price-of-forgetting.md) A qubit comes within 2.78 extra errors per million of the joint optimum at reference mean 64. [One-dimensional search](LocalExchange/fullpulse.md) · [General geometric rule](LocalExchange/weightspectrum.md)
 
 [The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).

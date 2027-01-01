@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · The price of forgetting](the-price-of-forgetting.md)**
+**[New guide · Choosing before the pulse ends](a-choice-before-the-end.md)**
+
+[82Z](brighter.md) corrects the final reading. [83A](thresholdcurve.md) classifies the exact boundary promise. [83B](shiftedtarget.md) changes the target. [83C](memoryprice.md) proves the leading price of one qubit with early counts recorded.
+
+**[Previous guide · The price of forgetting](the-price-of-forgetting.md)**
 
 [82W](twokept.md) stores two coherent levels. [82X](weightspectrum.md) turns a pure-state exclusion measurement into an axis-length problem. [82Y](fullpulse.md) checks the resulting errors on all launches.
 
@@ -481,6 +485,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 83D** · Screen whether a qubit carrying distinct photon numbers can evade the count-resolving bound. Isolate what a shared phase supplies before making any claim about discrete events.
 
 ## Replay
+
+**1 January 2027 check through 83C.** From the [82Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b1c9c116c49eeedde2410a23841ca6bf59894a9) through [83C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1377010badadf0d4547f9f6dd12d76c7acf1c765), isolated replays of the four programs reproduced 13 tables and four figures byte for byte. [Guide](a-choice-before-the-end.md).
 
 **1 January 2027 check through 82Y.** From the [82V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6d21f24833987d6b9fcc46b8883c74d7d450d266) through [82Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2575cc5182dd6c7990d3f91e36c4b56390d138e0), an isolated replay of the three programs reproduced 18 tables and three figures byte for byte. [Guide](the-price-of-forgetting.md).
 
