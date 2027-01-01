@@ -1,0 +1,3 @@
+protocol,both_given_two
+shared_mask,0.1
+fresh_mask,0.01

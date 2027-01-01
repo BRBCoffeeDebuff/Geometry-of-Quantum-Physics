@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81W.** Determine the smallest energy inventory needed to realize an alternative step as a sequence of actual local payments. Allow coherent memory and test the effect of a hidden phase.
+**Current assignment — Note 81X.** Test if one fixed angle plus bounded local energy and temporal independence already determines the whole payment distribution without angular efficiency.
 
 ## Current assessment
 
@@ -390,14 +390,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81V |
+| Criterion | Assessment after 81W |
 |---|---|
-| Proof | [81V](LocalExchange/recount.md) With five excitations, sampling two and rescaling preserves both mean readings and the angular optimum while changing the apparent step from one to 2.5. |
-| Simplicity | An angle bound controls information. The variance bound needed for optical amounts already demands a noiseless count in this setting. |
-| Measurable distinction | [Design](LocalExchange/recount-protocol.md) and [simulations](LocalExchange/recount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81W](LocalExchange/paythesample.md) Changing an optical count of n into a sample of m costs a local reserve width of L(n−m) for L launches over a common angle sweep. Sharp fixed starting fills double it. |
+| Simplicity | A rare outcome and a list of marked positions give matching lower and upper bounds. |
+| Measurable distinction | [Design](LocalExchange/paythesample-protocol.md) and [simulations](LocalExchange/paythesample-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This classifies reports for a specified optical sector. A real local transfer still has to fund those reports.
+**Current limit.** The incoming excitation law is supplied, and fresh refills can evade the long-train conclusion.
 
 ## Progress
 
@@ -1858,8 +1858,9 @@
 | [81T](LocalExchange/smallstore.md) | Can one angular comparison force both the amount and the routing of a train? | Exact angular efficiency and storage below half the inferred step force constant integer payments. Independent late choices protecting the past give the binomial product law. A half-step store can hide a supply of 1.5. |
 | [81U](LocalExchange/weighthesplit.md) | Can two analog readings test angular efficiency without estimating a derivative? | A bounded score of the two deposits must average to zero under uniform splitter fractions at the proposed optimum. A 30% admixture of paired half-units gives .0125 instead. |
 | [81V](LocalExchange/recount.md) | Can a passive splitter identify its action step from the two readouts? | With five excitations, sampling two and rescaling preserves both mean readings and the angular optimum while changing the apparent step from one to 2.5. |
-| [81W](#from-a-wave-to-a-detector-record) | Determine the smallest energy inventory needed to realize an alternative step as a sequence of actual local payments. Allow coherent memory and test the effect of a hidden phase. | Next |
-| [81X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81W](LocalExchange/paythesample.md) | How big a local energy reserve can make a sampled count real? | Changing an optical count of n into a sample of m costs a local reserve width of L(n−m) for L launches over a common angle sweep. Sharp fixed starting fills double it. |
+| [81X](#from-a-wave-to-a-detector-record) | Test if one fixed angle plus bounded local energy and temporal independence already determines the whole payment distribution without angular efficiency. | Next |
+| [81Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7440,7 +7441,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81V.** An angle bound controls information. The variance bound needed for optical amounts already demands a noiseless count in this setting.
 
-**Next assignment, 81W.** Determine the smallest energy inventory needed to realize an alternative step as a sequence of actual local payments. Allow coherent memory and test the effect of a hidden phase.
+**Decision 1406, 1 January 2027.** [81W](LocalExchange/paythesample.md) Changing an optical count of n into a sample of m costs a local reserve width of L(n−m) for L launches over a common angle sweep. Sharp fixed starting fills double it. The incoming excitation law is supplied, and fresh refills can evade the long-train conclusion.
+
+**Simplicity check after 81W.** A rare outcome and a list of marked positions give matching lower and upper bounds.
+
+**Next assignment, 81X.** Test if one fixed angle plus bounded local energy and temporal independence already determines the whole payment distribution without angular efficiency.
 
 ## Define what light could minimize
 
@@ -10455,6 +10460,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81U · Two readings can test the angular optimum](LocalExchange/weighthesplit.md)** A bounded score of the two deposits must average to zero under uniform splitter fractions at the proposed optimum. A 30% admixture of paired half-units gives .0125 instead.
 
 **[81V · One splitter can suggest several action steps](LocalExchange/recount.md)** With five excitations, sampling two and rescaling preserves both mean readings and the angular optimum while changing the apparent step from one to 2.5.
+
+**[81W · The price of turning a sample into energy](LocalExchange/paythesample.md)** Changing an optical count of n into a sample of m costs a local reserve width of L(n−m) for L launches over a common angle sweep. Sharp fixed starting fills double it.
 
 ## Decide what survives
 
