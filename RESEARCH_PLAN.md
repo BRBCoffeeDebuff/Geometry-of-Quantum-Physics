@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76Z.** Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation.
+**Current assignment — Note 77A.** Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample.
 
 ## Current assessment
 
@@ -269,14 +269,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76Y |
+| Criterion | Assessment after 76Z |
 |---|---|
-| Proof | [76Y](LocalExchange/edgetests.md) A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
-| Simplicity | Removing the common phase leaves 11 relative coefficients. A speed that varies with total action explains the alias. |
-| Measurable distinction | [Design](LocalExchange/edgetests-protocol.md) and [simulations](LocalExchange/edgetests-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76Z](LocalExchange/threehigh.md) Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
+| Simplicity | Three equally spaced directions minimize the largest possible tilt in a one-sided latitude test. |
+| Measurable distinction | [Design](LocalExchange/threehigh-protocol.md) and [simulations](LocalExchange/threehigh-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A comparator alone cannot verify equality. The stability constants are unknown and the model class remains an assumption.
+**Current limit.** A faster mixer passes every grid check and can be completely wrong midway. The assumed budgets require independent physics.
 
 ## Progress
 
@@ -1610,8 +1610,9 @@
 | [76W](LocalExchange/boundedresponse.md) | What if the apparatus cannot make arbitrarily sharp changes? | A gain limit of three lowers the hidden root mean square ceiling from 40.82% to 27.22% of a bin width for an interior pair with correct neighboring labels. |
 | [76X](LocalExchange/onefixedcoupling.md) | Can one fixed coupling hide motion between perfectly exchanged labels? | For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator. |
 | [76Y](LocalExchange/edgetests.md) | How many exact preparations replace a continuum of threshold tests? | A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
-| [76Z](#from-a-wave-to-a-detector-record) | Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation. | Next |
-| [77A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76Z](LocalExchange/threehigh.md) | How much can three yes answers certify? | Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
+| [77A](#from-a-wave-to-a-detector-record) | Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample. | Next |
+| [77B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6684,7 +6685,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76Y.** Removing the common phase leaves 11 relative coefficients. A speed that varies with total action explains the alias.
 
-**Next assignment, 76Z.** Derive a usable finite threshold design for a calibrated family, including a quantitative bound on departures from a rigid rotation.
+**Decision 1279, 1 January 2027.** [76Z](LocalExchange/threehigh.md) Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. A faster mixer passes every grid check and can be completely wrong midway. The assumed budgets require independent physics.
+
+**Simplicity check after 76Z.** Three equally spaced directions minimize the largest possible tilt in a one-sided latitude test.
+
+**Next assignment, 77A.** Test whether the change of rotation with total can be measured using the phase needed to recombine separate launches. Look for a reciprocity from canonical dynamics and preserve the variable-speed counterexample.
 
 ## Define what light could minimize
 
@@ -9445,6 +9450,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76X · One autonomous coupling and two threshold readings](LocalExchange/onefixedcoupling.md)** For an autonomous polynomial pair conserving total action, exact exchange of both threshold labels on an open interval of totals forces actual exchange. The sphere area fixes the range of the generator.
 
 **[76Y · Twelve exact pairs and a grid that fails](LocalExchange/edgetests.md)** A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision.
+
+**[76Z · Three highs can bound the transfer error](LocalExchange/threehigh.md)** Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold.
 
 ## Decide what survives
 
