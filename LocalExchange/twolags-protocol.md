@@ -16,6 +16,12 @@ Predict the two reference overlaps and three signs for the switched wave. Seek a
 
 At $a=.30$ design a single prospective test with total one-sided risk .001. Use a fixed total bias allowance .0003 per sign mean including timing, phase and loss in either realization. Choose sample sizes before sampling to separate the ideal signals after calibration with at least .002 score margin if possible. Keep all trials, use seed 75017, 20,000 repetitions and adverse controls. Treat alternative comparisons as exploratory. Mean calibrations must involve the same distribution of devices at the same physical delay.
 
+## Refinement before data generation
+
+[Chruściński, below Eq. (1.1)](https://arxiv.org/pdf/2210.02770#page=1), [Scientific Reports](https://doi.org/10.1038/s41598-022-25694-1), discusses time homogeneity under a constant total Hamiltonian. [Gorin et al., Eqs. (6)–(7)](https://arxiv.org/pdf/quant-ph/0607050#page=7), [Physics Reports](https://doi.org/10.1016/j.physrep.2006.09.003), use the echo operator. The group identity and reversal principle are established. The practical question is whether an ordinary arm detector alone resolves this particular four-mode program once its first rotation can be inverted.
+
+Select the two-arm return comparison as the one prospective test. Use the difference of **positive fractions** on the initial visible arm, 4096 independent launches per setting. Compare the first $2h$ of evolution against the evolution through the third stop followed by the complete inverse of the first segment. Use the conservative bias allowance .0003 per sign, one-sided risk .001. Test an incomplete inverse and independently drawn high frequencies as broken controls. Other comparisons are analytic or exploratory.
+
 ## Search log
 
 ~~~text
@@ -34,4 +40,10 @@ arxiv equal-time-step overlaps quantum states Gram matrix generalized time trans
 "three states" fidelity "triangle inequality" state overlaps Gram determinant inequalities quantum bound third interference temporal memory
 quantum clock measure finite time autocorrelation survival phase energy spectrum aliasing interferometry overlap stability stationarity quantum speed limit time independent
 Toeplitz matrix quantum time evolution identical real overlap finite differences positive definite measure autocorrelation "time" quantum speed limits
+quantum time translation test time-independent Hamiltonian Loschmidt echo inverse forward start times same duration fixed unitary group quench fidelity
+unitarity test time translation symmetry Hamiltonian inverse evolution echo fixed gate temporal drift repeated gates reverse pulse self consistency
+"time dependence" "Loschmidt echo" Hamiltonian testing reciprocity forward backward identity input return projection time dependent quantum control
+quantum dynamical map "time-homogeneity" witness quantum process stationarity inverse gate echo group dynamical map consistency test
+arxiv Loschmidt echo review Gorin Eq 1 Peres fidelity inverse propagation perturbation dynamics
+arxiv "Time inhomogeneous quantum dynamical maps" time translational invariance semigroup property
 ~~~
