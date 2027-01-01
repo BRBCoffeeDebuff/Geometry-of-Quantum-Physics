@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77N.** Find the sharp classical boundary for the four-phase comparison and check whether it separates unentangled quantum light from classical waves under exactly the same calibrations.
+**Current assignment — Note 77O.** Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation.
 
 ## Current assessment
 
@@ -278,14 +278,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77M |
+| Criterion | Assessment after 77N |
 |---|---|
-| Proof | [77M](LocalExchange/pairturn.md) Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. |
-| Simplicity | The symmetry of the exits gives a factor of two. No photon cutoff is needed. |
-| Measurable distinction | [Design](LocalExchange/pairturn-protocol.md) and [simulations](LocalExchange/pairturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77N](LocalExchange/twolevels.md) Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. |
+| Simplicity | The same eight readings support two different comparisons, with explicit response assumptions. |
+| Measurable distinction | [Design](LocalExchange/twolevels-protocol.md) and [simulations](LocalExchange/twolevels-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A smaller two-phase shortcut fails on ordinary light. The sharp intermediate separable curve remains open.
+**Current limit.** The target power was .95. The registered design reached .94832. A trusted meter is essential.
 
 ## Progress
 
@@ -1633,8 +1633,9 @@
 | [77K](LocalExchange/fringeandblank.md) | Can one counter compare sharing and interference when both incident waves fluctuate? | At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none. |
 | [77L](LocalExchange/oddprofile.md) | Does the same two-number boundary hold for every separable quantum input? | The sharp interference bound also holds for arbitrary separable inputs, even with unbounded photon number. A violation witnesses path entanglement with a trusted joint analyzer. |
 | [77M](LocalExchange/pairturn.md) | Can quarter-turns reveal the shared pair that a single sign reversal misses? | Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. |
-| [77N](#from-a-wave-to-a-detector-record) | Find the sharp classical boundary for the four-phase comparison and check whether it separates unentangled quantum light from classical waves under exactly the same calibrations. | Next |
-| [77O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77N](LocalExchange/twolevels.md) | Can the same four phases distinguish ordinary waves, separate squeezed sources and a shared pair? | Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. |
+| [77O](#from-a-wave-to-a-detector-record) | Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation. | Next |
+| [77P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6763,7 +6764,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77M.** The symmetry of the exits gives a factor of two. No photon cutoff is needed.
 
-**Next assignment, 77N.** Find the sharp classical boundary for the four-phase comparison and check whether it separates unentangled quantum light from classical waves under exactly the same calibrations.
+**Decision 1293, 1 January 2027.** [77N](LocalExchange/twolevels.md) Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. The target power was .95. The registered design reached .94832. A trusted meter is essential.
+
+**Simplicity check after 77N.** The same eight readings support two different comparisons, with explicit response assumptions.
+
+**Next assignment, 77O.** Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation.
 
 ## Define what light could minimize
 
@@ -9552,6 +9557,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77L · One sign change tests entanglement](LocalExchange/oddprofile.md)** The sharp interference bound also holds for arbitrary separable inputs, even with unbounded photon number. A violation witnesses path entanglement with a trusted joint analyzer.
 
 **[77M · A quarter-turn reveals a shared pair](LocalExchange/pairturn.md)** Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs.
+
+**[77N · Two boundaries for one quarter-turn](LocalExchange/twolevels.md)** Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees.
 
 ## Decide what survives
 
