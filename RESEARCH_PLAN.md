@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78F.** Test whether identical independent stochastic receivers retain the three-port obstruction without a hard threshold.
+**Current assignment — Note 78G.** Check whether a finite set of paths removes even response monotonicity and identify the measurement-context assumption this costs.
 
 ## Current assessment
 
@@ -299,14 +299,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78E |
+| Criterion | Assessment after 78F |
 |---|---|
-| Proof | [78E](LocalExchange/sixdials.md) On an ideal triangular mesh, 14 independent random bits per dial plus a stated calibration margin change any three-flag probability by at most .002332. Correct individual histograms can still fail together. |
-| Simplicity | Counting threshold crossings avoids a worst-case optical angle tolerance near rare endpoint settings. |
-| Measurable distinction | [Design](LocalExchange/sixdials-protocol.md) and [simulations](LocalExchange/sixdials-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78F](LocalExchange/softlamp.md) The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection. |
+| Simplicity | A short rounding argument gives a weaker limit. A first-variation proof removes every fitted cutoff from the sharp comparison. |
+| Measurable distinction | [Design](LocalExchange/softlamp-protocol.md) and [simulations](LocalExchange/softlamp-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result requires independent effective settings and the specified optical mesh. Hardware qualification and a physical record law remain open.
+**Current limit.** The response must be identical given common causes. Measured marginal agreement alone is insufficient. The usual photon calculation is shorter.
 
 ## Progress
 
@@ -1672,8 +1672,9 @@
 | [78C](LocalExchange/lastlamp.md) | Can we use unequal thresholds without knowing which counter is least sensitive? | One fixed but unknown highest threshold suffices. Analyze each lamp separately and require all three scores to pass. Changing which counter is easiest can reproduce the coarse photon record. |
 | [78D](LocalExchange/dimonce.md) | Can one random dimming step protect the test when thresholds change order? | With 0.1% relative threshold spread and one independent choice of transmission, three counters give at most 89.90% sole reports in the specified wave model. A 95% single-photon reference gives 92.74% before other faults. |
 | [78E](LocalExchange/sixdials.md) | How many possible positions of each optical dial suffice for the three-counter test? | On an ideal triangular mesh, 14 independent random bits per dial plus a stated calibration margin change any three-flag probability by at most .002332. Correct individual histograms can still fail together. |
-| [78F](#from-a-wave-to-a-detector-record) | Test whether identical independent stochastic receivers retain the three-port obstruction without a hard threshold. | Next |
-| [78G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78F](LocalExchange/softlamp.md) | Can identical probabilistic receivers beat the three-counter bound? | The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection. |
+| [78G](#from-a-wave-to-a-detector-record) | Check whether a finite set of paths removes even response monotonicity and identify the measurement-context assumption this costs. | Next |
+| [78H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6874,7 +6875,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78E.** Counting threshold crossings avoids a worst-case optical angle tolerance near rare endpoint settings.
 
-**Next assignment, 78F.** Test whether identical independent stochastic receivers retain the three-port obstruction without a hard threshold.
+**Decision 1311, 1 January 2027.** [78F](LocalExchange/softlamp.md) The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection. The response must be identical given common causes. Measured marginal agreement alone is insufficient. The usual photon calculation is shorter.
+
+**Simplicity check after 78F.** A short rounding argument gives a weaker limit. A first-variation proof removes every fitted cutoff from the sharp comparison.
+
+**Next assignment, 78G.** Check whether a finite set of paths removes even response monotonicity and identify the measurement-context assumption this costs.
 
 ## Define what light could minimize
 
@@ -9699,6 +9704,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78D · A dimmer for drifting thresholds](LocalExchange/dimonce.md)** With 0.1% relative threshold spread and one independent choice of transmission, three counters give at most 89.90% sole reports in the specified wave model. A 95% single-photon reference gives 92.74% before other faults.
 
 **[78E · Six dials with finitely many positions](LocalExchange/sixdials.md)** On an ideal triangular mesh, 14 independent random bits per dial plus a stated calibration margin change any three-flag probability by at most .002332. Correct individual histograms can still fail together.
+
+**[78F · A counter that sometimes fires](LocalExchange/softlamp.md)** The sharp six-in-seven limit survives arbitrary common nondecreasing response probabilities with independent private randomness. A shared exclusive choice can fake perfection.
 
 ## Decide what survives
 

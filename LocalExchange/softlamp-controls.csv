@@ -1,0 +1,8 @@
+case,estimate,expected
+shared cutoff,0.8588981628418,0.8570308571429
+double veto,0.9193153381348,0.9183673469388
+exclusive uniform label,1,1
+different fixed curves,1,1
+exclusive marginal 0,0.3341178894043,0.3333333333333
+exclusive marginal 1,0.3321914672852,0.3333333333333
+exclusive marginal 2,0.3336906433105,0.3333333333333
