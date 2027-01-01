@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What a dark return tells us](when-the-center-goes-dark.md)**
+**[New guide · Can one turn give one detector record?](what-the-first-mark-keeps.md)**
+
+Notes 74M–74O test what a receiver learns from a return curve and two raw deposits. [Drift](driftangle.md) · [Remote test](gaincurve.md) · [Direct test](localcopies.md)
+
+Notes 74P–74R simplify the selector and test what stops a second report. [Ordering](stillcenter.md) · [Clock](turnclock.md) · [Delayed stop](stopdelay.md)
+
+**[Previous guide · What a dark return tells us](when-the-center-goes-dark.md)**
 
 Notes 74K–74L return to Note 12. [Three arrows](quarterreturn.md) · [Sharing with passive loss](zeroreturn.md)
 
@@ -213,6 +219,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 74S** · Screen whether one shared timer design can reproduce first labels and times for unequal divisions as well as half inputs. Quantify the least double rate, or find an explicit mechanism and identify what fixes one payment.
 
 ## Replay
+
+**1 January 2027 check through 74R.** From the [74L checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7f8a0ec66050a03a81cd51e9282e04d6fc06ed03) through [74R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/88541f758fa030484c50d22b71d3e2efce9833ac), an isolated replay of all six added programs reproduced 31 tables and six figures byte for byte. Combined with prior passes this covers 1,529 tables and 382 figures at this directory level. The separate integer checks at the repository root are `python3 -B LocalExchange/checks/gaincurve_bound.py` and `python3 -B LocalExchange/checks/stillcenter_sign.py`. The first matched the [two intervals](checks/gaincurve-bound.csv). The second reproduced the failed degree-18 control and verified the two wrong signs at degree 32. [Guide](what-the-first-mark-keeps.md) · [Survival curves](turnclock-cdf.csv) · [Delayed inhibition](stopdelay-data.csv).
 
 **1 January 2027 check through 74L.** From the [74E checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/158566957434f0c21dbc74f06f305f4987a6bdc1) through [74L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/869ac4b669c40dd1c590626eddf5376e0f6a3820), an isolated replay of all seven added programs reproduced 46 tables and seven figures byte for byte. Including prior passes covers 1,498 tables and 376 figures at this directory level. A separate check matched all 179,200 archived trajectories. Run `python3 -B LocalExchange/checks/quarterreturn_archive.py` from the repository root. [Archive comparison](checks/quarterreturn-archive.csv) · [Current and loss balance](zeroreturn-data.csv) · [Reader guide](when-the-center-goes-dark.md).
 

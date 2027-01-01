@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can one turn give one detector record?](LocalExchange/what-the-first-mark-keeps.md) The [original two deposits](LocalExchange/gaincurve.md) reveal too much about the input. A [direct rotation](LocalExchange/turnclock.md) gives the first label and time but leaves [the second mark](LocalExchange/stopdelay.md) to explain. [Research record](LocalExchange/README.md).
+
 [What a dark return tells us](LocalExchange/when-the-center-goes-dark.md) See why [opposite turns](LocalExchange/quarterreturn.md) reveal sharing and how [a second reading](LocalExchange/zeroreturn.md) protects against loss. [Studies and replay](LocalExchange/README.md).
 
 [Can one turn explain the size of a signal?](LocalExchange/what-one-turn-fixes.md) See how [doubling the sensitivity](LocalExchange/what-one-turn-fixes.md#what-if-we-turn-the-dial-twice-as-far) can test an unknown action unit and why [separate minima](LocalExchange/phasemin.md) fail. [Studies and replay](LocalExchange/README.md).
