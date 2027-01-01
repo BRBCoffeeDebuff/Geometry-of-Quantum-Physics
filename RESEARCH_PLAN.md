@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71I.** Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear.
+**Current assignment — Note 71J.** Screen an explicit physical profile approaching three eighths using equal-time field averaging and the fractional Laplacian of a ball.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71H |
+| Criterion | Assessment after 71I |
 |---|---|
-| Proof | [71H](LocalExchange/betweenballs.md) A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. |
-| Simplicity | One dimensionless geometric quantity replaces separate radii and distance in the bound. |
-| Measurable distinction | [Design](LocalExchange/betweenballs-protocol.md) and [simulations](LocalExchange/betweenballs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71I](LocalExchange/realangle.md) The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii. |
+| Simplicity | Reality fixes a coefficient missed by allowing the full complex amplitude at the modular step. |
+| Measurable distinction | [Design](LocalExchange/realangle-protocol.md) and [simulations](LocalExchange/realangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The finite-distance angle inequality is strict. The exact optimal overlap and realizable detector remain to be identified.
+**Current limit.** This optimum concerns a comparison Hilbert space. It supplies no source, readout circuit or action scale.
 
 ## Progress
 
@@ -1389,8 +1389,9 @@
 | [71F](LocalExchange/threebins.md) | Can two bounded meters reveal the obstruction with a single preparation? | If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions. |
 | [71G](LocalExchange/meterdistance.md) | How much can finite spacing change the joint table? | The free Maxwell modular bound transfers to weakly local meter vectors. At six radii finite separation contributes at most 1/162 to joint-table operator norm. |
 | [71H](LocalExchange/betweenballs.md) | What is the invariant spacing for unequal meters? | A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. |
-| [71I](#from-a-wave-to-a-detector-record) | Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear. | Next |
-| [71J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71I](LocalExchange/realangle.md) | How much of the long-distance overlap can a real measurement attain? | The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii. |
+| [71J](#from-a-wave-to-a-detector-record) | Screen an explicit physical profile approaching three eighths using equal-time field averaging and the fractional Laplacian of a ball. | Next |
+| [71K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5868,7 +5869,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71H.** One dimensionless geometric quantity replaces separate radii and distance in the bound.
 
-**Next assignment, 71I.** Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear.
+**Decision 1132, 1 January 2027.** [71I](LocalExchange/realangle.md) The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii. This optimum concerns a comparison Hilbert space. It supplies no source, readout circuit or action scale.
+
+**Simplicity check after 71I.** Reality fixes a coefficient missed by allowing the full complex amplitude at the modular step.
+
+**Next assignment, 71J.** Screen an explicit physical profile approaching three eighths using equal-time field averaging and the fractional Laplacian of a ball.
 
 ## Define what light could minimize
 
@@ -8335,6 +8340,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71G · How far apart the meters need to be](LocalExchange/meterdistance.md)** The free Maxwell modular bound transfers to weakly local meter vectors. At six radii finite separation contributes at most 1/162 to joint-table operator norm.
 
 **[71H · The best plane between two meters](LocalExchange/betweenballs.md)** A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget.
+
+**[71I · The three-eighths coefficient for real field packets](LocalExchange/realangle.md)** The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii.
 
 ## Decide what survives
 
