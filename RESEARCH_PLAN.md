@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73F.** Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes.
+**Current assignment — Note 73G.** Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record?
 
 ## Current assessment
 
@@ -215,14 +215,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73E |
+| Criterion | Assessment after 73F |
 |---|---|
-| Proof | [73E](LocalExchange/blankspace.md) With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
-| Simplicity | One projection and its reversal can test phase storage without identifying every receiver mode. A single known blank is a strong physical assumption. |
-| Measurable distinction | [Design](LocalExchange/blankspace-protocol.md) and [simulations](LocalExchange/blankspace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73F](LocalExchange/blankmode.md) If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. |
+| Simplicity | Two measured probabilities replace a count of unresolved states. The proof needs only projection and Cauchy–Schwarz. |
+| Measurable distinction | [Design](LocalExchange/blankmode-protocol.md) and [simulations](LocalExchange/blankmode-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Classical readability, quantum recovery and a durable outcome are distinct. No irreversible event is derived.
+**Current limit.** A visible blank can hide a complete label. The inverse must have the full receiver, and no irreversible event follows.
 
 ## Progress
 
@@ -1458,8 +1458,9 @@
 | [73C](LocalExchange/keeporder.md) | If two inputs leave the same blank, can the receiver ignore arrival order? | For two labels at a gap of log 4 thermal units, commuting storage can succeed at most 87.5% of the time under exact energy matching. A receiver storing arrival order can approach certainty. |
 | [73D](LocalExchange/pairprediction.md) | Can a single-input calibration force two blanks for an antisymmetric pair? | A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation. |
 | [73E](LocalExchange/blankspace.md) | What can a blank output guarantee about the quantum information left in a receiver? | With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one. |
-| [73F](#from-a-wave-to-a-detector-record) | Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes. | Next |
-| [73G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73F](LocalExchange/blankmode.md) | Can two measured frequencies replace a bound on the number of unresolved output states? | If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. |
+| [73G](#from-a-wave-to-a-detector-record) | Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record? | Next |
+| [73H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6140,7 +6141,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73E.** One projection and its reversal can test phase storage without identifying every receiver mode. A single known blank is a strong physical assumption.
 
-**Next assignment, 73F.** Screen the effect of a realistic detector response in place of a sharp blank. Seek a test based on measured response or output concentration that remains meaningful with infinitely many weakly accepted modes.
+**Decision 1181, 1 January 2027.** [73F](LocalExchange/blankmode.md) If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound. A visible blank can hide a complete label. The inverse must have the full receiver, and no irreversible event follows.
+
+**Simplicity check after 73F.** Two measured probabilities replace a count of unresolved states. The proof needs only projection and Cauchy–Schwarz.
+
+**Next assignment, 73G.** Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record?
 
 ## Define what light could minimize
 
@@ -8705,6 +8710,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73D · Predicting the fate of a pair from one incoming label](LocalExchange/pairprediction.md)** A one-bit forward energy calibration bounds the two-blank probability for opposite orders in coherent superposition. The ordered model gave a 97.90% lower bound and 99.372% in a separate simulation.
 
 **[73E · How many states look blank?](LocalExchange/blankspace.md)** With d equally likely input labels and b unresolved blank states, a successful channel retaining only classical information has mean success at most b squared divided by d. A mixed receiver attains the bound when it is below one.
+
+**[73F · What two rates say about a missing signal](LocalExchange/blankmode.md)** If acceptance is 93% and the whole discarded output occupies a known replacement state 90% of the time, reversing the intact interaction must recover the entangled pair on at least 74.7% of launches. A qubit example attains this bound.
 
 ## Decide what survives
 
