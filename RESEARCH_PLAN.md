@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80T.** Remove the turn cap and test whether a smooth finite-time change of the hidden arrow can preserve the whole later sign table.
+**Current assignment — Note 80U.** Derive a finite tilt test for bounded slope of the mean, allowing imperfect repeats.
 
 ## Current assessment
 
@@ -365,14 +365,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80S |
+| Criterion | Assessment after 80T |
 |---|---|
-| Proof | [80S](LocalExchange/onepair.md) One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. |
-| Simplicity | A single illuminated half cap replaces 159 settings for this weaker claim. |
-| Measurable distinction | [Design](LocalExchange/onepair-protocol.md) and [simulations](LocalExchange/onepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80T](LocalExchange/midline.md) For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π). |
+| Simplicity | Counting arrows in one narrow strip removes the unproved angular cap. No area preservation or deterministic motion is needed. |
+| Measurable distinction | [Design](LocalExchange/midline-protocol.md) and [simulations](LocalExchange/midline-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The cap is a physical assumption. The single-pair converse permits a device built for that pair.
+**Current limit.** A sign-controlled operation can jump, and the construction assumes the input law. The full table has not been measured.
 
 ## Progress
 
@@ -1804,8 +1804,9 @@
 | [80Q](LocalExchange/freeaxis.md) | With full preparation knowledge, how far must an arrow move to pass every later sign test? | With full preparation knowledge the least uniform turn limit for two ideal projective signs is 102.547° in the cosine arrow model. A rare branch sets the bound. |
 | [80R](LocalExchange/wedge.md) | Can finitely many last signs rule out a right-angle cap? | An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches. |
 | [80S](LocalExchange/onepair.md) | How much movement can a single pair of axes require? | One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°. |
-| [80T](#from-a-wave-to-a-detector-record) | Remove the turn cap and test whether a smooth finite-time change of the hidden arrow can preserve the whole later sign table. | Next |
-| [80U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80T](LocalExchange/midline.md) | How smooth can the response across the first decision be? | For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π). |
+| [80U](#from-a-wave-to-a-detector-record) | Derive a finite tilt test for bounded slope of the mean, allowing imperfect repeats. | Next |
+| [80V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7270,7 +7271,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80S.** A single illuminated half cap replaces 159 settings for this weaker claim.
 
-**Next assignment, 80T.** Remove the turn cap and test whether a smooth finite-time change of the hidden arrow can preserve the whole later sign table.
+**Decision 1377, 1 January 2027.** [80T](LocalExchange/midline.md) For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π). A sign-controlled operation can jump, and the construction assumes the input law. The full table has not been measured.
+
+**Simplicity check after 80T.** Counting arrows in one narrow strip removes the unproved angular cap. No area preservation or deterministic motion is needed.
+
+**Next assignment, 80U.** Derive a finite tilt test for bounded slope of the mean, allowing imperfect repeats.
 
 ## Define what light could minimize
 
@@ -10227,6 +10232,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80R · A finite but weak right-angle test](LocalExchange/wedge.md)** An exact sign inequality with 159 possible last axes rules out a 90° turn cap under the specified model. The gap is 1.60 rewards per million launches.
 
 **[80S · A two-detector test with one fixed preparation](LocalExchange/onepair.md)** One pair distinguishes the 60° cap by .004035 in joint probability. The supremum of limits any such fixed comparison can exclude is 68.377°.
+
+**[80T · The sharp square root at the decision boundary](LocalExchange/midline.md)** For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π).
 
 ## Decide what survives
 
