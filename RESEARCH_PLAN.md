@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79J.** Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible.
+**Current assignment — Note 79K.** Test whether any ordinary smooth edge profiles can reproduce the same exact angular law.
 
 ## Current assessment
 
@@ -329,14 +329,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79I |
+| Criterion | Assessment after 79J |
 |---|---|
-| Proof | [79I](LocalExchange/justtheshares.md) With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. |
-| Simplicity | An exact interval follows by averaging one circle. A single source flag reaches either edge without knowing the new angle. |
-| Measurable distinction | [Design](LocalExchange/justtheshares-protocol.md) and [simulations](LocalExchange/justtheshares-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79J](LocalExchange/oneknob.md) Two independent tilt and threshold pairs give the exact angular probability with a single monotone meter. Their responses to a direct 70/30 input differ by 14 percentage points. |
+| Simplicity | The source and detector cancel alternate angular harmonics. The sampling laws need delicate matching. |
+| Measurable distinction | [Design](LocalExchange/oneknob-protocol.md) and [simulations](LocalExchange/oneknob-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An extra setting cue or an independent action supply changes the test. A frequency test is still needed.
+**Current limit.** We have two intermediate alignments, not a classification. The binary rule and the amount remain assumptions.
 
 ## Progress
 
@@ -1732,8 +1732,9 @@
 | [79G](LocalExchange/validfits.md) | What survives when a fitted rate must be a valid probability and respect calibration? | Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. |
 | [79H](LocalExchange/almostaligned.md) | How much motion can a nearly aligned source save while matching the full angular law? | With polarization defect η the largest possible saving below one third is .255585√η − .158859η + o(η) for an informed lossless receiver. The construction works at every analyzer angle. |
 | [79I](LocalExchange/justtheshares.md) | Can a decision based only on the two arriving shares use a small tilt as efficiently? | With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. |
-| [79J](#from-a-wave-to-a-detector-record) | Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible. | Next |
-| [79K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79J](LocalExchange/oneknob.md) | Can independent tilt and threshold noise reproduce the entire angular law with one increasing response? | Two independent tilt and threshold pairs give the exact angular probability with a single monotone meter. Their responses to a direct 70/30 input differ by 14 percentage points. |
+| [79K](#from-a-wave-to-a-detector-record) | Test whether any ordinary smooth edge profiles can reproduce the same exact angular law. | Next |
+| [79L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7054,7 +7055,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79I.** An exact interval follows by averaging one circle. A single source flag reaches either edge without knowing the new angle.
 
-**Next assignment, 79J.** Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible.
+**Decision 1341, 1 January 2027.** [79J](LocalExchange/oneknob.md) Two independent tilt and threshold pairs give the exact angular probability with a single monotone meter. Their responses to a direct 70/30 input differ by 14 percentage points. We have two intermediate alignments, not a classification. The binary rule and the amount remain assumptions.
+
+**Simplicity check after 79J.** The source and detector cancel alternate angular harmonics. The sampling laws need delicate matching.
+
+**Next assignment, 79K.** Test whether any ordinary smooth edge profiles can reproduce the same exact angular law.
 
 ## Define what light could minimize
 
@@ -9939,6 +9944,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79H · An almost aligned source](LocalExchange/almostaligned.md)** With polarization defect η the largest possible saving below one third is .255585√η − .158859η + o(η) for an informed lossless receiver. The construction works at every analyzer angle.
 
 **[79I · Only the arriving intensities](LocalExchange/justtheshares.md)** With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities.
+
+**[79J · One meter with no source flag](LocalExchange/oneknob.md)** Two independent tilt and threshold pairs give the exact angular probability with a single monotone meter. Their responses to a direct 70/30 input differ by 14 percentage points.
 
 ## Decide what survives
 
