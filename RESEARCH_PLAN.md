@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72N.** Screen whether independent local preparations or two faithful boundary reconstructions can eliminate the shared scale, and separate that premise from spacelike commutation.
+**Current assignment — Note 72O.** Screen a version using only second and fourth field moments, including the risk of rare unbounded readings.
 
 ## Current assessment
 
@@ -207,14 +207,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72M |
+| Criterion | Assessment after 72N |
 |---|---|
-| Proof | [72M](LocalExchange/silentinputs.md) Matched gain polynomials give identical records under the remote form condition. With ambiguous moments an entire invariant subspace is invisible to the full local apparatus algebra. |
-| Simplicity | A scalar compression explains the same conclusion for every permitted adaptive record and reference. The suggested return gap diagnoses a failed premise. |
-| Measurable distinction | [Design](LocalExchange/silentinputs-protocol.md) and [simulations](LocalExchange/silentinputs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72N](LocalExchange/tworegions.md) Two fixed regions cannot read a common varying label with vanishing error in a faithful vacuum admitting a normal product of its marginals. Applying this to readable Gaussian packets fixes the normalized gain. |
+| Simplicity | One independent preparation suffices. A boundary code can copy a classical label when the faithfulness or product premise fails. |
+| Measurable distinction | [Design](LocalExchange/tworegions-protocol.md) and [simulations](LocalExchange/tworegions-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This does not establish blindness to all excited packets. Enforcing the product condition on an instrument is stronger than checking its printed effects.
+**Current limit.** Unlimited packet access and independent preparability are extra physical premises. Neither the universal action unit nor individual detection is derived.
 
 ## Progress
 
@@ -1432,8 +1432,9 @@
 | [72K](LocalExchange/matchedgain.md) | Can different preparations give a stronger count test using the same three inputs? | Within the original three input dimensions the best binary return difference is 11.882 per million. An explicit pair comes within .003 percent. |
 | [72L](LocalExchange/allpowers.md) | Can arbitrarily many gain powers make the return contrast large? | Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814. |
 | [72M](LocalExchange/silentinputs.md) | Could any local protocol see the matched return gap? | Matched gain polynomials give identical records under the remote form condition. With ambiguous moments an entire invariant subspace is invisible to the full local apparatus algebra. |
-| [72N](#from-a-wave-to-a-detector-record) | Screen whether independent local preparations or two faithful boundary reconstructions can eliminate the shared scale, and separate that premise from spacelike commutation. | Next |
-| [72O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72N](LocalExchange/tworegions.md) | Can two independently preparable regions recover the same fluctuating scale? | Two fixed regions cannot read a common varying label with vanishing error in a faithful vacuum admitting a normal product of its marginals. Applying this to readable Gaussian packets fixes the normalized gain. |
+| [72O](#from-a-wave-to-a-detector-record) | Screen a version using only second and fourth field moments, including the risk of rare unbounded readings. | Next |
+| [72P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6039,7 +6040,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72M.** A scalar compression explains the same conclusion for every permitted adaptive record and reference. The suggested return gap diagnoses a failed premise.
 
-**Next assignment, 72N.** Screen whether independent local preparations or two faithful boundary reconstructions can eliminate the shared scale, and separate that premise from spacelike commutation.
+**Decision 1163, 1 January 2027.** [72N](LocalExchange/tworegions.md) Two fixed regions cannot read a common varying label with vanishing error in a faithful vacuum admitting a normal product of its marginals. Applying this to readable Gaussian packets fixes the normalized gain. Unlimited packet access and independent preparability are extra physical premises. Neither the universal action unit nor individual detection is derived.
+
+**Simplicity check after 72N.** One independent preparation suffices. A boundary code can copy a classical label when the faithfulness or product premise fails.
+
+**Next assignment, 72O.** Screen a version using only second and fourth field moments, including the risk of rare unbounded readings.
 
 ## Define what light could minimize
 
@@ -8568,6 +8573,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72L · A ceiling for every gain power](LocalExchange/allpowers.md)** Even unrestricted vacuum gain preparations with identical gain distributions give at most 12.2333 extra returns per million in this meter. The three-input design gives at least 11.8814.
 
 **[72M · What a local record must miss](LocalExchange/silentinputs.md)** Matched gain polynomials give identical records under the remote form condition. With ambiguous moments an entire invariant subspace is invisible to the full local apparatus algebra.
+
+**[72N · What two regions can both remember](LocalExchange/tworegions.md)** Two fixed regions cannot read a common varying label with vanishing error in a faithful vacuum admitting a normal product of its marginals. Applying this to readable Gaussian packets fixes the normalized gain.
 
 ## Decide what survives
 
