@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81A.** Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division.
+**Current assignment — Note 81B.** Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test.
 
 ## Current assessment
 
@@ -368,14 +368,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80Z |
+| Criterion | Assessment after 81A |
 |---|---|
-| Proof | [80Z](LocalExchange/balanceaxis.md) In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. |
-| Simplicity | One balance does two jobs. A simpler balance-only controller retains the half rates. |
-| Measurable distinction | [Design](LocalExchange/balanceaxis-protocol.md) and [simulations](LocalExchange/balanceaxis-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81A](LocalExchange/unequalpads.md) With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. |
+| Simplicity | Two incompatible demands suffice. The division of the spare pulse is arbitrary. |
+| Measurable distinction | [Design](LocalExchange/unequalpads-protocol.md) and [simulations](LocalExchange/unequalpads-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** We assume the unit, the incoming fractions, a stored pulse and the timing of the decision. Equal preloads evade the two-axis bound.
+**Current limit.** The hidden signs, physical credits and payment size remain assumptions. A cap on average preload alone fails for this pair.
 
 ## Progress
 
@@ -1814,8 +1814,9 @@
 | [80X](LocalExchange/diskclock.md) | Can an independent clock come from the same disk as the new arrow? | Two rotations can hide the entire timing correlation. Deterministic piecewise Lipschitz reuse of one arrow can hide finitely many bins at sharp area cost, but cannot hide an atomless timestamp. |
 | [80Y](LocalExchange/stretchdisk.md) | Can one deterministic chord supply an arbitrary sequence of qubit signs? | A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible. |
 | [80Z](LocalExchange/balanceaxis.md) | Can one physical reserve also be the coordinate selecting the sign? | In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. |
-| [81A](#from-a-wave-to-a-detector-record) | Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division. | Next |
-| [81B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81A](LocalExchange/unequalpads.md) | Can an arbitrary division of one spare pulse cover two measurement planes? | With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. |
+| [81B](#from-a-wave-to-a-detector-record) | Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test. | Next |
+| [81C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7308,7 +7309,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80Z.** One balance does two jobs. A simpler balance-only controller retains the half rates.
 
-**Next assignment, 81A.** Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division.
+**Decision 1384, 1 January 2027.** [81A](LocalExchange/unequalpads.md) With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling. The hidden signs, physical credits and payment size remain assumptions. A cap on average preload alone fails for this pair.
+
+**Simplicity check after 81A.** Two incompatible demands suffice. The division of the spare pulse is arbitrary.
+
+**Next assignment, 81B.** Determine the necessary mean reserve for a freely chosen menu of axes including hardware relabeling, and seek a finite test.
 
 ## Define what light could minimize
 
@@ -10279,6 +10284,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80Y · One chord for successive readings](LocalExchange/stretchdisk.md)** A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible.
 
 **[80Z · A chord that can pay a detector](LocalExchange/balanceaxis.md)** In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse.
+
+**[81A · A test without knowing how the pulse was divided](LocalExchange/unequalpads.md)** With at most one spare pulse on every launch, two settings force a mean deficit of at least 1/64 of a pulse and an extra supply or failure on at least one launch in sixteen. The mean bound is optimal among pairs allowing fixed relabeling.
 
 ## Decide what survives
 
