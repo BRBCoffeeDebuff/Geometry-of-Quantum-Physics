@@ -36,6 +36,8 @@ $$
 $$
 In particular replacement requires $m\ge L$ or $n\le\lfloor\log_d m\rfloor$. At equality for replacement both squared errors above vanish, and $\sigma$ and $y$ have the same spectrum by unitarity. Exchanging the inputs one at a time with $n$ independent cells attains the bound. To supply a prescribed correlated train one can initialize the cells jointly in that state. The old train then occupies the cells. Reversing all operations returns the original inputs, undoing the replacement.
 
+**Later literature check.** The equal-size spectrum statement also follows from [Lie and Jeong, Proposition 1](energyranks-protocol.md), after exchanging output roles.
+
 **Independent rank check.** Let $s,r$ be the ranks of $\sigma,y$. A positive joint state lives on the support of each marginal tensored with the other space. Thus $Ls=\operatorname{rank}\rho_{YZ}\le rm$. Also $Lr=\operatorname{rank}J=\operatorname{rank}\rho_{ZE}\le ms$ under replacement. Multiplication gives the same bound, including for singular initial states.
 
 **Finite error.** A residual false signal is possible of size at least

@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Where can a detector hide a sign?](where-the-sign-hides.md)**
+**[New guide · Where does the old energy go?](where-energy-goes.md)**
+
+Notes 76Q–76R connect [the memory size](roomforlabels.md) to [the energy it must receive](wheretheenergywent.md).
+
+Notes 76S–76U replace coherent probes by [a single counter](readtheotherport.md), [three averages](energyranks.md) and [optimal weights for arbitrary matched finite spectra](firstgap.md).
+
+**[Previous guide · Where can a detector hide a sign?](where-the-sign-hides.md)**
 
 Notes 76L–76M give the [range of repetition](repeatrange.md) and the implications of a [late rotation](latemirror.md).
 
@@ -271,6 +277,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 76V** · Check the continuous action limit of the return test. Seek a distinction between discrete and continuous storage under the same finite resolution and calibrations.
 
 ## Replay
+
+**1 January 2027 check through 76U.** From the [76P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5b74242ab7fc63331eb09160296615b0bb6b3727) through [76U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/23c4c065bb85a383559be023610f7ca6874afeb9), isolated replays of five programs reproduced 18 tables and five figures byte for byte. Together with previous passes this covers 1,762 tables and 437 figures at this directory level. [Guide](where-energy-goes.md) · [Capacity](roomforlabels-data.csv) · [One counter](readtheotherport-trials.csv) · [Optimal weights](firstgap-optimum.csv).
 
 **1 January 2027 check through 76P.** From the [76K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/c791aa792ab9fcc3cbb8ca5f55cf86164021c45a) through [76P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ce86d0cfdb3c1b4ecd667ea15766beac13e63705), isolated replays of five programs reproduced 22 tables and five figures byte for byte. Together with previous passes this covers 1,744 tables and 432 figures at this directory level. [Guide](where-the-sign-hides.md) · [Repetition](repeatrange-data.csv) · [Copying](latemirror-data.csv) · [Supplies](swapsupply-trials.csv) · [Range](flagbudget-data.csv).
 

@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 76P | What would advance the explanation |
+| Link in the argument | What survived through 76U | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -49,13 +49,16 @@
 | Repeated writes | [Reused storage](LocalExchange/borrowed.md) limits the time before a negative correlation is required. [Two fitted scales](LocalExchange/tworulers.md) can agree on discrete delays. | Characterize the source and the energy balance independently. Determine how much hidden replenishment a real experiment could exclude. |
 | Two ways to compare measurements | [Two energy readings](LocalExchange/latefork.md) can expose a preexisting error. [One interference maximum](LocalExchange/reflectedbins.md) can force a reflection and predict a sequence. | Establish when a physical labelling operation has the required update. Explain the energy scale and irreversible record separately. |
 | Phase and hidden records | [One local reading](LocalExchange/endcoherence.md) can certify a specific energy coherence. A [finite energy range](LocalExchange/flagbudget.md) limits how much a hidden sign can be suppressed. | Test reuse with finite space for both information and energy, and charge for preparing a fresh independent store. |
+| Energy in a hidden memory | [Two exchange signs](LocalExchange/roomforlabels.md) limit memory size from below. [Returned averages](LocalExchange/firstgap.md) limit energy errors for ordered preparations. | Test the continuous action alternative and account for all work and unresolved states. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 76P.** Keep the [exact interval for sharp measurements](LocalExchange/repeatrange.md). A [late choice](LocalExchange/latemirror.md) removes the projection premise if coherent labels survive. Even a [complete phase scan](LocalExchange/swapsupply.md) misses a shared sign. Test reuse and account for the store required by [the one-use procedure](LocalExchange/flagbudget.md).
+**Decision after 76U.** Keep the [one-counter binary test](LocalExchange/readtheotherport.md) and [sharp multilevel weights](LocalExchange/firstgap.md). Complete hiding implies an [exact energy record](LocalExchange/wheretheenergywent.md) only under stated closure and dimension conditions. Compare continuous action at the same resolution before interpreting any transfer as quantization.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Where does the old energy go?](LocalExchange/where-energy-goes.md) With two levels, [one counter](LocalExchange/readtheotherport.md) can read a hidden error. At many levels, [the lowest gap and the mean](LocalExchange/firstgap.md) set the weights.
 
 [Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.
 

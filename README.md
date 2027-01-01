@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The first gap sets the weights](LocalExchange/firstgap.md) Sorting states of equal total energy gives a sharp error estimate from returned averages alone for any matched finite spectrum and ordered memory. The mean energy corrects a failure when many states share the ground level. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Where does the old energy go?](LocalExchange/where-energy-goes.md) With two levels, [one counter](LocalExchange/readtheotherport.md) can read a hidden error. At many levels, [the lowest gap and the mean](LocalExchange/firstgap.md) set the weights.
+
 [Where can a detector hide a sign?](LocalExchange/where-the-sign-hides.md) A sign stored in the supply can copy an [entire phase scan](LocalExchange/swapsupply.md). [One gap of energy range](LocalExchange/flagbudget.md) can halve the worst false signal for three supply levels.
 
 [What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
