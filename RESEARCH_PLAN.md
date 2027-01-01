@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78Z.** Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption.
+**Current assignment — Note 79A.** Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail.
 
 ## Current assessment
 
@@ -317,14 +317,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78Y |
+| Criterion | Assessment after 78Z |
 |---|---|
-| Proof | [78Y](LocalExchange/delaymenu.md) For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
-| Simplicity | The bound uses a single period of the timing distribution and the two ends of the range. Ordinary photon theory still gives the shorter count prediction. |
-| Measurable distinction | [Design](LocalExchange/delaymenu-protocol.md) and [simulations](LocalExchange/delaymenu-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78Z](LocalExchange/finitemeter.md) Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
+| Simplicity | The short explanation is a failure of inference. Even more calibration bins cannot replace an independent limit on what a receiver resolves. |
+| Measurable distinction | [Design](LocalExchange/finitemeter-protocol.md) and [simulations](LocalExchange/finitemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A distribution with the same variance can reveal every shift. Electronic noise added after a flag cannot protect the comparison. Hidden continuous optical timing and isolation remain assumptions.
+**Current limit.** This concerns bounded single-launch calibration averages, unrestricted precision and an unverified classical input. It does not copy every timestamp or explain a fixed action.
 
 ## Progress
 
@@ -1710,8 +1710,9 @@
 | [78W](LocalExchange/travelsum.md) | Can a few sums of path delays replace all the time cells? | Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
 | [78X](LocalExchange/privateerror.md) | What if both private paths also have unequal travel times? | The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example. |
 | [78Y](LocalExchange/delaymenu.md) | Can a finite delay menu hide the route? | For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
-| [78Z](#from-a-wave-to-a-detector-record) | Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption. | Next |
-| [79A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78Z](LocalExchange/finitemeter.md) | Can finite clock calibration certify the timing assumption? | Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
+| [79A](#from-a-wave-to-a-detector-record) | Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail. | Next |
+| [79B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6992,7 +6993,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78Y.** The bound uses a single period of the timing distribution and the two ends of the range. Ordinary photon theory still gives the shorter count prediction.
 
-**Next assignment, 78Z.** Test whether any finite calibration of the timing distribution can protect the optical comparison in the absence of a physical regularity assumption.
+**Decision 1331, 1 January 2027.** [78Z](LocalExchange/finitemeter.md) Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. This concerns bounded single-launch calibration averages, unrestricted precision and an unverified classical input. It does not copy every timestamp or explain a fixed action.
+
+**Simplicity check after 78Z.** The short explanation is a failure of inference. Even more calibration bins cannot replace an independent limit on what a receiver resolves.
+
+**Next assignment, 79A.** Return to the phase geometry. Determine whether finite pulse bandwidth and action limit the distinguishability of a translation for a local reader, and identify the minimal extra measurement assumption if they fail.
 
 ## Define what light could minimize
 
@@ -9857,6 +9862,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78X · The two private travel times](LocalExchange/privateerror.md)** The three ranges of 34 public delay sums and two private timing differences give the exact infimum of the classical error count. Moving a one-step discrepancy between private paths changes the optimum in a worked example.
 
 **[78Y · A finite menu of delays](LocalExchange/delaymenu.md)** For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison.
+
+**[78Z · When a calibrated clock gives the setting away](LocalExchange/finitemeter.md)** Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks.
 
 ## Decide what survives
 
