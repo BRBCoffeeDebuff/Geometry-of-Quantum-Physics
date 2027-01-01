@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73N.** Screen how two local comparisons with the empty input constrain the best route record outside both ports. Test whether these measurements can verify coherent routing in the presence of arbitrary internal modes.
+**Current assignment — Note 73O.** Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference.
 
 ## Current assessment
 
@@ -221,14 +221,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73M |
+| Criterion | Assessment after 73N |
 |---|---|
-| Proof | [73M](LocalExchange/signswap.md) For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes. |
-| Simplicity | A balanced optical mixer can replace a complete correlation scan in the vacuum and single-photon sector. |
-| Measurable distinction | [Design](LocalExchange/signswap-protocol.md) and [simulations](LocalExchange/signswap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73N](LocalExchange/routecopy.md) For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. |
+| Simplicity | One reference direction replaces a model of the outside apparatus. Only one real optimization remains. |
+| Measurable distinction | [Design](LocalExchange/routecopy-protocol.md) and [simulations](LocalExchange/routecopy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A shared sign error predicts 75.97% recovery on paired tests while only 42.5% is available to a single launch.
+**Current limit.** Sharing a phase register across two launches can conceal a perfect external record. The test assumes exclusive routing and a common empty state.
 
 ## Progress
 
@@ -1472,8 +1472,9 @@
 | [73K](LocalExchange/oneexit.md) | How much can the best memory decoder recover given one outgoing probability? | With a pure receiver and 62.5% occupation of one outgoing state, the best qubit recovery must succeed at least 56.25% of the time. A mixed switch with the same occupation reaches only 43.75% even with optimal decoding. |
 | [73L](LocalExchange/manyexits.md) | How tightly do separate local counts determine the recoverability of a spread-out signal? | For one qubit written isometrically into binary sites, separate fixed-basis counts give the exact interval of optimal recovery from one site. At minimum occupation the interval collapses to the shared-wave value. |
 | [73M](LocalExchange/signswap.md) | Can two independent launches measure the best phase recovery of a port with unresolved internal modes? | For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes. |
-| [73N](#from-a-wave-to-a-detector-record) | Screen how two local comparisons with the empty input constrain the best route record outside both ports. Test whether these measurements can verify coherent routing in the presence of arbitrary internal modes. | Next |
-| [73O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73N](LocalExchange/routecopy.md) | Do local phase readings constrain the best route record outside all the ports? | For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. |
+| [73O](#from-a-wave-to-a-detector-record) | Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference. | Next |
+| [73P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6186,7 +6187,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73M.** A balanced optical mixer can replace a complete correlation scan in the vacuum and single-photon sector.
 
-**Next assignment, 73N.** Screen how two local comparisons with the empty input constrain the best route record outside both ports. Test whether these measurements can verify coherent routing in the presence of arbitrary internal modes.
+**Decision 1189, 1 January 2027.** [73N](LocalExchange/routecopy.md) For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. Sharing a phase register across two launches can conceal a perfect external record. The test assumes exclusive routing and a common empty state.
+
+**Simplicity check after 73N.** One reference direction replaces a model of the outside apparatus. Only one real optimization remains.
+
+**Next assignment, 73O.** Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference.
 
 ## Define what light could minimize
 
@@ -8767,6 +8772,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73L · How separate counts constrain local recovery](LocalExchange/manyexits.md)** For one qubit written isometrically into binary sites, separate fixed-basis counts give the exact interval of optimal recovery from one site. At minimum occupation the interval collapses to the shared-wave value.
 
 **[73M · Two waves can measure recoverable phase](LocalExchange/signswap.md)** For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes.
+
+**[73N · Can another system know the route?](LocalExchange/routecopy.md)** For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms.
 
 ## Decide what survives
 
