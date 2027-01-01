@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75X.** Test a fresh local thermal copy against the actual forward store across several carrier frequencies. Seek a common action without preparing the hidden partner.
+**Current assignment — Note 75Y.** Use the distance between two finite wave histories to bound how reliably they can write distinct amounts. Include missing records and finite precision.
 
 ## Current assessment
 
@@ -251,14 +251,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75W |
+| Criterion | Assessment after 75X |
 |---|---|
-| Proof | [75W](LocalExchange/blanktherm.md) Three corrected reverse rates identify a fixed local deposit and its value under full support. Rare partner states can hide half the writes at finite precision. |
-| Simplicity | The calculation reduces to one variance. It trades a fixed total for a blank reference, calibrated reversal and partner coverage. |
-| Measurable distinction | [Design](LocalExchange/blanktherm-protocol.md) and [simulations](LocalExchange/blanktherm-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75X](LocalExchange/localcopy.md) Two local thermal references and three scores test for a common action on successful writes. An inaccessible partner no longer changes the relative weights within a color. |
+| Simplicity | One variance suffices. Direct calorimetry remains simpler where available. |
+| Measurable distinction | [Design](LocalExchange/localcopy-protocol.md) and [simulations](LocalExchange/localcopy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A reverse preparation with no weight on one partner state can erase all evidence of a second amount.
+**Current limit.** Doubling an internal degeneracy erased sensitivity in a simulation. The test imports temperatures and does not derive the action scale.
 
 ## Progress
 
@@ -1564,8 +1564,9 @@
 | [75U](LocalExchange/warmreturn.md) | Can four reverse rates detect unequal deposits without a calorimeter? | The product ratio of four thermal return rates is one exactly for a fixed local amount at fixed total energy. It sharply bounds the spread. Correlated stores can fake the full effect. |
 | [75V](LocalExchange/forwardecho.md) | Can a measured return of the input replace the inverse of a write? | An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return. |
 | [75W](LocalExchange/blanktherm.md) | Can three temperatures identify the deposit when the total varies? | Three corrected reverse rates identify a fixed local deposit and its value under full support. Rare partner states can hide half the writes at finite precision. |
-| [75X](#from-a-wave-to-a-detector-record) | Test a fresh local thermal copy against the actual forward store across several carrier frequencies. Seek a common action without preparing the hidden partner. | Next |
-| [75Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75X](LocalExchange/localcopy.md) | Can one forward test check the same action across colors? | Two local thermal references and three scores test for a common action on successful writes. An inaccessible partner no longer changes the relative weights within a color. |
+| [75Y](#from-a-wave-to-a-detector-record) | Use the distance between two finite wave histories to bound how reliably they can write distinct amounts. Include missing records and finite precision. | Next |
+| [75Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6526,7 +6527,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75W.** The calculation reduces to one variance. It trades a fixed total for a blank reference, calibrated reversal and partner coverage.
 
-**Next assignment, 75X.** Test a fresh local thermal copy against the actual forward store across several carrier frequencies. Seek a common action without preparing the hidden partner.
+**Decision 1251, 1 January 2027.** [75X](LocalExchange/localcopy.md) Two local thermal references and three scores test for a common action on successful writes. An inaccessible partner no longer changes the relative weights within a color. Doubling an internal degeneracy erased sensitivity in a simulation. The test imports temperatures and does not derive the action scale.
+
+**Simplicity check after 75X.** One variance suffices. Direct calorimetry remains simpler where available.
+
+**Next assignment, 75Y.** Use the distance between two finite wave histories to bound how reliably they can write distinct amounts. Include missing records and finite precision.
 
 ## Define what light could minimize
 
@@ -9231,6 +9236,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75V · One returning state can replace a complete inverse](LocalExchange/forwardecho.md)** An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return.
 
 **[75W · What three temperatures can tell us](LocalExchange/blanktherm.md)** Three corrected reverse rates identify a fixed local deposit and its value under full support. Rare partner states can hide half the writes at finite precision.
+
+**[75X · One action across colors](LocalExchange/localcopy.md)** Two local thermal references and three scores test for a common action on successful writes. An inaccessible partner no longer changes the relative weights within a color.
 
 ## Decide what survives
 
