@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83J.** Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number.
+**Current assignment — Note 83K.** Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level.
 
 ## Current assessment
 
@@ -426,14 +426,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83I |
+| Criterion | Assessment after 83J |
 |---|---|
-| Proof | [83I](LocalExchange/turnnoise.md) The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
-| Simplicity | A pair of projections gives the sharp cost. Their squared distance gives a weaker extension bound. |
-| Measurable distinction | [Design](LocalExchange/turnnoise-protocol.md) and [simulations](LocalExchange/turnnoise-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83J](LocalExchange/secondprobe.md) An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
+| Simplicity | One projection gives a sharp failure probability. Requiring the minimum mean on all number inputs gives the thermal count law. |
+| Measurable distinction | [Design](LocalExchange/secondprobe-protocol.md) and [simulations](LocalExchange/secondprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This requires a bosonic vacuum and calibrated commutators. The minimum plus weak response does not fix individual counts. Exact one fails the next response test.
+**Current limit.** The count scale, pump and oscillator algebra are inputs. Bright rare outputs can hide from a threshold counter. The construction is a channel, without an identified material source.
 
 ## Progress
 
@@ -1933,8 +1933,9 @@
 | [83G](LocalExchange/turngain.md) | Can a local mark on the incident wave preserve action at bounded energy gain? | For an action-preserving reversible time gate with both directions causal, a uniform energy gain bound forces constant mixing. For a smooth compact change, the minimum squared slope of an extension fixes the exact leading logarithmic gain. |
 | [83H](LocalExchange/turnspeed.md) | Does the fastest turn fix the most work per unit action? | For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%. |
 | [83I](LocalExchange/turnnoise.md) | Does one prescribed turn of the mean field require one photon? | The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
-| [83J](#from-a-wave-to-a-detector-record) | Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number. | Next |
-| [83K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83J](LocalExchange/secondprobe.md) | How close to one certain photon can an exact mean conjugator get? | An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
+| [83K](#from-a-wave-to-a-detector-record) | Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level. | Next |
+| [83L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7671,7 +7672,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83I.** A pair of projections gives the sharp cost. Their squared distance gives a weaker extension bound.
 
-**Next assignment, 83J.** Screen how close to deterministic one photon a device with the full conjugate mean can come. Keep a uniform bound on output number versus input number.
+**Decision 1445, 1 January 2027.** [83J](LocalExchange/secondprobe.md) An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. The count scale, pump and oscillator algebra are inputs. Bright rare outputs can hide from a threshold counter. The construction is a channel, without an identified material source.
+
+**Simplicity check after 83J.** One projection gives a sharp failure probability. Requiring the minimum mean on all number inputs gives the thermal count law.
+
+**Next assignment, 83K.** Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level.
 
 ## Define what light could minimize
 
@@ -10764,6 +10769,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83H · A smooth reversal beats the peak-speed rule](LocalExchange/turnspeed.md)** For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%.
 
 **[83I · What one turn costs on vacuum](LocalExchange/turnnoise.md)** The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average.
+
+**[83J · A two-photon probe bounds single-photon certainty](LocalExchange/secondprobe.md)** An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3.
 
 ## Decide what survives
 
