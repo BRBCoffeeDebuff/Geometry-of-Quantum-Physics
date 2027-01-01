@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 77J | What would advance the explanation |
+| Link in the argument | What survived through 77O | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -54,13 +54,16 @@
 | Phase and amount | [Interference](LocalExchange/twoderivatives.md) measures a response to changing the total. [Two settings](LocalExchange/endpowers.md) can protect intermediate transfers for one rigid interaction. | Explain the intensity law independently. A continuously adjustable total still supplies no fixed action quantum. |
 | Mixing and the physical device | [Independent waves](LocalExchange/changeorder.md) expose a phase hidden by a blank input. [A dark comparison](LocalExchange/unknownunitary.md) bounds thermal entanglement infidelity under number conservation. | Test the assumed link between a clock step and the energy a contact actually delivers. |
 | Sharing and the meter | [A calibrated dial](LocalExchange/one-meter-two-ports.md) can separate a genuine split from incomplete transfer without finding the hidden winner. | Test whether controlling interference gives a stronger comparison against fluctuating classical fields. |
+| Phase versus detector response | [A full angle scan](LocalExchange/dimming-the-light.md) can agree for two physically different models. An extra attenuated input tests all monotone scalar responses under intensity ordering. | Determine which assumptions on mode information, storage and loss the comparison really needs. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 77J.** Use the [single analog meter](LocalExchange/singlemeter.md) to detect genuine sharing in the prescribed sweep. Keep [two independent switches](LocalExchange/blankchoice.md) for a blinded binary test if the reader preserves the two paths. A single interfering photon can fool that test. A [common meter increment](LocalExchange/threescores.md) still requires an independent physical interpretation.
+**Decision after 77O.** Keep the [phase-space proof](LocalExchange/oddprofile.md) as a simplification within quantum optics. An [ordinary wave and a fixed threshold](LocalExchange/halfsum.md) match the full pair fringe. Dimming the total probes the scalar response with fewer assumptions. Return to the physical reason for one record after testing which path information the meter can retain.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What does dimming tell us that phase misses?](LocalExchange/dimming-the-light.md) A [threshold wave](LocalExchange/halfsum.md) can match the whole pair fringe. The [entanglement test](LocalExchange/oddprofile.md) requires a trusted analyzer.
 
 [Can one meter see a split?](LocalExchange/one-meter-two-ports.md) [One analog reading](LocalExchange/singlemeter.md) per trial can reveal genuine sharing. [A binary detector](LocalExchange/blankchoice.md) can be fooled by one interfering photon.
 

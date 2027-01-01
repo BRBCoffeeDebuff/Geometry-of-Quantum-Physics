@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Every phase agrees until we dim the total](LocalExchange/halfsum.md) A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What does dimming tell us that phase misses?](LocalExchange/dimming-the-light.md) A [threshold wave](LocalExchange/halfsum.md) can match the whole pair fringe. The [entanglement test](LocalExchange/oddprofile.md) requires a trusted analyzer.
+
 [Can one meter see a split?](LocalExchange/one-meter-two-ports.md) [One analog reading](LocalExchange/singlemeter.md) per trial can reveal genuine sharing. [A binary detector](LocalExchange/blankchoice.md) can be fooled by one interfering photon.
 
 [Does it matter when the waves mix?](LocalExchange/mix-first-or-last.md) Two circuit orders can reveal [hidden nonlinear behavior](LocalExchange/changeorder.md) or bound [how well passive optics fits a quantum device](LocalExchange/unknownunitary.md).
