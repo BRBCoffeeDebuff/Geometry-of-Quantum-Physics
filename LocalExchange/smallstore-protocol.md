@@ -35,3 +35,14 @@ site:arxiv.org stochastic speed limits observable saturation Nicholson informati
 site:arxiv.org 2026 "three gaps" circle rotation sequence max gap Slater orbit rational inputs
 site:arxiv.org classical energy detector photon arrival quantum shot noise classical correlated reservoirs calorimetric photon fluctuations pulse time randomized allocation memory quantum fisher information
 ~~~
+
+## Additional control after the first calculation
+
+The first proof attempt failed at joint independence. The angular identities on the registered one-slot sweeps control each marginal. They still allow varying the conditional frequency of an earlier result when a later setting changes. Add the ordinary arrow-of-time constraint for settled prefixes as a separate physical premise. See [Simulating extremal temporal correlations, abstract](https://arxiv.org/pdf/2004.14854), [NJP](https://doi.org/10.1088/1367-2630/abb899). Compare [81S](pastangle.md) for a related prior-tag condition. Before simulating this additional control, keep the same correlated table at the target, reweight by the varied slot alone on each sweep, and test the angular cost and the earlier marginal at both later poles. This control is diagnostic, with no additional hypothesis test.
+
+~~~text
+site:arxiv.org arrow of time constraints probability distributions sequential measurements temporal correlations polytope prefix conditional settings marginal Clemente Kofler
+site:arxiv.org sequential measurements temporal "arrow of time" probabilities independent of later measurement choices normalization prior outcomes equation
+site:arxiv.org quantum Fisher information classical sequential probability chain rule adaptive measurements conditioning past probabilities future settings classical sensing
+site:arxiv.org "arrow of time" "temporal correlations" sequential no signalling in time 2025 2026
+~~~
