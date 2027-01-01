@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80O.** Bound the effect of a fixed number of extra memory states per trial and compare with the average information bound.
+**Current assignment — Note 80P.** At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve.
 
 ## Current assessment
 
@@ -359,14 +359,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80N |
+| Criterion | Assessment after 80O |
 |---|---|
-| Proof | [80N](LocalExchange/memoryangle.md) For a 45° hard cap the hidden arrow needs at least .231 bit of extra conditional information on average, rounded, to reach a one-third negative rate. Even full knowledge fails below 35.264°. |
-| Simplicity | A circle of reachable directions gives the exact information tradeoff for one score. The projection law remains simpler. |
-| Measurable distinction | [Design](LocalExchange/memoryangle-protocol.md) and [simulations](LocalExchange/memoryangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80O](LocalExchange/menucost.md) The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. |
+| Simplicity | A covering of a circle separates a fixed memory alphabet from mutual information. |
+| Measurable distinction | [Design](LocalExchange/menucost-protocol.md) and [simulations](LocalExchange/menucost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The achieving rule fails conditional tests. Mutual information is an average and does not specify the number of stored states.
+**Current limit.** The tested three-choice rule fails the aligned and perpendicular inputs. The receiver already has the correlated arrow.
 
 ## Progress
 
@@ -1793,8 +1793,9 @@
 | [80L](LocalExchange/returncost.md) | Can one return probability measure the average change of the hidden arrow? | For a uniform pure input and an isolated arrow transition, the return failure rate is one quarter of the mean squared chord. The projective rate forces at least 52.71° mean displacement. |
 | [80M](LocalExchange/sixarrows.md) | Which finite lists of preparations determine the mean squared chord? | A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. |
 | [80N](LocalExchange/memoryangle.md) | How much extra preparation information buys a shorter turn? | For a 45° hard cap the hidden arrow needs at least .231 bit of extra conditional information on average, rounded, to reach a one-third negative rate. Even full knowledge fails below 35.264°. |
-| [80O](#from-a-wave-to-a-detector-record) | Bound the effect of a fixed number of extra memory states per trial and compare with the average information bound. | Next |
-| [80P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80O](LocalExchange/menucost.md) | Can one extra bit replace modest average information? | The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. |
+| [80P](#from-a-wave-to-a-detector-record) | At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve. | Next |
+| [80Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7239,7 +7240,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80N.** A circle of reachable directions gives the exact information tradeoff for one score. The projection law remains simpler.
 
-**Next assignment, 80O.** Bound the effect of a fixed number of extra memory states per trial and compare with the average information bound.
+**Decision 1372, 1 January 2027.** [80O](LocalExchange/menucost.md) The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average. The tested three-choice rule fails the aligned and perpendicular inputs. The receiver already has the correlated arrow.
+
+**Simplicity check after 80O.** A covering of a circle separates a fixed memory alphabet from mutual information.
+
+**Next assignment, 80P.** At the limiting 45° cap test whether any finite alphabet can recover the whole conditional return curve.
 
 ## Define what light could minimize
 
@@ -10186,6 +10191,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80M · Six preparations and a moving analyzer](LocalExchange/sixarrows.md)** A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs.
 
 **[80N · How memory trades against a shorter turn](LocalExchange/memoryangle.md)** For a 45° hard cap the hidden arrow needs at least .231 bit of extra conditional information on average, rounded, to reach a one-third negative rate. Even full knowledge fails below 35.264°.
+
+**[80O · Two turns are too few](LocalExchange/menucost.md)** The optimal finite alphabet has equally spaced turns. At 45° two choices yield at most 29.29% negative returns. Three can match the 33.33% average.
 
 ## Decide what survives
 
