@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72R.** Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action.
+**Current assignment — Note 72S.** Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation.
 
 ## Current assessment
 
@@ -210,14 +210,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72Q |
+| Criterion | Assessment after 72R |
 |---|---|
-| Proof | [72Q](LocalExchange/areatest.md) One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. |
-| Simplicity | A single reference replaces a scan for this positive-gain test. The proof uses only the deficit below the calibrated mean. |
-| Measurable distinction | [Design](LocalExchange/areatest-protocol.md) and [simulations](LocalExchange/areatest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72R](LocalExchange/smallloops.md) Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes. |
+| Simplicity | Two additive pulse families and ray return replace the assumed rectangle law. The absolute coefficient remains free. |
+| Measurable distinction | [Design](LocalExchange/smallloops-protocol.md) and [simulations](LocalExchange/smallloops-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The controlled displacement law and phase units are inputs. Ordinary wave interference gives the same intensity.
+**Current limit.** One-state precision cannot justify exact return. The shape comparison is also predicted by classical waves.
 
 ## Progress
 
@@ -1439,8 +1439,9 @@
 | [72O](LocalExchange/commonvector.md) | Do two laboratories need infinitely many sharp readings to fix the shared gain? | If the two local algebras have only scalars in common, vacuum-vector calibration of one field bracket in each forces the relative gain to be constant. A different proof uses cross moments at unequal batch sizes. |
 | [72P](LocalExchange/scaleangle.md) | How stable is the conclusion when the two local calibrations have error? | A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability. |
 | [72Q](LocalExchange/areatest.md) | Can one closed phase loop bound the spread of a positive gain? | One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability. |
-| [72R](#from-a-wave-to-a-detector-record) | Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action. | Next |
-| [72S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72R](LocalExchange/smallloops.md) | Do small square loops determine the phase for every rectangle? | Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes. |
+| [72S](#from-a-wave-to-a-detector-record) | Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation. | Next |
+| [72T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6064,7 +6065,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72Q.** A single reference replaces a scan for this positive-gain test. The proof uses only the deficit below the calibrated mean.
 
-**Next assignment, 72R.** Screen whether locality and composition of displacement pulses force the loop area law, and identify which calibration still imports the absolute action.
+**Decision 1167, 1 January 2027.** [72R](LocalExchange/smallloops.md) Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes. One-state precision cannot justify exact return. The shape comparison is also predicted by classical waves.
+
+**Simplicity check after 72R.** Two additive pulse families and ray return replace the assumed rectangle law. The absolute coefficient remains free.
+
+**Next assignment, 72S.** Screen whether an independent energy or preparation cost bound can turn small loop measurements on one state into finite rectangle guarantees without assuming the Weyl relation.
 
 ## Define what light could minimize
 
@@ -8601,6 +8606,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72P · When an angle controls calibration](LocalExchange/scaleangle.md)** A covariance and two calibrated vector errors bound the possible gain fluctuation. Near-parallel local directions prevent uniform stability.
 
 **[72Q · What one calibrated phase can tell us](LocalExchange/areatest.md)** One half turn and an independently known mean bound the mean absolute gain error without an upper cutoff. An unbounded variance can still hide behind an arbitrarily small dark probability.
+
+**[72R · When square loops fix every rectangle](LocalExchange/smallloops.md)** Perfect returns on a separating state at shrinking square sizes force a phase proportional to signed area. A circle agrees to every power of the side on one separating input and still gives 0% and 50% on two equal-area shapes.
 
 ## Decide what survives
 
