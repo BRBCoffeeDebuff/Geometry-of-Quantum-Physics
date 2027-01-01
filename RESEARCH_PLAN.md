@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76V.** Check the continuous action limit of the return test. Seek a distinction between discrete and continuous storage under the same finite resolution and calibrations.
+**Current assignment — Note 76W.** Bound the error that survives fixed bins under a calibrated limit on variation of the response. Separate spatial resolution from the control cost.
 
 ## Current assessment
 
@@ -266,14 +266,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76U |
+| Criterion | Assessment after 76V |
 |---|---|
-| Proof | [76U](LocalExchange/firstgap.md) Sorting states of equal total energy gives a sharp error estimate from returned averages alone for any matched finite spectrum and ordered memory. The mean energy corrects a failure when many states share the ground level. |
-| Simplicity | The first gap and the mean set the center of one squared distance. The coefficients minimize amplification of bounded readout errors. |
-| Measurable distinction | [Design](LocalExchange/firstgap-protocol.md) and [simulations](LocalExchange/firstgap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76V](LocalExchange/betweenlines.md) Two fixed scales can report perfect exchange while continuous action errors approach one sixth of the squared bin width. Smooth conservative flows approach that sharp limit. |
+| Simplicity | A single identity for four remainders explains the limit. Two independent shifts of the scales measure the error. |
+| Measurable distinction | [Design](LocalExchange/betweenlines-protocol.md) and [simulations](LocalExchange/betweenlines-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This transports an assumed spectrum. Classical reversible permutations obey the same rule and hidden work can defeat it.
+**Current limit.** Uniform bounded actions, equal frequencies and a known grid are assumed. Exact continuous and discrete exchange remain indistinguishable by this error test.
 
 ## Progress
 
@@ -1603,8 +1603,9 @@
 | [76S](LocalExchange/readtheotherport.md) | How accurately can the returned signal tell us what the memory received? | For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. |
 | [76T](LocalExchange/energyranks.md) | Can we drop the phase probes for more than two levels? | For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum. |
 | [76U](LocalExchange/firstgap.md) | Which returned energies matter most? | Sorting states of equal total energy gives a sharp error estimate from returned averages alone for any matched finite spectrum and ordered memory. The mean energy corrects a failure when many states share the ground level. |
-| [76V](#from-a-wave-to-a-detector-record) | Check the continuous action limit of the return test. Seek a distinction between discrete and continuous storage under the same finite resolution and calibrations. | Next |
-| [76W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76V](LocalExchange/betweenlines.md) | How much continuous action can perfect level readings miss? | Two fixed scales can report perfect exchange while continuous action errors approach one sixth of the squared bin width. Smooth conservative flows approach that sharp limit. |
+| [76W](#from-a-wave-to-a-detector-record) | Bound the error that survives fixed bins under a calibrated limit on variation of the response. Separate spatial resolution from the control cost. | Next |
+| [76X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6661,7 +6662,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76U.** The first gap and the mean set the center of one squared distance. The coefficients minimize amplification of bounded readout errors.
 
-**Next assignment, 76V.** Check the continuous action limit of the return test. Seek a distinction between discrete and continuous storage under the same finite resolution and calibrations.
+**Decision 1275, 1 January 2027.** [76V](LocalExchange/betweenlines.md) Two fixed scales can report perfect exchange while continuous action errors approach one sixth of the squared bin width. Smooth conservative flows approach that sharp limit. Uniform bounded actions, equal frequencies and a known grid are assumed. Exact continuous and discrete exchange remain indistinguishable by this error test.
+
+**Simplicity check after 76V.** A single identity for four remainders explains the limit. Two independent shifts of the scales measure the error.
+
+**Next assignment, 76W.** Bound the error that survives fixed bins under a calibrated limit on variation of the response. Separate spatial resolution from the control cost.
 
 ## Define what light could minimize
 
@@ -9414,6 +9419,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76T · Three returned averages can bound the hidden error](LocalExchange/energyranks.md)** For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum.
 
 **[76U · The first gap sets the weights](LocalExchange/firstgap.md)** Sorting states of equal total energy gives a sharp error estimate from returned averages alone for any matched finite spectrum and ordered memory. The mean energy corrects a failure when many states share the ground level.
+
+**[76V · How much action can hide between the lines?](LocalExchange/betweenlines.md)** Two fixed scales can report perfect exchange while continuous action errors approach one sixth of the squared bin width. Smooth conservative flows approach that sharp limit.
 
 ## Decide what survives
 
