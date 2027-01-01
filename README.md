@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What independent answers cost in energy traffic](LocalExchange/resetprice.md) With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Who can pay in time?](LocalExchange/who-can-pay-in-time.md) separates [what must be waiting](LocalExchange/conefill.md) from [what is spent](LocalExchange/thirdload.md) and [what must cross between launches](LocalExchange/resetprice.md).
+
 [What an empty input can tell us](LocalExchange/what-an-empty-input-weighs.md) explains how [a third path](LocalExchange/spareinput.md) exposes the cost of concentrating a wave, why [two exact directions](LocalExchange/polepair.md) can fail and what [nearby settings](LocalExchange/capwindow.md) recover.
 
 [Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
