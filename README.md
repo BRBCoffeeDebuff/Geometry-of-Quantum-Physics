@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When fluctuations force whole totals](LocalExchange/splitdepth.md) Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) Four energy readings test which totals can occur. A rare bright pulse can escape a test based on lamps alone. [Studies and replay](LocalExchange/README.md).
+
 [Where does the phase go?](LocalExchange/where-the-phase-goes.md) Follow [one launch](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job) from a measurable distance to a test of how many excitations share the paths. [Studies and replay](LocalExchange/README.md).
 
 [What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).

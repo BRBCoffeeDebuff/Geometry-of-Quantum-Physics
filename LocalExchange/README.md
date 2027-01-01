@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Where does the phase go?](where-the-phase-goes.md)**
+**[New guide · How much action is in one flash?](how-much-in-one-flash.md)**
+
+Notes 73R–73U ask how much energy one flash can hide. [Equal records](equalclick.md) · [Four lamps](splitreceipt.md) · [Triangle](threeenergies.md) · [Tree](splitdepth.md)
+
+**[Previous guide · Where does the phase go?](where-the-phase-goes.md)**
 
 Notes 73O–73Q ask how many photons could pass both tests. [One bypass](darkreference.md) · [Threshold detectors](manyclicks.md) · [One shared excitation](onebright.md)
 
@@ -193,6 +197,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73V** · Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount.
 
 ## Replay
+
+**1 January 2027 check through 73U.** From the [73Q checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7506c066e09462390c30a47d914786177776a436) through [73U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ade4b38a24507afe7a03f12f8169bb2154f550ca), an isolated replay of all four added programs reproduced 21 tables and four figures byte for byte. Including prior passes covers 1,381 tables and 359 figures. [Reader guide](how-much-in-one-flash.md) · [Possible totals](splitdepth-data.csv) · [Exact branching witnesses](splitdepth-branches.csv).
 
 **1 January 2027 check through 73Q.** From the [73I checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/168c376db847926c0c0b93d560d4cb3bb31e7874) through [73Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b34032a1053ad878c188362a9965611251229b59), an isolated replay of all eight added programs reproduced 44 tables and eight figures byte for byte. Including prior passes covers 1,360 tables and 355 figures. [Reader guide](where-the-phase-goes.md#can-the-readings-themselves-establish-a-single-excitation) · [Exact certificate](onebright-exact.csv) · [Trial table](onebright-trials.csv).
 
