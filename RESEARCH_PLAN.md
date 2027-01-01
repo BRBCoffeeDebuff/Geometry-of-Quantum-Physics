@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 73X | What would advance the explanation |
+| Link in the argument | What survived through 74D | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -38,13 +38,16 @@
 | How many excitations | [One bypass](LocalExchange/darkreference.md) measures the squared mismatch. [Threshold records](LocalExchange/manyclicks.md) constrain a separate reader. [Two finite matrices](LocalExchange/onebright.md) bound the weight outside vacuum and the matched one-photon space. | Account for unobserved modes. Test whether an independent measurement of deposited energy is necessary. |
 | Amount in a flash | [Equal records](LocalExchange/equalclick.md) can hide unbounded mean absorption. [Four lamps](LocalExchange/splitreceipt.md) limit this mean. A [triangle](LocalExchange/threeenergies.md) or [binary tree](LocalExchange/splitdepth.md) tests discrete totals with analog meters. | Derive the noise slope across frequencies and materials. Test errors without ideal conditional sampling. |
 | Geometry at one setting | [A continuous score](LocalExchange/forkscore.md) tests fluctuations. [All local angle and phase inner products](LocalExchange/equaltilts.md) can agree for two different spectra. [A mixed response](LocalExchange/mixedfork.md) can probe the missing third moment. | Test whether memory breaks the relation between successive controls. Compare direct total measurements. |
+| A finite turn | [One phase reading](LocalExchange/onecontrast.md) at the best slope tests exclusivity and a single active amount. [An extra tag](LocalExchange/onetag.md) controls the mean destination error. [The full phase disk](LocalExchange/phasemin.md) gives a lower bound for each probe. | Determine which scales can be inferred jointly and which are supplied by the calibration. Explain why any source should reach a bound. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 73X.** Keep the [four-meter theorem](LocalExchange/mixedfork.md) and the [local geometry counterexample](LocalExchange/equaltilts.md). Small changes of angle and phase at balance can miss every fractional launch. Three analog averages and a sharp ceiling of 1.5 units can force zero or one at one meter. Converting control responses into those averages requires a physical composition law. A shared hidden sign defeats that inference. The universal unit and the formation of an individual record remain unexplained.
+**Decision after 74D.** Keep [one finite phase contrast](LocalExchange/onecontrast.md) and an independent mean as the simplest conditional test so far for a common amount sent whole to one meter. The phase coupling and attaining the best displacement still need a physical explanation. [Minimizing separately for each probe](LocalExchange/phasemin.md) fails for a single unchanged source with blanks and both destinations. Joint constraints are the next test.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Can one turn explain the size of a signal?](LocalExchange/what-one-turn-fixes.md) An optimal turn can test both the amount and whether it stayed together. [Changing the dial](LocalExchange/phasemin.md) breaks a proposed minimum rule. [Studies and replay](LocalExchange/README.md).
 
 [How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) See why [all small turns can agree](LocalExchange/how-much-in-one-flash.md#can-small-changes-in-phase-explain-why-it-comes-in-units) while every deposited amount differs. [Studies and replay](LocalExchange/README.md).
 

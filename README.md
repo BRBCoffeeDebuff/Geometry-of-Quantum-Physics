@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What changes when we turn the phase dial?](LocalExchange/phasemin.md) At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can one turn explain the size of a signal?](LocalExchange/what-one-turn-fixes.md) An optimal turn can test both the amount and whether it stayed together. [Changing the dial](LocalExchange/phasemin.md) breaks a proposed minimum rule. [Studies and replay](LocalExchange/README.md).
+
 [How much action is in one flash?](LocalExchange/how-much-in-one-flash.md) See why [all small turns can agree](LocalExchange/how-much-in-one-flash.md#can-small-changes-in-phase-explain-why-it-comes-in-units) while every deposited amount differs. [Studies and replay](LocalExchange/README.md).
 
 [Where does the phase go?](LocalExchange/where-the-phase-goes.md) Follow [one launch](LocalExchange/where-the-phase-goes.md#can-one-launch-do-the-job) from a measurable distance to a test of how many excitations share the paths. [Studies and replay](LocalExchange/README.md).

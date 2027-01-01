@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much action is in one flash?](how-much-in-one-flash.md)**
+**[New guide · Can one turn explain the size of a signal?](what-one-turn-fixes.md)**
+
+Notes 74B–74D test the amount and the destination in one phase circle. [Cosine bound](onecontrast.md) · [Port estimate](onetag.md) · [Minimum over the disk](phasemin.md)
+
+Notes 73Y–74A test what a second divider remembers. [Order](ordertrace.md) · [Full return](echoangle.md) · [Forward reference](signedpath.md)
+
+**[Previous guide · How much action is in one flash?](how-much-in-one-flash.md)**
 
 Notes 73V–73X test how much follows from the geometry at one balanced setting. [Continuous score](forkscore.md) · [Matching every tangent](equaltilts.md) · [Two controls and hidden memory](mixedfork.md)
 
@@ -199,6 +205,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 74E** · Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it.
 
 ## Replay
+
+**1 January 2027 check through 74D.** From the [73X checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d8a7435fb04d279b4ff4d6be32292dfd699bf722) through [74D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/56b0260a329ba26c6747904ea6be8e39d869eeb9), an isolated replay of all six added programs reproduced 42 tables and six figures byte for byte. Including prior passes covers 1,444 tables and 368 figures. [Reader guide](what-one-turn-fixes.md) · [Splits](onecontrast-data.csv) · [Alternative sources](phasemin-data.csv) · [Power](phasemin-power.csv).
 
 **1 January 2027 check through 73X.** From the [73U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5f17b18e89704e0274df40ac340834bca192a59c) through [73X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1f335eec585f9e256270e4da72da13c843a04c9c), an isolated replay of all three added programs reproduced 21 tables and three figures byte for byte. Including prior passes covers 1,402 tables and 362 figures. [Reader guide](how-much-in-one-flash.md#what-two-controls-add) · [Exact family](mixedfork-family.csv) · [Optimizations](mixedfork-checks.csv) · [Trials](mixedfork-trials.csv).
 
