@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 78H | What would advance the explanation |
+| Link in the argument | What survived through 78K | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -62,13 +62,16 @@
 | From silence to a usable test | [Three random outputs](LocalExchange/the-cost-of-silence.md) bound blanks and coincidences with no input power cap, given common thresholds. | Remove the requirement of identical thresholds and quantify the cost of finite optical controls. |
 | Imperfect counters | [Labels, dimming and finite settings](LocalExchange/three-imperfect-counters.md) give conditional tests even with drift. | How much work is the sharp cutoff doing? |
 | Can replies be fixed in advance? | [Independent probabilistic receivers and repeated paths](LocalExchange/seven-ways-to-ask.md) give two conditional limits. Uniform loss permits an exact imitation in the second test. | Establish whether a repeated input can be protected from context leakage, including phase and timing. |
+| What the receiver sees | [Three ways to protect a repeated path](LocalExchange/what-the-receiver-sees.md) isolate the effects of loss, path identity and control leakage. | Identify an independently checkable limit on response resolution. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 78H.** [Identical monotone stochastic receivers](LocalExchange/softlamp.md) satisfy the sharp six-in-seven bound. In a different [seven-setting parity test](LocalExchange/samerow.md), [fourteen cards](LocalExchange/lostone.md) copy the entire record through the efficiency boundary. Identify what the apparatus can physically guarantee about repeated rows.
+**Decision after 78K.** [Terminal shutters](LocalExchange/fixedbank.md) waste too much light. [Uninterrupted paths](LocalExchange/intercept.md) permit a route coupling. [Private optical variations](LocalExchange/privaterows.md) give a conditional separation that finite grids can lose.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can a receiver learn from a tiny error?](LocalExchange/what-the-receiver-sees.md) Two passive designs fail. [Independent optical variations](LocalExchange/privaterows.md) retain a conditional separation under explicit assumptions.
 
 [Can the answer be written in advance?](LocalExchange/seven-ways-to-ask.md) [Probabilistic receivers](LocalExchange/softlamp.md) still have a sharp ceiling. In a separate seven-setting test, [uniform loss can hide the entire difference](LocalExchange/lostone.md).
 

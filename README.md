@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Hiding a small setting error from a sensitive receiver](LocalExchange/privaterows.md) Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can a receiver learn from a tiny error?](LocalExchange/what-the-receiver-sees.md) Two passive designs fail. [Independent optical variations](LocalExchange/privaterows.md) retain a conditional separation under explicit assumptions.
+
 [Can the answer be written in advance?](LocalExchange/seven-ways-to-ask.md) [Probabilistic receivers](LocalExchange/softlamp.md) still have a sharp ceiling. In a separate seven-setting test, [uniform loss can hide the entire difference](LocalExchange/lostone.md).
 
 [Can imperfect counters pass the test?](LocalExchange/three-imperfect-counters.md) A fixed receiver ordering or a small drift bound can protect the three-port comparison. [Finite settings](LocalExchange/sixdials.md) work under explicit calibration assumptions.
