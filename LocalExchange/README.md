@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What to keep between readings](what-to-keep-between-readings.md)**
+**[New guide · The light that sets the phase](the-light-that-sets-the-phase.md)**
+
+[82U](referenceprice.md) revises the test with a finite reference. [82V](lastphoton.md) gives a three-level receiver and tests how much the unknown ending matters.
+
+**[Previous guide · What to keep between readings](what-to-keep-between-readings.md)**
 
 [82R](softstart.md) improves the exact-cancellation strategy. [82S](pulsecut.md) finds the classical limit and an error count. [82T](onequbit.md) constructs a qubit receiver and proves the sharp general memory bound.
 
@@ -473,6 +477,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 82W** · Bound or construct a two-level approximation in the photon sectors carrying most of the optical error. Compare against the actual test tolerance.
 
 ## Replay
+
+**1 January 2027 check through 82V.** From the [82T guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f782574763228e64b6ccc11820f83df44ce9f47a) through [82V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1d99a1329dc728c60d318dd6142709c9fe666f73), two programs reproduced 14 tables and two figures byte for byte in isolation. A separate rational calculation certifies the diagnostic threshold. [Guide](the-light-that-sets-the-phase.md).
 
 **1 January 2027 check through 82T.** From the [82Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9f44a46e857cd48825ea660004fdb9a314541a4c) through [82T](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7292ed66d9414d574feaf67aeb203ee97879eff3), an isolated replay of three programs reproduced 21 tables and three figures byte for byte. The decimal gate replay recovered the optical probabilities to within 5 × 10⁻¹⁴. [Guide](what-to-keep-between-readings.md).
 

@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What the last photon changes](LocalExchange/lastphoton.md) Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. [Limits and next step](LocalExchange/README.md#research-record)
 
+[The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).
+
 [What to keep between readings](LocalExchange/what-to-keep-between-readings.md) explains [what an early report loses](LocalExchange/pulsecut.md), [how to restore the reading](LocalExchange/onequbit.md) and how to test the difference.
 
 [What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).

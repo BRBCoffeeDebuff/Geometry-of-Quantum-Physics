@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 82T | What would advance the explanation |
+| Link in the argument | What survived through 82V | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -99,14 +99,17 @@
 | Recording wave geometry | [A fringe](LocalExchange/fringesum.md) bounds the amount overlap. [Three phases](LocalExchange/trinecost.md) give a sharp two-mode optimum. A [full phase circle](LocalExchange/phasecircle.md) cannot be preserved by one meter. | Close the weak three-phase loss bound. Derive a physically justified meter for a selected family. |
 | Three coherent inputs | [One Fourier identity](LocalExchange/sharedtriple.md) closes the weak-pulse gap. [Static receivers](LocalExchange/passivephase.md) and [exact cancellations with feedback](LocalExchange/firsthit.md) have separate limits. | Test a first step with no exact cancellation. Establish a physical measurement mechanism and its cost. |
 | Memory between readings | [One bit and a qubit](LocalExchange/what-to-keep-between-readings.md) suffice in a dim two-part example where an unlimited written record fails. | Count the reference modes and restrict the allowed controls. |
+| The optical reference | [Counting its photons](LocalExchange/referenceprice.md) removes perfect exclusion. [Two possible endings](LocalExchange/lastphoton.md) can force a third level of memory. | Bound the price of a smaller register on common inputs. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 82T.** [A classical record](LocalExchange/pulsecut.md) loses some phase information below a sharp threshold. [A qubit plus flags](LocalExchange/onequbit.md) restores the prescribed joint measurement. Audit the uncounted phase reference before attributing that ability to the wave geometry.
+**Decision after 82V.** [A finite optical phase reference](LocalExchange/the-light-that-sets-the-phase.md) changes both the exclusion error and coherent storage cost. Three levels suffice and sometimes are necessary for exact optimality. Determine what a qubit loses at finite precision. A model of count probabilities is still assumed.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).
 
 [What to keep between readings](LocalExchange/what-to-keep-between-readings.md) explains [what an early report loses](LocalExchange/pulsecut.md), [how to restore the reading](LocalExchange/onequbit.md) and how to test the difference.
 

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).
+
 [What to keep between readings](LocalExchange/what-to-keep-between-readings.md) explains [what an early report loses](LocalExchange/pulsecut.md), [how to restore the reading](LocalExchange/onequbit.md) and how to test the difference.
 
 [What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).
