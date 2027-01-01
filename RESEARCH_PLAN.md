@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80Z.** Try to use the chord coordinate itself as a conserved balance for detector payments, then change the measurement plane.
+**Current assignment — Note 81A.** Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division.
 
 ## Current assessment
 
@@ -368,14 +368,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80Y |
+| Criterion | Assessment after 80Z |
 |---|---|
-| Proof | [80Y](LocalExchange/stretchdisk.md) A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible. |
-| Simplicity | Every line has the same split. This is an embedding of ordinary interval rescaling. |
-| Measurable distinction | [Design](LocalExchange/stretchdisk-protocol.md) and [simulations](LocalExchange/stretchdisk-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80Z](LocalExchange/balanceaxis.md) In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. |
+| Simplicity | One balance does two jobs. A simpler balance-only controller retains the half rates. |
+| Measurable distinction | [Design](LocalExchange/balanceaxis-protocol.md) and [simulations](LocalExchange/balanceaxis-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The rule stores the quantum direction and assumes arbitrarily fine initial data. It supplies no action unit.
+**Current limit.** We assume the unit, the incoming fractions, a stored pulse and the timing of the decision. Equal preloads evade the two-axis bound.
 
 ## Progress
 
@@ -1813,8 +1813,9 @@
 | [80W](LocalExchange/earlytilts.md) | Can two final directions expose the stop when ordinary sign rates agree? | The specified stop predicts zero early disagreements at .45 radians against 3.463% of all launches for an ideal projection with the same clock distribution. |
 | [80X](LocalExchange/diskclock.md) | Can an independent clock come from the same disk as the new arrow? | Two rotations can hide the entire timing correlation. Deterministic piecewise Lipschitz reuse of one arrow can hide finitely many bins at sharp area cost, but cannot hide an atomless timestamp. |
 | [80Y](LocalExchange/stretchdisk.md) | Can one deterministic chord supply an arbitrary sequence of qubit signs? | A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible. |
-| [80Z](#from-a-wave-to-a-detector-record) | Try to use the chord coordinate itself as a conserved balance for detector payments, then change the measurement plane. | Next |
-| [81A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80Z](LocalExchange/balanceaxis.md) | Can one physical reserve also be the coordinate selecting the sign? | In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. |
+| [81A](#from-a-wave-to-a-detector-record) | Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division. | Next |
+| [81B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7303,7 +7304,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80Y.** Every line has the same split. This is an embedding of ordinary interval rescaling.
 
-**Next assignment, 80Z.** Try to use the chord coordinate itself as a conserved balance for detector payments, then change the measurement plane.
+**Decision 1383, 1 January 2027.** [80Z](LocalExchange/balanceaxis.md) In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse. We assume the unit, the incoming fractions, a stored pulse and the timing of the decision. Equal preloads evade the two-axis bound.
+
+**Simplicity check after 80Z.** One balance does two jobs. A simpler balance-only controller retains the half rates.
+
+**Next assignment, 81A.** Use unequal splits to challenge a single preloaded pulse without any distribution assumption on its division.
 
 ## Define what light could minimize
 
@@ -10272,6 +10277,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80X · What a clock adds to a disk](LocalExchange/diskclock.md)** Two rotations can hide the entire timing correlation. Deterministic piecewise Lipschitz reuse of one arrow can hide finitely many bins at sharp area cost, but cannot hide an atomless timestamp.
 
 **[80Y · One chord for successive readings](LocalExchange/stretchdisk.md)** A chord stretch supplies every finite adaptive pure-qubit projective record given the current direction and a uniform disk. Its projected area expansion is the reciprocal word probability, the minimum possible.
+
+**[80Z · A chord that can pay a detector](LocalExchange/balanceaxis.md)** In one plane the same fraction selects a pad and funds a unit payment with a known reserve. With two transverse choices and a uniform preload the minimum mean shortfall is 1/32 of a pulse.
 
 ## Decide what survives
 
