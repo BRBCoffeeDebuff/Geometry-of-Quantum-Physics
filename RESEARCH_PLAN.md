@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74K.** Return to the original sweep and reset. Screen whether offset scans of the existing return alone can isolate a deposit product, distinguish action at the center and expose finite-time sharing. Compare the certified input bands and the conventional wave prediction.
+**Current assignment — Note 74L.** Screen the smallest independent calibration of loss or survival for the original reset. Test whether the phase scan itself can exclude a false dark return, and which claims about actual rotor transfer still need a torque measurement.
 
 ## Current assessment
 
@@ -233,14 +233,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74J |
+| Criterion | Assessment after 74K |
 |---|---|
-| Proof | [74J](LocalExchange/portproduct.md) Two rates from random single and joint tags give a nonnegative product. It lower-bounds the frequency of genuine sharing and gives an upper bound at specified port thresholds. Sum-only tagging admits a false zero. |
-| Simplicity | Use two reference probes if available. One probe per launch is enough if the same additive couplings can be maintained. |
-| Measurable distinction | [Design](LocalExchange/portproduct-protocol.md) and [simulations](LocalExchange/portproduct-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74K](LocalExchange/quarterreturn.md) Opposite quarter-turns separate the center and the imbalance into perpendicular components. One average gives sharp lower bounds on sharing. At duration 8 the archived mean guarantees over 96.7% above .20 on both ports in that grid. |
+| Simplicity | The original reset replaces the added random probes for this purpose. Two settings give four times the mean product. |
+| Measurable distinction | [Design](LocalExchange/quarterreturn-protocol.md) and [simulations](LocalExchange/quarterreturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fixed amount and the route of an individual outcome remain unexplained. Joint gain drift can fake sharing.
+**Current limit.** Loss can preserve the product of intensities yet invalidate the sharing bound. Conventional coherent evolution gives the same return.
 
 ## Progress
 
@@ -1507,8 +1507,9 @@
 | [74H](LocalExchange/randomdial.md) | Can randomized phase strengths test an unknown common amount at finite precision? | Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. |
 | [74I](LocalExchange/oneprobe.md) | Can one reference per launch test the amount and the active fraction together? | Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses. |
 | [74J](LocalExchange/portproduct.md) | Can one reference reading per launch bound sharing even when the gain is high? | Two rates from random single and joint tags give a nonnegative product. It lower-bounds the frequency of genuine sharing and gives an upper bound at specified port thresholds. Sum-only tagging admits a false zero. |
-| [74K](#from-a-wave-to-a-detector-record) | Return to the original sweep and reset. Screen whether offset scans of the existing return alone can isolate a deposit product, distinguish action at the center and expose finite-time sharing. Compare the certified input bands and the conventional wave prediction. | Next |
-| [74L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74K](LocalExchange/quarterreturn.md) | Can the original reset measure genuine sharing with no extra phase probes? | Opposite quarter-turns separate the center and the imbalance into perpendicular components. One average gives sharp lower bounds on sharing. At duration 8 the archived mean guarantees over 96.7% above .20 on both ports in that grid. |
+| [74L](#from-a-wave-to-a-detector-record) | Screen the smallest independent calibration of loss or survival for the original reset. Test whether the phase scan itself can exclude a false dark return, and which claims about actual rotor transfer still need a torque measurement. | Next |
+| [74M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6313,7 +6314,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74J.** Use two reference probes if available. One probe per launch is enough if the same additive couplings can be maintained.
 
-**Next assignment, 74K.** Return to the original sweep and reset. Screen whether offset scans of the existing return alone can isolate a deposit product, distinguish action at the center and expose finite-time sharing. Compare the certified input bands and the conventional wave prediction.
+**Decision 1212, 1 January 2027.** [74K](LocalExchange/quarterreturn.md) Opposite quarter-turns separate the center and the imbalance into perpendicular components. One average gives sharp lower bounds on sharing. At duration 8 the archived mean guarantees over 96.7% above .20 on both ports in that grid. Loss can preserve the product of intensities yet invalidate the sharing bound. Conventional coherent evolution gives the same return.
+
+**Simplicity check after 74K.** The original reset replaces the added random probes for this purpose. Two settings give four times the mean product.
+
+**Next assignment, 74L.** Screen the smallest independent calibration of loss or survival for the original reset. Test whether the phase scan itself can exclude a false dark return, and which claims about actual rotor transfer still need a torque measurement.
 
 ## Define what light could minimize
 
@@ -8940,6 +8945,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74I · One reading per launch can test an unknown amount](LocalExchange/oneprobe.md)** Three reference rates test a single unknown active amount and exclusive delivery in the ideal model. One probe per launch suffices. At high gain a split source of the same mean can closely imitate whole pulses.
 
 **[74J · One reference can reveal sharing even at high gain](LocalExchange/portproduct.md)** Two rates from random single and joint tags give a nonnegative product. It lower-bounds the frequency of genuine sharing and gives an upper bound at specified port thresholds. Sum-only tagging admits a false zero.
+
+**[74K · A dark return can certify a split in the original sweep](LocalExchange/quarterreturn.md)** Opposite quarter-turns separate the center and the imbalance into perpendicular components. One average gives sharp lower bounds on sharing. At duration 8 the archived mean guarantees over 96.7% above .20 on both ports in that grid.
 
 ## Decide what survives
 
