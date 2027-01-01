@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73R.** Screen whether the same path and click evidence places any upper bound on mean action or on action per registered trial. Test rare bright pulses and identify what an independent energy measurement must add.
+**Current assignment — Note 73S.** Screen whether splitting one port with an empty auxiliary mode and counting both branches can bound the excess absorbed on sole registrations for arbitrary brightness. Remove a trusted split or a silent input and try to break the result.
 
 ## Current assessment
 
@@ -226,14 +226,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73Q |
+| Criterion | Assessment after 73R |
 |---|---|
-| Proof | [73Q](LocalExchange/onebright.md) Perfectly dark comparisons and zero coincidences force vacuum or one photon in a specified shared path under the optical model. Two small matrices give a sharp bound at finite error. |
-| Simplicity | Darkness fixes a direction and coincidences limit its occupation. Neither test suffices alone. |
-| Measurable distinction | [Design](LocalExchange/onebright-protocol.md) and [simulations](LocalExchange/onebright-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73R](LocalExchange/equalclick.md) All 24 pattern probabilities can agree exactly while the mean absorbed on a sole first-signal flash is unbounded. A separate energy threshold separates a specified pair. |
+| Simplicity | Four values of a generating function fix all lamps for the example. They leave its slope at one uncontrolled. |
+| Measurable distinction | [Design](LocalExchange/equalclick-protocol.md) and [simulations](LocalExchange/equalclick-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This uses an optical counting law and complete mode coverage. The energy deposited in one record remains unmeasured.
+**Current limit.** This failure survives even after assuming the conventional energy step. A perfect zero-error record has stronger implications.
 
 ## Progress
 
@@ -1481,8 +1481,9 @@
 | [73O](LocalExchange/darkreference.md) | Can a single launch test an outside route record even with a drifting reference? | A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. |
 | [73P](LocalExchange/manyclicks.md) | Can on/off detectors bound a hidden record without a limit on photon number? | A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five. |
 | [73Q](LocalExchange/onebright.md) | When do dark comparisons and no coincidences force a single shared excitation? | Perfectly dark comparisons and zero coincidences force vacuum or one photon in a specified shared path under the optical model. Two small matrices give a sharp bound at finite error. |
-| [73R](#from-a-wave-to-a-detector-record) | Screen whether the same path and click evidence places any upper bound on mean action or on action per registered trial. Test rare bright pulses and identify what an independent energy measurement must add. | Next |
-| [73S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73R](LocalExchange/equalclick.md) | Can two sources agree on every detector pattern while the action per sole flash diverges? | All 24 pattern probabilities can agree exactly while the mean absorbed on a sole first-signal flash is unbounded. A separate energy threshold separates a specified pair. |
+| [73S](#from-a-wave-to-a-detector-record) | Screen whether splitting one port with an empty auxiliary mode and counting both branches can bound the excess absorbed on sole registrations for arbitrary brightness. Remove a trusted split or a silent input and try to break the result. | Next |
+| [73T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6211,7 +6212,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73Q.** Darkness fixes a direction and coincidences limit its occupation. Neither test suffices alone.
 
-**Next assignment, 73R.** Screen whether the same path and click evidence places any upper bound on mean action or on action per registered trial. Test rare bright pulses and identify what an independent energy measurement must add.
+**Decision 1193, 1 January 2027.** [73R](LocalExchange/equalclick.md) All 24 pattern probabilities can agree exactly while the mean absorbed on a sole first-signal flash is unbounded. A separate energy threshold separates a specified pair. This failure survives even after assuming the conventional energy step. A perfect zero-error record has stronger implications.
+
+**Simplicity check after 73R.** Four values of a generating function fix all lamps for the example. They leave its slope at one uncontrolled.
+
+**Next assignment, 73S.** Screen whether splitting one port with an empty auxiliary mode and counting both branches can bound the excess absorbed on sole registrations for arbitrary brightness. Remove a trusted split or a silent input and try to break the result.
 
 ## Define what light could minimize
 
@@ -8800,6 +8805,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73P · One click can hide many photons](LocalExchange/manyclicks.md)** A bypass and on/off detectors bound correct predictions of sole signal clicks without limiting photon number. An efficiency correction valid for one photon fails on five.
 
 **[73Q · How many photons can pass both tests?](LocalExchange/onebright.md)** Perfectly dark comparisons and zero coincidences force vacuum or one photon in a specified shared path under the optical model. Two small matrices give a sharp bound at finite error.
+
+**[73R · The same flashes can hide different amounts](LocalExchange/equalclick.md)** All 24 pattern probabilities can agree exactly while the mean absorbed on a sole first-signal flash is unbounded. A separate energy threshold separates a specified pair.
 
 ## Decide what survives
 
