@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Testing an energy for each spectral component](LocalExchange/spectralmatch.md) Three filtered inputs and a delay scan test a proposed action on the illuminated spectral modes. One launch time can hide the error by interference. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What does a detector mark tell us?](LocalExchange/what-the-mark-keeps.md) [Two similar flashes](LocalExchange/fractionalspread.md) cannot always leave distinct sharp amounts. [Three filtered preparations](LocalExchange/spectralmatch.md) test the energy associated with the frequencies inside a pulse.
+
 [Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.
 
 [How many wave components does the motion need?](LocalExchange/how-many-waves.md) [Two readings](LocalExchange/longerturn.md) can measure a minimum detour. [Three readings](LocalExchange/thirdclock.md) can exclude every pure two-component path with the calibrated speed limit. [What this says about mixing](LocalExchange/middlepurity.md).

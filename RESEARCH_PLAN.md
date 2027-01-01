@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 75S | What would advance the explanation |
+| Link in the argument | What survived through 75Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -45,13 +45,16 @@
 | Timing of shortest turns | [Equal shortest lengths](LocalExchange/turnschedule.md) leave timing open. [Bypass comparisons](LocalExchange/clockbypass.md) can separate contrast from clock variation. | Establish timing and source symmetry independently. |
 | Dimension and speed | [Two stops](LocalExchange/mixedturn.md) admit a pure imitation. [Three stops](LocalExchange/thirdclock.md) can exclude pure two-component motion at calibrated speed. | Establish the spread of frequencies including unobserved partners. |
 | Autonomous clocks | [Any finite visible list](LocalExchange/finiteclock.md) can be reproduced exactly with enough frequencies. [Two unequal intervals](LocalExchange/threeflags.md) have a sharp minimum cost for perfect arm transfer and return. | Account for the external controls. Distinguish generator spread from a single transfer of action. |
+| Deposit and frequency | [One mark](LocalExchange/sameflag.md) permits different amounts. The [distance between histories](LocalExchange/fractionalspread.md) can require a spread in energy divided by nominal frequency. | Check the [spectral response](LocalExchange/spectralmatch.md) without assuming perfect timing or complete absorption. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 75S.** A [hidden clock](LocalExchange/finiteclock.md) can reproduce any finite list of visible states at a calculable cost. Keep the [unequal return intervals](LocalExchange/threeflags.md) as the shortest test found for a calibrated steady drive. The earlier four-time test loses power at very small error rates. Ordinary coherent wave evolution already explains the effects. Return to the question of why a detector should register one durable amount of action.
+**Decision after 75Z.** A [record](LocalExchange/sameflag.md) cannot by itself fix the amount retained locally. For [overlapping flashes](LocalExchange/fractionalspread.md) reject a universal sharp deposit proportional to the nominal carrier at high marking rates. Keep a [spectral test](LocalExchange/spectralmatch.md) of a specified action. It needs a calibrated readout and does not determine a new physical unit. Test the tradeoff with timing on the actual illuminated pulses.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What does a detector mark tell us?](LocalExchange/what-the-mark-keeps.md) [Two similar flashes](LocalExchange/fractionalspread.md) cannot always leave distinct sharp amounts. [Three filtered preparations](LocalExchange/spectralmatch.md) test the energy associated with the frequencies inside a pulse.
 
 [Can a hidden clock copy the whole trip?](LocalExchange/the-price-of-a-clock.md) A [fixed device](LocalExchange/finiteclock.md) with enough hidden modes can reproduce any finite schedule of visible states. [Three unequal stops](LocalExchange/threeflags.md) give a simple test if the total frequency spread is bounded.
 
