@@ -46,12 +46,10 @@ $$
 $$
 The two preparations below have the same quantum density matrix $\mathrm{diag}(1/2,1/2,0)$.
 
-| Equal lottery | Probability of that score in the classical plan |
-|---|---:|
-| $(|1\rangle+|2\rangle)/\sqrt2$ or $(|1\rangle-|2\rangle)/\sqrt2$ | $2/3$ |
-| $|1\rangle$ or $|2\rangle$ | $1/3$ |
+* Random sign, $(e_1\pm e_2)/\sqrt2$ with equal probabilities, gives $2/3$.
+* Either basis arm $e_1$ or $e_2$ with equal probabilities gives $1/3$.
 
-Here the notation inside the table denotes basis arms. Each component of the first lottery has half the intensity in each of two arms. A fixed one-excitation measurement including independent classical settings gives **equal** rates by linearity. This is also an instance of the [known restriction on joint measurements](endpoints-protocol.md). Extra physical signals conveying the preparation change the comparison. A literal laser pulse with a readable intensity is a different state.
+Here $e_i$ denotes the basis arm. Each component of the first lottery has half the intensity in each of two arms. A fixed one-excitation measurement including independent classical settings gives **equal** rates by linearity. This is also an instance of the [known restriction on joint measurements](endpoints-protocol.md). Extra physical signals conveying the preparation change the comparison. A literal laser pulse with a readable intensity is a different state.
 
 **Prospective check.** Set $d=.10$. For a programmable receiver independently calibrate the two end comparisons, arrival windows, role independence, random signs, intensity fractions and veto latency. Use a fixed gate, retain every trial, score misses zero and declare any unresolved first tie by a fixed station ordering. Require contamination, loss, dark marks, imperfect shutters and timing errors together to bias each probability by at most .005, from separate characterization. Otherwise recompute the prediction or withhold the conclusion. With 1,024 independent launches per preparation compare the difference with $1/6$. The predicted values zero and $1/3$ lie on opposite sides. Each one-sided error is at most $\exp[-1024(1/6-.01)^2]<1.3\times10^{-11}$ under the respective assumptions. The 20,000 synthetic batches per case at adverse bias made zero classification errors. This tests access to a physical setting and a share. It supplies no evidence against quantum theory.
 
