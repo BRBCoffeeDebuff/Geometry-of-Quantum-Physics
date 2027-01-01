@@ -32,10 +32,28 @@ For our unchanged source the average cost is 0.75 units. At the best angle the l
 * **Memory.** [Reversing the order of two operations](ordertrace.md) detects some ways a divider can affect the next. A shared sign can escape. [Reversing the entire preparation](echoangle.md) can reveal a stored turn, but cannot tell if a later divider uses it. [A forward comparison](signedpath.md) can test its effect on the final meter. The single pointer test skips these internal stages by assuming direct access to the final actions.
 * **Scale.** The optimum is an angle. To convert it to an action we divide by an independently known number of radians per unit action. We have yet to explain why different materials and frequencies should share a scale, or why natural sources would always reach this optimum.
 
+## What if we turn the dial twice as far?
+
+Keep two measurements, but change the second one. First measure how far the pointer falls short in its forward direction. Repeat with twice the sensitivity. Here are the simulated rates in the reference difference output.
+
+| Preparation | Ordinary | Double | Least mean | Actual mean |
+|---|---:|---:|---:|---:|
+| 25% blank and 75% whole units | 46.020% | 71.128% | .75 | .75 |
+| 25% blank, 65% whole units and 10% split equally | 39.884% | 61.645% | .65 | .75 |
+| 35% blank and 65% whole units | 39.884% | 61.645% | .65 | .65 |
+
+In every row the ratio of the second rate to the first is 1.546 to three decimals. For one active size, doubling the angle makes the ratio $2(1+\cos v)$. Solving gives a turn of 1.8 radians. The rate at that turn then gives the active fraction.
+
+**How do we know we were allowed to assume one size?** We can check. The [joint lower bound](doubleturn.md) is valid even when pulses have many sizes or split between meters. An independent mean that reaches the bound forces the one-size interpretation and rules out splitting. Only the first and last rows reach it. There is no need to tune the sensitivity to a special angle.
+
+![The turn can be recovered from a ratio. The recovered size of a pulse stays fixed up to a half-turn and can then decrease even for an unchanged source.](doubleturn.png)
+
+An instructive failure comes from replacing some blanks in the last row by rare large pulses. Give each large pulse exactly enough action to rotate the pointer once around. We can make the resulting mean agree with the middle row. The two preparations then match at **every integer multiple** of the sensitivity, even though only one preparation ever splits. At a mean above the minimum, additional readings of that kind cannot always tell us why.
+
 ## Does this simplify quantum mechanics?
 
 For testing the amount in this apparatus, one finite phase measurement and a mean replace a chain of tests with small changes and assumptions about what happens between them. That is a simplification. For predicting the data from a prepared 70/30 source, conventional wave interference with random deposits or a quantum mixture gives the same weighted sum of three phase points. Minimizing adds a premise that fails when applied separately at every sensitivity.
 
 The earlier [geometry of wave histories](../TemporalPaths/minimum.md) keeps alternatives coherent until recombination. The shortest turn here lives on a circle of measured phases. Neither result establishes that light traverses an extra time direction. A [boundary description](../RESEARCH_PLAN.md#holography-as-a-core-geometric-question) would still have to specify which physical quantity generates the phase and what makes a lasting individual record. We have no evidence for a departure from quantum mechanics.
 
-The next test is to require **one physical distribution to fit two sensitivities together**. We will ask which observations could fix an unknown amount, and which could be imitated by extra turns or deposits shared between meters.
+The next question is what changes with color. We want to separate a genuinely shared action scale from a meter whose sensitivity changes with optical frequency.

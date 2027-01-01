@@ -6,6 +6,8 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · Can one turn explain the size of a signal?](what-one-turn-fixes.md)**
 
+Note 74E tests a [regular and a doubled turn](doubleturn.md) together. [What the two readings leave open](what-one-turn-fixes.md#what-if-we-turn-the-dial-twice-as-far)
+
 Notes 74B–74D test the amount and the destination in one phase circle. [Cosine bound](onecontrast.md) · [Port estimate](onetag.md) · [Minimum over the disk](phasemin.md)
 
 Notes 73Y–74A test what a second divider remembers. [Order](ordertrace.md) · [Full return](echoangle.md) · [Forward reference](signedpath.md)
@@ -205,6 +207,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 74F** · Screen a calibration of the action ruler by changing optical frequency while holding the physical clock and detector fixed. Compare one universal action with ordinary frequency-dependent meter response and find the smallest independent control that separates them.
 
 ## Replay
+
+**1 January 2027 check through 74E.** From the [74D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fe354bc82d8226d064ea573e52d5cab15136c9ce) through [74E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a81b4d530e70f3bbf2e3b53e449ca092d774f2e), the new program reproduced eight tables and one figure byte for byte in isolation. Including prior passes covers 1,452 tables and 369 figures. [Example](doubleturn-data.csv) · [Hidden full turns](doubleturn-aliases.csv) · [Power](doubleturn-power.csv).
 
 **1 January 2027 check through 74D.** From the [73X checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d8a7435fb04d279b4ff4d6be32292dfd699bf722) through [74D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/56b0260a329ba26c6747904ea6be8e39d869eeb9), an isolated replay of all six added programs reproduced 42 tables and six figures byte for byte. Including prior passes covers 1,444 tables and 368 figures. [Reader guide](what-one-turn-fixes.md) · [Splits](onecontrast-data.csv) · [Alternative sources](phasemin-data.csv) · [Power](phasemin-power.csv).
 
