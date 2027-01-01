@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78M.** Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states.
+**Current assignment — Note 78N.** Test whether an inaccessible phase reference can enforce identical replies under phase changes, and identify what survives finite reference resources.
 
 ## Current assessment
 
@@ -305,14 +305,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78L |
+| Criterion | Assessment after 78M |
 |---|---|
-| Proof | [78L](LocalExchange/finiteball.md) For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. |
-| Simplicity | A convex decision region gives a geometric boundary error without fitting a detector curve. |
-| Measurable distinction | [Design](LocalExchange/finiteball-protocol.md) and [simulations](LocalExchange/finiteball-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78M](LocalExchange/unsafeport.md) One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record. |
+| Simplicity | The sum of trusted probabilities determines the boundary. Counting the labels protects one unknown fixed exception. |
+| Measurable distinction | [Design](LocalExchange/unsafeport-protocol.md) and [simulations](LocalExchange/unsafeport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite calibration does not establish the response premise in all hidden states. The controller requires tight amplitude calibration and mode isolation.
+**Current limit.** Direct intensity checks miss arbitrary output phase tags. Fixed hidden identity remains an assumption unless a physical mechanism enforces it.
 
 ## Progress
 
@@ -1685,8 +1685,9 @@
 | [78J](LocalExchange/intercept.md) | Can we protect repeatability by stopping the same light at different stages of one interferometer? | An undisturbed optical network with alternative stopping surfaces admits a positive coupling of the separate readings. Reusing physical wires alone cannot yield a parity violation. |
 | [78K](LocalExchange/privaterows.md) | Can a small private optical variation hide path mismatch from an arbitrarily sensitive receiver? | Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation. |
 | [78L](LocalExchange/finiteball.md) | Can a finite optical controller handle receivers with a convex region of silence? | For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. |
-| [78M](#from-a-wave-to-a-detector-record) | Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states. | Next |
-| [78N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78M](LocalExchange/unsafeport.md) | Can the actual labels protect the comparison if some repeated inputs are untrustworthy? | One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record. |
+| [78N](#from-a-wave-to-a-detector-record) | Test whether an inaccessible phase reference can enforce identical replies under phase changes, and identify what survives finite reference resources. | Next |
+| [78O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6915,7 +6916,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78L.** A convex decision region gives a geometric boundary error without fitting a detector curve.
 
-**Next assignment, 78M.** Test whether a directly measurable comparison can replace the assumption of a convex silent region in hidden states.
+**Decision 1318, 1 January 2027.** [78M](LocalExchange/unsafeport.md) One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record. Direct intensity checks miss arbitrary output phase tags. Fixed hidden identity remains an assumption unless a physical mechanism enforces it.
+
+**Simplicity check after 78M.** The sum of trusted probabilities determines the boundary. Counting the labels protects one unknown fixed exception.
+
+**Next assignment, 78N.** Test whether an inaccessible phase reference can enforce identical replies under phase changes, and identify what survives finite reference resources.
 
 ## Define what light could minimize
 
@@ -9754,6 +9759,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78K · Hiding a small setting error from a sensitive receiver](LocalExchange/privaterows.md)** Independent optical variations yield a sharp 88.51% ceiling for arbitrary local responses in the stated calibration model. The photon floor is 92.17% before faults. Finite or correlated controls can restore perfect imitation.
 
 **[78L · Finite settings and a convex region of silence](LocalExchange/finiteball.md)** For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error.
+
+**[78M · Which repeated answer can we lose?](LocalExchange/unsafeport.md)** One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record.
 
 ## Decide what survives
 
