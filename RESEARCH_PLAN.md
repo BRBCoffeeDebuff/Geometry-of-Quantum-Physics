@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79B.** Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish.
+**Current assignment — Note 79C.** Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law.
 
 ## Current assessment
 
@@ -320,14 +320,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79A |
+| Criterion | Assessment after 79B |
 |---|---|
-| Proof | [79A](LocalExchange/closepulse.md) Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. |
-| Simplicity | Two intensity samples explain the failure. The equal-coherence mixture uses the smallest common auxiliary fraction for this pair. |
-| Measurable distinction | [Design](LocalExchange/closepulse-protocol.md) and [simulations](LocalExchange/closepulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79B](LocalExchange/turnthepair.md) All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. |
+| Simplicity | One fixed pattern suffices. The shortest explanation uses the two angular sine patterns of orders two and three. The photon forward law is still shorter. |
+| Measurable distinction | [Design](LocalExchange/turnthepair-protocol.md) and [simulations](LocalExchange/turnthepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Equal mean coherence need not give equal readings. Pooled agreement does not bind each hidden reader, and a strictly band-limited pulse has long tails.
+**Current limit.** Every orientation, common-phase blindness and recipe independence are premises. The squared projection law also needs perfect opposite calibrations. Mean square control alone misses isolated points.
 
 ## Progress
 
@@ -1715,8 +1715,9 @@
 | [78Y](LocalExchange/delaymenu.md) | Can a finite delay menu hide the route? | For symmetric unimodal physical jitter, a reader's advantage from a finite delay grid is bounded by the advantage from the remainder plus the shift divided by the grid width. A 100-choice example preserves the proposed comparison. |
 | [78Z](LocalExchange/finitemeter.md) | Can finite clock calibration certify the timing assumption? | Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
 | [79A](LocalExchange/closepulse.md) | Does limited bandwidth force similar readings for close pulses? | Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. |
-| [79B](#from-a-wave-to-a-detector-record) | Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish. | Next |
-| [79C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79B](LocalExchange/turnthepair.md) | Can one equal-coherence comparison determine every two-mode probability? | All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. |
+| [79C](#from-a-wave-to-a-detector-record) | Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law. | Next |
+| [79D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7005,7 +7006,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79A.** Two intensity samples explain the failure. The equal-coherence mixture uses the smallest common auxiliary fraction for this pair.
 
-**Next assignment, 79B.** Rotate one fixed pair of equal-coherence mixtures through all two-mode orientations. Test whether that single shape forces a quadratic probability and quantify what approximate data can establish.
+**Decision 1333, 1 January 2027.** [79B](LocalExchange/turnthepair.md) All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. Every orientation, common-phase blindness and recipe independence are premises. The squared projection law also needs perfect opposite calibrations. Mean square control alone misses isolated points.
+
+**Simplicity check after 79B.** One fixed pattern suffices. The shortest explanation uses the two angular sine patterns of orders two and three. The photon forward law is still shorter.
+
+**Next assignment, 79C.** Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law.
 
 ## Define what light could minimize
 
@@ -9874,6 +9879,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78Z · When a calibrated clock gives the setting away](LocalExchange/finitemeter.md)** Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks.
 
 **[79A · Two close pulses and one detector](LocalExchange/closepulse.md)** Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair.
+
+**[79B · One pattern of four pulses](LocalExchange/turnthepair.md)** All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304.
 
 ## Decide what survives
 
