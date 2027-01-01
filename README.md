@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Can we measure the crossing cost?](LocalExchange/shortprobes.md) Random phase and time probes remove an angular derivative assumption if a speed ceiling is certified. Separate shorter runs use the known temporal triangle and remove that ceiling under faithful replay. A changed controller fools both. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
+
 [How far must the memory move?](LocalExchange/how-far-to-forget.md) The [middle of a reset](LocalExchange/middlecap.md) sets a time constraint. [Smooth motion](LocalExchange/smoothturn.md) can approach a limiting angle with no smooth minimizer.
 
 [What a list of detector settings can hide](LocalExchange/what-a-list-can-hide.md) A [smooth strip](LocalExchange/latitude.md) can give exactly the usual joint rates. Even an [analytic reset](LocalExchange/fixedmenu.md) can match any finite list.

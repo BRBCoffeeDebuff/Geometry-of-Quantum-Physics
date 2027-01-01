@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 80F | What would advance the explanation |
+| Link in the argument | What survived through 80I | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -79,13 +79,16 @@
 | Smooth detector memory | [A shrinking cap](LocalExchange/polememory.md) sees three possible fractions. [Two finite windows](LocalExchange/twowindows.md) suffice with a certified smoothness bound. | Determine whether the uncalibrated memory can match every accessible split exactly. |
 | Finite detector menus | [A fixed Hamiltonian motion](LocalExchange/fixedmenu.md) can fit every listed setting even when the choice is made later. | Derive a lower bound on the required angular motion and compare with a calibrated generator. |
 | Distance and a two-reading clock | [Uniform endpoints](LocalExchange/angularbudget.md) need 30 degrees. [Uniform motion throughout](LocalExchange/middlecap.md) needs 60 degrees. [Smooth control](LocalExchange/smoothturn.md) approaches that cost with fine phase variation. | Bound the stretching of nearby states independently and look for a quantitative increase in the required time. |
+| Monitoring the equator | [Speed and variation](LocalExchange/equatorflow.md) limit the total number of changed answers. [Short probes](LocalExchange/shortprobes.md) require faithful replay. | Compare the minimum disturbance needed for an actual projective measurement with closed Hamiltonian motion. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 80F.** A [cap at an intermediate time](LocalExchange/middlecap.md) sets a sharp angular limit for two balanced readings. [A single smooth flow](LocalExchange/smoothturn.md) can approach that limit without attaining it. The detector speed and allowable variation of the field need independent calibration.
+**Decision after 80I.** Prefer the [crossing rate](LocalExchange/equatorflow.md) to the weak [stretch estimate](LocalExchange/equatorgap.md) when phase control can be certified. [Separate short runs](LocalExchange/shortprobes.md) expose the problem with a passive readout. Study what a measurement must change.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
 
 [How far must the memory move?](LocalExchange/how-far-to-forget.md) The [middle of a reset](LocalExchange/middlecap.md) sets a time constraint. [Smooth motion](LocalExchange/smoothturn.md) can approach a limiting angle with no smooth minimizer.
 

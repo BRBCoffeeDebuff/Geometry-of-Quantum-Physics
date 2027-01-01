@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What can we learn from one equator?](LocalExchange/watch-the-equator.md) [Crossing speed](LocalExchange/equatorflow.md) constrains a reusable memory. A [short-run comparison](LocalExchange/shortprobes.md) points to the importance of measurement disturbance.
+
 [How far must the memory move?](LocalExchange/how-far-to-forget.md) The [middle of a reset](LocalExchange/middlecap.md) sets a time constraint. [Smooth motion](LocalExchange/smoothturn.md) can approach a limiting angle with no smooth minimizer.
 
 [What a list of detector settings can hide](LocalExchange/what-a-list-can-hide.md) A [smooth strip](LocalExchange/latitude.md) can give exactly the usual joint rates. Even an [analytic reset](LocalExchange/fixedmenu.md) can match any finite list.
