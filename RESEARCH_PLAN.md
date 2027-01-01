@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80F.** Decide if a single smooth Hamiltonian field can approach the 60 degree budget at balanced settings, and whether equality itself is possible.
+**Current assignment — Note 80G.** Seek a quantitative angular gap using a bound on the maximum stretching of the two halves. Test whether regularity alone gives a useful experimental scale.
 
 ## Current assessment
 
@@ -350,14 +350,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80E |
+| Criterion | Assessment after 80F |
 |---|---|
-| Proof | [80E](LocalExchange/middlecap.md) Uniform area throughout a balanced reset raises the necessary angular budget from 30 to 60 degrees. An intermediate cap gives the exact lower bound for generalized paths at all split pairs. |
-| Simplicity | The middle of the motion explains the extra cost. A rigid two-mode rotation needs 90 degrees. |
-| Measurable distinction | [Design](LocalExchange/middlecap-protocol.md) and [simulations](LocalExchange/middlecap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80F](LocalExchange/smoothturn.md) For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels. |
+| Simplicity | The limiting angle has a short cap explanation. The near-optimal controller needs increasingly fine phase variation. |
+| Measurable distinction | [Design](LocalExchange/smoothturn-protocol.md) and [simulations](LocalExchange/smoothturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The sharp construction permits different velocities at one point. It gives no automatic smooth Hamiltonian reset and no speed calibration.
+**Current limit.** This concerns a single balanced pair with unbounded control complexity. The threshold and action scale remain assumptions.
 
 ## Progress
 
@@ -1775,8 +1775,9 @@
 | [80C](LocalExchange/fixedmenu.md) | Can an analytic reset match every listed setting exactly? | One real analytic Hamiltonian state map can match every two-launch record probability at any fixed finite menu of later settings. Each pulse adjusts one overlap and leaves the others invariant. |
 | [80D](LocalExchange/angularbudget.md) | How far must a closed memory move to make two answers independent? | Two balanced independent labels require worst-case motion of at least 30 degrees on a uniform memory sphere. The exact endpoint formula covers unequal splits. At .25 radian the AA floor is .376298 against .25 for independent launches. |
 | [80E](LocalExchange/middlecap.md) | What changes if the sphere must stay uniformly covered during the whole motion? | Uniform area throughout a balanced reset raises the necessary angular budget from 30 to 60 degrees. An intermediate cap gives the exact lower bound for generalized paths at all split pairs. |
-| [80F](#from-a-wave-to-a-detector-record) | Decide if a single smooth Hamiltonian field can approach the 60 degree budget at balanced settings, and whether equality itself is possible. | Next |
-| [80G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80F](LocalExchange/smoothturn.md) | Is sixty degrees a true minimum for a smooth memory, or just a limit? | For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels. |
+| [80G](#from-a-wave-to-a-detector-record) | Seek a quantitative angular gap using a bound on the maximum stretching of the two halves. Test whether regularity alone gives a useful experimental scale. | Next |
+| [80H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7185,7 +7186,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80E.** The middle of the motion explains the extra cost. A rigid two-mode rotation needs 90 degrees.
 
-**Next assignment, 80F.** Decide if a single smooth Hamiltonian field can approach the 60 degree budget at balanced settings, and whether equality itself is possible.
+**Decision 1363, 1 January 2027.** [80F](LocalExchange/smoothturn.md) For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels. This concerns a single balanced pair with unbounded control complexity. The threshold and action scale remain assumptions.
+
+**Simplicity check after 80F.** The limiting angle has a short cap explanation. The near-optimal controller needs increasingly fine phase variation.
+
+**Next assignment, 80G.** Seek a quantitative angular gap using a bound on the maximum stretching of the two halves. Test whether regularity alone gives a useful experimental scale.
 
 ## Define what light could minimize
 
@@ -10114,6 +10119,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80D · A minimum distance for forgetting](LocalExchange/angularbudget.md)** Two balanced independent labels require worst-case motion of at least 30 degrees on a uniform memory sphere. The exact endpoint formula covers unequal splits. At .25 radian the AA floor is .376298 against .25 for independent launches.
 
 **[80E · The quarter that cannot leave](LocalExchange/middlecap.md)** Uniform area throughout a balanced reset raises the necessary angular budget from 30 to 60 degrees. An intermediate cap gives the exact lower bound for generalized paths at all split pairs.
+
+**[80F · Sixty degrees is a limit](LocalExchange/smoothturn.md)** For smooth area-preserving motions of the balanced memory, the infimum of integrated maximum speed is 60 degrees. No smooth motion attains it. Alternating Hamiltonian shears approach it with exact independent labels.
 
 ## Decide what survives
 
