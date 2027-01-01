@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79X.** Determine whether a control law using only the announced interval of the next setting minimizes traffic over a whole train. Check which information the implementation really uses.
+**Current assignment — Note 79Y.** Test whether an isolated smooth reversible evolution on the phase space of a two-component field can generate independent threshold labels using its relative phase as the only hidden memory.
 
 ## Current assessment
 
@@ -341,14 +341,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79W |
+| Criterion | Assessment after 79X |
 |---|---|
-| Proof | [79W](LocalExchange/longcross.md) With each upcoming split known, the least sustained crossing is .114552 pulses per launch. Unlimited further knowledge of the future cannot improve it. |
-| Simplicity | A triangular distribution of increments fixes a cosine density and two endpoint masses. |
-| Measurable distinction | [Design](LocalExchange/longcross-protocol.md) and [simulations](LocalExchange/longcross-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79X](LocalExchange/rangecontrol.md) Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic. |
+| Simplicity | The controller only needs the gap between the announced thresholds that contains the rank. A one-step distance inequality also controls all future costs. |
+| Measurable distinction | [Design](LocalExchange/rangecontrol-protocol.md) and [simulations](LocalExchange/rangecontrol-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional price for a store with a commanded debit, a chosen random result and sufficient time to exchange energy.
+**Current limit.** An exact real number carries unbounded precision. The rule can require jumps and assumes the physical debit.
 
 ## Progress
 
@@ -1758,8 +1758,9 @@
 | [79U](LocalExchange/resetprice.md) | How much energy has to cross to make consecutive answers look fresh? | With one unit retained, restoring independent records before an unknown next split costs at least one sixth of a pulse on average over uniform first splits. Expanding the leftover interval attains that cost. |
 | [79V](LocalExchange/splitnotice.md) | How much does it help to know the next split before the link closes? | Revealing one of two intervals before a reset lowers the minimum mean crossing for one pair from 1/6 to 5/48. Full advance notice costs 1/36. |
 | [79W](LocalExchange/longcross.md) | Can early notice keep the cost low on every launch? | With each upcoming split known, the least sustained crossing is .114552 pulses per launch. Unlimited further knowledge of the future cannot improve it. |
-| [79X](#from-a-wave-to-a-detector-record) | Determine whether a control law using only the announced interval of the next setting minimizes traffic over a whole train. Check which information the implementation really uses. | Next |
-| [79Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79X](LocalExchange/rangecontrol.md) | Can a controller act optimally on just a range of possible settings? | Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic. |
+| [79Y](#from-a-wave-to-a-detector-record) | Test whether an isolated smooth reversible evolution on the phase space of a two-component field can generate independent threshold labels using its relative phase as the only hidden memory. | Next |
+| [79Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7136,7 +7137,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79W.** A triangular distribution of increments fixes a cosine density and two endpoint masses.
 
-**Next assignment, 79X.** Determine whether a control law using only the announced interval of the next setting minimizes traffic over a whole train. Check which information the implementation really uses.
+**Decision 1355, 1 January 2027.** [79X](LocalExchange/rangecontrol.md) Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic. An exact real number carries unbounded precision. The rule can require jumps and assumes the physical debit.
+
+**Simplicity check after 79X.** The controller only needs the gap between the announced thresholds that contains the rank. A one-step distance inequality also controls all future costs.
+
+**Next assignment, 79Y.** Test whether an isolated smooth reversible evolution on the phase space of a two-component field can generate independent threshold labels using its relative phase as the only hidden memory.
 
 ## Define what light could minimize
 
@@ -10049,6 +10054,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79V · The price of knowing the next split](LocalExchange/splitnotice.md)** Revealing one of two intervals before a reset lowers the minimum mean crossing for one pair from 1/6 to 5/48. Full advance notice costs 1/36.
 
 **[79W · The cost of keeping the sequence going](LocalExchange/longcross.md)** With each upcoming split known, the least sustained crossing is .114552 pulses per launch. Unlimited further knowledge of the future cannot improve it.
+
+**[79X · One rule for a whole train of settings](LocalExchange/rangecontrol.md)** Projection at a conditional rank minimizes mean traffic for every finite horizon under partial advance notice. A single private real coordinate and the physical balance suffice in exact arithmetic.
 
 ## Decide what survives
 
