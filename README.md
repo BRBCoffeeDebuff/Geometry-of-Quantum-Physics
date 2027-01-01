@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One cubic weight compares space and time](LocalExchange/cubicball.md) Weight a ball by the cube of the distance to its edge and use slice totals for the clock. Agreement at every center at one fixed scale characterizes tempered scalar waves, with an explicit error bound on a frequency band. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A ball, a clock and the wave equation](LocalExchange/a-ball-and-a-clock.md) One set of weights minimizes field noise. Another lets a single ball size test the wave equation. A clock at the center can reproduce either average for free waves. [Studies and replay](LocalExchange/README.md).
+
 [What a detector can learn beyond pairs of waves](LocalExchange/beyond-pairs-of-waves.md) Given the Maxwell pair function and local quantum field assumptions, one hidden scale accounts for the remaining polynomial ambiguity. Sharp local measurements limit that ambiguity. [Studies and replay](LocalExchange/README.md).
 
 [Why the leading edge of a wave is only half the story](LocalExchange/two-sides-of-the-light-cone.md) A finite front alone allows a massive wave. Given local source-free field contacts, positive weights and nonnegative frequencies for every subluminal observer, the visible waves obey the light dispersion law. [Studies and replay](LocalExchange/README.md).

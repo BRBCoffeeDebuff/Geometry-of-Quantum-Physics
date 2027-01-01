@@ -49,7 +49,7 @@ For a radial unit vector component the variance equals $\int_0^\infty k^3 F(k)^2
 $$
  16[J_0(K)^2+2J_1(K)^2+J_2(K)^2],
 $$
-as follows by differentiating with the Bessel recurrences and using decay at infinity. [Numerical integrals](ballprofile-band.csv) confirm the endpoint identity and the cubic taper's 47.25. For a flat ball $F=3(\sin k-k\cos k)/k^3$, leaving a logarithmically divergent variance. Its truncated integral rises from 21.92 to 30.00 as the cutoff grows from 100 to 600. A physical bandwidth alters the optimization problem.
+as follows by differentiating with the Bessel recurrences and using decay at infinity. [Numerical integrals](ballprofile-band.csv) confirm the endpoint identity and the value 47.25 for a taper proportional to $(1-r^2)^3_+$. For a flat ball $F=3(\sin k-k\cos k)/k^3$, leaving a logarithmically divergent variance. Its truncated integral rises from 21.92 to 30.00 as the cutoff grows from 100 to 600. A physical bandwidth alters the optimization problem.
 
 [Position-space and wave-number calculations](ballprofile-data.csv) agree to $2\times10^{-12}$ absolute or better at refinement, including 20 radii. The chord-weighted real-space integration uses $r=\sin\theta$ at the edge. The spectral method corrects the variance tail exactly and truncates the oscillating numerator. Their difference is an empirical consistency check.
 

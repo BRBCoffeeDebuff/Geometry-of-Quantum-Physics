@@ -29,7 +29,7 @@ Keep the free Maxwell matrix and $a=c=1$. Calibrate to a uniform static magnetic
 
 At equal time the mixed entries are pure commutator in real smears, so the real variance is $\mathcal E(f)+\mathcal E(g)$. By [71J](ballprofile.md) this is at least $8/(3\pi^2 R^4)$, attained in the completion by either gate above. Extra electric components cannot lower it. For $a,c$ of 70U the magnetic bound is multiplied by $a/c$ at fixed R. The RMS scales as inverse area. This says nothing about converting the field variance to an elementary action deposit.
 
-For comparison, the temporal gate corresponding to a spatial cubic taper is proportional to $(1-t^2/T^2)^4_+$, by the derivative rule above. It gives the previously computed variance ratio $47.25/16$. The [fractional-power identity](pointwindow-protocol.md) also yields the time-only optimum from the third-power frequency weight. A finite duration does not impose a maximum frequency. A bandwidth-dependent apparatus needs its own analysis.
+For comparison, the temporal gate corresponding to a spatial taper proportional to $(1-r^2/R^2)^3_+$ is proportional to $(1-t^2/T^2)^4_+$, by the derivative rule above. It gives the previously computed variance ratio $47.25/16$. The [fractional-power identity](pointwindow-protocol.md) also yields the time-only optimum from the third-power frequency weight. A finite duration does not impose a maximum frequency. A bandwidth-dependent apparatus needs its own analysis.
 
 ## Reproducible comparison
 
