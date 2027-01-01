@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72E.** Screen a domain-free obstruction using a single bounded product and distant test packets, including leakage into high sectors.
+**Current assignment — Note 72F.** Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws.
 
 ## Current assessment
 
@@ -204,14 +204,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72D |
+| Criterion | Assessment after 72E |
 |---|---|
-| Proof | [72D](LocalExchange/doubleprobe.md) A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products. |
-| Simplicity | The squared norm of an invariant component replaces a factorization assumption. |
-| Measurable distinction | [Design](LocalExchange/doubleprobe-protocol.md) and [simulations](LocalExchange/doubleprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72E](LocalExchange/spectator.md) Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
+| Simplicity | One calculation separates a change of preparation weights from a loss of response to fixed test packets. |
+| Measurable distinction | [Design](LocalExchange/spectator-protocol.md) and [simulations](LocalExchange/spectator-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite set of reported labels does not bound particle number. The unrestricted case remains open.
+**Current limit.** Product locality gives the residual formula. It has not forced that residual to vanish.
 
 ## Progress
 
@@ -1420,8 +1420,9 @@
 | [72B](LocalExchange/blurclock.md) | What can finite time certify with no frequency gap at all? | A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption. |
 | [72C](LocalExchange/largerscale.md) | What does product locality force a meter to preserve? | Weak locality for products yields a common positive self-adjoint extension of the scale by distant field squares. An allowed projection violates preservation of the minimal domain. |
 | [72D](LocalExchange/doubleprobe.md) | Can an apparatus that responds to a packet stay below a fixed particle cutoff? | A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products. |
-| [72E](#from-a-wave-to-a-detector-record) | Screen a domain-free obstruction using a single bounded product and distant test packets, including leakage into high sectors. | Next |
-| [72F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72E](LocalExchange/spectator.md) | What is lost when a distant packet is added and removed from a measurement test? | Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
+| [72F](#from-a-wave-to-a-detector-record) | Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws. | Next |
+| [72G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5990,7 +5991,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72D.** The squared norm of an invariant component replaces a factorization assumption.
 
-**Next assignment, 72E.** Screen a domain-free obstruction using a single bounded product and distant test packets, including leakage into high sectors.
+**Decision 1154, 1 January 2027.** [72E](LocalExchange/spectator.md) Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. Product locality gives the residual formula. It has not forced that residual to vanish.
+
+**Simplicity check after 72E.** One calculation separates a change of preparation weights from a loss of response to fixed test packets.
+
+**Next assignment, 72F.** Screen whether recovery of two and four distant excitations on vacuum scale states suffices to rule out a responsive apparatus for ambiguous moment laws.
 
 ## Define what light could minimize
 
@@ -8501,6 +8506,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72C · Which scale does a local meter respect?](LocalExchange/largerscale.md)** Weak locality for products yields a common positive self-adjoint extension of the scale by distant field squares. An allowed projection violates preservation of the minimal domain.
 
 **[72D · Doubling a packet response](LocalExchange/doubleprobe.md)** A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products.
+
+**[72E · What a distant pair leaves behind](LocalExchange/spectator.md)** Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect.
 
 ## Decide what survives
 

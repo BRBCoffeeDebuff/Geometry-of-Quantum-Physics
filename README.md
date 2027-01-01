@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Doubling a packet response](LocalExchange/doubleprobe.md) A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [What a distant pair leaves behind](LocalExchange/spectator.md) Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).
 
@@ -1183,6 +1183,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [72B · What can finite time certify with no frequency gap at all?](LocalExchange/blurclock.md) | A return failure rate bounds the difference between two equally blurred energy laws for the actual input, with no frequency gap or finite dimension assumption. |
 | [72C · What does product locality force a meter to preserve?](LocalExchange/largerscale.md) | Weak locality for products yields a common positive self-adjoint extension of the scale by distant field squares. An allowed projection violates preservation of the minimal domain. |
 | [72D · Can an apparatus that responds to a packet stay below a fixed particle cutoff?](LocalExchange/doubleprobe.md) | A nonzero packet component repeats at twice the particle number in a suitable product of two separated copies. Iteration rules out a uniform finite cutoff across all products. |
+| [72E · What is lost when a distant packet is added and removed from a measurement test?](LocalExchange/spectator.md) | Spacelike matrix elements with a distant even packet converge to scale-weighted ones. The unrecovered squared norm equals an explicit orthogonal projection defect. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
