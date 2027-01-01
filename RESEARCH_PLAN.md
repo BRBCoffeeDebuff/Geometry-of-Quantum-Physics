@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82X.** Solve the later exclusion measurement for the asymmetric branches and check it with primal and dual bounds.
+**Current assignment — Note 82Y.** Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256.
 
 ## Current assessment
 
@@ -417,14 +417,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82W |
+| Criterion | Assessment after 82X |
 |---|---|
-| Proof | [82W](LocalExchange/twokept.md) With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64. |
-| Simplicity | A quadratic lets the first operation preserve every sector that permits perfect exclusion. |
-| Measurable distinction | [Design](LocalExchange/twokept-protocol.md) and [simulations](LocalExchange/twokept-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82X](LocalExchange/weightspectrum.md) For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
+| Simplicity | After a reflection symmetry the optical calculation requires just one scalar. Independent measurements and dual checks agreed in 52 cases. |
+| Measurable distinction | [Design](LocalExchange/weightspectrum-protocol.md) and [simulations](LocalExchange/weightspectrum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Matching that boundary still leaves avoidable error on dimmer outcomes. The apparatus assumes arbitrary control at fixed photon number.
+**Current limit.** The formula fails on mixed states. It assumes quantum measurement probabilities.
 
 ## Progress
 
@@ -1912,8 +1912,9 @@
 | [82U](LocalExchange/referenceprice.md) | Can a finite optical reference support the exclusion test? | At half a mean signal photon the 2,992-launch exclusion test needs about 205 coherent reference photons for 99% power. With 64 the predicted power falls to 78%. |
 | [82V](LocalExchange/lastphoton.md) | Does an unknown final photon count cost a third memory level? | Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied. |
 | [82W](LocalExchange/twokept.md) | How close can a qubit come on the actual optical pulses? | With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64. |
-| [82X](#from-a-wave-to-a-detector-record) | Solve the later exclusion measurement for the asymmetric branches and check it with primal and dual bounds. | Next |
-| [82Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82X](LocalExchange/weightspectrum.md) | Can one weighted spectrum determine the best phase exclusion measurement? | For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. |
+| [82Y](#from-a-wave-to-a-detector-record) | Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256. | Next |
+| [82Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7602,7 +7603,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82W.** A quadratic lets the first operation preserve every sector that permits perfect exclusion.
 
-**Next assignment, 82X.** Solve the later exclusion measurement for the asymmetric branches and check it with primal and dual bounds.
+**Decision 1433, 1 January 2027.** [82X](LocalExchange/weightspectrum.md) For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes. The formula fails on mixed states. It assumes quantum measurement probabilities.
+
+**Simplicity check after 82X.** After a reflection symmetry the optical calculation requires just one scalar. Independent measurements and dual checks agreed in 52 cases.
+
+**Next assignment, 82Y.** Use the one-weight solution and error certificates across the Poisson totals at reference means 64 and 256.
 
 ## Define what light could minimize
 
@@ -10671,6 +10676,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82V · What the last photon changes](LocalExchange/lastphoton.md)** Three coherent levels suffice to reach the joint exclusion optimum with a proportionally split finite reference. Two cannot attain it exactly when the weaker rail carries at most 14.4116% of the nonzero power and both rails are occupied.
 
 **[82W · A qubit can pass the optical test](LocalExchange/twokept.md)** With 256 reference photons on average, two levels achieve 99.12% power and add 8.92 errors per million. The first design misses the accuracy target at 64.
+
+**[82X · The best weights count the mistakes](LocalExchange/weightspectrum.md)** For any finite pure ensemble, minimum wrong-exclusion probability equals a convex minimum of a squared spectral gap over scalar weights. With positive error the weights are the shares of the mistakes.
 
 ## Decide what survives
 
