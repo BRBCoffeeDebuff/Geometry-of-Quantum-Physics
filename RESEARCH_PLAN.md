@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71Y.** Screen a finite precision bound on the worst error of a meter tested with one stationary mixture.
+**Current assignment — Note 71Z.** Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71X |
+| Criterion | Assessment after 71Y |
 |---|---|
-| Proof | [71X](LocalExchange/quietoperator.md) A rotated meter on coherent light can score zero or below. With a stationary probe of full support, exact zero certifies the energy probabilities on that space. |
-| Simplicity | One relative delay average can recover the square on a calibrated spectrum. Common number phase can fail. |
-| Measurable distinction | [Design](LocalExchange/quietoperator-protocol.md) and [simulations](LocalExchange/quietoperator-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71Y](LocalExchange/binerror.md) A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. |
+| Simplicity | When reference labels are available, keeping them can save orders of magnitude in the sufficient sample size. |
+| Measurable distinction | [Design](LocalExchange/binerror-protocol.md) and [simulations](LocalExchange/binerror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact equality needs support and a trusted filter. It says nothing about state change or finite precision.
+**Current limit.** Only energy bins on a calibrated finite space are certified. The action scale is supplied.
 
 ## Progress
 
@@ -1411,8 +1411,9 @@
 | [71V](LocalExchange/balancedquiet.md) | Can a random split cancel arbitrary source brightness in a test of one action? | A randomized switch cancels arbitrary brightness changes when the two meters are matched. Its curvature detects a common departure on multiphoton pulses but can miss every single photon. |
 | [71W](LocalExchange/subsets.md) | Can three paths test the energy of each retained part of a pulse? | Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total. |
 | [71X](LocalExchange/quietoperator.md) | Does the three-setting square survive a coherent quantum input? | A rotated meter on coherent light can score zero or below. With a stationary probe of full support, exact zero certifies the energy probabilities on that space. |
-| [71Y](#from-a-wave-to-a-detector-record) | Screen a finite precision bound on the worst error of a meter tested with one stationary mixture. | Next |
-| [71Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71Y](LocalExchange/binerror.md) | Can one stationary mixture bound a meter’s worst error on entangled inputs? | A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. |
+| [71Z](#from-a-wave-to-a-detector-record) | Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation. | Next |
+| [72A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5956,7 +5957,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71X.** One relative delay average can recover the square on a calibrated spectrum. Common number phase can fail.
 
-**Next assignment, 71Y.** Screen a finite precision bound on the worst error of a meter tested with one stationary mixture.
+**Decision 1148, 1 January 2027.** [71Y](LocalExchange/binerror.md) A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. Only energy bins on a calibrated finite space are certified. The action scale is supplied.
+
+**Simplicity check after 71Y.** When reference labels are available, keeping them can save orders of magnitude in the sufficient sample size.
+
+**Next assignment, 71Z.** Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation.
 
 ## Define what light could minimize
 
@@ -8455,6 +8460,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71W · Weighing random parts of a pulse](LocalExchange/subsets.md)** Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total.
 
 **[71X · When interference hides a meter error](LocalExchange/quietoperator.md)** A rotated meter on coherent light can score zero or below. With a stationary probe of full support, exact zero certifies the energy probabilities on that space.
+
+**[71Y · How bad can an apparently accurate meter be?](LocalExchange/binerror.md)** A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing.
 
 ## Decide what survives
 
