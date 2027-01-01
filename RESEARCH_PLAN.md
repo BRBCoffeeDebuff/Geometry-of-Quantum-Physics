@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76Q.** Bound the number of reliable uses if old labels must remain in a finite isolated apparatus. Compare fresh resources and reversible return.
+**Current assignment — Note 76R.** Check whether exact replacement at minimum memory dimension forces an exact transfer of energy labels, even for coherent inputs of the memory.
 
 ## Current assessment
 
@@ -263,14 +263,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76P |
+| Criterion | Assessment after 76Q |
 |---|---|
-| Proof | [76P](LocalExchange/flagbudget.md) An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. |
-| Simplicity | A threshold on stored energy gives the converse. The additional geometry is needed only for reading the phase. |
-| Measurable distinction | [Design](LocalExchange/flagbudget-protocol.md) and [simulations](LocalExchange/flagbudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76Q](LocalExchange/roomforlabels.md) Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity. |
+| Simplicity | An elementary counting argument explains the classical limit. Quantum purities add a measurable error estimate. |
+| Measurable distinction | [Design](LocalExchange/roomforlabels-protocol.md) and [simulations](LocalExchange/roomforlabels-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The construction uses independent blank space and leaves the old information there. It cannot be assumed to repeat.
+**Current limit.** A reused key can make every pulse look fresh while preserving parity. The test needs independent probes and closed dynamics.
 
 ## Progress
 
@@ -1595,8 +1595,9 @@
 | [76N](LocalExchange/endcoherence.md) | Can a middle reading reveal coherence between the two outer energies? | A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
 | [76O](LocalExchange/swapsupply.md) | Do separate phase scans tell us where the coherence sits? | A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. |
 | [76P](LocalExchange/flagbudget.md) | How much energy range is needed to remove an arbitrary hidden sign? | An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement. |
-| [76Q](#from-a-wave-to-a-detector-record) | Bound the number of reliable uses if old labels must remain in a finite isolated apparatus. Compare fresh resources and reversible return. | Next |
-| [76R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76Q](LocalExchange/roomforlabels.md) | How many uses can one closed memory hide? | Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity. |
+| [76R](#from-a-wave-to-a-detector-record) | Check whether exact replacement at minimum memory dimension forces an exact transfer of energy labels, even for coherent inputs of the memory. | Next |
+| [76S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6633,7 +6634,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76P.** A threshold on stored energy gives the converse. The additional geometry is needed only for reading the phase.
 
-**Next assignment, 76Q.** Bound the number of reliable uses if old labels must remain in a finite isolated apparatus. Compare fresh resources and reversible return.
+**Decision 1270, 1 January 2027.** [76Q](LocalExchange/roomforlabels.md) Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity. A reused key can make every pulse look fresh while preserving parity. The test needs independent probes and closed dynamics.
+
+**Simplicity check after 76Q.** An elementary counting argument explains the classical limit. Quantum purities add a measurable error estimate.
+
+**Next assignment, 76R.** Check whether exact replacement at minimum memory dimension forces an exact transfer of energy labels, even for coherent inputs of the memory.
 
 ## Define what light could minimize
 
@@ -9376,6 +9381,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76O · Exchange two supplies before scanning the phase](LocalExchange/swapsupply.md)** A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect.
 
 **[76P · The price of removing a hidden sign](LocalExchange/flagbudget.md)** An auxiliary spanning one gap halves the largest false phase signal for a three-level supply under an optimal one-use intervention. The full two gaps permit replacement.
+
+**[76Q · How many inputs can a closed memory hide?](LocalExchange/roomforlabels.md)** Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity.
 
 ## Decide what survives
 
