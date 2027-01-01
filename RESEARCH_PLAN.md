@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71N.** Return to action. Screen whether coupling two calibrated wave fields through a reversible local exchange fixes a shared action conversion or leaves independent scale choices.
+**Current assignment — Note 71O.** Screen what survives when the mixer can be nonlinear and only total energy and common time translation are conserved. Check hidden reference systems and resonances.
 
 ## Current assessment
 
@@ -198,14 +198,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71M |
+| Criterion | Assessment after 71N |
 |---|---|
-| Proof | [71M](LocalExchange/cubicball.md) Weight a ball by the cube of the distance to its edge and use slice totals for the clock. Agreement at every center at one fixed scale characterizes tempered scalar waves, with an explicit error bound on a frequency band. |
-| Simplicity | The cubic is the first integer power without aliases. This geometric test is simpler than the paired version. The differential equation remains shorter. |
-| Measurable distinction | [Design](LocalExchange/cubicball-protocol.md) and [simulations](LocalExchange/cubicball-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71N](LocalExchange/mixscales.md) An exact nontrivial rotation in energy-calibrated amplitudes forces two central phase brackets to agree. A shared random factor survives, and a bounded two-reading test misses that common drift. |
+| Simplicity | Two commutator lines suffice. The geometry clarifies the role of independent calibration, while conventional oscillator algebra is equally short. |
+| Measurable distinction | [Design](LocalExchange/mixscales-protocol.md) and [simulations](LocalExchange/mixscales-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Global equality is a premise. Unresolved frequencies can hide large violations. Both classical and free quantum waves pass.
+**Current limit.** A digital test of conditional Gaussian variances cannot verify the physical mixer, the bracket or the action unit.
 
 ## Progress
 
@@ -1397,8 +1397,9 @@
 | [71K](LocalExchange/pointwindow.md) | Can one stationary probe replace the whole weighted ball? | For source-free waves a compact center time window equals the chord-weighted spatial average at midtime. In Maxwell theory it minimizes magnetic noise among real linear probes in the double cone. |
 | [71L](LocalExchange/onewindow.md) | Can one pair of positive finite averages characterize the wave equation? | One fixed pair of positive compact averages agrees at every center exactly for tempered solutions of the scalar wave equation. A growing ripple defeats one otherwise strictly decreasing response. |
 | [71M](LocalExchange/cubicball.md) | How simple can a stable comparison of space and time be? | Weight a ball by the cube of the distance to its edge and use slice totals for the clock. Agreement at every center at one fixed scale characterizes tempered scalar waves, with an explicit error bound on a frequency band. |
-| [71N](#from-a-wave-to-a-detector-record) | Return to action. Screen whether coupling two calibrated wave fields through a reversible local exchange fixes a shared action conversion or leaves independent scale choices. | Next |
-| [71O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71N](LocalExchange/mixscales.md) | Does a reversible mixer force two wave fields to use the same action scale? | An exact nontrivial rotation in energy-calibrated amplitudes forces two central phase brackets to agree. A shared random factor survives, and a bounded two-reading test misses that common drift. |
+| [71O](#from-a-wave-to-a-detector-record) | Screen what survives when the mixer can be nonlinear and only total energy and common time translation are conserved. Check hidden reference systems and resonances. | Next |
+| [71P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5897,7 +5898,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71M.** The cubic is the first integer power without aliases. This geometric test is simpler than the paired version. The differential equation remains shorter.
 
-**Next assignment, 71N.** Return to action. Screen whether coupling two calibrated wave fields through a reversible local exchange fixes a shared action conversion or leaves independent scale choices.
+**Decision 1137, 1 January 2027.** [71N](LocalExchange/mixscales.md) An exact nontrivial rotation in energy-calibrated amplitudes forces two central phase brackets to agree. A shared random factor survives, and a bounded two-reading test misses that common drift. A digital test of conditional Gaussian variances cannot verify the physical mixer, the bracket or the action unit.
+
+**Simplicity check after 71N.** Two commutator lines suffice. The geometry clarifies the role of independent calibration, while conventional oscillator algebra is equally short.
+
+**Next assignment, 71O.** Screen what survives when the mixer can be nonlinear and only total energy and common time translation are conserved. Check hidden reference systems and resonances.
 
 ## Define what light could minimize
 
@@ -8374,6 +8379,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71L · When two averages force the wave equation](LocalExchange/onewindow.md)** One fixed pair of positive compact averages agrees at every center exactly for tempered solutions of the scalar wave equation. A growing ripple defeats one otherwise strictly decreasing response.
 
 **[71M · One cubic weight compares space and time](LocalExchange/cubicball.md)** Weight a ball by the cube of the distance to its edge and use slice totals for the clock. Agreement at every center at one fixed scale characterizes tempered scalar waves, with an explicit error bound on a frequency band.
+
+**[71N · Two rulers can stretch together](LocalExchange/mixscales.md)** An exact nontrivial rotation in energy-calibrated amplitudes forces two central phase brackets to agree. A shared random factor survives, and a bounded two-reading test misses that common drift.
 
 ## Decide what survives
 
