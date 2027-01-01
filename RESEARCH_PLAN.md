@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71E.** Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain.
+**Current assignment — Note 71F.** Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71D |
+| Criterion | Assessment after 71E |
 |---|---|
-| Proof | [71D](LocalExchange/twodomains.md) Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. |
-| Simplicity | The zero flag breaks the implication using just a Gram bound. Enlarging the domain introduces an extension choice. |
-| Measurable distinction | [Design](LocalExchange/twodomains-protocol.md) and [simulations](LocalExchange/twodomains-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71E](LocalExchange/onepacket.md) With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. |
+| Simplicity | A single field tangent replaces the failed domain condition and does not require the apparatus to generate every state. |
+| Measurable distinction | [Design](LocalExchange/onepacket-protocol.md) and [simulations](LocalExchange/onepacket-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The counterexample cannot distinguish active excitations. It does not settle full detector blindness with only weak locality.
+**Current limit.** A scalar count rate alone does not identify the tangent. The small impulse port has vanishing probability.
 
 ## Progress
 
@@ -1385,8 +1385,9 @@
 | [71B](LocalExchange/onebit.md) | Can one bounded yes or no observation replace meter calibration? | Different spatially averaged hit rates for two specified field preparations force all weighted scale problems to be determinate. A zero-only projection defeats the comparison with vacuum alone. |
 | [71C](LocalExchange/quietalgebra.md) | Can a local apparatus respond to excitations at unchanged scale? | Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag. |
 | [71D](LocalExchange/twodomains.md) | Does local commutation preserve the domain of the scale operator? | Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain. |
-| [71E](#from-a-wave-to-a-detector-record) | Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain. | Next |
-| [71F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71E](LocalExchange/onepacket.md) | Does access to a single field packet already resolve the scale ambiguity? | With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. |
+| [71F](#from-a-wave-to-a-detector-record) | Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction. | Next |
+| [71G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5848,7 +5849,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71D.** The zero flag breaks the implication using just a Gram bound. Enlarging the domain introduces an extension choice.
 
-**Next assignment, 71E.** Screen whether a single local interaction varied in strength can force the weighted criterion through its bounded operations without any assumption on the scale domain.
+**Decision 1128, 1 January 2027.** [71E](LocalExchange/onepacket.md) With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. A scalar count rate alone does not identify the tangent. The small impulse port has vanishing probability.
+
+**Simplicity check after 71E.** A single field tangent replaces the failed domain condition and does not require the apparatus to generate every state.
+
+**Next assignment, 71F.** Screen whether finite calibrated amplitude or probability measurements can test this obstruction without a limiting state reconstruction.
 
 ## Define what light could minimize
 
@@ -8307,6 +8312,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71C · When a meter would have to be blind](LocalExchange/quietalgebra.md)** Under domain-preserving commutation with the closed scale operator, a failed weighted criterion forces every local effect to be scalar apart from a possible zero-field flag.
 
 **[71D · Two domains for the same scale](LocalExchange/twodomains.md)** Product locality permits a zero flag that sends the vacuum outside the minimal scale domain. It does give a compatible positive self-adjoint extension on a larger domain.
+
+**[71E · One reachable field packet suffices](LocalExchange/onepacket.md)** With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum.
 
 ## Decide what survives
 
