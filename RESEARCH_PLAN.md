@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73Y.** Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term.
+**Current assignment — Note 73Z.** Screen whether inverse preparation and a calibrated phase can test the full angle tangent without resolving the memory. Seek a finite setting test with a bound on the residual.
 
 ## Current assessment
 
@@ -230,14 +230,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73X |
+| Criterion | Assessment after 73Y |
 |---|---|
-| Proof | [73X](LocalExchange/mixedfork.md) Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. |
-| Simplicity | Two turns can read the third comparison if the stage probabilities factor. Direct totals need much less data in the tested models. |
-| Measurable distinction | [Design](LocalExchange/mixedfork-protocol.md) and [simulations](LocalExchange/mixedfork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73Y](LocalExchange/ordertrace.md) A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors. |
+| Simplicity | A quarter-cycle reference supplies the missing sign. Direct energy readings require less hardware. |
+| Measurable distinction | [Design](LocalExchange/ordertrace-protocol.md) and [simulations](LocalExchange/ordertrace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A shared hidden sign defeats the response inference. The scale and control law remain assumptions.
+**Current limit.** A hidden sign leaves all these phase histories identical while changing the mixed derivative. The whole-state tangent matters.
 
 ## Progress
 
@@ -1492,8 +1492,9 @@
 | [73V](LocalExchange/forkscore.md) | Can one continuous reading expose every forbidden total? | One continuous weighted sum of local noise residuals is nonnegative and strictly positive on every impossible total. Four readings summing to 1.5 score at least 1/32. |
 | [73W](LocalExchange/equaltilts.md) | Can the entire local angle and phase geometry force whole deposits? | At balance two coherent preparations match every angle and phase inner product and nearby mean intensities with joint control. One source gives fractional totals on every launch. Local routing already matches all the tangents and individual tilt tests. |
 | [73X](LocalExchange/mixedfork.md) | When can turning two controls together force a unit deposit? | Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling. |
-| [73Y](#from-a-wave-to-a-detector-record) | Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term. | Next |
-| [73Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73Y](LocalExchange/ordertrace.md) | Can a phase turn before and after a divider measure the missing response? | A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors. |
+| [73Z](#from-a-wave-to-a-detector-record) | Screen whether inverse preparation and a calibrated phase can test the full angle tangent without resolving the memory. Seek a finite setting test with a bound on the residual. | Next |
+| [74A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6250,7 +6251,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73X.** Two turns can read the third comparison if the stage probabilities factor. Direct totals need much less data in the tested models.
 
-**Next assignment, 73Y.** Screen whether controlled changes of the boundary phase history can test the stage composition assumption without inspecting hidden memory. Compare directly measuring the missing term.
+**Decision 1200, 1 January 2027.** [73Y](LocalExchange/ordertrace.md) A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors. A hidden sign leaves all these phase histories identical while changing the mixed derivative. The whole-state tangent matters.
+
+**Simplicity check after 73Y.** A quarter-cycle reference supplies the missing sign. Direct energy readings require less hardware.
+
+**Next assignment, 73Z.** Screen whether inverse preparation and a calibrated phase can test the full angle tangent without resolving the memory. Seek a finite setting test with a bound on the residual.
 
 ## Define what light could minimize
 
@@ -8853,6 +8858,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73W · All small turns agree, yet the amounts differ](LocalExchange/equaltilts.md)** At balance two coherent preparations match every angle and phase inner product and nearby mean intensities with joint control. One source gives fractional totals on every launch. Local routing already matches all the tangents and individual tilt tests.
 
 **[73X · A sharp ceiling for two successive turns](LocalExchange/mixedfork.md)** Three analog moment equalities force zero or one unit in a single meter up to a ceiling of 1.5 units. Every higher ceiling admits fractional counterexamples. A calibrated common second moment removes the ceiling.
+
+**[73Y · The direction of a difference between two histories](LocalExchange/ordertrace.md)** A signed phase comparison isolates the contribution of disturbing the first imbalance to the mixed response. Two devices with identical mismatch probabilities can have opposite errors.
 
 ## Decide what survives
 
