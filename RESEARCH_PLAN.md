@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77O.** Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation.
+**Current assignment — Note 77P.** Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them.
 
 ## Current assessment
 
@@ -278,14 +278,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77N |
+| Criterion | Assessment after 77O |
 |---|---|
-| Proof | [77N](LocalExchange/twolevels.md) Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. |
-| Simplicity | The same eight readings support two different comparisons, with explicit response assumptions. |
-| Measurable distinction | [Design](LocalExchange/twolevels-protocol.md) and [simulations](LocalExchange/twolevels-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77O](LocalExchange/halfsum.md) A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. |
+| Simplicity | Half the total beats the weaker arm. One meter and an input with one photon in each arm suffice for this comparison. |
+| Measurable distinction | [Design](LocalExchange/halfsum-protocol.md) and [simulations](LocalExchange/halfsum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The target power was .95. The registered design reached .94832. A trusted meter is essential.
+**Current limit.** This result requires a common response to one additive scalar. It gives no entanglement conclusion or universal action scale.
 
 ## Progress
 
@@ -1634,8 +1634,9 @@
 | [77L](LocalExchange/oddprofile.md) | Does the same two-number boundary hold for every separable quantum input? | The sharp interference bound also holds for arbitrary separable inputs, even with unbounded photon number. A violation witnesses path entanglement with a trusted joint analyzer. |
 | [77M](LocalExchange/pairturn.md) | Can quarter-turns reveal the shared pair that a single sign reversal misses? | Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. |
 | [77N](LocalExchange/twolevels.md) | Can the same four phases distinguish ordinary waves, separate squeezed sources and a shared pair? | Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. |
-| [77O](#from-a-wave-to-a-detector-record) | Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation. | Next |
-| [77P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77O](LocalExchange/halfsum.md) | Can an ordinary wave imitate the entire pair fringe, and can one more connection break the imitation? | A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. |
+| [77P](#from-a-wave-to-a-detector-record) | Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them. | Next |
+| [77Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6768,7 +6769,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77N.** The same eight readings support two different comparisons, with explicit response assumptions.
 
-**Next assignment, 77O.** Test whether a random classical pulse and a fixed threshold can copy the entire shared-pair phase scan, and which independent control breaks that explanation.
+**Decision 1294, 1 January 2027.** [77O](LocalExchange/halfsum.md) A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. This result requires a common response to one additive scalar. It gives no entanglement conclusion or universal action scale.
+
+**Simplicity check after 77O.** Half the total beats the weaker arm. One meter and an input with one photon in each arm suffice for this comparison.
+
+**Next assignment, 77P.** Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them.
 
 ## Define what light could minimize
 
@@ -9559,6 +9564,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77M · A quarter-turn reveals a shared pair](LocalExchange/pairturn.md)** Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs.
 
 **[77N · Two boundaries for one quarter-turn](LocalExchange/twolevels.md)** Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees.
+
+**[77O · Every phase agrees until we dim the total](LocalExchange/halfsum.md)** A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency.
 
 ## Decide what survives
 
