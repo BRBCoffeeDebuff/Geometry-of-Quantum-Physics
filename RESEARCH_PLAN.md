@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80M.** Seek a replacement for continuous input randomization by changing the final analyzer distribution.
+**Current assignment — Note 80N.** Quantify how much knowledge of the input beyond the arrow is needed to evade the displacement test.
 
 ## Current assessment
 
@@ -356,14 +356,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80L |
+| Criterion | Assessment after 80M |
 |---|---|
-| Proof | [80L](LocalExchange/returncost.md) For a uniform pure input and an isolated arrow transition, the return failure rate is one quarter of the mean squared chord. The projective rate forces at least 52.71° mean displacement. |
-| Simplicity | A symmetry of the joint distribution removes a full reconstruction. The conventional projective calculation is shorter. |
-| Measurable distinction | [Design](LocalExchange/returncost-protocol.md) and [simulations](LocalExchange/returncost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80M](LocalExchange/sixarrows.md) A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. |
+| Simplicity | Opposite preparations cancel the nonlinear part of the cosine weights. This moves continuous randomization to the analyzer. |
+| Measurable distinction | [Design](LocalExchange/sixarrows-protocol.md) and [simulations](LocalExchange/sixarrows-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound can fail with six axial inputs or a device that knows the preparation. The experiment has not been run.
+**Current limit.** No fixed finite analyzer menu determines the cost universally. This concerns an inferred displacement, with no evidence for a physical hidden arrow.
 
 ## Progress
 
@@ -1788,8 +1788,9 @@
 | [80J](LocalExchange/readturn.md) | How far must a projective reading move a hidden arrow? | A measured sign score forces a mean movement of at least 12.30 degrees for an ideal pair in the hemisphere model. A height square root attains it once but predicts 84.375 percent instead of 75 percent after a repeated check and a tilt. |
 | [80K](LocalExchange/mandatory.md) | Does a universal one-arrow update have to forget the old arrow? | A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°. |
 | [80L](LocalExchange/returncost.md) | Can one return probability measure the average change of the hidden arrow? | For a uniform pure input and an isolated arrow transition, the return failure rate is one quarter of the mean squared chord. The projective rate forces at least 52.71° mean displacement. |
-| [80M](#from-a-wave-to-a-detector-record) | Seek a replacement for continuous input randomization by changing the final analyzer distribution. | Next |
-| [80N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80M](LocalExchange/sixarrows.md) | Which finite lists of preparations determine the mean squared chord? | A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. |
+| [80N](#from-a-wave-to-a-detector-record) | Quantify how much knowledge of the input beyond the arrow is needed to evade the displacement test. | Next |
+| [80O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7226,7 +7227,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80L.** A symmetry of the joint distribution removes a full reconstruction. The conventional projective calculation is shorter.
 
-**Next assignment, 80M.** Seek a replacement for continuous input randomization by changing the final analyzer distribution.
+**Decision 1370, 1 January 2027.** [80M](LocalExchange/sixarrows.md) A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs. No fixed finite analyzer menu determines the cost universally. This concerns an inferred displacement, with no evidence for a physical hidden arrow.
+
+**Simplicity check after 80M.** Opposite preparations cancel the nonlinear part of the cosine weights. This moves continuous randomization to the analyzer.
+
+**Next assignment, 80N.** Quantify how much knowledge of the input beyond the arrow is needed to evade the displacement test.
 
 ## Define what light could minimize
 
@@ -10169,6 +10174,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[80K · A universal sign model must redraw its arrow](LocalExchange/mandatory.md)** A single arrow updated independently of the input label must be redrawn from the known cosine law to pass every pure preparation and later sign test. Its mean movement at a random first axis is 67.5°.
 
 **[80L · What one return rate fixes](LocalExchange/returncost.md)** For a uniform pure input and an isolated arrow transition, the return failure rate is one quarter of the mean squared chord. The projective rate forces at least 52.71° mean displacement.
+
+**[80M · Six preparations and a moving analyzer](LocalExchange/sixarrows.md)** A finite preparation menu determines the uniform-input chord cost for all isolated arrow transitions exactly when its antipodal pairs span three dimensions. A randomized last sign suffices for the six axial inputs.
 
 ## Decide what survives
 
