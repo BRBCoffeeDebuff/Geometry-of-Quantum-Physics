@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74S.** Screen whether one shared timer design can reproduce first labels and times for unequal divisions as well as half inputs. Quantify the least double rate, or find an explicit mechanism and identify what fixes one payment.
+**Current assignment — Note 74T.** Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample.
 
 ## Current assessment
 
@@ -239,14 +239,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74R |
+| Criterion | Assessment after 74S |
 |---|---|
-| Proof | [74R](LocalExchange/stopdelay.md) For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions. |
-| Simplicity | One linear inequality in two time bins and the double rate suffices. The no-message limit is the known three-bit anticorrelation bound. |
-| Measurable distinction | [Design](LocalExchange/stopdelay-protocol.md) and [simulations](LocalExchange/stopdelay-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74S](LocalExchange/unequalclock.md) A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. |
+| Simplicity | A classical cutoff reproduces the joint first record. Smooth mean behavior cannot identify a smooth device. |
+| Measurable distinction | [Design](LocalExchange/unequalclock-protocol.md) and [simulations](LocalExchange/unequalclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This requires partner-independent active inputs and no messages before commitment. It neither tests unrestricted locality nor derives a quantum unit.
+**Current limit.** Three equal inputs leave this plan silent on a third of launches. Neither the clock nor the action unit follows from the race.
 
 ## Progress
 
@@ -1521,8 +1521,9 @@
 | [74P](LocalExchange/stillcenter.md) | Can a short pulse put the branches in exactly the right order? | A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. |
 | [74Q](LocalExchange/turnclock.md) | Which records of a rotating threshold experiment can a fixed quantum meter reproduce? | The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes. |
 | [74R](LocalExchange/stopdelay.md) | How long can a stop message take before second records become unavoidable? | For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions. |
-| [74S](#from-a-wave-to-a-detector-record) | Screen whether one shared timer design can reproduce first labels and times for unequal divisions as well as half inputs. Quantify the least double rate, or find an explicit mechanism and identify what fixes one payment. | Next |
-| [74T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74S](LocalExchange/unequalclock.md) | Do the best three timers still work when the selected pair gets unequal shares? | A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. |
+| [74T](#from-a-wave-to-a-detector-record) | Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample. | Next |
+| [74U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6359,7 +6360,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74R.** One linear inequality in two time bins and the double rate suffices. The no-message limit is the known three-bit anticorrelation bound.
 
-**Next assignment, 74S.** Screen whether one shared timer design can reproduce first labels and times for unequal divisions as well as half inputs. Quantify the least double rate, or find an explicit mechanism and identify what fixes one payment.
+**Decision 1220, 1 January 2027.** [74S](LocalExchange/unequalclock.md) A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports. Three equal inputs leave this plan silent on a third of launches. Neither the clock nor the action unit follows from the race.
+
+**Simplicity check after 74S.** A classical cutoff reproduces the joint first record. Smooth mean behavior cannot identify a smooth device.
+
+**Next assignment, 74T.** Test whether the three local stations can cover every point of the input triangle with the same timing law. Find the exact delay limit for one permanent mark or a counterexample.
 
 ## Define what light could minimize
 
@@ -9002,6 +9007,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74Q · A rotation replaces the frequency encoder](LocalExchange/turnclock.md)** The first port and time admit a fixed quantum measurement for any two exposure schedules. From three modes onward the uniform simplex model requires identical schedules. Reading the triggering intensity fails even in two modes.
 
 **[74R · The cost of stopping the other reader](LocalExchange/stopdelay.md)** For a random active pair among three, the first-time distribution gives a sharp double-report floor with delayed inhibition. At half a gate the rotating model gives 44.63% doubles versus a best possible 20.63% under the restricted timer assumptions.
+
+**[74S · One plan for every pair and division](LocalExchange/unequalclock.md)** A shared cutoff reaches the exact worst double rate for all two-arm divisions. A uniform bound on the change of each timer forces extra marks or late reports.
 
 ## Decide what survives
 
