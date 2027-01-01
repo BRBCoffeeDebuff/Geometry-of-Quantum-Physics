@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78Q.** Use the magnitude of a counting error directly. Test how much coincidence information must survive and whether one private device then suffices.
+**Current assignment — Note 78R.** Replace ideal scalar rotations with actual common and private propagation delays for a finite pulse. Test finite windows, unequal spectra and missed gates.
 
 ## Current assessment
 
@@ -308,14 +308,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78P |
+| Criterion | Assessment after 78Q |
 |---|---|
-| Proof | [78P](LocalExchange/reroute.md) Across all 1,632 assignments to four receivers, the best one-private-phase ceiling on the probability of a sole supported report is 13/14. Concentrating mistakes in triples defeats the hoped-for 6/7. |
-| Simplicity | One signed count replaces separate cases. It also identifies the cost of reducing a whole pattern of errors to one bit. |
-| Measurable distinction | [Design](LocalExchange/reroute-protocol.md) and [simulations](LocalExchange/reroute-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78Q](LocalExchange/threecounts.md) Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. |
+| Simplicity | One signed sum and an ordinary count of mistakes replace the eight case distinctions. A photon still needs fewer assumptions for its predictions. |
+| Measurable distinction | [Design](LocalExchange/threecounts-protocol.md) and [simulations](LocalExchange/threecounts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proposed 2,048-launch test fails its power requirement. Phase-only equivalence and independent uniform rotations are still physical assumptions.
+**Current limit.** Independent angles and scalar phase changes across all visible modes must be justified. The result supplies no microscopic origin for a discrete action.
 
 ## Progress
 
@@ -1692,8 +1692,9 @@
 | [78N](LocalExchange/sharedclock.md) | Does a random source phase remove information carried by tiny output phase shifts? | An unknown common source phase permits an exact imitation of the seven photon records with arbitrarily small output phase changes. Independent uniform rotations restore the 6/7 bound. Finite grids can resonate with a local response. |
 | [78O](LocalExchange/twoplates.md) | How many private phase controls protect the seven-setting experiment? | With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency. |
 | [78P](LocalExchange/reroute.md) | Can rewiring four receivers reduce the number of private phase controls to one? | Across all 1,632 assignments to four receivers, the best one-private-phase ceiling on the probability of a sole supported report is 13/14. Concentrating mistakes in triples defeats the hoped-for 6/7. |
-| [78Q](#from-a-wave-to-a-detector-record) | Use the magnitude of a counting error directly. Test how much coincidence information must survive and whether one private device then suffices. | Next |
-| [78R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78Q](LocalExchange/threecounts.md) | Does the size of a counting mistake restore the test with just one private phase? | Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. |
+| [78R](#from-a-wave-to-a-detector-record) | Replace ideal scalar rotations with actual common and private propagation delays for a finite pulse. Test finite windows, unequal spectra and missed gates. | Next |
+| [78S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6938,7 +6939,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78P.** One signed count replaces separate cases. It also identifies the cost of reducing a whole pattern of errors to one bit.
 
-**Next assignment, 78Q.** Use the magnitude of a counting error directly. Test how much coincidence information must survive and whether one private device then suffices.
+**Decision 1322, 1 January 2027.** [78Q](LocalExchange/threecounts.md) Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. Independent angles and scalar phase changes across all visible modes must be justified. The result supplies no microscopic origin for a discrete action.
+
+**Simplicity check after 78Q.** One signed sum and an ordinary count of mistakes replace the eight case distinctions. A photon still needs fewer assumptions for its predictions.
+
+**Next assignment, 78R.** Replace ideal scalar rotations with actual common and private propagation delays for a finite pulse. Test finite windows, unequal spectra and missed gates.
 
 ## Define what light could minimize
 
@@ -9785,6 +9790,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78O · How much one private phase can do](LocalExchange/twoplates.md)** With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency.
 
 **[78P · How a triple report defeats a simple count](LocalExchange/reroute.md)** Across all 1,632 assignments to four receivers, the best one-private-phase ceiling on the probability of a sole supported report is 13/14. Concentrating mistakes in triples defeats the hoped-for 6/7.
+
+**[78Q · Count the extra reports](LocalExchange/threecounts.md)** Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test.
 
 ## Decide what survives
 
