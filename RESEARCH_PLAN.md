@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71K.** Screen how finite measurement time or bandwidth changes the chord optimum, and whether the coefficient can be tested at realistic precision.
+**Current assignment — Note 71L.** Screen whether a positive finite time and space comparison at one radius can eliminate every frequency alias and characterize the wave cone.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71J |
+| Criterion | Assessment after 71K |
 |---|---|
-| Proof | [71J](LocalExchange/ballprofile.md) Chord-length weights minimize transverse magnetic vacuum variance at fixed uniform response. Two such probes attain the leading three-eighths overlap coefficient at long range. |
-| Simplicity | A circle and a variance identity give a short construction in ordinary space. No conformal apparatus model is needed. |
-| Measurable distinction | [Design](LocalExchange/ballprofile-protocol.md) and [simulations](LocalExchange/ballprofile-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71K](LocalExchange/pointwindow.md) For source-free waves a compact center time window equals the chord-weighted spatial average at midtime. In Maxwell theory it minimizes magnetic noise among real linear probes in the double cone. |
+| Simplicity | Two projections of one ordinary integration ball explain the equality. The time record uses the full diameter crossing time. |
+| Measurable distinction | [Design](LocalExchange/pointwindow-protocol.md) and [simulations](LocalExchange/pointwindow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact sharp edge is idealized. Finite bandwidth and finite separation are different optimization problems.
+**Current limit.** The common response oscillates, so one passing match need not identify the wave law. Instrument back action is not derived.
 
 ## Progress
 
@@ -1391,8 +1391,9 @@
 | [71H](LocalExchange/betweenballs.md) | What is the invariant spacing for unequal meters? | A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. |
 | [71I](LocalExchange/realangle.md) | How much of the long-distance overlap can a real measurement attain? | The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii. |
 | [71J](LocalExchange/ballprofile.md) | What ordinary field probe approaches the three-eighths limit? | Chord-length weights minimize transverse magnetic vacuum variance at fixed uniform response. Two such probes attain the leading three-eighths overlap coefficient at long range. |
-| [71K](#from-a-wave-to-a-detector-record) | Screen how finite measurement time or bandwidth changes the chord optimum, and whether the coefficient can be tested at realistic precision. | Next |
-| [71L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71K](LocalExchange/pointwindow.md) | Can one stationary probe replace the whole weighted ball? | For source-free waves a compact center time window equals the chord-weighted spatial average at midtime. In Maxwell theory it minimizes magnetic noise among real linear probes in the double cone. |
+| [71L](#from-a-wave-to-a-detector-record) | Screen whether a positive finite time and space comparison at one radius can eliminate every frequency alias and characterize the wave cone. | Next |
+| [71M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5878,7 +5879,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71J.** A circle and a variance identity give a short construction in ordinary space. No conformal apparatus model is needed.
 
-**Next assignment, 71K.** Screen how finite measurement time or bandwidth changes the chord optimum, and whether the coefficient can be tested at realistic precision.
+**Decision 1134, 1 January 2027.** [71K](LocalExchange/pointwindow.md) For source-free waves a compact center time window equals the chord-weighted spatial average at midtime. In Maxwell theory it minimizes magnetic noise among real linear probes in the double cone. The common response oscillates, so one passing match need not identify the wave law. Instrument back action is not derived.
+
+**Simplicity check after 71K.** Two projections of one ordinary integration ball explain the equality. The time record uses the full diameter crossing time.
+
+**Next assignment, 71L.** Screen whether a positive finite time and space comparison at one radius can eliminate every frequency alias and characterize the wave cone.
 
 ## Define what light could minimize
 
@@ -8349,6 +8354,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71I · The three-eighths coefficient for real field packets](LocalExchange/realangle.md)** The normalized real Maxwell overlap has leading value three eighths times the squared conformal radius ratio. A parity estimate certifies the joint-table budget at 2.8 radii.
 
 **[71J · A chord gives the quietest ball average](LocalExchange/ballprofile.md)** Chord-length weights minimize transverse magnetic vacuum variance at fixed uniform response. Two such probes attain the leading three-eighths overlap coefficient at long range.
+
+**[71K · One time record for a whole ball](LocalExchange/pointwindow.md)** For source-free waves a compact center time window equals the chord-weighted spatial average at midtime. In Maxwell theory it minimizes magnetic noise among real linear probes in the double cone.
 
 ## Decide what survives
 
