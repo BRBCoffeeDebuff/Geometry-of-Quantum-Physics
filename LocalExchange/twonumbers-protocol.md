@@ -38,3 +38,16 @@ quantum discrimination coherent state multiple alphabet common phase absent perf
 coherence charge sectors phase reference "bounded" qubit reference multiple states quantum information discrimination coherent memory local operations superselection rules photon number resource gain exclusion
 "phase-covariant" "state exclusion" qubit coherent compression online Schmidt rank joint phase unknown discrimination reference frame sequential state exclusion
 ~~~
+
+## Further screen before constructing a two-sector operation
+
+On reduction to constant Fourier diagonals, the limiting rank-two split is already covered by [Girard et al., Proposition 13](https://arxiv.org/pdf/2003.14405#page=19), [published](https://doi.org/10.1007/s00220-022-04412-y). Every three-by-three complex correlation matrix can be decomposed into as many rank-one correlation matrices as its rank. Use this as prior work. The finite-power problem has *different* diagonals in the two sectors and a changing relative weight at each ending. Check both orientations and retain calculations with and without coherent recombination. The first numerical screen suggests testing a cut at three quarters and a direction around 0.63 radians on the 83A curve. These are exploratory choices. Seek an interval-certified case and a separate all-launch argument.
+
+~~~text
+"correlation matrices" "toroidal" 3x3 rank-two decomposition two unimodular vectors mixed unitary rank Schur channel
+complex rank 2 3x3 correlation matrices convex decomposition rank one toroidal Li Tam Girard Watrous exact length three
+memory qubit carries phase between two number sectors rank 2 random diagonal mixed unitary quantum information sequential compression covariant Schur correlation matrix state discrimination reference
+"quantum state exclusion" covariant instruments rank two "correlation matrices" storage number charge measurement phase quantum
+"rank-two" complex correlation matrices 3 extreme decomposition chord rank one vectors minimal convex combinations two correlation matrices arxiv
+quantum compression rank one two Kraus operators two sector superselection preserving phase information correlation matrices mixed unitary Schur multiplier photon number
+~~~
