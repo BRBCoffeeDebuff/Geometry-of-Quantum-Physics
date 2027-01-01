@@ -4,7 +4,13 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a detector borrow energy?](borrowing-energy.md)**
+**[New guide · What can two meters tell us?](comparing-two-meters.md)**
+
+Notes 76G–76I compare a [launch log](launchlog.md), [two receivers](latefork.md) and [two sides of a passive splitter](missinghalf.md).
+
+Notes 76J–76K bound [unobserved disagreement](samebins.md) and use a [reflection](reflectedbins.md) to predict two readings in sequence.
+
+**[Previous guide · Can a detector borrow energy?](borrowing-energy.md)**
 
 Notes 76A–76B test [time information](phasedates.md) and [scale calibration](tworulers.md) with a shared readout.
 
@@ -259,6 +265,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 76L** · Find the exact range of repetition away from the maximum. Determine which aspects require the positive square-root update.
 
 ## Replay
+
+**1 January 2027 check through 76K.** From the [76F guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aff0378f613b477b8ac46b18eb63db741b65d9ed) through [76K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a3093da4ce98e3a22500add056d8208c6eb1dbcf), isolated replays of five programs reproduced 22 tables and five figures byte for byte. Together with previous passes this covers 1,722 tables and 427 figures at this directory level. [Guide](comparing-two-meters.md) · [Whole pulses](latefork-data.csv) · [Histograms](samebins-data.csv) · [Sequence](reflectedbins-trials.csv).
 
 **1 January 2027 check through 76F.** From the [75Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/55d123d1eb64f32297a6143b5b1cc8a54f444cf7) through [76F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66e620220958698f47735bc5898fcc1cb2ca1b47), isolated replays of six programs reproduced 21 tables and six figures byte for byte. Together with previous passes this covers 1,700 tables and 422 figures at this directory level. [Guide](borrowing-energy.md) · [Borrowing](borrowed-trials.csv) · [Source](trainlaw-trials.csv) · [Mixtures](bandspread-data.csv).
 

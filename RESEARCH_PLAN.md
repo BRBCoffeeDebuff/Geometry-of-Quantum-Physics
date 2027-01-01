@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 76F | What would advance the explanation |
+| Link in the argument | What survived through 76K | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -47,13 +47,16 @@
 | Autonomous clocks | [Any finite visible list](LocalExchange/finiteclock.md) can be reproduced exactly with enough frequencies. [Two unequal intervals](LocalExchange/threeflags.md) have a sharp minimum cost for perfect arm transfer and return. | Account for the external controls. Distinguish generator spread from a single transfer of action. |
 | Deposit and frequency | [One mark](LocalExchange/sameflag.md) permits different amounts. The [distance between histories](LocalExchange/fractionalspread.md) can require a spread in energy divided by nominal frequency. | Check the [spectral response](LocalExchange/spectralmatch.md) without assuming perfect timing or complete absorption. |
 | Repeated writes | [Reused storage](LocalExchange/borrowed.md) limits the time before a negative correlation is required. [Two fitted scales](LocalExchange/tworulers.md) can agree on discrete delays. | Characterize the source and the energy balance independently. Determine how much hidden replenishment a real experiment could exclude. |
+| Two ways to compare measurements | [Two energy readings](LocalExchange/latefork.md) can expose a preexisting error. [One interference maximum](LocalExchange/reflectedbins.md) can force a reflection and predict a sequence. | Establish when a physical labelling operation has the required update. Explain the energy scale and irreversible record separately. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 76F.** Keep the [finite-store bound](LocalExchange/borrowed.md). An [unchanged auxiliary](LocalExchange/samebath.md) need not imply a fixed deposit, but the [total over many independent pulses](LocalExchange/trainlaw.md) can constrain variability in the source. A hidden preparation change defeats the [two mixtures](LocalExchange/bandspread.md). Look next at a single randomized source log.
+**Decision after 76K.** Keep the [delayed switch](LocalExchange/latefork.md) as a calibration test. [Equal probabilities](LocalExchange/samebins.md) leave phase information open. For positive square-root operations the [largest coherent discrepancy](LocalExchange/reflectedbins.md) fixes an entire table of later transitions. Test the update and phase assumptions separately.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
 
 [Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.
 

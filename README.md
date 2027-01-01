@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One interference reading predicts a sequence](LocalExchange/reflectedbins.md) At maximum disagreement two positive square-root measurements with at least three labels reduce to reflected bases on the occupied branches. For three labels they repeat with probability 1/9. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can two meters tell us?](LocalExchange/comparing-two-meters.md) [One interference maximum](LocalExchange/reflectedbins.md) predicts a one-in-nine repeat rate under a specified update. A hidden phase gives the same maximum with perfect repetition.
+
 [Can a detector borrow energy?](LocalExchange/borrowing-energy.md) An auxiliary can return to the [same state](LocalExchange/samebath.md) while local deposits vary. [Trains of pulses](LocalExchange/borrowed.md) expose a limit on how long a finite store can hide the change.
 
 [What does a detector mark tell us?](LocalExchange/what-the-mark-keeps.md) [Two similar flashes](LocalExchange/fractionalspread.md) cannot always leave distinct sharp amounts. [Three filtered preparations](LocalExchange/spectralmatch.md) test the energy associated with the frequencies inside a pulse.
