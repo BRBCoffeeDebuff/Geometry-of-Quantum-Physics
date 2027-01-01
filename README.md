@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Two pulses at the same meter](LocalExchange/replaybeam.md) A monotone meter cannot favor the ordinary pulse over a replay with at least as large a plus share. A 512-pair design separates the stated rates under a .005 systematic allowance. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
+
 [Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.
 
 [Who knows the angle?](LocalExchange/who-knows-the-angle.md) [Two receiver models](LocalExchange/justtheshares.md) have identical angular rates but spend different amounts moving action.

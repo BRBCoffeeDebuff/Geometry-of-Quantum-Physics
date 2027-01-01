@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 79L | What would advance the explanation |
+| Link in the argument | What survived through 79O | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -72,13 +72,16 @@
 | From rates to single answers | [Several rules](LocalExchange/hiddenplans.md) give every angular frequency. [Moving action](LocalExchange/movetheanswer.md) and fitting an affine law select different rules. | Determine the cost with the actual input polarization. Explain the exclusive record and the size of each deposit. |
 | Who knows the setting | [A receiver using just two intensities](LocalExchange/justtheshares.md) loses the leading saving from a small tilt. A flag from the source attains its sharp limit. | Remove the flag and derive a response law from physical constraints. |
 | Independent detector noise | [One fixed response](LocalExchange/independent-noise.md) works with a fluctuating source. In the stated regular class countably many independent pairs fit every angle. | Derive any physical matching principle or bound the visible polarization with finite accuracy. |
+| Testing the same detector | [Two angular averages](LocalExchange/thirdgap.md) forbid a whole interval of mean alignments. [A replay](LocalExchange/replaybeam.md) probes the meter directly. | Find a simpler test that keeps the same source and meter. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 79L.** [Independent draws](LocalExchange/oneknob.md) remove a source message. The [edge restriction](LocalExchange/tiltedge.md) and [classification](LocalExchange/switchdegrees.md) expose precise coordination of the two distributions. Keep the direct calibration comparison and seek a result robust to unknown edge behavior.
+**Decision after 79O.** [Two meter tests](LocalExchange/which-pulse-was-sent.md) bound what a single intensity response can hide. Retain the angular test for sealed receivers and label direct replay as additional access. Neither result derives a fixed action or improves the usual polarization formula.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
 
 [Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.
 

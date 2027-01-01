@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Two tests of one meter](LocalExchange/which-pulse-was-sent.md) explains why [two averages](LocalExchange/thirdgap.md) exclude 80% alignment, how [one more term](LocalExchange/fifthcheck.md) improves precision and what [a much shorter comparison](LocalExchange/replaybeam.md) assumes.
+
 [Can one meter always use the same rule?](LocalExchange/independent-noise.md) [A direct 70/30 feed](LocalExchange/oneknob.md) separates two receivers that agree at every ordinary analyzer angle.
 
 [Who knows the angle?](LocalExchange/who-knows-the-angle.md) [Two receiver models](LocalExchange/justtheshares.md) have identical angular rates but spend different amounts moving action.
