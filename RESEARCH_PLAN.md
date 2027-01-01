@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78O.** Find the fewest independently rotated outputs needed to restore the parity bound and test whether fewer suffice when the full record is used.
+**Current assignment — Note 78P.** Try rewiring the seven bases so one private phase suffices for the plain sole-report bound. Check physical and mathematical minimality separately.
 
 ## Current assessment
 
@@ -305,14 +305,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78N |
+| Criterion | Assessment after 78O |
 |---|---|
-| Proof | [78N](LocalExchange/sharedclock.md) An unknown common source phase permits an exact imitation of the seven photon records with arbitrarily small output phase changes. Independent uniform rotations restore the 6/7 bound. Finite grids can resonate with a local response. |
-| Simplicity | Sharing a quarter-turn, sharing a clock and knowing the source phase are separate resources. The classical imitation costs more assumptions than the projection rule. |
-| Measurable distinction | [Design](LocalExchange/sharedclock-protocol.md) and [simulations](LocalExchange/sharedclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78O](LocalExchange/twoplates.md) With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency. |
+| Simplicity | A short chain of required and forbidden reports explains the B comparison. A single label matters even when only one detector fired. |
+| Measurable distinction | [Design](LocalExchange/twoplates-protocol.md) and [simulations](LocalExchange/twoplates-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A bound on the number of firing intervals is an extra physical premise for the finite-grid guarantee.
+**Current limit.** This uses fresh conditional phase uniformity and identical repeated optical rows up to scalar phase. The lower constructions permit real changes to the incident direction.
 
 ## Progress
 
@@ -1687,8 +1687,9 @@
 | [78L](LocalExchange/finiteball.md) | Can a finite optical controller handle receivers with a convex region of silence? | For convex local silence, a finite private controller retains a 2.10 percentage point separation after the specified allowances. Few switches on each axis alone fail under pointwise calibration error. |
 | [78M](LocalExchange/unsafeport.md) | Can the actual labels protect the comparison if some repeated inputs are untrustworthy? | One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record. |
 | [78N](LocalExchange/sharedclock.md) | Does a random source phase remove information carried by tiny output phase shifts? | An unknown common source phase permits an exact imitation of the seven photon records with arbitrarily small output phase changes. Independent uniform rotations restore the 6/7 bound. Finite grids can resonate with a local response. |
-| [78O](#from-a-wave-to-a-detector-record) | Find the fewest independently rotated outputs needed to restore the parity bound and test whether fewer suffice when the full record is used. | Next |
-| [78P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78O](LocalExchange/twoplates.md) | How many private phase controls protect the seven-setting experiment? | With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency. |
+| [78P](#from-a-wave-to-a-detector-record) | Try rewiring the seven bases so one private phase suffices for the plain sole-report bound. Check physical and mathematical minimality separately. | Next |
+| [78Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6925,7 +6926,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78N.** Sharing a quarter-turn, sharing a clock and knowing the source phase are separate resources. The classical imitation costs more assumptions than the projection rule.
 
-**Next assignment, 78O.** Find the fewest independently rotated outputs needed to restore the parity bound and test whether fewer suffice when the full record is used.
+**Decision 1320, 1 January 2027.** [78O](LocalExchange/twoplates.md) With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency. This uses fresh conditional phase uniformity and identical repeated optical rows up to scalar phase. The lower constructions permit real changes to the incident direction.
+
+**Simplicity check after 78O.** A short chain of required and forbidden reports explains the B comparison. A single label matters even when only one detector fired.
+
+**Next assignment, 78P.** Try rewiring the seven bases so one private phase suffices for the plain sole-report bound. Check physical and mathematical minimality separately.
 
 ## Define what light could minimize
 
@@ -9768,6 +9773,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78M · Which repeated answer can we lose?](LocalExchange/unsafeport.md)** One fixed unreliable quarter-weight path raises the exact imitable efficiency to 12/13. A moving exception or a single half-weight path can hide the entire ideal record.
 
 **[78N · One random angle can coordinate four receivers](LocalExchange/sharedclock.md)** An unknown common source phase permits an exact imitation of the seven photon records with arbitrarily small output phase changes. Independent uniform rotations restore the 6/7 bound. Finite grids can resonate with a local response.
+
+**[78O · How much one private phase can do](LocalExchange/twoplates.md)** With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency.
 
 ## Decide what survives
 
