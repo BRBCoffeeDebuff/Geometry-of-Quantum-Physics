@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can a meter undo a turn of light?](a-turn-and-a-reading.md)**
+**[New guide · What two uses of a meter can reveal](what-two-uses-reveal.md)**
+
+Notes 72A–72I test a clock and a local detector. [Resolution](blurclock.md) · [A failed domain assumption](largerscale.md) · [Extra packets](spectator.md) · [Two signs](twosigns.md) · [Four settings](onedial.md)
+
+**[Previous guide · Can a meter undo a turn of light?](a-turn-and-a-reading.md)**
 
 Notes 71Q–71Z compare a turn of phase with energy. [Backgrounds](workzero.md) · [Two pushes](workdrive.md) · [Parts of a pulse](subsets.md) · [A false zero](quietoperator.md) · [Error guarantee](binerror.md) · [The half-turn](delaycheck.md)
 
@@ -167,6 +171,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72J** · Screen whether the product test can be expressed as an interference experiment with calibrated coherent access to the effects and no sharp scale readout.
 
 ## Replay
+
+**1 January 2027 check through 72I.** From the [71Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b6667373e388ea0d42a43b2139d342b033d92602) through [72I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/95d7f3d0b2085299c8dac83ff8ac5a07452a746b), an isolated replay of the nine new programs together reproduced 35 tables and nine figures byte for byte. Together with previous passes this covers 1,188 tables and 321 figures. The [guide](what-two-uses-reveal.md) separates measured rates, mathematical products and the energy comparison.
 
 **1 January 2027 check through 71Z.** From the [71P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4236d374567ec2ca7539450fae0fc732e9c1ce9c) through [71Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/dcb79b741f26acba8312a7181112f3b1a9706f02), an isolated replay of the ten new programs together reproduced 35 tables and ten figures byte for byte. Together with previous passes this covers 1,153 tables and 312 figures. The [guide](a-turn-and-a-reading.md) explains what a timed comparison can test and where the action calibration enters.
 

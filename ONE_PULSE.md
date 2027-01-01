@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What two uses of a meter can reveal](LocalExchange/what-two-uses-reveal.md) A detector can pass a test once and fail when the model combines two operations. [Studies and replay](LocalExchange/README.md).
+
 [Can a meter undo a turn of light?](LocalExchange/a-turn-and-a-reading.md) A half-turn checks two energy labels. A whole turn can make every answer look right. [Studies and replay](LocalExchange/README.md).
 
 [Two rulers can stretch together](LocalExchange/two-rulers.md) Can energy exchange explain one universal action? A shared fluctuation survives the mixer. The answer from energy noise depends on what the instrument subtracts. [Studies and replay](LocalExchange/README.md).
