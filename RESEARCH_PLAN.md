@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 78O | What would advance the explanation |
+| Link in the argument | What survived through 78Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -64,13 +64,16 @@
 | Can replies be fixed in advance? | [Independent probabilistic receivers and repeated paths](LocalExchange/seven-ways-to-ask.md) give two conditional limits. Uniform loss permits an exact imitation in the second test. | Establish whether a repeated input can be protected from context leakage, including phase and timing. |
 | What the receiver sees | [Three ways to protect a repeated path](LocalExchange/what-the-receiver-sees.md) isolate the effects of loss, path identity and control leakage. | Identify an independently checkable limit on response resolution. |
 | Who shares a clock | [A private phase at B](LocalExchange/twoplates.md) limits imitation of the full law to 8/9 efficiency. [Finite controls](LocalExchange/finiteball.md) require other response assumptions. | Establish the independence and full waveform identity needed by the test. |
+| Time and coincidence records | [One extra unit for a triple](LocalExchange/how-many-extra-reports.md) recovers a sharp comparison with one private angle. | Test whether random propagation times work for finite pulses observed in fixed gates. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 78O.** [A common unknown angle](LocalExchange/sharedclock.md) can coordinate all seven records. [One independent receiver phase](LocalExchange/twoplates.md) limits the imitation if the label is retained. Its optical premises still require verification.
+**Decision after 78Q.** [Every rewiring with only one private phase](LocalExchange/reroute.md) is vulnerable to occasional triple reports or worse. [Counting the excess](LocalExchange/threecounts.md) restores the 6/7 efficiency limit in a selected wiring.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When one bad launch hides two mistakes](LocalExchange/how-many-extra-reports.md) [Counting bad launches](LocalExchange/reroute.md) loses a factor of two. [Keeping the number of extra reports](LocalExchange/threecounts.md) restores the conditional bound.
 
 [Who shares the clock?](LocalExchange/a-clock-without-a-time.md) A [common unknown angle](LocalExchange/sharedclock.md) can coordinate replies. [One private phase](LocalExchange/twoplates.md) exposes the wrong labels under explicit assumptions.
 

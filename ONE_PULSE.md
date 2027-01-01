@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When one bad launch hides two mistakes](LocalExchange/how-many-extra-reports.md) [Counting bad launches](LocalExchange/reroute.md) loses a factor of two. [Keeping the number of extra reports](LocalExchange/threecounts.md) restores the conditional bound.
+
 [Who shares the clock?](LocalExchange/a-clock-without-a-time.md) A [common unknown angle](LocalExchange/sharedclock.md) can coordinate replies. [One private phase](LocalExchange/twoplates.md) exposes the wrong labels under explicit assumptions.
 
 [What can a receiver learn from a tiny error?](LocalExchange/what-the-receiver-sees.md) Two passive designs fail. [Independent optical variations](LocalExchange/privaterows.md) retain a conditional separation under explicit assumptions.

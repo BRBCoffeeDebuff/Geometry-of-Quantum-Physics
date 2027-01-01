@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Count the extra reports](LocalExchange/threecounts.md) Give a triple report two error units. With a single private phase in the new wiring the exact full-record imitation threshold is 6/7 efficiency. Reducing the cost at any relevant setting can weaken the test. [Limits and next step](LocalExchange/README.md#research-record)
 
+[When one bad launch hides two mistakes](LocalExchange/how-many-extra-reports.md) [Counting bad launches](LocalExchange/reroute.md) loses a factor of two. [Keeping the number of extra reports](LocalExchange/threecounts.md) restores the conditional bound.
+
 [Who shares the clock?](LocalExchange/a-clock-without-a-time.md) A [common unknown angle](LocalExchange/sharedclock.md) can coordinate replies. [One private phase](LocalExchange/twoplates.md) exposes the wrong labels under explicit assumptions.
 
 [What can a receiver learn from a tiny error?](LocalExchange/what-the-receiver-sees.md) Two passive designs fail. [Independent optical variations](LocalExchange/privaterows.md) retain a conditional separation under explicit assumptions.
