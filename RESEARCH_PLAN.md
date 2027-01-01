@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73J.** Screen how much the receiver inference survives if the state left at separation is a known thermal mixture or a degenerate ground space. Find a test that separates unobservable reset costs from recoverable phase.
+**Current assignment — Note 73K.** Screen how to bound the best possible decoding of the retained memory from observable outgoing data, without fixing the inverse. Test what an inaccessible initial purification can hide.
 
 ## Current assessment
 
@@ -221,14 +221,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73I |
+| Criterion | Assessment after 73J |
 |---|---|
-| Proof | [73I](LocalExchange/earlyreturn.md) At separation, 90% occupation of one known state on the entire outgoing side guarantees at least 81% Bell return for an isolated memory. If the later meter accepts 93%, both tests pass on at least 74.7% of launches. |
-| Simplicity | The inverse can run immediately. One measurement of the early field and the remaining emitter removes the delay model. |
-| Measurable distinction | [Design](LocalExchange/earlyreturn-protocol.md) and [simulations](LocalExchange/earlyreturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73J](LocalExchange/threeblanks.md) Two devices with identical forward actions can return an entangled pair on 55.61% or 91.5% of launches in the same thermal example. Three independent label readings give a sharp lower guarantee under diagonal meter and replacement rules. |
+| Simplicity | The test replaces pure-state preparation with independent population measurements. It separates the chosen reversal from the information in the memory. |
+| Measurable distinction | [Design](LocalExchange/threeblanks-protocol.md) and [simulations](LocalExchange/threeblanks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The experiment needs access to the complete outgoing side at separation. Its later drive can change the final vacuum probability freely.
+**Current limit.** A degenerate energy alone may hide distinct states. Actual work is unbounded from above by the records alone.
 
 ## Progress
 
@@ -1468,8 +1468,9 @@
 | [73G](LocalExchange/movinggate.md) | Can one short observation certify the whole outgoing vacuum for the reversal test? | An independently chosen quarter of a complete recording at 80% efficiency detects a nonempty field with probability at least 20%. No finite expected listening time gives a uniform guarantee against unrestricted delays. |
 | [73H](LocalExchange/lastarrival.md) | Can independently bounded mean delay replace a hard last arrival, and can we certify the bound? | Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone. |
 | [73I](LocalExchange/earlyreturn.md) | Can a finite observation of the light and the emitter replace every assumption about late arrivals? | At separation, 90% occupation of one known state on the entire outgoing side guarantees at least 81% Bell return for an isolated memory. If the later meter accepts 93%, both tests pass on at least 74.7% of launches. |
-| [73J](#from-a-wave-to-a-detector-record) | Screen how much the receiver inference survives if the state left at separation is a known thermal mixture or a degenerate ground space. Find a test that separates unobservable reset costs from recoverable phase. | Next |
-| [73K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73J](LocalExchange/threeblanks.md) | If several states look empty, what can the inverse still recover? | Two devices with identical forward actions can return an entangled pair on 55.61% or 91.5% of launches in the same thermal example. Three independent label readings give a sharp lower guarantee under diagonal meter and replacement rules. |
+| [73K](#from-a-wave-to-a-detector-record) | Screen how to bound the best possible decoding of the retained memory from observable outgoing data, without fixing the inverse. Test what an inaccessible initial purification can hide. | Next |
+| [73L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6166,7 +6167,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73I.** The inverse can run immediately. One measurement of the early field and the remaining emitter removes the delay model.
 
-**Next assignment, 73J.** Screen how much the receiver inference survives if the state left at separation is a known thermal mixture or a degenerate ground space. Find a test that separates unobservable reset costs from recoverable phase.
+**Decision 1185, 1 January 2027.** [73J](LocalExchange/threeblanks.md) Two devices with identical forward actions can return an entangled pair on 55.61% or 91.5% of launches in the same thermal example. Three independent label readings give a sharp lower guarantee under diagonal meter and replacement rules. A degenerate energy alone may hide distinct states. Actual work is unbounded from above by the records alone.
+
+**Simplicity check after 73J.** The test replaces pure-state preparation with independent population measurements. It separates the chosen reversal from the information in the memory.
+
+**Next assignment, 73K.** Screen how to bound the best possible decoding of the retained memory from observable outgoing data, without fixing the inverse. Test what an inaccessible initial purification can hide.
 
 ## Define what light could minimize
 
@@ -8739,6 +8744,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73H · When to stop listening for a delayed pulse](LocalExchange/lastarrival.md)** Under a bound on total delay per launch, the known continuous General Lotto strategy optimizes the worst chance of seeing a nonempty pulse. Rare late photons defeat calibration of the bound from finite timing samples alone.
 
 **[73I · Reverse the memory before the meter answers](LocalExchange/earlyreturn.md)** At separation, 90% occupation of one known state on the entire outgoing side guarantees at least 81% Bell return for an isolated memory. If the later meter accepts 93%, both tests pass on at least 74.7% of launches.
+
+**[73J · Three independent readings of a mixed blank](LocalExchange/threeblanks.md)** Two devices with identical forward actions can return an entangled pair on 55.61% or 91.5% of launches in the same thermal example. Three independent label readings give a sharp lower guarantee under diagonal meter and replacement rules.
 
 ## Decide what survives
 
