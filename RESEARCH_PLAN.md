@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77I.** Screen whether reading one of two ports or their sum on each launch can isolate joint sharing without knowing the center or hidden winner.
+**Current assignment — Note 77J.** Test whether the one-meter comparison can survive a calibrated nonlinear response or a drifting reference, and compare its cost with direct two-port readings.
 
 ## Current assessment
 
@@ -275,14 +275,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77H |
+| Criterion | Assessment after 77I |
 |---|---|
-| Proof | [77H](LocalExchange/halfarray.md) When total action is one, a uniform group as close to half the array as possible is optimal for two scores. With nine cells, a 75% cap guarantees a mean quadratic score of at least 5/12. |
-| Simplicity | Counting separated pairs gives the stronger and simpler guarantee at a known total. |
-| Measurable distinction | [Design](LocalExchange/halfarray-protocol.md) and [simulations](LocalExchange/halfarray-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77I](LocalExchange/singlemeter.md) A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32. |
+| Simplicity | One calibrated meter replaces simultaneous two-port readout for an ensemble test. A pair of explicit hard distributions proves the mean guarantee is optimal. |
+| Measurable distinction | [Design](LocalExchange/singlemeter-protocol.md) and [simulations](LocalExchange/singlemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A split between the center and a single output can mimic two-detector sharing.
+**Current limit.** Identical three histograms can hide different joint threshold rates. The apparatus must measure preexisting additive action.
 
 ## Progress
 
@@ -1625,8 +1625,9 @@
 | [77F](LocalExchange/threescores.md) | Can continuous energy readings reveal a common increment without assuming photons? | If a balanced mixer preserves summed distributions of independent readings, three bounded scores of one quadrature pair can force a common Poisson step across all input phases. Deterministic drift is a distinct limiting case. |
 | [77G](LocalExchange/randomgroup.md) | Can one random group expose fractional deposits in a finite array? | One uniformly sized random group gives a bound on two kinds of fractional error for any finite array. Exactly half the cells can hide two units spread evenly. |
 | [77H](LocalExchange/halfarray.md) | For one unit of action, which group best exposes a split? | When total action is one, a uniform group as close to half the array as possible is optimal for two scores. With nine cells, a 75% cap guarantees a mean quadratic score of at least 5/12. |
-| [77I](#from-a-wave-to-a-detector-record) | Screen whether reading one of two ports or their sum on each launch can isolate joint sharing without knowing the center or hidden winner. | Next |
-| [77J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77I](LocalExchange/singlemeter.md) | Can one meter separate joint deposits from action left at the center? | A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32. |
+| [77J](#from-a-wave-to-a-detector-record) | Test whether the one-meter comparison can survive a calibrated nonlinear response or a drifting reference, and compare its cost with direct two-port readings. | Next |
+| [77K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6735,7 +6736,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77H.** Counting separated pairs gives the stronger and simpler guarantee at a known total.
 
-**Next assignment, 77I.** Screen whether reading one of two ports or their sum on each launch can isolate joint sharing without knowing the center or hidden winner.
+**Decision 1288, 1 January 2027.** [77I](LocalExchange/singlemeter.md) A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32. Identical three histograms can hide different joint threshold rates. The apparatus must measure preexisting additive action.
+
+**Simplicity check after 77I.** One calibrated meter replaces simultaneous two-port readout for an ensemble test. A pair of explicit hard distributions proves the mean guarantee is optimal.
+
+**Next assignment, 77J.** Test whether the one-meter comparison can survive a calibrated nonlinear response or a drifting reference, and compare its cost with direct two-port readings.
 
 ## Define what light could minimize
 
@@ -9514,6 +9519,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77G · How much of the array should we read?](LocalExchange/randomgroup.md)** One uniformly sized random group gives a bound on two kinds of fractional error for any finite array. Exactly half the cells can hide two units spread evenly.
 
 **[77H · For a single unit, half the cells are enough](LocalExchange/halfarray.md)** When total action is one, a uniform group as close to half the array as possible is optimal for two scores. With nine cells, a 75% cap guarantees a mean quadratic score of at least 5/12.
+
+**[77I · Can one meter detect a genuine split?](LocalExchange/singlemeter.md)** A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32.
 
 ## Decide what survives
 

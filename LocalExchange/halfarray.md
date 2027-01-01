@@ -50,7 +50,7 @@ This covers $S_k$ as follows. Its largest value at fixed $m$ is at $\delta=1/4$ 
 
 ## Return to the original sweep
 
-Treat the center and the two detector amounts at the turn as three sites. The [70/30 model's certified subset](../PhaseRouting/FollowUp/certified.csv) has both detector fractions between .20 and .75, so the center is at most .60. Its probability is at least $3853/8192$ at $T=32$ and one at $T=8$. A uniformly chosen **one** of the three locations therefore has mean quadratic score at least $3853/16384=.23517\ldots$ at 32 and .5 at 8. All other contributions are nonnegative. This reuses the earlier enclosure without assigning the hidden winner.
+Treat the center and the two detector amounts at the turn as three sites. The [70/30 model's certified subset](../PhaseRouting/FollowUp/certified.csv) has both detector fractions between .20 and .75, so the center is at most .60. Its probability is at least $3853/8192$ at $T=32$ and one at $T=8$. A uniformly chosen **one** of the three locations therefore has mean quadratic score at least $3853/16384=.235168\ldots$ at 32 and .5 at 8. All other contributions are nonnegative. This reuses the earlier enclosure without assigning the hidden winner.
 
 Conversely, the center and just **one** detector could share the signal, producing a large score. This cannot certify joint deposits at both detectors. A center-only failure and complete transfer to the wrong port both score zero. The next test must isolate the specific pair.
 
