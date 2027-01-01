@@ -34,7 +34,7 @@ For each construction, passing its full mathematical test is equivalent to a pre
 
 ![A noisy reading and the growing cost of inferring two signs near zero](onedial.png)
 
-**What fails in the lab picture?** A list of answers to four settings gives four probabilities. To learn the indicated product one must also control how amplitudes are retained between operations. An incoherent record can erase the relevant phase. The next [assignment](../RESEARCH_PLAN.md) asks what a coherent comparison would cost.
+**What fails in the lab picture?** A list of answers to four settings gives four probabilities. To learn the indicated product one must also control how amplitudes are retained between operations. An incoherent record can erase the relevant phase. [Running the apparatus backward](undo.md) gives a comparison if the laboratory controls all of those amplitudes. The .07086 in the calculation becomes a signed difference of only 5.94 per million in one programmed example. Two million simulated trials in each arm gave an inconclusive answer. The price of checking the product is high, even with the proposed reversible apparatus.
 
 ## What can the clock tell us?
 

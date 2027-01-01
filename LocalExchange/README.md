@@ -6,7 +6,7 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · What two uses of a meter can reveal](what-two-uses-reveal.md)**
 
-Notes 72A–72I test a clock and a local detector. [Resolution](blurclock.md) · [A failed domain assumption](largerscale.md) · [Extra packets](spectator.md) · [Two signs](twosigns.md) · [Four settings](onedial.md)
+Notes 72A–72J test a clock and a local detector. [Resolution](blurclock.md) · [A failed domain assumption](largerscale.md) · [Extra packets](spectator.md) · [Two signs](twosigns.md) · [Four settings](onedial.md) · [Running backward](undo.md)
 
 **[Previous guide · Can a meter undo a turn of light?](a-turn-and-a-reading.md)**
 
@@ -171,6 +171,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 72K** · Screen whether another choice of normalized polynomial input can increase the count contrast without requiring more control of the hidden gain.
 
 ## Replay
+
+**1 January 2027 check through 72J.** An isolated replay of the [reversible meter](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4a667a65108b4498b317f92fa0b16aa6a84ca5b4) from the [previous guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2a73f55688bf1e10af76f674f0575acd82bfad51) reproduced five additional tables and one figure byte for byte. Cumulative coverage is 1,193 tables and 322 figures. The small simulated run was inconclusive. [Count design and controls](undo.md).
 
 **1 January 2027 check through 72I.** From the [71Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b6667373e388ea0d42a43b2139d342b033d92602) through [72I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/95d7f3d0b2085299c8dac83ff8ac5a07452a746b), an isolated replay of the nine new programs together reproduced 35 tables and nine figures byte for byte. Together with previous passes this covers 1,188 tables and 321 figures. The [guide](what-two-uses-reveal.md) separates measured rates, mathematical products and the energy comparison.
 
