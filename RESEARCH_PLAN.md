@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76N.** Determine the energy coherence needed for the late reflection score when the first labels correspond to different stored energies.
+**Current assignment — Note 76O.** Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation.
 
 ## Current assessment
 
@@ -260,14 +260,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76M |
+| Criterion | Assessment after 76N |
 |---|---|
-| Proof | [76M](LocalExchange/latemirror.md) At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time. |
-| Simplicity | One late choice drops the assumption of a particular measurement update. A known angle inequality suffices. |
-| Measurable distinction | [Design](LocalExchange/latemirror-protocol.md) and [simulations](LocalExchange/latemirror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76N](LocalExchange/endcoherence.md) A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
+| Simplicity | Two symmetric combinations give the exact bound, including mixed states, without calibrating adjacent coherences. |
+| Measurable distinction | [Design](LocalExchange/endcoherence-protocol.md) and [simulations](LocalExchange/endcoherence-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The registers must be controllable and isolated at readout. The last label can be deterministic.
+**Current limit.** A readout that touches the supply invalidates the inference to local energy coherence.
 
 ## Progress
 
@@ -1589,8 +1589,9 @@
 | [76K](LocalExchange/reflectedbins.md) | Can one interference reading predict what two measurements in sequence will do? | At maximum disagreement two positive square-root measurements with at least three labels reduce to reflected bases on the occupied branches. For three labels they repeat with probability 1/9. |
 | [76L](LocalExchange/repeatrange.md) | Exactly how much repetition is compatible with a fringe? | Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable. |
 | [76M](LocalExchange/latemirror.md) | What can a late change of basis on a stored label tell us? | At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time. |
-| [76N](#from-a-wave-to-a-detector-record) | Determine the energy coherence needed for the late reflection score when the first labels correspond to different stored energies. | Next |
-| [76O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76N](LocalExchange/endcoherence.md) | Can a middle reading reveal coherence between the two outer energies? | A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
+| [76O](#from-a-wave-to-a-detector-record) | Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation. | Next |
+| [76P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6615,7 +6616,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76M.** One late choice drops the assumption of a particular measurement update. A known angle inequality suffices.
 
-**Next assignment, 76N.** Determine the energy coherence needed for the late reflection score when the first labels correspond to different stored energies.
+**Decision 1267, 1 January 2027.** [76N](LocalExchange/endcoherence.md) A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. A readout that touches the supply invalidates the inference to local energy coherence.
+
+**Simplicity check after 76N.** Two symmetric combinations give the exact bound, including mixed states, without calibrating adjacent coherences.
+
+**Next assignment, 76O.** Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation.
 
 ## Define what light could minimize
 
@@ -9352,6 +9357,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76L · The exact range of repeated labels](LocalExchange/repeatrange.md)** Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable.
 
 **[76M · Rotate the first memory after both writes](LocalExchange/latemirror.md)** At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time.
+
+**[76N · One middle reading tests the outer energy gap](LocalExchange/endcoherence.md)** A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy.
 
 ## Decide what survives
 
