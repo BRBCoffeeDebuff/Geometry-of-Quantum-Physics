@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71T.** Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling.
+**Current assignment — Note 71U.** Screen a bounded one-meter test using blank, single and double current dose with a common additive background. Compare with established optical silence and mixed-Poisson tests.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71S |
+| Criterion | Assessment after 71T |
 |---|---|
-| Proof | [71S](LocalExchange/twokicks.md) For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. |
-| Simplicity | A moving wedge supplies the generator geometrically. The same comparison is shorter in oscillator coordinates. |
-| Measurable distinction | [Design](LocalExchange/twokicks-protocol.md) and [simulations](LocalExchange/twokicks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71T](LocalExchange/workdrive.md) A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm. |
+| Simplicity | The arbitrary pulse shape drops out by separating the affine shift from the covariance change. |
+| Measurable distinction | [Design](LocalExchange/workdrive-protocol.md) and [simulations](LocalExchange/workdrive-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The quantum field algebra, two controllable unitaries and independently calibrated energy are assumptions. The simulation is a thermal oscillator analogue.
+**Current limit.** Control energy and free energy must use the same conversion in each positive sector. A sector-dependent gain can erase the difference.
 
 ## Progress
 
@@ -1406,8 +1406,9 @@
 | [71Q](LocalExchange/workzero.md) | Can a work meter detect the field-dependent vacuum subtraction? | A common energy shift within each preserved sector cancels from cyclic work and all channel records. A phase becomes visible if the shift acts on just one coherent arm. |
 | [71R](LocalExchange/nullstress.md) | Can the vacuum subtraction be identified with a gravitational source? | The filtered Maxwell background has radiation pressure. In a covariant theory the translation-invariant component of the vacuum stress vector must instead be metric-proportional, even with degenerate vacua. |
 | [71S](LocalExchange/twokicks.md) | Do two different local kicks reveal the shared scale using only excess energy? | For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference. |
-| [71T](#from-a-wave-to-a-detector-record) | Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling. | Next |
-| [71U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71T](LocalExchange/workdrive.md) | What happens if the knobs set energy couplings instead of phase coefficients? | A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm. |
+| [71U](#from-a-wave-to-a-detector-record) | Screen a bounded one-meter test using blank, single and double current dose with a common additive background. Compare with established optical silence and mixed-Poisson tests. | Next |
+| [71V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5931,7 +5932,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71S.** A moving wedge supplies the generator geometrically. The same comparison is shorter in oscillator coordinates.
 
-**Next assignment, 71T.** Screen a physical current and a tunable quadratic response calibrated in work units. Test whether the same comparison survives a common unknown control gain or time-dependent coupling.
+**Decision 1143, 1 January 2027.** [71T](LocalExchange/workdrive.md) A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm. Control energy and free energy must use the same conversion in each positive sector. A sector-dependent gain can erase the difference.
+
+**Simplicity check after 71T.** The arbitrary pulse shape drops out by separating the affine shift from the covariance change.
+
+**Next assignment, 71U.** Screen a bounded one-meter test using blank, single and double current dose with a common additive background. Compare with established optical silence and mixed-Poisson tests.
 
 ## Define what light could minimize
 
@@ -8420,6 +8425,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71R · Pressure rules out a vacuum shortcut](LocalExchange/nullstress.md)** The filtered Maxwell background has radiation pressure. In a covariant theory the translation-invariant component of the vacuum stress vector must instead be metric-proportional, even with degenerate vacua.
 
 **[71S · Two ways to push the same field](LocalExchange/twokicks.md)** For fixed coefficients of the smeared field and its square, equality of excess energy per wedge entropy slope forces one positive scale. A silent sector or hidden gain control can evade the inference.
+
+**[71T · How the arithmetic and harmonic means meet](LocalExchange/workdrive.md)** A modulation and a current calibrated in physical energy units weight the hidden scale by its arithmetic and harmonic means. Their fractional gap bounds the variance of its logarithm.
 
 ## Decide what survives
 
