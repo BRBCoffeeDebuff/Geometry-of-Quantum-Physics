@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74H.** Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration.
+**Current assignment — Note 74I.** Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either.
 
 ## Current assessment
 
@@ -233,14 +233,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74G |
+| Criterion | Assessment after 74H |
 |---|---|
-| Proof | [74G](LocalExchange/twochords.md) Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. |
-| Simplicity | Pooling reduces the joint question to a single positive reading size. Two circles explain the exact argument. |
-| Measurable distinction | [Design](LocalExchange/twochords-protocol.md) and [simulations](LocalExchange/twochords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74H](LocalExchange/randomdial.md) Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. |
+| Simplicity | Comparing the two readings avoids fitting a target. Direct probes of the two ports give a much tighter bound if only sharing matters. |
+| Measurable distinction | [Design](LocalExchange/randomdial-protocol.md) and [simulations](LocalExchange/randomdial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Incommensurate phases remove exact repetition while leaving arbitrarily close returns. This cannot certify the source at finite precision.
+**Current limit.** A finite dial still has blind spots. The continuous probe law, independent trials and preserved records need physical justification.
 
 ## Progress
 
@@ -1504,8 +1504,9 @@
 | [74E](LocalExchange/doubleturn.md) | Can a regular and a doubled phase turn determine an unknown active amount? | Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting. |
 | [74F](LocalExchange/colorbalance.md) | Can one detector distinguish a common action from changing sensitivity with color? | If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data. |
 | [74G](LocalExchange/twochords.md) | Can a finite set of average phases certify one amount in one port without a known absolute gain? | Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. |
-| [74H](#from-a-wave-to-a-detector-record) | Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration. | Next |
-| [74I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74H](LocalExchange/randomdial.md) | Can randomized phase strengths test an unknown common amount at finite precision? | Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. |
+| [74I](#from-a-wave-to-a-detector-record) | Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either. | Next |
+| [74J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6298,7 +6299,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74G.** Pooling reduces the joint question to a single positive reading size. Two circles explain the exact argument.
 
-**Next assignment, 74H.** Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration.
+**Decision 1209, 1 January 2027.** [74H](LocalExchange/randomdial.md) Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing. A finite dial still has blind spots. The continuous probe law, independent trials and preserved records need physical justification.
+
+**Simplicity check after 74H.** Comparing the two readings avoids fitting a target. Direct probes of the two ports give a much tighter bound if only sharing matters.
+
+**Next assignment, 74I.** Screen repeated probes of one stored launch to remove the need for independent pairs. Seek separate estimates of the active probability and the phase per active event without prior knowledge of either.
 
 ## Define what light could minimize
 
@@ -8919,6 +8924,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74F · When color changes a meter's sensitivity](LocalExchange/colorbalance.md)** If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data.
 
 **[74G · Do two circles fix one amount?](LocalExchange/twochords.md)** Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded.
+
+**[74H · A warning when two positive readings disagree](LocalExchange/randomdial.md)** Three randomized phase probes on two independent launches have zero warning probability exactly for blanks and one common exclusive amount, including the silent case. The finite-error inequalities limit substantial sharing.
 
 ## Decide what survives
 
