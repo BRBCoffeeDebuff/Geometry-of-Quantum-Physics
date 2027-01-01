@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71H.** Screen whether the geometry of unequal balls gives a sharper invariant bound and whether the angular constant can be approached.
+**Current assignment — Note 71I.** Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear.
 
 ## Current assessment
 
@@ -195,14 +195,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71G |
+| Criterion | Assessment after 71H |
 |---|---|
-| Proof | [71G](LocalExchange/meterdistance.md) The free Maxwell modular bound transfers to weakly local meter vectors. At six radii finite separation contributes at most 1/162 to joint-table operator norm. |
-| Simplicity | Two concentric enlargements give a fourth-power distance estimate without conformal covariance of the detector. |
-| Measurable distinction | [Design](LocalExchange/meterdistance-protocol.md) and [simulations](LocalExchange/meterdistance-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71H](LocalExchange/betweenballs.md) A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. |
+| Simplicity | One dimensionless geometric quantity replaces separate radii and distance in the bound. |
+| Measurable distinction | [Design](LocalExchange/betweenballs-protocol.md) and [simulations](LocalExchange/betweenballs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The whole coupling must fit inside the assumed spacetime regions. Shared electronics and incomplete locality can defeat the estimate.
+**Current limit.** The finite-distance angle inequality is strict. The exact optimal overlap and realizable detector remain to be identified.
 
 ## Progress
 
@@ -1388,8 +1388,9 @@
 | [71E](LocalExchange/onepacket.md) | Does access to a single field packet already resolve the scale ambiguity? | With product locality, failure of any weighted moment test puts a strict angle gap between a specified one-particle packet and all bounded apparatus vectors on the vacuum. |
 | [71F](LocalExchange/threebins.md) | Can two bounded meters reveal the obstruction with a single preparation? | If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions. |
 | [71G](LocalExchange/meterdistance.md) | How much can finite spacing change the joint table? | The free Maxwell modular bound transfers to weakly local meter vectors. At six radii finite separation contributes at most 1/162 to joint-table operator norm. |
-| [71H](#from-a-wave-to-a-detector-record) | Screen whether the geometry of unequal balls gives a sharper invariant bound and whether the angular constant can be approached. | Next |
-| [71I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71H](LocalExchange/betweenballs.md) | What is the invariant spacing for unequal meters? | A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. |
+| [71I](#from-a-wave-to-a-detector-record) | Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear. | Next |
+| [71J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5863,7 +5864,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71G.** Two concentric enlargements give a fourth-power distance estimate without conformal covariance of the detector.
 
-**Next assignment, 71H.** Screen whether the geometry of unequal balls gives a sharper invariant bound and whether the angular constant can be approached.
+**Decision 1131, 1 January 2027.** [71H](LocalExchange/betweenballs.md) A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget. The finite-distance angle inequality is strict. The exact optimal overlap and realizable detector remain to be identified.
+
+**Simplicity check after 71H.** One dimensionless geometric quantity replaces separate radii and distance in the bound.
+
+**Next assignment, 71I.** Screen the sharp asymptotic angle in the free Maxwell comparison space, including the real-subspace restriction and an independent physical smear.
 
 ## Define what light could minimize
 
@@ -8328,6 +8333,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71F · Two meters with three labels each](LocalExchange/threebins.md)** If any weighted scale problem is indeterminate, the spatially separated joint table tends to a mixture of at most two product laws. Three independent patterns exclude that case under the field assumptions.
 
 **[71G · How far apart the meters need to be](LocalExchange/meterdistance.md)** The free Maxwell modular bound transfers to weakly local meter vectors. At six radii finite separation contributes at most 1/162 to joint-table operator norm.
+
+**[71H · The best plane between two meters](LocalExchange/betweenballs.md)** A separating wedge gives a joint-table error bound of half the squared conformal radius ratio for unequal probes. Equal probes at 3.3 radii fit the registered budget.
 
 ## Decide what survives
 
