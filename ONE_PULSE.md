@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a meter can change](LocalExchange/what-a-meter-can-change.md) separates a [calibrated reading](LocalExchange/recount.md) from [paying it](LocalExchange/paythesample.md) and [paying on time](LocalExchange/oneanglebank.md).
+
 [What half a step can hide](LocalExchange/what-half-a-step-can-hide.md) connects the [sharp storage threshold](LocalExchange/smallstore.md) to both amount and destination. [Two raw readings](LocalExchange/weighthesplit.md) can test the assumed angular optimum.
 
 [How much or how often?](LocalExchange/how-much-or-how-often.md) explains why 25.33% of the energy can belong to 50.22% of the launches. It links the [four mixture checks](LocalExchange/fourtilts.md) and the [raw energy proof](LocalExchange/lightestfirst.md).

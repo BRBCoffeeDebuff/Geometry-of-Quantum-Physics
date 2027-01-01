@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What half a step can hide](what-half-a-step-can-hide.md)**
+**[New guide · What a meter can change](what-a-meter-can-change.md)**
+
+[81V](recount.md) classifies calibrated rescalings. [81W](paythesample.md) and [81X](oneanglebank.md) give sharp storage costs and a delay counterexample.
+
+**[Previous guide · What half a step can hide](what-half-a-step-can-hide.md)**
 
 [81R](runningmiddle.md) and [81S](pastangle.md) test predictions from the past. [81T](smallstore.md) combines geometry with a storage bound. [81U](weighthesplit.md) gives a finite check.
 
@@ -441,6 +445,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 81Y** · Test whether randomized optical settings can identify errors on the same launch without assuming independence of detector outputs.
 
 ## Replay
+
+**1 January 2027 check through 81X.** From the [81U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2bd09de79a743c57a674ca85e40f37d41507765b) through [81X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3bcb2034861378dd87a714b18224f6e176fcb527), an isolated replay of the three new programs reproduced 14 tables and three figures byte for byte. [Guide](what-a-meter-can-change.md).
 
 **1 January 2027 check through 81U.** From the [81Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb17cb65a67cdb77631a02577d8d761bd6193715) through [81U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6c6dd51d90360ca7fa07674a481f25b4b6a8d449), an isolated replay of the four programs reproduced 19 tables and four figures byte for byte. [Guide](what-half-a-step-can-hide.md).
 
