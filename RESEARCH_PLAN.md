@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 72V.** Screen whether a measured nonzero area coefficient and observed phase rotation can fix the accessible energy ladder without assuming a number operator or irreducibility.
+**Current assignment — Note 72W.** Screen whether independent equilibrium and work measurements can force a constant physical energy step on the visible clock ladder even in the presence of hidden base labels.
 
 ## Current assessment
 
@@ -211,14 +211,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 72U |
+| Criterion | Assessment after 72V |
 |---|---|
-| Proof | [72U](LocalExchange/fourthpower.md) A loss of visibility smaller than fourth order along a shrinking sequence forces a single area coefficient if energy controls both pulse speeds and the pulses preserve finite energy. Removing either condition admits a circle counterexample. |
-| Simplicity | A scalar visibility and two first derivatives replace exact return. No analytic continuation is needed. |
-| Measurable distinction | [Design](LocalExchange/fourthpower-protocol.md) and [simulations](LocalExchange/fourthpower-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [72V](LocalExchange/onefrequency.md) Three delayed correlations, the zero-delay signal and a limiting visibility rate imply ordinary oscillator transitions for a lower-bounded discrete clock. Hidden base offsets survive, but the allowed kicks cannot change them. |
+| Simplicity | The measured contact supplies its own conjugate a quarter period later. No independently postulated lowering rule or irreducibility is needed. |
+| Measurable distinction | [Design](LocalExchange/onefrequency-protocol.md) and [simulations](LocalExchange/onefrequency-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite experiment cannot verify the limiting rate. The coefficient can vanish, and physical action units remain open.
+**Current limit.** Exact timing and a faithful stationary quantum probe are strong assumptions. Frequency differences are not yet measured energy changes.
 
 ## Progress
 
@@ -1444,8 +1444,9 @@
 | [72S](LocalExchange/movetile.md) | Which small loops control one large rectangle? | A sharp angular bound uses the mean small-loop error over ordered offsets. On the circle the first tile alone understates the large error by enough to invalidate the shortcut. |
 | [72T](LocalExchange/thermalcut.md) | Can finite thermal preparation cost hide the cut to every power? | A fixed faithful Gibbs state and a uniform bound on energy amplification for all bounded pulse sequences still allow errors below every power on small squares and 50% at a large rectangle. |
 | [72U](LocalExchange/fourthpower.md) | Can one thermal visibility force the area law if energy controls both pulse speeds? | A loss of visibility smaller than fourth order along a shrinking sequence forces a single area coefficient if energy controls both pulse speeds and the pulses preserve finite energy. Removing either condition admits a circle counterexample. |
-| [72V](#from-a-wave-to-a-detector-record) | Screen whether a measured nonzero area coefficient and observed phase rotation can fix the accessible energy ladder without assuming a number operator or irreducibility. | Next |
-| [72W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [72V](LocalExchange/onefrequency.md) | Can three delayed correlations and one fringe rate force a whole oscillator ladder? | Three delayed correlations, the zero-delay signal and a limiting visibility rate imply ordinary oscillator transitions for a lower-bounded discrete clock. Hidden base offsets survive, but the allowed kicks cannot change them. |
+| [72W](#from-a-wave-to-a-detector-record) | Screen whether independent equilibrium and work measurements can force a constant physical energy step on the visible clock ladder even in the presence of hidden base labels. | Next |
+| [72X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6085,7 +6086,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 72U.** A scalar visibility and two first derivatives replace exact return. No analytic continuation is needed.
 
-**Next assignment, 72V.** Screen whether a measured nonzero area coefficient and observed phase rotation can fix the accessible energy ladder without assuming a number operator or irreducibility.
+**Decision 1171, 1 January 2027.** [72V](LocalExchange/onefrequency.md) Three delayed correlations, the zero-delay signal and a limiting visibility rate imply ordinary oscillator transitions for a lower-bounded discrete clock. Hidden base offsets survive, but the allowed kicks cannot change them. Exact timing and a faithful stationary quantum probe are strong assumptions. Frequency differences are not yet measured energy changes.
+
+**Simplicity check after 72V.** The measured contact supplies its own conjugate a quarter period later. No independently postulated lowering rule or irreducibility is needed.
+
+**Next assignment, 72W.** Screen whether independent equilibrium and work measurements can force a constant physical energy step on the visible clock ladder even in the presence of hidden base labels.
 
 ## Define what light could minimize
 
@@ -8630,6 +8635,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72T · A thermal wave can hide a boundary](LocalExchange/thermalcut.md)** A fixed faithful Gibbs state and a uniform bound on energy amplification for all bounded pulse sequences still allow errors below every power on small squares and 50% at a large rectangle.
 
 **[72U · When one thermal fringe fixes the area law](LocalExchange/fourthpower.md)** A loss of visibility smaller than fourth order along a shrinking sequence forces a single area coefficient if energy controls both pulse speeds and the pulses preserve finite energy. Removing either condition admits a circle counterexample.
+
+**[72V · One tone and a whole oscillator ladder](LocalExchange/onefrequency.md)** Three delayed correlations, the zero-delay signal and a limiting visibility rate imply ordinary oscillator transitions for a lower-bounded discrete clock. Hidden base offsets survive, but the allowed kicks cannot change them.
 
 ## Decide what survives
 
