@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77P.** Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them.
+**Current assignment — Note 77Q.** Find a finite set of rotations that works for unknown monotone responses to resolved modal intensities, and test the loss of angular coverage.
 
 ## Current assessment
 
@@ -281,14 +281,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77O |
+| Criterion | Assessment after 77P |
 |---|---|
-| Proof | [77O](LocalExchange/halfsum.md) A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. |
-| Simplicity | Half the total beats the weaker arm. One meter and an input with one photon in each arm suffice for this comparison. |
-| Measurable distinction | [Design](LocalExchange/halfsum-protocol.md) and [simulations](LocalExchange/halfsum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77P](LocalExchange/turnbefore.md) Uniform passive mixing restores the dimming bound for a detector that becomes more responsive along every ray. Every finite list of rotations fails for some such meter. |
+| Simplicity | A spherical average replaces an assumption that only total intensity matters. |
+| Measurable distinction | [Design](LocalExchange/turnbefore-protocol.md) and [simulations](LocalExchange/turnbefore-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This result requires a common response to one additive scalar. It gives no entanglement conclusion or universal action scale.
+**Current limit.** Optical histories outside the randomized space, or a finite list checked only through moments, can yield false positives.
 
 ## Progress
 
@@ -1638,8 +1638,9 @@
 | [77M](LocalExchange/pairturn.md) | Can quarter-turns reveal the shared pair that a single sign reversal misses? | Averaging over opposite signs first lets a quarter-turn test two-photon path entanglement. Six photons can imitate the signs. |
 | [77N](LocalExchange/twolevels.md) | Can the same four phases distinguish ordinary waves, separate squeezed sources and a shared pair? | Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees. |
 | [77O](LocalExchange/halfsum.md) | Can an ordinary wave imitate the entire pair fringe, and can one more connection break the imitation? | A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency. |
-| [77P](#from-a-wave-to-a-detector-record) | Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them. | Next |
-| [77Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77P](LocalExchange/turnbefore.md) | Can a random mixer remove the meter's sensitivity to the way light arrives? | Uniform passive mixing restores the dimming bound for a detector that becomes more responsive along every ray. Every finite list of rotations fails for some such meter. |
+| [77Q](#from-a-wave-to-a-detector-record) | Find a finite set of rotations that works for unknown monotone responses to resolved modal intensities, and test the loss of angular coverage. | Next |
+| [77R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6776,7 +6777,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77O.** Half the total beats the weaker arm. One meter and an input with one photon in each arm suffice for this comparison.
 
-**Next assignment, 77P.** Test the scalar response assumption by allowing real optical modes to carry distinguishable histories, and seek a calibrated comparison that survives them.
+**Decision 1295, 1 January 2027.** [77P](LocalExchange/turnbefore.md) Uniform passive mixing restores the dimming bound for a detector that becomes more responsive along every ray. Every finite list of rotations fails for some such meter. Optical histories outside the randomized space, or a finite list checked only through moments, can yield false positives.
+
+**Simplicity check after 77P.** A spherical average replaces an assumption that only total intensity matters.
+
+**Next assignment, 77Q.** Find a finite set of rotations that works for unknown monotone responses to resolved modal intensities, and test the loss of angular coverage.
 
 ## Define what light could minimize
 
@@ -9569,6 +9574,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77N · Two boundaries for one quarter-turn](LocalExchange/twolevels.md)** Separate squeezed sources beat the sharp classical Poisson limit. A classical threshold can copy all eight shared-pair rates and then fail at 45 degrees.
 
 **[77O · Every phase agrees until we dim the total](LocalExchange/halfsum.md)** A fixed threshold and a random wave exactly reproduce every pair fringe angle and all four switch rates. A dimmed total tests the entire monotone scalar class above 80% matched efficiency.
+
+**[77P · When a random mixer removes path information](LocalExchange/turnbefore.md)** Uniform passive mixing restores the dimming bound for a detector that becomes more responsive along every ray. Every finite list of rotations fails for some such meter.
 
 ## Decide what survives
 
