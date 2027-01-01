@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76O.** Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation.
+**Current assignment — Note 76P.** Seek a controlled intervention that removes shared signs with an explicit energy budget. State what resource still has to be independent.
 
 ## Current assessment
 
@@ -260,14 +260,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76N |
+| Criterion | Assessment after 76O |
 |---|---|
-| Proof | [76N](LocalExchange/endcoherence.md) A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
-| Simplicity | Two symmetric combinations give the exact bound, including mixed states, without calibrating adjacent coherences. |
-| Measurable distinction | [Design](LocalExchange/endcoherence-protocol.md) and [simulations](LocalExchange/endcoherence-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76O](LocalExchange/swapsupply.md) A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. |
+| Simplicity | The quarter-turn cancels nuisance terms. The test trades local calibration for isolation and an independent partner. |
+| Measurable distinction | [Design](LocalExchange/swapsupply-protocol.md) and [simulations](LocalExchange/swapsupply-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A readout that touches the supply invalidates the inference to local energy coherence.
+**Current limit.** A common sign across the pair or phase leakage to the meter can defeat it.
 
 ## Progress
 
@@ -1590,8 +1590,9 @@
 | [76L](LocalExchange/repeatrange.md) | Exactly how much repetition is compatible with a fringe? | Three sharp labels with a 60% minus output repeat between 4% and 20% of the time. The full complex region is attainable. |
 | [76M](LocalExchange/latemirror.md) | What can a late change of basis on a stored label tell us? | At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time. |
 | [76N](LocalExchange/endcoherence.md) | Can a middle reading reveal coherence between the two outer energies? | A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy. |
-| [76O](#from-a-wave-to-a-detector-record) | Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation. | Next |
-| [76P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76O](LocalExchange/swapsupply.md) | Do separate phase scans tell us where the coherence sits? | A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. |
+| [76P](#from-a-wave-to-a-detector-record) | Seek a controlled intervention that removes shared signs with an explicit energy budget. State what resource still has to be independent. | Next |
+| [76Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6620,7 +6621,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76N.** Two symmetric combinations give the exact bound, including mixed states, without calibrating adjacent coherences.
 
-**Next assignment, 76O.** Rotate the memory and the supply independently. Test whether phase data separate a local reading from a joint imitation.
+**Decision 1268, 1 January 2027.** [76O](LocalExchange/swapsupply.md) A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect. A common sign across the pair or phase leakage to the meter can defeat it.
+
+**Simplicity check after 76O.** The quarter-turn cancels nuisance terms. The test trades local calibration for isolation and an independent partner.
+
+**Next assignment, 76P.** Seek a controlled intervention that removes shared signs with an explicit energy budget. State what resource still has to be independent.
 
 ## Define what light could minimize
 
@@ -9359,6 +9364,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76M · Rotate the first memory after both writes](LocalExchange/latemirror.md)** At 98% rotated agreement of three labels, an outside system given the last answer guesses the first at most 58.58% of the time.
 
 **[76N · One middle reading tests the outer energy gap](LocalExchange/endcoherence.md)** A local middle rate above five ninths requires coherence across both energy steps. A joint readout can reach one at sharp total energy.
+
+**[76O · Exchange two supplies before scanning the phase](LocalExchange/swapsupply.md)** A stored sign defeats the entire two-angle scan. After exchange with an independent supply, four phases can certify outer coherence even with an unknown stable effect.
 
 ## Decide what survives
 
