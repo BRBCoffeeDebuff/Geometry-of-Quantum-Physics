@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Can another system know the route?](LocalExchange/routecopy.md) For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Where does the phase go?](LocalExchange/where-the-phase-goes.md) Two local phase readings limit how well a hidden device can tell which way the signal went. [Studies and replay](LocalExchange/README.md).
+
 [What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from its energy deposit to a test of phase recovery before the meter answers. [Studies and replay](LocalExchange/README.md).
 
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
