@@ -1,0 +1,2 @@
+length,blocks,threshold,general_floor,independent_fill_floor,cut,size,next_size,power_smooth,power_at_rate_01
+256,100,20,0.2726566371738,0.2841261819697,16,0.00579256642778,0.01145079600223,1,0.9794011898547

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81Z.** Recover the incident fluctuations from retained payments with finite local storage, dropping both known incident packets and independent outputs.
+**Current assignment — Note 82A.** Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory.
 
 ## Current assessment
 
@@ -393,14 +393,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81Y |
+| Criterion | Assessment after 81Z |
 |---|---|
-| Proof | [81Y](LocalExchange/tagthepulse.md) A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test. |
-| Simplicity | A beta integral replaces full tomography. Direct blind number pairs would be simpler when available. |
-| Measurable distinction | [Design](LocalExchange/tagthepulse-protocol.md) and [simulations](LocalExchange/tagthepulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81Z](LocalExchange/stillcurve.md) At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. |
+| Simplicity | The noise ratio gives a candidate step. The full exponential test is harder than conventional counting. |
+| Measurable distinction | [Design](LocalExchange/stillcurve-protocol.md) and [simulations](LocalExchange/stillcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Trusted optical number inputs and isolation are essential. Leaked fractions can even give a negative error interval.
+**Current limit.** This is a conditional reconstruction. Exact exponential growth needs rare events and source independence.
 
 ## Progress
 
@@ -1864,8 +1864,9 @@
 | [81W](LocalExchange/paythesample.md) | How big a local energy reserve can make a sampled count real? | Changing an optical count of n into a sample of m costs a local reserve width of L(n−m) for L launches over a common angle sweep. Sharp fixed starting fills double it. |
 | [81X](LocalExchange/oneanglebank.md) | How much energy storage is needed at just one splitter setting? | At one setting an indefinitely reusable finite store forces independent payments to have the incoming law. With sharp starting charge the least long-run width per launch is the sum of the two largest directional gaps in log exponential means. |
 | [81Y](LocalExchange/tagthepulse.md) | Can a secret splitter angle expose a meter that pays the previous pulse? | A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test. |
-| [81Z](#from-a-wave-to-a-detector-record) | Recover the incident fluctuations from retained payments with finite local storage, dropping both known incident packets and independent outputs. | Next |
-| [82A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81Z](LocalExchange/stillcurve.md) | What incident amounts can long payment records identify at one setting? | At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. |
+| [82A](#from-a-wave-to-a-detector-record) | Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory. | Next |
+| [82B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7458,7 +7459,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81Y.** A beta integral replaces full tomography. Direct blind number pairs would be simpler when available.
 
-**Next assignment, 81Z.** Recover the incident fluctuations from retained payments with finite local storage, dropping both known incident packets and independent outputs.
+**Decision 1409, 1 January 2027.** [81Z](LocalExchange/stillcurve.md) At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation. This is a conditional reconstruction. Exact exponential growth needs rare events and source independence.
+
+**Simplicity check after 81Z.** The noise ratio gives a candidate step. The full exponential test is harder than conventional counting.
+
+**Next assignment, 82A.** Use spatial subdivision symmetry to ask whether two arms and finitely many weights can replace an entire curve, even with memory.
 
 ## Define what light could minimize
 
@@ -10479,6 +10484,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81X · One angle is enough to price a reserve](LocalExchange/oneanglebank.md)** At one setting an indefinitely reusable finite store forces independent payments to have the incoming law. With sharp starting charge the least long-run width per launch is the sum of the two largest directional gaps in log exponential means.
 
 **[81Y · Which pulse did the meter pay?](LocalExchange/tagthepulse.md)** A secret random splitter fraction estimates the realized mean squared error against a dephased count record even with arbitrary meter memory. A one-pulse delay fails the test.
+
+**[81Z · Whole amounts and their destinations are different tests](LocalExchange/stillcurve.md)** At one splitter setting long records identify an unknown iid incident law despite finite local storage. One curve forces whole amounts. A stopped coin passes that curve while giving the wrong conditional allocation.
 
 ## Decide what survives
 
