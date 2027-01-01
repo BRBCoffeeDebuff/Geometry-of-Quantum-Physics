@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 80B.** Test whether a real analytic Hamiltonian can achieve the same interval agreement when each latitude in the range cuts the earlier boundary twice. Separate exact and approximate agreement.
+**Current assignment — Note 80C.** Determine whether analytic Hamiltonian corrections can match a finite menu of prescribed late settings exactly while retaining two transverse crossings.
 
 ## Current assessment
 
@@ -347,14 +347,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 80A |
+| Criterion | Assessment after 80B |
 |---|---|
-| Proof | [80A](LocalExchange/latitude.md) For any fixed first split and any closed range of later splits away from zero and one, one smooth Hamiltonian reset gives exact independence throughout that range. The construction can fail outside it. |
-| Simplicity | A bulge replaces the area lost by rounding each end of a strip. The geometric construction is substantially more elaborate than the quantum product rule. |
-| Measurable distinction | [Design](LocalExchange/latitude-protocol.md) and [simulations](LocalExchange/latitude-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [80B](LocalExchange/onetongue.md) An analytic boundary cutting each latitude twice cannot give exact independence over an open band for an unequal first split. Analytic Hamiltonian resets can approach the same probabilities uniformly to arbitrary precision. |
+| Simplicity | One rotation explains exact rigidity. The lack of a uniform gap prevents this additional assumption from predicting an experimental scale. |
+| Measurable distinction | [Design](LocalExchange/onetongue-protocol.md) and [simulations](LocalExchange/onetongue-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The profile is engineered for a known range. Unrestricted Hamiltonian control and a population threshold remain assumptions. Only two launches are addressed.
+**Current limit.** The exact exclusion assumes two transverse crossings. No bound on polynomial degree or generator strength was imposed.
 
 ## Progress
 
@@ -1768,8 +1768,9 @@
 | [79Y](LocalExchange/polememory.md) | Can a smooth two-mode wave supply the next private rank? | A smooth reversible two-mode memory with population thresholds cannot make an unequal first answer independent of every later split. A shrinking cap sees at most six histories after three balanced settings. |
 | [79Z](LocalExchange/twowindows.md) | Can two finite windows expose the old label? | At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound. |
 | [80A](LocalExchange/latitude.md) | Can one smooth reset hide the first answer throughout a whole experimental range? | For any fixed first split and any closed range of later splits away from zero and one, one smooth Hamiltonian reset gives exact independence throughout that range. The construction can fail outside it. |
-| [80B](#from-a-wave-to-a-detector-record) | Test whether a real analytic Hamiltonian can achieve the same interval agreement when each latitude in the range cuts the earlier boundary twice. Separate exact and approximate agreement. | Next |
-| [80C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [80B](LocalExchange/onetongue.md) | Does an analytic boundary change what a detector can distinguish? | An analytic boundary cutting each latitude twice cannot give exact independence over an open band for an unequal first split. Analytic Hamiltonian resets can approach the same probabilities uniformly to arbitrary precision. |
+| [80C](#from-a-wave-to-a-detector-record) | Determine whether analytic Hamiltonian corrections can match a finite menu of prescribed late settings exactly while retaining two transverse crossings. | Next |
+| [80D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7162,7 +7163,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 80A.** A bulge replaces the area lost by rounding each end of a strip. The geometric construction is substantially more elaborate than the quantum product rule.
 
-**Next assignment, 80B.** Test whether a real analytic Hamiltonian can achieve the same interval agreement when each latitude in the range cuts the earlier boundary twice. Separate exact and approximate agreement.
+**Decision 1359, 1 January 2027.** [80B](LocalExchange/onetongue.md) An analytic boundary cutting each latitude twice cannot give exact independence over an open band for an unequal first split. Analytic Hamiltonian resets can approach the same probabilities uniformly to arbitrary precision. The exact exclusion assumes two transverse crossings. No bound on polynomial degree or generator strength was imposed.
+
+**Simplicity check after 80B.** One rotation explains exact rigidity. The lack of a uniform gap prevents this additional assumption from predicting an experimental scale.
+
+**Next assignment, 80C.** Determine whether analytic Hamiltonian corrections can match a finite menu of prescribed late settings exactly while retaining two transverse crossings.
 
 ## Define what light could minimize
 
@@ -10083,6 +10088,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79Z · Two windows and one unknown edge](LocalExchange/twowindows.md)** At first probability one quarter, two late settings force at least a nine percentage point discrepancy in one conditional frequency if the earlier edge has a certified linear approximation. Strong smooth shear hid it in simulation without that bound.
 
 **[80A · A smooth memory can match a whole range](LocalExchange/latitude.md)** For any fixed first split and any closed range of later splits away from zero and one, one smooth Hamiltonian reset gives exact independence throughout that range. The construction can fail outside it.
+
+**[80B · Analytic edges and finite accuracy](LocalExchange/onetongue.md)** An analytic boundary cutting each latitude twice cannot give exact independence over an open band for an unequal first split. Analytic Hamiltonian resets can approach the same probabilities uniformly to arbitrary precision.
 
 ## Decide what survives
 
