@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One qubit restores the joint reading](LocalExchange/onequbit.md) A qubit with classical flags implements the chosen three-phase measurement. For a known d-dimensional input subspace and one fixed finite measurement, d−1 coherent levels suffice between arrivals and are necessary in the worst case for d ≥ 2. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What to keep between readings](LocalExchange/what-to-keep-between-readings.md) explains [what an early report loses](LocalExchange/pulsecut.md), [how to restore the reading](LocalExchange/onequbit.md) and how to test the difference.
+
 [What the first click changes](LocalExchange/what-the-first-click-changes.md) compares the [best abstract measurement](LocalExchange/sharedtriple.md), [fixed passive optics](LocalExchange/passivephase.md) and [switching after a click](LocalExchange/firsthit.md).
 
 [What one meter can keep](LocalExchange/what-one-meter-keeps.md) compares the [control fringe](LocalExchange/fringesum.md), [three directions of a two-mode wave](LocalExchange/trinecost.md) and [the phases of a coherent pulse](LocalExchange/phasecircle.md). One fixed readout cannot preserve the whole circle.
