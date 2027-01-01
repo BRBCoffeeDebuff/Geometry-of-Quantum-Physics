@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79I.** Remove the preparation reference from the decision rule. Determine what a receiver seeing only its two local shares can do.
+**Current assignment — Note 79J.** Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible.
 
 ## Current assessment
 
@@ -326,14 +326,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79H |
+| Criterion | Assessment after 79I |
 |---|---|
-| Proof | [79H](LocalExchange/almostaligned.md) With polarization defect η the largest possible saving below one third is .255585√η − .158859η + o(η) for an informed lossless receiver. The construction works at every analyzer angle. |
-| Simplicity | Sideways tilt is first order in angle while the alignment defect is second order. A single tilted ring comes close but misses the sharp coefficient. |
-| Measurable distinction | [Design](LocalExchange/almostaligned-protocol.md) and [simulations](LocalExchange/almostaligned-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79I](LocalExchange/justtheshares.md) With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. |
+| Simplicity | An exact interval follows by averaging one circle. A single source flag reaches either edge without knowing the new angle. |
+| Measurable distinction | [Design](LocalExchange/justtheshares-protocol.md) and [simulations](LocalExchange/justtheshares-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The controller has the preparation axis and the transverse input. This bound does not supply the unit or the event.
+**Current limit.** An extra setting cue or an independent action supply changes the test. A frequency test is still needed.
 
 ## Progress
 
@@ -1728,8 +1728,9 @@
 | [79F](LocalExchange/movetheanswer.md) | Can the same rule minimize the geometric error and the action moved between pads? | A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. |
 | [79G](LocalExchange/validfits.md) | What survives when a fitted rate must be a valid probability and respect calibration? | Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth. |
 | [79H](LocalExchange/almostaligned.md) | How much motion can a nearly aligned source save while matching the full angular law? | With polarization defect η the largest possible saving below one third is .255585√η − .158859η + o(η) for an informed lossless receiver. The construction works at every analyzer angle. |
-| [79I](#from-a-wave-to-a-detector-record) | Remove the preparation reference from the decision rule. Determine what a receiver seeing only its two local shares can do. | Next |
-| [79J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79I](LocalExchange/justtheshares.md) | Can a decision based only on the two arriving shares use a small tilt as efficiently? | With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. |
+| [79J](#from-a-wave-to-a-detector-record) | Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible. | Next |
+| [79K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7046,7 +7047,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79H.** Sideways tilt is first order in angle while the alignment defect is second order. A single tilted ring comes close but misses the sharp coefficient.
 
-**Next assignment, 79I.** Remove the preparation reference from the decision rule. Determine what a receiver seeing only its two local shares can do.
+**Decision 1340, 1 January 2027.** [79I](LocalExchange/justtheshares.md) With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities. An extra setting cue or an independent action supply changes the test. A frequency test is still needed.
+
+**Simplicity check after 79I.** An exact interval follows by averaging one circle. A single source flag reaches either edge without knowing the new angle.
+
+**Next assignment, 79J.** Replace hidden source flags by a single physically monotone response and check which partially aligned preparations remain possible.
 
 ## Define what light could minimize
 
@@ -9929,6 +9934,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79G · What two calibration points force](LocalExchange/validfits.md)** Requiring valid probabilities changes the optimum. Requiring their averages to be right at the two poles forces every affine fit to be identical, leaving mean squared error one sixth.
 
 **[79H · An almost aligned source](LocalExchange/almostaligned.md)** With polarization defect η the largest possible saving below one third is .255585√η − .158859η + o(η) for an informed lossless receiver. The construction works at every analyzer angle.
+
+**[79I · Only the arriving intensities](LocalExchange/justtheshares.md)** With only the two shares as fresh information the least direct transfer at 99% alignment is 33.0833%. Access to the angle permits 30.9548%. Both give the same angular probabilities.
 
 ## Decide what survives
 
