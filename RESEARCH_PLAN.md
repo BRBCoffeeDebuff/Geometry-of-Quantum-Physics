@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75I.** Check whether every pair of stops can agree even when no whole forward history exists. Seek a test with fewer analyzer settings.
+**Current assignment — Note 75J.** Allow every shortest meridian between the orthogonal arms. Test whether any constraint remains on measured transverse components.
 
 ## Current assessment
 
@@ -245,14 +245,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75H |
+| Criterion | Assessment after 75I |
 |---|---|
-| Proof | [75H](LocalExchange/orderedarc.md) An exact two-stop test covers all random forward half-turns with a common orientation. A 40% to 50% population increase can fail it when interference disappears. |
-| Simplicity | Two ordinary measurements per stop suffice in one laboratory. Classical normalized intensities give the same test. |
-| Measurable distinction | [Design](LocalExchange/orderedarc-protocol.md) and [simulations](LocalExchange/orderedarc-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75I](LocalExchange/onecrest.md) Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates. |
+| Simplicity | Adding the positive rises of one interference reading gives an exact feasibility test with no timing prior. |
+| Measurable distinction | [Design](LocalExchange/onecrest-protocol.md) and [simulations](LocalExchange/onecrest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A changing orientation or input can also cause failure. Neither the schedule nor a payment per event is derived.
+**Current limit.** A common direction is still assumed. Opposite signs or different phase planes change the problem.
 
 ## Progress
 
@@ -1543,8 +1543,9 @@
 | [75F](LocalExchange/pairclock.md) | Can the same two analyzers check timing without knowing which clock leads? | With matched angles and analyzer settings, every repeatable ideal rotation gives 25% disagreement of the two joint products. Independent intermittent delays give 33%. A common delay shared within each pair can hide completely. |
 | [75G](LocalExchange/clockbypass.md) | Can timing variation be separated from an imperfect source without an absolute phase reference? | Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state. |
 | [75H](LocalExchange/orderedarc.md) | Can two ordinary readings at different times rule out every random forward turn? | An exact two-stop test covers all random forward half-turns with a common orientation. A 40% to 50% population increase can fail it when interference disappears. |
-| [75I](#from-a-wave-to-a-detector-record) | Check whether every pair of stops can agree even when no whole forward history exists. Seek a test with fewer analyzer settings. | Next |
-| [75J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75I](LocalExchange/onecrest.md) | Can every pair of stops look right while the whole motion is impossible? | Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates. |
+| [75J](#from-a-wave-to-a-detector-record) | Allow every shortest meridian between the orthogonal arms. Test whether any constraint remains on measured transverse components. | Next |
+| [75K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6445,7 +6446,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75H.** Two ordinary measurements per stop suffice in one laboratory. Classical normalized intensities give the same test.
 
-**Next assignment, 75I.** Check whether every pair of stops can agree even when no whole forward history exists. Seek a test with fewer analyzer settings.
+**Decision 1236, 1 January 2027.** [75I](LocalExchange/onecrest.md) Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates. A common direction is still assumed. Opposite signs or different phase planes change the problem.
+
+**Simplicity check after 75I.** Adding the positive rises of one interference reading gives an exact feasibility test with no timing prior.
+
+**Next assignment, 75J.** Allow every shortest meridian between the orthogonal arms. Test whether any constraint remains on measured transverse components.
 
 ## Define what light could minimize
 
@@ -9120,6 +9125,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75G · The undriven source supplies its own reference](LocalExchange/clockbypass.md)** Interleaving bypass blocks removes an unknown planar contrast even for correlated pairs of launches, provided the source is independent of drive choices. Without a bypass a random early turn can be absorbed into the source state.
 
 **[75H · A rising population can still require a reversal](LocalExchange/orderedarc.md)** An exact two-stop test covers all random forward half-turns with a common orientation. A 40% to 50% population increase can fail it when interference disappears.
+
+**[75I · Every pair can pass while one history fails](LocalExchange/onecrest.md)** Three pairs each admit forward motion but the whole sequence does not. The smallest reversing fraction on the fixed semicircle is 7/39 for the interference means alone and 5/18 with both measured coordinates.
 
 ## Decide what survives
 
