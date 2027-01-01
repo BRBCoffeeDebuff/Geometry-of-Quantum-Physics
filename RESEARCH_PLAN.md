@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 72W | What would advance the explanation |
+| Link in the argument | What survived through 72Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -27,16 +27,17 @@
 | Which operations a meter permits | [Two signs](LocalExchange/twosigns.md) test a product condition. The [reversible probe](LocalExchange/undo.md) can yield [11.88 extra returns per million](LocalExchange/matchedgain.md) in a programmed comparison. | [Local records](LocalExchange/silentinputs.md) force zero difference. Retire this probe as a proposed local measurement of the hidden amplitudes. |
 | Two laboratories and a common scale | [Intersecting real spaces](LocalExchange/commonvector.md) can force constant relative gain with one calibrated pair in each laboratory. [Covariance](LocalExchange/scaleangle.md) and [a calibrated loop](LocalExchange/areatest.md) constrain different errors. | Derive the pulse law, independent calibration and physical conversion from phase to action. |
 | From small loops to physical action | [A thermal mixture](LocalExchange/thermalcut.md) can hide a boundary. [Speed control](LocalExchange/fourthpower.md) and a sufficiently rapid return of fringe contrast force the area law. | Check the pulse domains separately from [finite errors across the rectangle](LocalExchange/movetile.md). |
-| From one tone to one energy | [Three delays and a fringe rate](LocalExchange/onefrequency.md) give the oscillator matrix elements. [A single displacement](LocalExchange/onepush.md) tests the physical energy step in equilibrium. | Compare multiple colors with one clock and independent energy standard. Remove reliance on an exact limiting rate. |
+| From one tone to one energy | [Three delays and a fringe rate](LocalExchange/onefrequency.md) give the oscillator matrix elements. [A single displacement](LocalExchange/onepush.md) tests the physical energy step in equilibrium. | Remove reliance on an exact limiting rate and verify the exchange dynamics independently. |
+| Testing a common action | [One multicolor pulse](LocalExchange/manycolors.md) tests distinct frequencies. [A random exchange](LocalExchange/atomcheck.md) and [one energy alarm](LocalExchange/onealarm.md) can bound the entire equilibrium state. | Verify the exchange law and the physical meter. A quiet alarm cannot exclude [very expensive rare changes](LocalExchange/onealarm-rare.csv). |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 72W.** Keep the [three-part reconstruction](LocalExchange/from-one-tone-to-an-energy.md) for one mode. The [independent cost test](LocalExchange/onepush.md) exposes a hidden energy label that no improved phase observation can see. This is a conditional consistency test of quantum instruments. No universal numerical action constant, independent detector event, extra spacetime direction or gravitational holographic theory has emerged.
+**Decision after 72Z.** A measured clock and a phase loop can reconstruct oscillator strengths under explicit assumptions. [Independent energy tests](LocalExchange/from-one-tone-to-an-energy.md) can challenge a proposed common spacing. The simplest record we found uses one bit per preparation. The meter and the reference gap still enter as physical inputs. No universal numerical action constant, mechanism for a single record, extra spacetime direction or gravitational holographic theory has emerged.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
 
-[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) One contact gives a timing test and a loop test. A separate measurement checks the energy of a clock step. [Studies and replay](LocalExchange/README.md).
+[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 
 [Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).
 

@@ -6,6 +6,8 @@ Notes 60A–60G start from an empty receiver and a calibrated maximum step. Note
 
 **[New guide · How much energy does one turn cost?](from-one-tone-to-an-energy.md)**
 
+Notes 72X–72Z test a common energy scale. [Different frequencies](manycolors.md) · [Thermal atom](atomcheck.md) · [A single alarm](onealarm.md)
+
 Notes 72S–72W follow one clock and one energy meter. [Moved loops](movetile.md) · [A thermal cut](thermalcut.md) · [Fourth power](fourthpower.md) · [One tone](onefrequency.md) · [One push](onepush.md)
 
 **[Previous guide · Can two laboratories share a changing ruler?](the-gain-and-the-loop.md)**
@@ -179,6 +181,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73A** · Screen thermal ladders with unknown coupling and multiplicity. Determine what part of the oscillator exchange law is really needed and which parts of it the energy alarm cannot learn.
 
 ## Replay
+
+**1 January 2027 check through 72Z.** From the [72R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2faa7c8e433826d1fb9c726a5ced2c26470c8e4e) through [72Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a6016f64ac257b44c99d29139768aa5f36f1296c), a clean replay of the eight programs together reproduced 40 tables and eight figures byte for byte. Including prior passes covers 1,269 tables and 338 figures. [Guide](from-one-tone-to-an-energy.md) · [Latest proof](onealarm.md) · [Statistical limits](onealarm-precision.csv).
 
 **1 January 2027 check through 72W.** From the [72R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2faa7c8e433826d1fb9c726a5ced2c26470c8e4e) through [72W](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a10ba38c49e69be4dc4a007a5769a42d8a0d87f4), an isolated replay of all five new programs together reproduced 27 tables and five figures byte for byte. With previous passes this covers 1,256 tables and 335 figures. The [reader guide](from-one-tone-to-an-energy.md) connects the timing, fringe and energy tests.
 

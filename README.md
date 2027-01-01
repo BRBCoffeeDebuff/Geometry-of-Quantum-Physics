@@ -8,7 +8,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One alarm for the whole thermal state](LocalExchange/onealarm.md) A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. [Limits and next step](LocalExchange/README.md#research-record)
 
-[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) One contact gives a timing test and a loop test. A separate measurement checks the energy of a clock step. [Studies and replay](LocalExchange/README.md).
+[How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 
 [Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).
 
