@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79F.** Compare the least geometric residual with the action that must move between two detector pads under the same answer rules.
+**Current assignment — Note 79G.** Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration.
 
 ## Current assessment
 
@@ -323,14 +323,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79E |
+| Criterion | Assessment after 79F |
 |---|---|
-| Proof | [79E](LocalExchange/hiddenplans.md) The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. |
-| Simplicity | The hemisphere picture wins under label reversal. A geometric fit alone favors a more complicated mixture. |
-| Measurable distinction | [Design](LocalExchange/hiddenplans-protocol.md) and [simulations](LocalExchange/hiddenplans-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79F](LocalExchange/movetheanswer.md) A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. |
+| Simplicity | Choosing the fuller pad is simple. Its savings require an input ensemble different from a perfectly aligned wave. |
+| Measurable distinction | [Design](LocalExchange/movetheanswer-protocol.md) and [simulations](LocalExchange/movetheanswer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fresh hidden instruction on each trial erases the discrepancy in averaged data.
+**Current limit.** An aligned wave costs one third under every direct rule. The field test assumes the internal vector is the measurable input.
 
 ## Progress
 
@@ -1722,8 +1722,9 @@
 | [79C](LocalExchange/onewait.md) | Can two uses of one waiting time replace the rotating pattern? | An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors. |
 | [79D](LocalExchange/fivepulses.md) | Can a small set of reference pulses replace a continuous wait? | One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt. |
 | [79E](LocalExchange/hiddenplans.md) | How far from an affine rate must individual predetermined answers be? | The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625. |
-| [79F](#from-a-wave-to-a-detector-record) | Compare the least geometric residual with the action that must move between two detector pads under the same answer rules. | Next |
-| [79G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79F](LocalExchange/movetheanswer.md) | Can the same rule minimize the geometric error and the action moved between pads? | A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. |
+| [79G](#from-a-wave-to-a-detector-record) | Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration. | Next |
+| [79H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7028,7 +7029,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79E.** The hemisphere picture wins under label reversal. A geometric fit alone favors a more complicated mixture.
 
-**Next assignment, 79F.** Compare the least geometric residual with the action that must move between two detector pads under the same answer rules.
+**Decision 1337, 1 January 2027.** [79F](LocalExchange/movetheanswer.md) A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856. An aligned wave costs one third under every direct rule. The field test assumes the internal vector is the measurable input.
+
+**Simplicity check after 79F.** Choosing the fuller pad is simple. Its savings require an input ensemble different from a perfectly aligned wave.
+
+**Next assignment, 79G.** Repeat the geometric comparison using fits that are valid probabilities, then require the ensemble of fits to retain the calibration.
 
 ## Define what light could minimize
 
@@ -9905,6 +9910,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79D · Five reference pulses for one chosen input](LocalExchange/fivepulses.md)** One comparison per target using three phases and a quarter-turn pair bounds the error of a two-mode affine prediction by 1.708 times the observed list gap in the ideal protocol. Pole errors can still hide a square-root tilt.
 
 **[79E · Painting the answer on a sphere](LocalExchange/hiddenplans.md)** The least mean square error of a separate affine fit to each binary instruction is .05759448. Polar cuts plus tilted hemispheres attain it. Opposite answers on every diameter raise the minimum to .0625.
+
+**[79F · Moving the answer between two pads](LocalExchange/movetheanswer.md)** A lossless two-pad receiver moves at least 25% of a unit on average. The best geometric fit needs 28.80%. Every efficient choice predicts a mean incident polarization at most .81856.
 
 ## Decide what survives
 
