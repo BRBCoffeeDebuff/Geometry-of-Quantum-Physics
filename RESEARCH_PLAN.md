@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81O.** Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments.
+**Current assignment — Note 81P.** Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state.
 
 ## Current assessment
 
@@ -384,14 +384,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81N |
+| Criterion | Assessment after 81O |
 |---|---|
-| Proof | [81N](LocalExchange/otherquestion.md) The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
-| Simplicity | One preparation and a fair coin suffice. The budget argument needs no hidden point or waveform reconstruction. |
-| Measurable distinction | [Design](LocalExchange/otherquestion-protocol.md) and [simulations](LocalExchange/otherquestion-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81O](LocalExchange/pursemeter.md) Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
+| Simplicity | A calibrated projector already gives the ideal law. Supplying a private decimal command adds a physical resource. |
+| Measurable distinction | [Design](LocalExchange/pursemeter-protocol.md) and [simulations](LocalExchange/pursemeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The state-dependent drive avoids the obstruction. Ordinary projectors prescribe no work supply.
+**Current limit.** The qubit, fixed measurement and one available unit remain assumptions.
 
 ## Progress
 
@@ -1844,8 +1844,9 @@
 | [81L](LocalExchange/onebudget.md) | Can the calibration signals live on the same reserve as the target? | A one-pulse reserve on every launch forces the two plus probes to carry orthogonal auxiliary modes for perfect performance. Identical pure tags force a matched failure or large shortfall on at least 7.3223% of launches. |
 | [81M](LocalExchange/threeanswers.md) | How similar can all five waves be with only three affordable answers? | The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs. |
 | [81N](LocalExchange/otherquestion.md) | What happens when we score the other setting too? | The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
-| [81O](#from-a-wave-to-a-detector-record) | Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments. | Next |
-| [81P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81O](LocalExchange/pursemeter.md) | Can an unknown qubit tell a meter how to divide one payment? | Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. |
+| [81P](#from-a-wave-to-a-detector-record) | Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state. | Next |
+| [81Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7394,7 +7395,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81N.** One preparation and a fair coin suffice. The budget argument needs no hidden point or waveform reconstruction.
 
-**Next assignment, 81O.** Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments.
+**Decision 1398, 1 January 2027.** [81O](LocalExchange/pursemeter.md) Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply. The qubit, fixed measurement and one available unit remain assumptions.
+
+**Simplicity check after 81O.** A calibrated projector already gives the ideal law. Supplying a private decimal command adds a physical resource.
+
+**Next assignment, 81P.** Find finite tests of mixture equality that would force the noisy bound without assuming an affine law on every state.
 
 ## Define what light could minimize
 
@@ -10393,6 +10398,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81M · Three affordable answers](LocalExchange/threeanswers.md)** The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs.
 
 **[81N · The question the calibration left out](LocalExchange/otherquestion.md)** The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label.
+
+**[81O · How often can the dial stop in the middle?](LocalExchange/pursemeter.md)** Two exact pole means force a bounded one-qubit readout to be binary. At 5% average error a balanced input can give a quarter-to-three-quarter share at most 25⅓% of the time, sharply.
 
 ## Decide what survives
 
