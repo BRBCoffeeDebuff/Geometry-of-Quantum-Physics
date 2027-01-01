@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A shared phase can lower the price of memory](LocalExchange/neighborchain.md) A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)
+
 [Choosing before the pulse ends](LocalExchange/a-choice-before-the-end.md) A [chord and a triangle](LocalExchange/thresholdcurve.md) explain what the early device can keep. [A variance](LocalExchange/memoryprice.md) measures what it loses.
 
 [The price of forgetting](LocalExchange/the-price-of-forgetting.md) A qubit comes within 2.78 extra errors per million of the joint optimum at reference mean 64. [One-dimensional search](LocalExchange/fullpulse.md) · [General geometric rule](LocalExchange/weightspectrum.md)

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)
+
 [Choosing before the pulse ends](LocalExchange/a-choice-before-the-end.md) A [chord and a triangle](LocalExchange/thresholdcurve.md) explain what the early device can keep. [A variance](LocalExchange/memoryprice.md) measures what it loses.
 
 [The price of forgetting](LocalExchange/the-price-of-forgetting.md) A qubit comes within 2.78 extra errors per million of the joint optimum at reference mean 64. [One-dimensional search](LocalExchange/fullpulse.md) · [General geometric rule](LocalExchange/weightspectrum.md)

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Choosing before the pulse ends](a-choice-before-the-end.md)**
+**[New guide · What counting erases](what-counting-erases.md)**
+
+[83D](twonumbers.md) identifies the missing phase information. [83E](neighborchain.md) combines the alternatives without exceeding the physical probability budget and identifies the restricted domain of the result.
+
+**[Previous guide · Choosing before the pulse ends](a-choice-before-the-end.md)**
 
 [82Z](brighter.md) corrects the final reading. [83A](thresholdcurve.md) classifies the exact boundary promise. [83B](shiftedtarget.md) changes the target. [83C](memoryprice.md) proves the leading price of one qubit with early counts recorded.
 
@@ -485,6 +489,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 83F** · Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response.
 
 ## Replay
+
+**1 January 2027 check through 83E.** From the [83C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2597f245ffc21367a648b26624df5850e224d6d) through [83E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/47b6abd853d9ca07852e4d6abba7c6e20ad58dc6), isolated replays of both programs reproduced 10 tables and two figures byte for byte. [Guide](what-counting-erases.md).
 
 **1 January 2027 check through 83C.** From the [82Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9b1c9c116c49eeedde2410a23841ca6bf59894a9) through [83C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1377010badadf0d4547f9f6dd12d76c7acf1c765), isolated replays of the four programs reproduced 13 tables and four figures byte for byte. [Guide](a-choice-before-the-end.md).
 
