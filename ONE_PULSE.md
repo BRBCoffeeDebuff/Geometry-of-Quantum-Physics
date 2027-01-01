@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What half a step can hide](LocalExchange/what-half-a-step-can-hide.md) connects the [sharp storage threshold](LocalExchange/smallstore.md) to both amount and destination. [Two raw readings](LocalExchange/weighthesplit.md) can test the assumed angular optimum.
+
 [How much or how often?](LocalExchange/how-much-or-how-often.md) explains why 25.33% of the energy can belong to 50.22% of the launches. It links the [four mixture checks](LocalExchange/fourtilts.md) and the [raw energy proof](LocalExchange/lightestfirst.md).
 
 [Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.

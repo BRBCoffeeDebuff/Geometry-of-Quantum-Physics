@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81Q | What would advance the explanation |
+| Link in the argument | What survived through 81U | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -90,14 +90,17 @@
 | A clue in the wave | [Pulse overlap](LocalExchange/targettime.md) controls prediction errors. [The exact ceiling with correct rates](LocalExchange/raterestriction.md) is 83.1554% under perfect calibration and prediction. | Keep one spare pulse on all launches. Use the [finite-error comparison](LocalExchange/separateprobes.md) for imperfect data. |
 | What the checks leave out | [Three paid answers](LocalExchange/threeanswers.md) attain the restricted calibration optimum. [The remaining settings](LocalExchange/otherquestion.md) rule out the whole fixed-credit proposal. | Test whether an unlabelled physical signal can supply the conditional drive without first encoding the outcome. |
 | Energy or number of launches | [Two calibrated means](LocalExchange/pursemeter.md) fix the ideal bounded dial. [Variable payments](LocalExchange/lightestfirst.md) separate sharing by energy from sharing by count. | Find a physical limit on changes in the amount from launch to launch. |
+| One step and its destination | [Angular efficiency and a small store](LocalExchange/smallstore.md) imply integer payments. With past records protected the product allocation follows. [Mean-score test](LocalExchange/weighthesplit.md). | Explain the angular efficiency, separate wave geometry from meter coupling, then test universality of the inferred step. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81Q.** A bounded dial on one qubit cannot supply an arbitrary decimal command. [Equal mixtures](LocalExchange/fourtilts.md) explain one sharp test. [Raw amounts](LocalExchange/lightestfirst.md) allow random flash sizes despite perfect routing. Examine repeated conservation and the role of the detector's memory.
+**Decision after 81U.** [The inventory theorem](LocalExchange/smallstore.md) conditionally gives both the amounts and the destination law. [A two-pad score](LocalExchange/weighthesplit.md) tests the central equality. Seek a physical explanation of angular efficiency before adding more detector assumptions.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What half a step can hide](LocalExchange/what-half-a-step-can-hide.md) connects the [sharp storage threshold](LocalExchange/smallstore.md) to both amount and destination. [Two raw readings](LocalExchange/weighthesplit.md) can test the assumed angular optimum.
 
 [How much or how often?](LocalExchange/how-much-or-how-often.md) explains why 25.33% of the energy can belong to 50.22% of the launches. It links the [four mixture checks](LocalExchange/fourtilts.md) and the [raw energy proof](LocalExchange/lightestfirst.md).
 

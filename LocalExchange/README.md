@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much or how often?](how-much-or-how-often.md)**
+**[New guide · What half a step can hide](what-half-a-step-can-hide.md)**
+
+[81R](runningmiddle.md) and [81S](pastangle.md) test predictions from the past. [81T](smallstore.md) combines geometry with a storage bound. [81U](weighthesplit.md) gives a finite check.
+
+**[Previous guide · How much or how often?](how-much-or-how-often.md)**
 
 [81O](pursemeter.md) bounds the dial, [81P](fourtilts.md) tests it with mixtures and [81Q](lightestfirst.md) removes the fixed total. Perfect routing leaves the payment size free.
 
@@ -437,6 +441,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 81V** · Seek a physical reason for the angular optimum. Test whether the geometry of a passive splitter and its phase reference supplies both cost bounds without assuming the measured amounts are generators.
 
 ## Replay
+
+**1 January 2027 check through 81U.** From the [81Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb17cb65a67cdb77631a02577d8d761bd6193715) through [81U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6c6dd51d90360ca7fa07674a481f25b4b6a8d449), an isolated replay of the four programs reproduced 19 tables and four figures byte for byte. [Guide](what-half-a-step-can-hide.md).
 
 **1 January 2027 check through 81Q.** From the [81N guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/09a0f8ebf646bf6a16967f07b0aeee80b0b320d3) through [81Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fc22f635bca96d5c56232125e5bba90a43c2aceb), an isolated replay of the three programs reproduced 16 tables and three figures byte for byte. [Guide](how-much-or-how-often.md).
 
