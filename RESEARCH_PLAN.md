@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 81K | What would advance the explanation |
+| Link in the argument | What survived through 81N | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -88,14 +88,17 @@
 | A small experiment | [Five choices](LocalExchange/smallmenu.md) force more than one spare pulse on average. [Three never do, nor four with two balanced choices](LocalExchange/rimwords.md). | Test the remaining four-direction case and compare the cost of stricter calibration with larger menus. |
 | A private preparation | [The exact calibration cost](LocalExchange/oneblind.md) limits a recorded prediction without trusting the receiver. [The stores](LocalExchange/priceofchoice.md) provide one concrete predictor. | Quantify what an extra input label, such as a weak timing difference, could explain. |
 | A clue in the wave | [Pulse overlap](LocalExchange/targettime.md) controls prediction errors. [The exact ceiling with correct rates](LocalExchange/raterestriction.md) is 83.1554% under perfect calibration and prediction. | Keep one spare pulse on all launches. Use the [finite-error comparison](LocalExchange/separateprobes.md) for imperfect data. |
+| What the checks leave out | [Three paid answers](LocalExchange/threeanswers.md) attain the restricted calibration optimum. [The remaining settings](LocalExchange/otherquestion.md) rule out the whole fixed-credit proposal. | Test whether an unlabelled physical signal can supply the conditional drive without first encoding the outcome. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 81K.** The [temporal-mode guide](LocalExchange/a-clue-in-the-wave.md) separates a hidden extra input from a change of travel time. An explicit quantum mixer reproduces the target reserve record and the desired frequencies while requiring excess stores on some probes. Compare the same physical budget on every preparation.
+**Decision after 81N.** [Ask the other question](LocalExchange/ask-the-other-question.md). The all-launch payment law fails with fixed credits even when the preparation label is known. At the opposite pole the minimum mean extra is a quarter pulse. A state-dependent drive relocates the difficulty to the incoming split.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.
 
 [A clue in the wave](LocalExchange/a-clue-in-the-wave.md) [Pulse shapes](LocalExchange/targettime.md) can reveal the preparation even at equal travel times. [Four ports](LocalExchange/raterestriction.md) attain the exact overlap limit with the requested target rates.
 

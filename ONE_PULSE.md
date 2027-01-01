@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Ask the other question](LocalExchange/ask-the-other-question.md) The [restricted checks](LocalExchange/threeanswers.md) can all pass. [Scoring the other setting](LocalExchange/otherquestion.md) forces extra supply even for a known input.
+
 [A clue in the wave](LocalExchange/a-clue-in-the-wave.md) [Pulse shapes](LocalExchange/targettime.md) can reveal the preparation even at equal travel times. [Four ports](LocalExchange/raterestriction.md) attain the exact overlap limit with the requested target rates.
 
 [What would an early clue tell us?](LocalExchange/an-early-clue.md) The [energy reading](LocalExchange/priceofchoice.md) can be a prediction. [One target and four checks](LocalExchange/oneblind.md) test its accuracy with an arbitrary receiver.

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · A clue in the wave](a-clue-in-the-wave.md)**
+**[New guide · Ask the other question](ask-the-other-question.md)**
+
+[81L](onebudget.md) checks every reserve. [81M](threeanswers.md) finds a mixer. [81N](otherquestion.md) exposes the missing responses.
+
+**[Previous guide · A clue in the wave](a-clue-in-the-wave.md)**
 
 [81I](targettime.md) varies a timing clue. [81J](separateprobes.md) tests imperfect calibration. [81K](raterestriction.md) matches the frequencies and the target ledger.
 
@@ -429,6 +433,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 81O** · Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments.
 
 ## Replay
+
+**1 January 2027 check through 81N.** From the [81K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5551e13ef1e29e1d31dc38ee54aa88045f28094a) through [81N](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f722979d8d4927ad10337c1a54f05553de047b99), an isolated run of the three programs reproduced 16 tables and 3 figures byte for byte. [Guide](ask-the-other-question.md).
 
 **1 January 2027 check through 81K.** From the [81H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d595d0bac6c497e64898057a2be7001f9704df40) through [81K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/148c36b230530939e1048f3dbd420fc86a922624), an isolated run of the three new programs reproduced 17 tables and three figures byte for byte. Across 81C–81K the three isolated replays cover 46 tables and nine figures. [Guide](a-clue-in-the-wave.md).
 
