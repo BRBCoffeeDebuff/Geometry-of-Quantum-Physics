@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78W.** Try to compute the whole timing advantage from the two ends of a long interval, using the largest sets attaining the Hall deficit.
+**Current assignment — Note 78X.** Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound.
 
 ## Current assessment
 
@@ -314,14 +314,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78V |
+| Criterion | Assessment after 78W |
 |---|---|
-| Proof | [78V](LocalExchange/clockerror.md) The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero. |
-| Simplicity | An average over one short interval controls arbitrary decision rules without a sensitivity assumption. |
-| Measurable distinction | [Design](LocalExchange/clockerror-protocol.md) and [simulations](LocalExchange/clockerror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78W](LocalExchange/travelsum.md) Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
+| Simplicity | No grid, continuous optimization or time-resolution assumption about the response is needed to compute this bound. The calculation uses eight signed travel-time differences. |
+| Measurable distinction | [Design](LocalExchange/travelsum-protocol.md) and [simulations](LocalExchange/travelsum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The estimate can be loose away from zero. The tempting linear bound survived the tested profiles but needs a proof.
+**Current limit.** The private paths must repeat exactly. Changes in pulse shape, losses and control leakage are separate effects.
 
 ## Progress
 
@@ -1704,8 +1704,9 @@
 | [78T](LocalExchange/countends.md) | Can a count of connected groups replace the whole timing optimization? | With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. |
 | [78U](LocalExchange/uncutclock.md) | Does the width law survive arbitrary real differences in travel time? | Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. |
 | [78V](LocalExchange/clockerror.md) | How much can a calibration error change the best possible timing score? | The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero. |
-| [78W](#from-a-wave-to-a-detector-record) | Try to compute the whole timing advantage from the two ends of a long interval, using the largest sets attaining the Hall deficit. | Next |
-| [78X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78W](LocalExchange/travelsum.md) | Can a few sums of path delays replace all the time cells? | Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. |
+| [78X](#from-a-wave-to-a-detector-record) | Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound. | Next |
+| [78Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6974,7 +6975,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78V.** An average over one short interval controls arbitrary decision rules without a sensitivity assumption.
 
-**Next assignment, 78W.** Try to compute the whole timing advantage from the two ends of a long interval, using the largest sets attaining the Hall deficit.
+**Decision 1328, 1 January 2027.** [78W](LocalExchange/travelsum.md) Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply. The private paths must repeat exactly. Changes in pulse shape, losses and control leakage are separate effects.
+
+**Simplicity check after 78W.** No grid, continuous optimization or time-resolution assumption about the response is needed to compute this bound. The calculation uses eight signed travel-time differences.
+
+**Next assignment, 78X.** Price timing errors on the private paths. Determine whether the finite range rule still predicts the optimum or just a conservative bound.
 
 ## Define what light could minimize
 
@@ -9833,6 +9838,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78U · A clock without a common tick](LocalExchange/uncutclock.md)** Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides.
 
 **[78V · A direct bound on timing calibration errors](LocalExchange/clockerror.md)** The change in the square root of the optimal timing advantage is at most the square root of the sum of timing errors. A single shifted path saturates the bound at zero.
+
+**[78W · The timing test in 34 sums](LocalExchange/travelsum.md)** Three ranges of 34 sums give the exact timing advantage for real public shifts with a matched private receiver. The change is at most the sum of absolute timing errors, sharply.
 
 ## Decide what survives
 
