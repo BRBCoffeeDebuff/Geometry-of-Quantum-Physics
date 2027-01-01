@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83F.** Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response.
+**Current assignment — Note 83G.** Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics.
 
 ## Current assessment
 
@@ -426,14 +426,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83E |
+| Criterion | Assessment after 83F |
 |---|---|
-| Proof | [83E](LocalExchange/neighborchain.md) A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. |
-| Simplicity | A recurrence assigns the two uses of each possible count. A three-dimensional correlation matrix fixes the limiting split. |
-| Measurable distinction | [Design](LocalExchange/neighborchain-protocol.md) and [simulations](LocalExchange/neighborchain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83F](LocalExchange/windowturn.md) Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. |
+| Simplicity | Two timing patterns replace an empty reference for a common additive record. No Poisson law or independence across windows is needed. |
+| Measurable distinction | [Design](LocalExchange/windowturn-protocol.md) and [simulations](LocalExchange/windowturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof concerns the bright-reference limit. Outside its narrow band the receiver guesses. Mean 0.5 is outside the proof and the finite example still wastes many launches.
+**Current limit.** A control-dependent continuous stream passes both tests. The readout coupling, a common record and the proposed unit are still premises.
 
 ## Progress
 
@@ -1929,8 +1929,9 @@
 | [83C](LocalExchange/memoryprice.md) | Does any count-resolving qubit beat the shifted design at leading order? | Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings. |
 | [83D](LocalExchange/twonumbers.md) | Can one shared phase change the leading price of two coherent levels? | Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
 | [83E](LocalExchange/neighborchain.md) | Can a fixed qubit beat the recorded-count bound on all launches? | A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count. |
-| [83F](#from-a-wave-to-a-detector-record) | Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response. | Next |
-| [83G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83F](LocalExchange/windowturn.md) | What does one turn reveal about the amount in a time interval? | Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. |
+| [83G](#from-a-wave-to-a-detector-record) | Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics. | Next |
+| [83H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7651,7 +7652,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83E.** A recurrence assigns the two uses of each possible count. A three-dimensional correlation matrix fixes the limiting split.
 
-**Next assignment, 83F.** Reassess the physical reason for assuming photon sectors. Screen whether preserving phase across allocations can identify integer excitation from continuous action or only a periodic response.
+**Decision 1441, 1 January 2027.** [83F](LocalExchange/windowturn.md) Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit. A control-dependent continuous stream passes both tests. The readout coupling, a common record and the proposed unit are still premises.
+
+**Simplicity check after 83F.** Two timing patterns replace an empty reference for a common additive record. No Poisson law or independence across windows is needed.
+
+**Next assignment, 83G.** Screen whether local phase tags on the wave history preserve the minimum boundary action. Check a smooth gate and a sharp edge before identifying a record comparison with wave dynamics.
 
 ## Define what light could minimize
 
@@ -10736,6 +10741,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83D · A qubit between two photon numbers](LocalExchange/twonumbers.md)** Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail.
 
 **[83E · A shared phase can lower the price of memory](LocalExchange/neighborchain.md)** A complete covariant receiver with a fixed pair of adjacent charges removes about 46% of the leading excess over the joint error for a three-quarter cut and a narrow range of signal means including 0.463. It beats every qubit receiver that first records the early count.
+
+**[83F · A second clock exposes a hidden stream](LocalExchange/windowturn.md)** Random relative full turns separate fractional point deposits from diffuse action at different resolution scales. A second timing pattern exposes a uniform background, giving a finite bound on amounts modulo a proposed unit.
 
 ## Decide what survives
 
