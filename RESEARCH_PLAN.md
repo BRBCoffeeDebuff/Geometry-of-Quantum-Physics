@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 78U.** Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver.
+**Current assignment — Note 78V.** Seek a direct calibration bound for changes of the optimal cost under time shifts without a simultaneous approximation search.
 
 ## Current assessment
 
@@ -311,14 +311,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 78T |
+| Criterion | Assessment after 78U |
 |---|---|
-| Proof | [78T](LocalExchange/countends.md) With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. |
-| Simplicity | A count of connected components replaces repeated matching optimizations. The proof uses the integer change when the time window grows by one cell. |
-| Measurable distinction | [Design](LocalExchange/countends-protocol.md) and [simulations](LocalExchange/countends-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [78U](LocalExchange/uncutclock.md) Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. |
+| Simplicity | The arbitrary common timing unit has been removed. A fixed reader can still react discontinuously to a vanishingly small shift. |
+| Measurable distinction | [Design](LocalExchange/uncutclock-protocol.md) and [simulations](LocalExchange/uncutclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The formula concerns an optimal local imitation of counts. It assumes exact repeatability at A and a common time unit elsewhere.
+**Current limit.** The private paths are exactly repeated. No general minimizing measurable response or efficient numerical limit is assumed.
 
 ## Progress
 
@@ -1699,8 +1699,9 @@
 | [78R](LocalExchange/twotimes.md) | Can real delay lines replace ideal phase rotations for a finite pulse? | Real time translations suffice under a pure-delay premise. With 1 ns randomization and at most 4 ps mismatch the classical mean cost is at least .13775 against .05000 for the matched photon reference. |
 | [78S](LocalExchange/clockgraph.md) | Does one physical clock allow every set of marginal firing rates? | For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound. |
 | [78T](LocalExchange/countends.md) | Can a count of connected groups replace the whole timing optimization? | With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7. |
-| [78U](#from-a-wave-to-a-detector-record) | Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver. | Next |
-| [78V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [78U](LocalExchange/uncutclock.md) | Does the width law survive arbitrary real differences in travel time? | Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. |
+| [78V](#from-a-wave-to-a-detector-record) | Seek a direct calibration bound for changes of the optimal cost under time shifts without a simultaneous approximation search. | Next |
+| [78W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6961,7 +6962,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 78T.** A count of connected components replaces repeated matching optimizations. The proof uses the integer change when the time window grows by one cell.
 
-**Next assignment, 78U.** Test the one-duration law for arbitrary real translations without rounding the actual waveform or assuming a smooth receiver.
+**Decision 1326, 1 January 2027.** [78U](LocalExchange/uncutclock.md) Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides. The private paths are exactly repeated. No general minimizing measurable response or efficient numerical limit is assumed.
+
+**Simplicity check after 78U.** The arbitrary common timing unit has been removed. A fixed reader can still react discontinuously to a vanishingly small shift.
+
+**Next assignment, 78V.** Seek a direct calibration bound for changes of the optimal cost under time shifts without a simultaneous approximation search.
 
 ## Define what light could minimize
 
@@ -9816,6 +9821,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[78S · Which arrivals can share an answer?](LocalExchange/clockgraph.md)** For pure commensurate translations the exact wave minimum follows from a matching of time intervals. Two patterns with zero loop sums give different scores. A third attains the 4 ps worst-case bound.
 
 **[78T · One time scale for every window](LocalExchange/countends.md)** With exactly repeated private paths and commensurate public shifts a single duration B fixes the minimum wave cost at every width W as max(0,1−B/W)/7.
+
+**[78U · A clock without a common tick](LocalExchange/uncutclock.md)** Arbitrary real public delays preserve the one-duration formula for the infimum of the classical counting cost. Interval averages and explicit schedules certify the two sides.
 
 ## Decide what survives
 
