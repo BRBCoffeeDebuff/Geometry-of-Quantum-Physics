@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77W.** Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison.
+**Current assignment — Note 77X.** Can a simple mixer architecture guarantee the worst-case path fraction without scanning every coherent input? Try to break the guarantee by coupling to hidden modes.
 
 ## Current assessment
 
@@ -290,14 +290,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77V |
+| Criterion | Assessment after 77W |
 |---|---|
-| Proof | [77V](LocalExchange/slotguard.md) Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. |
-| Simplicity | Use a timing guard and a relative transmission bound directly on measured outputs. |
-| Measurable distinction | [Design](LocalExchange/slotguard-protocol.md) and [simulations](LocalExchange/slotguard-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77W](LocalExchange/pathcheck.md) A single path receives at most .49359 unit on a good check pass. Under the stated calibration the two branches give a 53% ceiling versus a 70.7% reference floor. |
+| Simplicity | Local isolation replaces detailed timing. The geometry of the bound is known. |
+| Measurable distinction | [Design](LocalExchange/pathcheck-protocol.md) and [simulations](LocalExchange/pathcheck-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An invisible output destroys the unrestricted bound. No optical apparatus is certified.
+**Current limit.** A hidden coherent input can invalidate all 512 basis checks together. Separate half-unit stores and full paid marks are assumed.
 
 ## Progress
 
@@ -1654,8 +1654,9 @@
 | [77T](LocalExchange/spillpair.md) | What can two timestamps exclude if surplus action may be discarded? | With a full store and unrestricted dumping, two edge regions survive even when the gap test vanishes. A flat pulse with a 120 ns allowance excludes 28.0575% of ideal pair times at capacity 1.25. |
 | [77U](LocalExchange/eightparts.md) | Can the meter hide the fuel for a close pair in a fluctuating wave? | Two hidden bursts reproduce a flat mean and the entire time law. A random choice between timing and recombining eight slots gives a conditional 51.5% ceiling versus a 53.51% lower prediction. |
 | [77V](LocalExchange/slotguard.md) | How much misalignment and loss can a clock versus interference test tolerate? | Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%. |
-| [77W](#from-a-wave-to-a-detector-record) | Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison. | Next |
-| [77X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77W](LocalExchange/pathcheck.md) | Can separate paths replace a clock without a bound on the source brightness? | A single path receives at most .49359 unit on a good check pass. Under the stated calibration the two branches give a 53% ceiling versus a 70.7% reference floor. |
+| [77X](#from-a-wave-to-a-detector-record) | Can a simple mixer architecture guarantee the worst-case path fraction without scanning every coherent input? Try to break the guarantee by coupling to hidden modes. | Next |
+| [77Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6820,7 +6821,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77V.** Use a timing guard and a relative transmission bound directly on measured outputs.
 
-**Next assignment, 77W.** Investigate a path version that removes the timing guard. Check whether independent path stores and optical mode mismatch invalidate the comparison.
+**Decision 1302, 1 January 2027.** [77W](LocalExchange/pathcheck.md) A single path receives at most .49359 unit on a good check pass. Under the stated calibration the two branches give a 53% ceiling versus a 70.7% reference floor. A hidden coherent input can invalidate all 512 basis checks together. Separate half-unit stores and full paid marks are assumed.
+
+**Simplicity check after 77W.** Local isolation replaces detailed timing. The geometry of the bound is known.
+
+**Next assignment, 77X.** Can a simple mixer architecture guarantee the worst-case path fraction without scanning every coherent input? Try to break the guarantee by coupling to hidden modes.
 
 ## Define what light could minimize
 
@@ -9627,6 +9632,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77U · Can a burst hide in a flat average?](LocalExchange/eightparts.md)** Two hidden bursts reproduce a flat mean and the entire time law. A random choice between timing and recombining eight slots gives a conditional 51.5% ceiling versus a 53.51% lower prediction.
 
 **[77V · How much delay error can the test tolerate?](LocalExchange/slotguard.md)** Shortening the accepted gap by the relative delay spread suffices under true slot delays. At 82% and 85% transmission the protected power is .980, dropping to .436 if both paths transmit 82%.
+
+**[77W · One photon, eight paths and a choice](LocalExchange/pathcheck.md)** A single path receives at most .49359 unit on a good check pass. Under the stated calibration the two branches give a 53% ceiling versus a 70.7% reference floor.
 
 ## Decide what survives
 

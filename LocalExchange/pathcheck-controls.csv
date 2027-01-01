@@ -1,0 +1,3 @@
+case,basis_tests,basis_max,operator_max,bright,residual,direct,reserve
+hidden combination,512,0.138671875,1,1,2.426671729928e-32,1,0
+pooled reserves,8,0.125,0.125,1,5.004680467665e-34,0.125,1
