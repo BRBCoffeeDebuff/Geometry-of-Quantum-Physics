@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the answer be written in advance?](LocalExchange/seven-ways-to-ask.md) [Probabilistic receivers](LocalExchange/softlamp.md) still have a sharp ceiling. In a separate seven-setting test, [uniform loss can hide the entire difference](LocalExchange/lostone.md).
+
 [Can imperfect counters pass the test?](LocalExchange/three-imperfect-counters.md) A fixed receiver ordering or a small drift bound can protect the three-port comparison. [Finite settings](LocalExchange/sixdials.md) work under explicit calibration assumptions.
 
 [What can three counters tell us?](LocalExchange/the-cost-of-silence.md) [Extra light](LocalExchange/priceofquiet.md) can hide behind identical marks. A random mixer gives a [six-in-seven limit](LocalExchange/threeports.md) and a [stronger comparison](LocalExchange/quietpair.md) using coincidences.

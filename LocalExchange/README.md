@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can imperfect counters pass the test?](three-imperfect-counters.md)**
+**[New guide · Can the answer be written in advance?](seven-ways-to-ask.md)**
+
+[78F](softlamp.md) removes the hard cutoff. [78G](samerow.md) wires a known parity proof. [78H](lostone.md) reproduces every label up to the loss boundary.
+
+**[Previous guide · Can imperfect counters pass the test?](three-imperfect-counters.md)**
 
 [78C](lastlamp.md) saves the labels. [78D](dimonce.md) uses one dimming bit. [78E](sixdials.md) bounds the error of finite settings and breaks a shortcut using correlated controls.
 
@@ -321,6 +325,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 78I** · Determine whether repeated rows can be physically identical by construction under local imperfections, or derive the smallest independent response constraint needed to close the leakage counterexample.
 
 ## Replay
+
+**1 January 2027 check through 78H.** From the [78E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/59b9fe4b13a5788167b3b33e6a675489b0ae8223) through [78H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/72f246f9a7a1a6d52109e187799ea9dcce9ff8fc), an isolated replay reproduced 21 tables and three figures byte for byte. The cumulative directory now contains 1,964 tables and 477 figures. [Guide](seven-ways-to-ask.md).
 
 **1 January 2027 check through 78E.** From the [78B guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/035de6510a319c8df489c706a1590ec532a7a301) through [78E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a192ed735514ae47f5e8354e4584fd0ddeaa8d71), three programs in an isolated copy reproduced 16 tables and three figures byte for byte. Together with earlier checks the directory now contains 1,943 tables and 474 figures. [Guide](three-imperfect-counters.md).
 
