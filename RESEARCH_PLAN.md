@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77B.** Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action.
+**Current assignment — Note 77C.** Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval.
 
 ## Current assessment
 
@@ -269,14 +269,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77A |
+| Criterion | Assessment after 77B |
 |---|---|
-| Proof | [77A](LocalExchange/twoderivatives.md) For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. |
-| Simplicity | One symplectic pairing replaces two separate derivative laws. An output reference is required. |
-| Measurable distinction | [Design](LocalExchange/twoderivatives-protocol.md) and [simulations](LocalExchange/twoderivatives-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77B](LocalExchange/wrappedprobes.md) For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. |
+| Simplicity | The unknown rotation axis drops out by the same angular average used in powder scattering. |
+| Measurable distinction | [Design](LocalExchange/wrappedprobes-protocol.md) and [simulations](LocalExchange/wrappedprobes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A finite phase difference can wrap, and a local derivative gives no global guarantee.
+**Current limit.** A fixed finite menu admits arbitrarily fast aliases. Even perfect local checks can miss a change between totals.
 
 ## Progress
 
@@ -1612,8 +1612,9 @@
 | [76Y](LocalExchange/edgetests.md) | How many exact preparations replace a continuum of threshold tests? | A prior finite witness theorem gives 12 generic pairs of exact circle checks for quartic contacts. Strength bounds give nonconstructive stability. A fast quartic mixer defeats any fixed finite list at finite precision. |
 | [76Z](LocalExchange/threehigh.md) | How much can three yes answers certify? | Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
 | [77A](LocalExchange/twoderivatives.md) | Can an interference reading measure a change in the transfer with total action? | For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. |
-| [77B](#from-a-wave-to-a-detector-record) | Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action. | Next |
-| [77C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77B](LocalExchange/wrappedprobes.md) | Can fresh pairs of waves rule out fast rotation even when phase readings wrap? | For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. |
+| [77C](#from-a-wave-to-a-detector-record) | Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval. | Next |
+| [77D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6694,7 +6695,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77A.** One symplectic pairing replaces two separate derivative laws. An output reference is required.
 
-**Next assignment, 77B.** Screen randomized finite interference comparisons for a bound on the variation of a rigid ray map with total action.
+**Decision 1281, 1 January 2027.** [77B](LocalExchange/wrappedprobes.md) For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. A fixed finite menu admits arbitrarily fast aliases. Even perfect local checks can miss a change between totals.
+
+**Simplicity check after 77B.** The unknown rotation axis drops out by the same angular average used in powder scattering.
+
+**Next assignment, 77C.** Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval.
 
 ## Define what light could minimize
 
@@ -9459,6 +9464,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76Z · Three highs can bound the transfer error](LocalExchange/threehigh.md)** Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold.
 
 **[77A · A phase slope predicts the required input split](LocalExchange/twoderivatives.md)** For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test.
+
+**[77B · A whole turn can hide from three directions](LocalExchange/wrappedprobes.md)** For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps.
 
 ## Decide what survives
 

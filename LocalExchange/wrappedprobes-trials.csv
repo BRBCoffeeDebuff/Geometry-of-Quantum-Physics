@@ -1,0 +1,4 @@
+case,success_probability,certify_theory,certify_simulation
+fast upper,0.53,5.8274884896e-06,0
+zero lower,0.98,0.9963215431855,0.99663
+full turn ideal,0.009549296585514,1.266394825228e-55,0
