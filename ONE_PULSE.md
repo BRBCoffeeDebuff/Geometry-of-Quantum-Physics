@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[The price of forgetting](LocalExchange/the-price-of-forgetting.md) A qubit comes within 2.78 extra errors per million of the joint optimum at reference mean 64. [One-dimensional search](LocalExchange/fullpulse.md) · [General geometric rule](LocalExchange/weightspectrum.md)
+
 [The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).
 
 [What to keep between readings](LocalExchange/what-to-keep-between-readings.md) explains [what an early report loses](LocalExchange/pulsecut.md), [how to restore the reading](LocalExchange/onequbit.md) and how to test the difference.

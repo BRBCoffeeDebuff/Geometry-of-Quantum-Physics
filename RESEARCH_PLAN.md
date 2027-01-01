@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 82V | What would advance the explanation |
+| Link in the argument | What survived through 82Y | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -100,14 +100,17 @@
 | Three coherent inputs | [One Fourier identity](LocalExchange/sharedtriple.md) closes the weak-pulse gap. [Static receivers](LocalExchange/passivephase.md) and [exact cancellations with feedback](LocalExchange/firsthit.md) have separate limits. | Test a first step with no exact cancellation. Establish a physical measurement mechanism and its cost. |
 | Memory between readings | [One bit and a qubit](LocalExchange/what-to-keep-between-readings.md) suffice in a dim two-part example where an unlimited written record fails. | Count the reference modes and restrict the allowed controls. |
 | The optical reference | [Counting its photons](LocalExchange/referenceprice.md) removes perfect exclusion. [Two possible endings](LocalExchange/lastphoton.md) can force a third level of memory. | Bound the price of a smaller register on common inputs. |
+| The price of forgetting | [The best final reading](LocalExchange/fullpulse.md) reduces the penalty at reference mean 64 to 2.78 wrong exclusions per million. | Check the leading asymptotic error with a qubit. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 82V.** [A finite optical phase reference](LocalExchange/the-light-that-sets-the-phase.md) changes both the exclusion error and coherent storage cost. Three levels suffice and sometimes are necessary for exact optimality. Determine what a qubit loses at finite precision. A model of count probabilities is still assumed.
+**Decision after 82Y.** [One qubit and flags](LocalExchange/the-price-of-forgetting.md) suffice for the precision test in the primary settings. [A pure-state spectral rule](LocalExchange/weightspectrum.md) gives optimal final readings. Find whether the relative penalty vanishes with a brighter reference. Photon counts remain a premise.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[The price of forgetting](LocalExchange/the-price-of-forgetting.md) A qubit comes within 2.78 extra errors per million of the joint optimum at reference mean 64. [One-dimensional search](LocalExchange/fullpulse.md) · [General geometric rule](LocalExchange/weightspectrum.md)
 
 [The light that sets the phase](LocalExchange/the-light-that-sets-the-phase.md) counts [the extra reference photons](LocalExchange/referenceprice.md) and explains [why the last arrival changes the memory requirement](LocalExchange/lastphoton.md).
 
