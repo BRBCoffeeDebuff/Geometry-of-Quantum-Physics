@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 81N.** Include the unmatched settings, keep every missed payment and determine the sharp price of the full table.
+**Current assignment — Note 81O.** Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments.
 
 ## Current assessment
 
@@ -381,14 +381,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 81M |
+| Criterion | Assessment after 81N |
 |---|---|
-| Proof | [81M](LocalExchange/threeanswers.md) The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs. |
-| Simplicity | A single three-outcome record suffices. Counting only matched signs conceals a large disagreement. |
-| Measurable distinction | [Design](LocalExchange/threeanswers-protocol.md) and [simulations](LocalExchange/threeanswers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [81N](LocalExchange/otherquestion.md) The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
+| Simplicity | One preparation and a fair coin suffice. The budget argument needs no hidden point or waveform reconstruction. |
+| Measurable distinction | [Design](LocalExchange/otherquestion-protocol.md) and [simulations](LocalExchange/otherquestion-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The unmatched plus probes never give plus. Ordinary qubits give one half. This is a zero-error comparison.
+**Current limit.** The state-dependent drive avoids the obstruction. Ordinary projectors prescribe no work supply.
 
 ## Progress
 
@@ -1840,8 +1840,9 @@
 | [81K](LocalExchange/raterestriction.md) | How much waveform similarity survives the correct target rates? | The exact maximum mean mode overlap is 83.1554% when all matched calibrations and early predictions are correct and both target rates are fixed. A four-port mixer attains it. |
 | [81L](LocalExchange/onebudget.md) | Can the calibration signals live on the same reserve as the target? | A one-pulse reserve on every launch forces the two plus probes to carry orthogonal auxiliary modes for perfect performance. Identical pure tags force a matched failure or large shortfall on at least 7.3223% of launches. |
 | [81M](LocalExchange/threeanswers.md) | How similar can all five waves be with only three affordable answers? | The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs. |
-| [81N](#from-a-wave-to-a-detector-record) | Include the unmatched settings, keep every missed payment and determine the sharp price of the full table. | Next |
-| [81O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [81N](LocalExchange/otherquestion.md) | What happens when we score the other setting too? | The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. |
+| [81O](#from-a-wave-to-a-detector-record) | Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments. | Next |
+| [81P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7386,7 +7387,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 81M.** A single three-outcome record suffices. Counting only matched signs conceals a large disagreement.
 
-**Next assignment, 81N.** Include the unmatched settings, keep every missed payment and determine the sharp price of the full table.
+**Decision 1397, 1 January 2027.** [81N](LocalExchange/otherquestion.md) The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label. The state-dependent drive avoids the obstruction. Ordinary projectors prescribe no work supply.
+
+**Simplicity check after 81N.** One preparation and a fair coin suffice. The budget argument needs no hidden point or waveform reconstruction.
+
+**Next assignment, 81O.** Test whether a single unlabelled qubit can supply a state-dependent split with the right means but continuous individual payments.
 
 ## Define what light could minimize
 
@@ -10383,6 +10388,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[81L · Which pad must be ready?](LocalExchange/onebudget.md)** A one-pulse reserve on every launch forces the two plus probes to carry orthogonal auxiliary modes for perfect performance. Identical pure tags force a matched failure or large shortfall on at least 7.3223% of launches.
 
 **[81M · Three affordable answers](LocalExchange/threeanswers.md)** The exact five-input maximum is 73.5191392963% mean overlap to the displayed precision. Three auxiliary coordinates suffice to achieve all payments and matched signs.
+
+**[81N · The question the calibration left out](LocalExchange/otherquestion.md)** The full qubit table is impossible at fixed credits with one spare pulse. The opposite pole requires at least a quarter pulse extra on average, even with the preparation label.
 
 ## Decide what survives
 
