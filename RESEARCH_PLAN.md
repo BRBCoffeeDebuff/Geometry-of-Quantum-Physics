@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74D.** Screen minimum delivered action at fixed complex interference data as a possible explanation for saturation. Determine which boundary data already specify the answer and seek an independent way to disprove the principle.
+**Current assignment — Note 74E.** Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it.
 
 ## Current assessment
 
@@ -230,14 +230,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74C |
+| Criterion | Assessment after 74D |
 |---|---|
-| Proof | [74C](LocalExchange/onetag.md) The same complex phase and mean total can hide a routing ambiguity proportional to the square root of the deficit. One extra real reading reduces it to a sharp linear bound without a ceiling. |
-| Simplicity | Use two signs, then turn one tag off. Two bounded rates and a mean suffice to bound average delivery. |
-| Measurable distinction | [Design](LocalExchange/onetag-protocol.md) and [simulations](LocalExchange/onetag-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74D](LocalExchange/phasemin.md) At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. |
+| Simplicity | The triangle of three phases gives a simple inverse calculation. Ordinary fixed pulses need no minimum principle. |
+| Measurable distinction | [Design](LocalExchange/phasemin-protocol.md) and [simulations](LocalExchange/phasemin-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound concerns action rather than count frequency. The measured phase needs an independent physical calibration.
+**Current limit.** The probe supplies the dimensional scale. Minimizing separately at each strength fails for one unchanged source.
 
 ## Progress
 
@@ -1497,8 +1497,9 @@
 | [74A](LocalExchange/signedpath.md) | Can a forward reference isolate the part of storage a later meter uses? | A signed forward measurement isolates the part of an early change that reaches a chosen meter. With both spectral endpoints present, a three-arm instrument minimizes the label variance at the smallest score cap. |
 | [74B](LocalExchange/onecontrast.md) | Can one finite phase contrast certify both a common amount and one destination? | With a calibrated phase proportional to the difference of two nonnegative deposits, saturation of a sharp cosine bound at known mean forces each trial to be blank or put one candidate unit into one meter. |
 | [74C](LocalExchange/onetag.md) | How reliably do finite turns measure the action reaching the first port? | The same complex phase and mean total can hide a routing ambiguity proportional to the square root of the deficit. One extra real reading reduces it to a sharp linear bound without a ceiling. |
-| [74D](#from-a-wave-to-a-detector-record) | Screen minimum delivered action at fixed complex interference data as a possible explanation for saturation. Determine which boundary data already specify the answer and seek an independent way to disprove the principle. | Next |
-| [74E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74D](LocalExchange/phasemin.md) | Does minimizing delivered action at a fixed interference reading select a universal unit? | At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. |
+| [74E](#from-a-wave-to-a-detector-record) | Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it. | Next |
+| [74F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6275,7 +6276,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74C.** Use two signs, then turn one tag off. Two bounded rates and a mean suffice to bound average delivery.
 
-**Next assignment, 74D.** Screen minimum delivered action at fixed complex interference data as a possible explanation for saturation. Determine which boundary data already specify the answer and seek an independent way to disprove the principle.
+**Decision 1205, 1 January 2027.** [74D](LocalExchange/phasemin.md) At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. The probe supplies the dimensional scale. Minimizing separately at each strength fails for one unchanged source.
+
+**Simplicity check after 74D.** The triangle of three phases gives a simple inverse calculation. Ordinary fixed pulses need no minimum principle.
+
+**Next assignment, 74E.** Screen joint readings at two strengths with an unknown action scale. Test whether a single compatible law can be forced and how extra full turns or hidden splitting defeat it.
 
 ## Define what light could minimize
 
@@ -8888,6 +8893,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74B · One finite turn for the amount and the destination](LocalExchange/onecontrast.md)** With a calibrated phase proportional to the difference of two nonnegative deposits, saturation of a sharp cosine bound at known mean forces each trial to be blank or put one candidate unit into one meter.
 
 **[74C · One extra tag measures where the action went](LocalExchange/onetag.md)** The same complex phase and mean total can hide a routing ambiguity proportional to the square root of the deficit. One extra real reading reduces it to a sharp linear bound without a ceiling.
+
+**[74D · What changes when we turn the phase dial?](LocalExchange/phasemin.md)** At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength.
 
 ## Decide what survives
 

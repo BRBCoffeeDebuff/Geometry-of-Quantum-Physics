@@ -1,0 +1,5 @@
+test,cases,value
+rim_max_error,501,1.7763568394e-15
+random_law_min_slack,12000,0.03615624427588
+cap_dual_min_slack,1204301,0
+left_dual_min_slack,1204301,-4.440892098501e-16
