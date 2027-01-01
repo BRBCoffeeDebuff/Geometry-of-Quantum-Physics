@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 77Y | What would advance the explanation |
+| Link in the argument | What survived through 78B | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -59,13 +59,16 @@
 | Physical action per flash | [Two timestamps](LocalExchange/paying-for-a-flash.md) can rule out any schedule in specified payment windows, even allowing lost surplus. | Replace a known waveform per trial with independent source measurements. Derive the payment rule itself. |
 | Fluctuating incident light | [One random choice](LocalExchange/can-bursts-hide.md) can test whether brief bursts supply two payments. | Remove dependence on exact slot timing. Control the cost of local storage and identify which incoming modes can escape the measurement. |
 | A local payment and an interference check | [One extra sign](LocalExchange/one-coin-eight-paths.md) replaces a bound on hidden wave shapes if each switch sees only its instruction. | Account for all residual action and test whether the amount spent per mark can be inferred. |
+| From silence to a usable test | [Three random outputs](LocalExchange/the-cost-of-silence.md) bound blanks and coincidences with no input power cap, given common thresholds. | Remove the requirement of identical thresholds and quantify the cost of finite optical controls. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 77Y.** A [single local sign](LocalExchange/masklocal.md) can replace precise shape preservation in a conditional payment test. [An exact counterexample](LocalExchange/masklocal-data.csv) defeats the version without the common reversal. Check whether the residual light reading can be avoided without a brightness assumption.
+**Decision after 78B.** [Silent subthreshold light](LocalExchange/priceofquiet.md) defeats the eight-path shortcut. A random three-port mixer gives [a sharp alternative for identical thresholds](LocalExchange/quietpair.md). Test sensitivity to the identity of the physical detector.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can three counters tell us?](LocalExchange/the-cost-of-silence.md) [Extra light](LocalExchange/priceofquiet.md) can hide behind identical marks. A random mixer gives a [six-in-seven limit](LocalExchange/threeports.md) and a [stronger comparison](LocalExchange/quietpair.md) using coincidences.
 
 [What one switch can know](LocalExchange/one-coin-eight-paths.md) [Separate receivers](LocalExchange/pathcheck.md) remove the clock. A [random target](LocalExchange/randomsum.md) and [one common sign](LocalExchange/masklocal.md) let the switches change the wave shape.
 

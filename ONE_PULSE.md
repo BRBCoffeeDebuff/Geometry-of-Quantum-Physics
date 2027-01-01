@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What can three counters tell us?](LocalExchange/the-cost-of-silence.md) [Extra light](LocalExchange/priceofquiet.md) can hide behind identical marks. A random mixer gives a [six-in-seven limit](LocalExchange/threeports.md) and a [stronger comparison](LocalExchange/quietpair.md) using coincidences.
+
 [What one switch can know](LocalExchange/one-coin-eight-paths.md) [Separate receivers](LocalExchange/pathcheck.md) remove the clock. A [random target](LocalExchange/randomsum.md) and [one common sign](LocalExchange/masklocal.md) let the switches change the wave shape.
 
 [Can the light hide a burst?](LocalExchange/can-bursts-hide.md) A [flat average](LocalExchange/eightparts.md) can hide every payment. A random interference check can expose bursts, within [specific delay and loss limits](LocalExchange/slotguard.md).
