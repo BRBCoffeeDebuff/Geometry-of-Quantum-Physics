@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74N.** Screen what a local action record could reveal about different remote preparations of the same state. Derive the consequences for simultaneous transfers, blanks and times without conditioning away failures.
+**Current assignment — Note 74O.** Screen a local version using direct preparations only. Test the best possible fixed quantum instrument for the family of exact records, then allow blur and a finite readout.
 
 ## Current assessment
 
@@ -236,14 +236,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74M |
+| Criterion | Assessment after 74N |
 |---|---|
-| Proof | [74M](LocalExchange/driftangle.md) A uniform change of the preparation and readout angles gives a sharp correction to the sharing bound. A correlated analyzer can fake every phase and both separate tomographies. |
-| Simplicity | One angular margin replaces a detailed drift model. A hidden common bit suffices to defeat averaged calibration. |
-| Measurable distinction | [Design](LocalExchange/driftangle-protocol.md) and [simulations](LocalExchange/driftangle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74N](LocalExchange/gaincurve.md) For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors. |
+| Simplicity | One symmetric event suffices for the coarse contradiction. The exact proof uses the dimension of the surface traced by the deposits. |
+| Measurable distinction | [Design](LocalExchange/gaincurve-protocol.md) and [simulations](LocalExchange/gaincurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The margin applies within each hidden pair. No optical mean certifies an irreversible transfer.
+**Current limit.** Reject the conditional extension. The programmed oscillator has a local gain input and has never demonstrated remote signalling.
 
 ## Progress
 
@@ -1513,8 +1513,9 @@
 | [74K](LocalExchange/quarterreturn.md) | Can the original reset measure genuine sharing with no extra phase probes? | Opposite quarter-turns separate the center and the imbalance into perpendicular components. One average gives sharp lower bounds on sharing. At duration 8 the archived mean guarantees over 96.7% above .20 on both ports in that grid. |
 | [74L](LocalExchange/zeroreturn.md) | Can two mean returns bound sharing through an unknown passive reset? | A bright zero-offset return and a dark opposite-turn return set a sharp lower limit on how often both branches carried substantial signal. An unknown common passive reset suffices. |
 | [74M](LocalExchange/driftangle.md) | How much can a change of setting imitate two occupied branches? | A uniform change of the preparation and readout angles gives a sharp correction to the sharing bound. A correlated analyzer can fake every phase and both separate tomographies. |
-| [74N](#from-a-wave-to-a-detector-record) | Screen what a local action record could reveal about different remote preparations of the same state. Derive the consequences for simultaneous transfers, blanks and times without conditioning away failures. | Next |
-| [74O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74N](LocalExchange/gaincurve.md) | Can an exact pair of finite-time deposits reveal the remote basis? | For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors. |
+| [74O](#from-a-wave-to-a-detector-record) | Screen a local version using direct preparations only. Test the best possible fixed quantum instrument for the family of exact records, then allow blur and a finite readout. | Next |
+| [74P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6331,7 +6332,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74M.** One angular margin replaces a detailed drift model. A hidden common bit suffices to defeat averaged calibration.
 
-**Next assignment, 74N.** Screen what a local action record could reveal about different remote preparations of the same state. Derive the consequences for simultaneous transfers, blanks and times without conditioning away failures.
+**Decision 1215, 1 January 2027.** [74N](LocalExchange/gaincurve.md) For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors. Reject the conditional extension. The programmed oscillator has a local gain input and has never demonstrated remote signalling.
+
+**Simplicity check after 74N.** One symmetric event suffices for the coarse contradiction. The exact proof uses the dimension of the surface traced by the deposits.
+
+**Next assignment, 74O.** Screen a local version using direct preparations only. Test the best possible fixed quantum instrument for the family of exact records, then allow blur and a finite readout.
 
 ## Define what light could minimize
 
@@ -8964,6 +8969,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74L · Two returns bound sharing even with loss](LocalExchange/zeroreturn.md)** A bright zero-offset return and a dark opposite-turn return set a sharp lower limit on how often both branches carried substantial signal. An unknown common passive reset suffices.
 
 **[74M · A moving analyzer can imitate the whole fringe](LocalExchange/driftangle.md)** A uniform change of the preparation and readout angles gives a sharp correction to the sharing bound. A correlated analyzer can fake every phase and both separate tomographies.
+
+**[74N · The finite sweep fails a remote consistency test](LocalExchange/gaincurve.md)** For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors.
 
 ## Decide what survives
 
