@@ -1,0 +1,4 @@
+inputs,n,min_slack
+poles,2,0.0002441234773995
+zero fractions,2048,0
+uniform fields,4096,7.581815986146e-08
