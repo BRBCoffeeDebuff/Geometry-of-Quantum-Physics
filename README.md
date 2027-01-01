@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The clock must know the starting height](LocalExchange/relaxclock.md) A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Same rates, different time records](LocalExchange/earlytilts.md) The specified stop predicts zero early disagreements at .45 radians against 3.463% of all launches for an ideal projection with the same clock distribution. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What waiting costs](LocalExchange/what-waiting-costs.md) A [smooth turn](LocalExchange/relaxclock.md) can recover the whole sign table by waiting, but it needs to know where the arrow started.
 
@@ -1513,6 +1513,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [80T · How smooth can the response across the first decision be?](LocalExchange/midline.md) | For a perpendicular input the exact later sign table forces a mean response no smoother than a square root. The best scalar Hölder constant at exponent one half is √(8/π). |
 | [80U · Do four tilts and a repeat constrain a smooth mean response?](LocalExchange/fivetilts.md) | Four tilted axes and a repeat constrain the mirror slope of the mean despite imperfect repeats. The nominal projection rate is 1.392% against at least 2.094% under the specified slope-one and angular bounds. |
 | [80V · Can smooth motion plus a stopping time replace the singular update?](LocalExchange/relaxclock.md) | A bounded polar relaxation can match all last signs with a state-dependent stop. It needs at least one mean relaxation time and a nonzero tail at every deadline. |
+| [80W · Can two final directions expose the stop when ordinary sign rates agree?](LocalExchange/earlytilts.md) | The specified stop predicts zero early disagreements at .45 radians against 3.463% of all launches for an ideal projection with the same clock distribution. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
