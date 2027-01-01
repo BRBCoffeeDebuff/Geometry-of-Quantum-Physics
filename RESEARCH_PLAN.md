@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82P.** Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection.
+**Current assignment — Note 82Q.** Test adaptive phase cancellation against the fixed receiver and the unrestricted overlap, keeping full records and failures.
 
 ## Current assessment
 
@@ -408,14 +408,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82O |
+| Criterion | Assessment after 82P |
 |---|---|
-| Proof | [82O](LocalExchange/sharedtriple.md) One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. |
-| Simplicity | The known optimal exclusion failure rate also fixes a different overlap objective in the dim regime. |
-| Measurable distinction | [Design](LocalExchange/sharedtriple-protocol.md) and [simulations](LocalExchange/sharedtriple-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82P](LocalExchange/passivephase.md) For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers. |
+| Simplicity | A range bound for three real radii and one Fourier mixer give the exact limit with finite reference light. |
+| Measurable distinction | [Design](LocalExchange/passivephase-protocol.md) and [simulations](LocalExchange/passivephase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The isometry acts on a span of coherent states. Passive optical implementation has yet to be established.
+**Current limit.** The Poisson detector response is an input. Adaptive detection requires a separate bound.
 
 ## Progress
 
@@ -1895,8 +1895,9 @@
 | [82M](LocalExchange/trinecost.md) | How much overlap must a fixed meter add for three phase directions? | For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound. |
 | [82N](LocalExchange/phasecircle.md) | Can one meter preserve all pair overlaps of three coherent pulses? | Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss. |
 | [82O](LocalExchange/sharedtriple.md) | What is the exact cost of sharing a meter across a symmetric triple? | One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. |
-| [82P](#from-a-wave-to-a-detector-record) | Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection. | Next |
-| [82Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82P](LocalExchange/passivephase.md) | What is the best fixed passive receiver for three equally spaced coherent phases? | For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers. |
+| [82Q](#from-a-wave-to-a-detector-record) | Test adaptive phase cancellation against the fixed receiver and the unrestricted overlap, keeping full records and failures. | Next |
+| [82R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7553,7 +7554,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82O.** The known optimal exclusion failure rate also fixes a different overlap objective in the dim regime.
 
-**Next assignment, 82P.** Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection.
+**Decision 1425, 1 January 2027.** [82P](LocalExchange/passivephase.md) For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers. The Poisson detector response is an input. Adaptive detection requires a separate bound.
+
+**Simplicity check after 82P.** A range bound for three real radii and one Fourier mixer give the exact limit with finite reference light.
+
+**Next assignment, 82Q.** Test adaptive phase cancellation against the fixed receiver and the unrestricted overlap, keeping full records and failures.
 
 ## Define what light could minimize
 
@@ -10606,6 +10611,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82N · Three coherent phases and a whole circle](LocalExchange/phasecircle.md)** Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss.
 
 **[82O · The exact overlap of a symmetric triple](LocalExchange/sharedtriple.md)** One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961.
+
+**[82P · The limit of fixed passive optics](LocalExchange/passivephase.md)** For three equally spaced coherent phases the best static overlap is the exponential of minus the smaller of the signal and reference mean photon numbers.
 
 ## Decide what survives
 
