@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74P.** Screen whether retaining just the larger deposit of a finite pulse identifies the original score winner. Check the shortest alternative pulse, the resolution cost and what must still be supplied to produce a record.
+**Current assignment — Note 74Q.** Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement.
 
 ## Current assessment
 
@@ -236,14 +236,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74O |
+| Criterion | Assessment after 74P |
 |---|---|
-| Proof | [74O](LocalExchange/localcopies.md) At finite duration the exact two-reading laws are singular to any fixed quantum readout for all but countably many gains. Even common additive noise cannot give exact agreement for a finite copy budget. |
-| Simplicity | A local test suffices. A randomized three-copy count can fit two chosen split rates, but misses the held-out balanced rate by 4.9 percentage points. |
-| Measurable distinction | [Design](LocalExchange/localcopies-protocol.md) and [simulations](LocalExchange/localcopies-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74P](LocalExchange/stillcenter.md) A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. |
+| Simplicity | The label needs no sweep or reset. At least 84% of the action stays at the center. |
+| Measurable distinction | [Design](LocalExchange/stillcenter-protocol.md) and [simulations](LocalExchange/stillcenter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact singularity is an ideal resolution statement. Strong blur can make the records arbitrarily close. A programmed oscillator has a separate gain input.
+**Current limit.** An exact comparator, the encoded gains and an independent mechanism for an exclusive deposit remain assumptions.
 
 ## Progress
 
@@ -1515,8 +1515,9 @@
 | [74M](LocalExchange/driftangle.md) | How much can a change of setting imitate two occupied branches? | A uniform change of the preparation and readout angles gives a sharp correction to the sharing bound. A correlated analyzer can fake every phase and both separate tomographies. |
 | [74N](LocalExchange/gaincurve.md) | Can an exact pair of finite-time deposits reveal the remote basis? | For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors. |
 | [74O](LocalExchange/localcopies.md) | Can any fixed local quantum measurement reproduce the pair of deposits? | At finite duration the exact two-reading laws are singular to any fixed quantum readout for all but countably many gains. Even common additive noise cannot give exact agreement for a finite copy budget. |
-| [74P](#from-a-wave-to-a-detector-record) | Screen whether retaining just the larger deposit of a finite pulse identifies the original score winner. Check the shortest alternative pulse, the resolution cost and what must still be supplied to produce a record. | Next |
-| [74Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74P](LocalExchange/stillcenter.md) | Can a short pulse put the branches in exactly the right order? | A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. |
+| [74Q](#from-a-wave-to-a-detector-record) | Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement. | Next |
+| [74R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6341,7 +6342,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74O.** A local test suffices. A randomized three-copy count can fit two chosen split rates, but misses the held-out balanced rate by 4.9 percentage points.
 
-**Next assignment, 74P.** Screen whether retaining just the larger deposit of a finite pulse identifies the original score winner. Check the shortest alternative pulse, the resolution cost and what must still be supplied to produce a record.
+**Decision 1217, 1 January 2027.** [74P](LocalExchange/stillcenter.md) A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign. An exact comparator, the encoded gains and an independent mechanism for an exclusive deposit remain assumptions.
+
+**Simplicity check after 74P.** The label needs no sweep or reset. At least 84% of the action stays at the center.
+
+**Next assignment, 74Q.** Screen a direct rotation of the gain and residual fields to remove the frequency encoding. Determine which first and later threshold records could be outputs of a fixed quantum measurement.
 
 ## Define what light could minimize
 
@@ -8978,6 +8983,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74N · The finite sweep fails a remote consistency test](LocalExchange/gaincurve.md)** For any fixed positive finite duration the two exact deposits distinguish a reference basis from almost every alternative under direct conditional preparation. At duration 32 the certified difference exceeds 43 percentage points with .01 meter errors.
 
 **[74O · What a receiver can learn without the gain label](LocalExchange/localcopies.md)** At finite duration the exact two-reading laws are singular to any fixed quantum readout for all but countably many gains. Even common additive noise cannot give exact agreement for a finite copy budget.
+
+**[74P · A fixed center orders every branch in one time unit](LocalExchange/stillcenter.md)** A conserved energy keeps all phase differences in a monotone range. A short constant interaction ranks all branches exactly with feedback. The original short sweep can give the wrong sign.
 
 ## Decide what survives
 
