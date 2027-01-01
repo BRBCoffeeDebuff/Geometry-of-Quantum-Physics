@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 76T.** Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states.
+**Current assignment — Note 76U.** Look for sharp linear bounds on arbitrary common spectra by sorting within each total energy. Account for hidden degeneracy and identify when the order is essential.
 
 ## Current assessment
 
@@ -263,14 +263,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 76S |
+| Criterion | Assessment after 76T |
 |---|---|
-| Proof | [76S](LocalExchange/readtheotherport.md) For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. |
-| Simplicity | Two conditional mean balances replace quantum process reconstruction for the binary energy question. |
-| Measurable distinction | [Design](LocalExchange/readtheotherport-protocol.md) and [simulations](LocalExchange/readtheotherport-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [76T](LocalExchange/energyranks.md) For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum. |
+| Simplicity | Sorting occupations eliminates phase probes and any temperature fit. |
+| Measurable distinction | [Design](LocalExchange/energyranks-protocol.md) and [simulations](LocalExchange/energyranks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Hidden work can reverse the conclusion. A surviving phase can carry a label invisible to this test.
+**Current limit.** Inverted occupations break the three-mean rule. Unused states at the same energy can defeat the histogram test.
 
 ## Progress
 
@@ -1598,8 +1598,9 @@
 | [76Q](LocalExchange/roomforlabels.md) | How many uses can one closed memory hide? | Hiding all correlations with n arbitrary d-level inputs requires at least d to the power n memory states. Two exchange signs bound the dimension without knowing the initial purity. |
 | [76R](LocalExchange/wheretheenergywent.md) | Does hiding an input force an exact copy of its energy? | A closed memory of minimum size that hides every quantum input must take its full energy spectrum up to a constant shift. This survives coherent or singular initial states under additive conservation. |
 | [76S](LocalExchange/readtheotherport.md) | How accurately can the returned signal tell us what the memory received? | For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input. |
-| [76T](#from-a-wave-to-a-detector-record) | Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states. | Next |
-| [76U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [76T](LocalExchange/energyranks.md) | Can we drop the phase probes for more than two levels? | For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum. |
+| [76U](#from-a-wave-to-a-detector-record) | Look for sharp linear bounds on arbitrary common spectra by sorting within each total energy. Account for hidden degeneracy and identify when the order is essential. | Next |
+| [76V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6648,7 +6649,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 76S.** Two conditional mean balances replace quantum process reconstruction for the binary energy question.
 
-**Next assignment, 76T.** Determine when the energy populations alone suffice for a multilevel memory. Test degeneracy and singular starting states.
+**Decision 1273, 1 January 2027.** [76T](LocalExchange/energyranks.md) For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum. Inverted occupations break the three-mean rule. Unused states at the same energy can defeat the histogram test.
+
+**Simplicity check after 76T.** Sorting occupations eliminates phase probes and any temperature fit.
+
+**Next assignment, 76U.** Look for sharp linear bounds on arbitrary common spectra by sorting within each total energy. Account for hidden degeneracy and identify when the order is essential.
 
 ## Define what light could minimize
 
@@ -9397,6 +9402,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[76R · Where the incident energy goes](LocalExchange/wheretheenergywent.md)** A closed memory of minimum size that hides every quantum input must take its full energy spectrum up to a constant shift. This survives coherent or singular initial states under additive conservation.
 
 **[76S · Read the other port](LocalExchange/readtheotherport.md)** For equal binary spacings, hidden energy error equals the excess of returned matches over one half. For arbitrary finite spectra two exchange signs bound the mean square error when the memory is at least as large as the input.
+
+**[76T · Three returned averages can bound the hidden error](LocalExchange/energyranks.md)** For a three-level passive memory the sharp linear bound uses only three returned means. With arbitrary occupations, identical returned histograms suffice on a common simple spectrum.
 
 ## Decide what survives
 
