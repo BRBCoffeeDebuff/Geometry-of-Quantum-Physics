@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77C.** Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval.
+**Current assignment — Note 77D.** Check whether coherent composition constrains the dependence of a local transfer law on total action. Compare direct sums with independent systems.
 
 ## Current assessment
 
@@ -269,14 +269,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77B |
+| Criterion | Assessment after 77C |
 |---|---|
-| Proof | [77B](LocalExchange/wrappedprobes.md) For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. |
-| Simplicity | The unknown rotation axis drops out by the same angular average used in powder scattering. |
-| Measurable distinction | [Design](LocalExchange/wrappedprobes-protocol.md) and [simulations](LocalExchange/wrappedprobes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77C](LocalExchange/endpowers.md) For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8). |
+| Simplicity | A straight segment of rotation vectors replaces a global coupling bound. It requires a rigid sphere and one time independent interaction. |
+| Measurable distinction | [Design](LocalExchange/endpowers-protocol.md) and [simulations](LocalExchange/endpowers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fixed finite menu admits arbitrarily fast aliases. Even perfect local checks can miss a change between totals.
+**Current limit.** A sequence of individually affine controls passes both endpoints with zero speed and fails completely in the middle.
 
 ## Progress
 
@@ -1613,8 +1613,9 @@
 | [76Z](LocalExchange/threehigh.md) | How much can three yes answers certify? | Three calibrated phases at seven totals bound the worst stored action error by 4.39% of total if all settings pass and the independently specified distortion and speed budgets hold. |
 | [77A](LocalExchange/twoderivatives.md) | Can an interference reading measure a change in the transfer with total action? | For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test. |
 | [77B](LocalExchange/wrappedprobes.md) | Can fresh pairs of waves rule out fast rotation even when phase readings wrap? | For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps. |
-| [77C](#from-a-wave-to-a-detector-record) | Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval. | Next |
-| [77D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77C](LocalExchange/endpowers.md) | Can two total action settings protect the transfer between them? | For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8). |
+| [77D](#from-a-wave-to-a-detector-record) | Check whether coherent composition constrains the dependence of a local transfer law on total action. Compare direct sums with independent systems. | Next |
+| [77E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6699,7 +6700,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77B.** The unknown rotation axis drops out by the same angular average used in powder scattering.
 
-**Next assignment, 77C.** Screen interpolation bounds for a single time independent rigid quartic contact tested at both ends of a total interval.
+**Decision 1282, 1 January 2027.** [77C](LocalExchange/endpowers.md) For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8). A sequence of individually affine controls passes both endpoints with zero speed and fails completely in the middle.
+
+**Simplicity check after 77C.** A straight segment of rotation vectors replaces a global coupling bound. It requires a rigid sphere and one time independent interaction.
+
+**Next assignment, 77D.** Check whether coherent composition constrains the dependence of a local transfer law on total action. Compare direct sums with independent systems.
 
 ## Define what light could minimize
 
@@ -9466,6 +9471,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77A · A phase slope predicts the required input split](LocalExchange/twoderivatives.md)** For a norm preserving canonical map the compensated phase slope equals the inverse share derivative per log action at fixed output shape. Removing a common phase leaves every intensity unchanged but fails this test.
 
 **[77B · A whole turn can hide from three directions](LocalExchange/wrappedprobes.md)** For a rigid canonical device the compensated interference phase samples a projection of the rotation derivative. Fresh isotropic pairs bound its magnitude at one total even through phase wraps.
+
+**[77C · What can happen between two perfect exchanges?](LocalExchange/endpowers.md)** For one fixed affine rotation generator, two endpoint errors and phase response bounds control every intermediate transfer. The example gives 2.36% of total. With exact endpoints the common scaled speed bound d gives the sharp limit sin(d/8).
 
 ## Decide what survives
 
