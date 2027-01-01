@@ -12,6 +12,8 @@ The right-hand device passes the same threshold test and can store the wrong amo
 
 The geometry behind the proof is a sphere. At a fixed total, the height says how unequally the two modes share the action, and longitude gives their relative phase. The threshold marks a latitude. Passing the test twice brings the latitude back to itself. A fixed energy function restricts the possible landing places on it. This forces a common return period. The area swept out in a period then rules out every higher polynomial term that would change the relative motion.
 
+![Two threshold circles on the state sphere. A half turn about the horizontal axis exchanges their heights.](onefixedcoupling-sphere.png)
+
 ## Precise claim
 
 Use $i\dot a=\partial_{\bar a}H$, $i\dot b=\partial_{\bar b}H$ and a real polynomial $H$ of the four real quadratures. Write $x=|a|^2$, $c=|b|^2$, $N=x+c$. Assume $\{H,N\}=0$ identically. There are no extra modes, switching controls or externally chosen stopping times. Let $F$ be the time-$T$ map with fixed $T>0$, and call its two output actions $y,z$ in that order. For some $h>0$ and nonempty open interval $I\subset(h,\infty)$ assume at **every** $N\in I$, for all splits and phases off the cuts,

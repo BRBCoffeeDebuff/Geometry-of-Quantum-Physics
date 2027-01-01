@@ -139,3 +139,49 @@ for p,stored,title,col in [(ax,x,'One polynomial interaction',blue),
     p.set(xlim=(-.025,2.025),ylim=(-.025,2.025),xlabel='Incident action',
           ylabel='Stored action',title=title,xticks=[0,.5,1,1.5,2],yticks=[0,.5,1,1.5,2])
 finish(fig,name)
+
+# Orthographic view of the state sphere. Exchange is half a turn about X.
+fig,(left,right)=figure(name,'What can a pair of on/off meters see?',(10.5,4.5))
+fig.get_layout_engine().set(h_pad=.12)
+az=.42
+el=.27
+def project(x,y,z):
+    along=np.sin(az)*x+np.cos(az)*y
+    return np.cos(az)*x-np.sin(az)*y,np.cos(el)*z-np.sin(el)*along,np.cos(el)*along+np.sin(el)*z
+def line(p,x,y,z,col,width=1,style='-',alpha=1):
+    a,b,d=project(x,y,z)
+    p.plot(a,np.where(d<=0,b,np.nan),':',lw=width,color=col,alpha=alpha*.42)
+    p.plot(a,np.where(d>=0,b,np.nan),ls=style,lw=width,color=col,alpha=alpha)
+theta=np.linspace(0,2*pi,601)
+for axis in (left,right):
+    axis.set(aspect='equal',xlim=(-1.64,1.64),ylim=(-1.13,1.13))
+    axis.axis('off')
+    axis.fill(np.cos(theta),np.sin(theta),color='#f2f6f7')
+    for j in np.arange(0,pi,pi/4):
+        line(axis,np.sin(theta)*np.cos(j),np.sin(theta)*np.sin(j),np.cos(theta),gray,.65,alpha=.34)
+    for z0 in (-.75,-.5,-.25,0,.25,.5,.75):
+        radius=np.sqrt(1-z0*z0)
+        line(axis,radius*np.cos(theta),radius*np.sin(theta),z0,gray,.65,alpha=.4)
+    axis.plot(np.cos(theta),np.sin(theta),lw=1,color=gray)
+    for sig,col in [(1,blue),(-1,orange)]:
+        line(axis,np.sqrt(15/16)*np.cos(theta),np.sqrt(15/16)*np.sin(theta),sig*.25,col,2.1)
+left.set_title('At total action 1.6, the threshold is 1',pad=12)
+for z0,col,txt,pos in [(.25,blue,'First mode\nat threshold',(1.13,.42)),(-.25,orange,'Second mode\nat threshold',(1.13,-.43))]:
+    left.annotate(txt,xy=(.9,z0-.08),xytext=pos,color=col,ha='left',va='center',fontsize=9,
+                  arrowprops=dict(arrowstyle='-',color=col,lw=1))
+left.text(0,.74,'First high',ha='center',fontsize=10,color=blue)
+left.text(0,-.19,'Both low',ha='center',fontsize=10)
+left.text(0,-.83,'Second high',ha='center',fontsize=10,color=orange)
+right.set_title('Exchange turns one circle into the other',pad=12)
+right.plot([-1.18,1.18],[.14,-.14],color=green,lw=1.8)
+right.text(-1.23,.25,'Turn axis',ha='center',fontsize=9,color=green)
+j=np.linspace(0,pi,601)
+a0,b0,d0=project(0,np.sin(j),np.cos(j))
+right.plot(a0,b0,color=green,lw=1.8)
+right.annotate('',xy=(a0[352],b0[352]),xytext=(a0[314],b0[314]),
+               arrowprops=dict(arrowstyle='-|>',color=green,lw=2,mutation_scale=17))
+for j0,txt,side in [(0,'All in first',1),(pi,'All in second',-1)]:
+    a0,b0,_=project(0,np.sin(j0),np.cos(j0))
+    right.scatter(a0,b0,s=32,c=green,zorder=6)
+    right.annotate(txt,xy=(a0,b0),xytext=(.91,.85*side),ha='left',va='center',fontsize=9,color=green,arrowprops=dict(arrowstyle='-',color=green,lw=.85))
+finish(fig,name+'-sphere')
