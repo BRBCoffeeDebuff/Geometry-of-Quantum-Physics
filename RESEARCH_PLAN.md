@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75V.** Determine when forward running can supply the inverse test. Look for an all-time counterexample and a check using only the readout and signal.
+**Current assignment — Note 75W.** Check whether an accessible blank reference and three thermal settings determine a local amount without a fixed total. Audit hidden tails and imperfect calibration.
 
 ## Current assessment
 
@@ -251,14 +251,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75U |
+| Criterion | Assessment after 75V |
 |---|---|
-| Proof | [75U](LocalExchange/warmreturn.md) The product ratio of four thermal return rates is one exactly for a fixed local amount at fixed total energy. It sharply bounds the spread. Correlated stores can fake the full effect. |
-| Simplicity | A thermal product and an adjoint replace direct calorimetry. Separate thermal normalization factors cancel. |
-| Measurable distinction | [Design](LocalExchange/warmreturn-protocol.md) and [simulations](LocalExchange/warmreturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75V](LocalExchange/forwardecho.md) An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return. |
+| Simplicity | A measured closure replaces an adjoint operation. A hidden flag shows why watching the visible wave return is insufficient. |
+| Measurable distinction | [Design](LocalExchange/forwardecho-protocol.md) and [simulations](LocalExchange/forwardecho-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The ratio cannot give the common amount. A fluctuating total, correlated preparations or unmatched reversal invalidates the inference.
+**Current limit.** A genuine irreversible detector may never return. The thermal comparison still assumes a sharp total and cannot locate the deposit.
 
 ## Progress
 
@@ -1562,8 +1562,9 @@
 | [75S](LocalExchange/threeflags.md) | Can just three arm readings rule out the steady drive with useful tolerance? | Three arm readings at times 0, 1 and 2.25 require a minimum steady frequency spread of about 2.00508 for perfect transfer and return. A programmed wave needs at most π/2. A three-frequency solution attains the steady bound. |
 | [75T](LocalExchange/sameflag.md) | Does an enduring arm record determine the action it received? | Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters. |
 | [75U](LocalExchange/warmreturn.md) | Can four reverse rates detect unequal deposits without a calorimeter? | The product ratio of four thermal return rates is one exactly for a fixed local amount at fixed total energy. It sharply bounds the spread. Correlated stores can fake the full effect. |
-| [75V](#from-a-wave-to-a-detector-record) | Determine when forward running can supply the inverse test. Look for an all-time counterexample and a check using only the readout and signal. | Next |
-| [75W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75V](LocalExchange/forwardecho.md) | Can a measured return of the input replace the inverse of a write? | An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return. |
+| [75W](#from-a-wave-to-a-detector-record) | Check whether an accessible blank reference and three thermal settings determine a local amount without a fixed total. Audit hidden tails and imperfect calibration. | Next |
+| [75X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6516,7 +6517,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75U.** A thermal product and an adjoint replace direct calorimetry. Separate thermal normalization factors cancel.
 
-**Next assignment, 75V.** Determine when forward running can supply the inverse test. Look for an all-time counterexample and a check using only the readout and signal.
+**Decision 1249, 1 January 2027.** [75V](LocalExchange/forwardecho.md) An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return. A genuine irreversible detector may never return. The thermal comparison still assumes a sharp total and cannot locate the deposit.
+
+**Simplicity check after 75V.** A measured closure replaces an adjoint operation. A hidden flag shows why watching the visible wave return is insufficient.
+
+**Next assignment, 75W.** Check whether an accessible blank reference and three thermal settings determine a local amount without a fixed total. Audit hidden tails and imperfect calibration.
 
 ## Define what light could minimize
 
@@ -9217,6 +9222,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75T · A lasting mark can hide the amount it received](LocalExchange/sameflag.md)** Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters.
 
 **[75U · Four reverse rates test whether a deposit is fixed](LocalExchange/warmreturn.md)** The product ratio of four thermal return rates is one exactly for a fixed local amount at fixed total energy. It sharply bounds the spread. Correlated stores can fake the full effect.
+
+**[75V · One returning state can replace a complete inverse](LocalExchange/forwardecho.md)** An uninterrupted return of the full input certifies the row needed for thermal comparisons. A sharp correction limits the false variation signal from imperfect return.
 
 ## Decide what survives
 
