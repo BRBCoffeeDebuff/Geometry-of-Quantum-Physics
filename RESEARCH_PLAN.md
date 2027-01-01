@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73U.** Screen whether a finite local test can replace the infinite hierarchy by tracking how the three energy statistics change on actual subdivision. Try to bound further hidden fragmentation or show it is impossible.
+**Current assignment — Note 73V.** Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount.
 
 ## Current assessment
 
@@ -226,14 +226,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73T |
+| Criterion | Assessment after 73U |
 |---|---|
-| Proof | [73T](LocalExchange/threeenergies.md) Three bounded averages determine a candidate common amount and test equality under consistent interchangeable subdivision. No count law or exact silence measurement is needed. |
-| Simplicity | The spread gives the candidate step. A cubic statistic tests whether different amounts mimicked the same spread. |
-| Measurable distinction | [Design](LocalExchange/threeenergies-protocol.md) and [simulations](LocalExchange/threeenergies-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73U](LocalExchange/splitdepth.md) Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. |
+| Simplicity | The finite tree needs one local noise law and no independent routing or limit of interchangeable subdivisions. |
+| Measurable distinction | [Design](LocalExchange/splitdepth-protocol.md) and [simulations](LocalExchange/splitdepth-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A fractional triple passes the three averages but fails a six-cell subdivision. The all-scale premise and energy calibration remain open.
+**Current limit.** The law already carries the action scale. It allows non-binomial routes and gives no individual outcome.
 
 ## Progress
 
@@ -1484,8 +1484,9 @@
 | [73R](LocalExchange/equalclick.md) | Can two sources agree on every detector pattern while the action per sole flash diverges? | All 24 pattern probabilities can agree exactly while the mean absorbed on a sole first-signal flash is unbounded. A separate energy threshold separates a specified pair. |
 | [73S](LocalExchange/splitreceipt.md) | Can splitting one detector bound the amount hidden in each sole registration? | Four equal arms bound the mean excess on sole flashes by the coincidence rate divided by three times the sole rate. A positive angle between accessible output waves and individual counters is necessary and sufficient for a finite coefficient. |
 | [73T](LocalExchange/threeenergies.md) | Can three analog readings test an unknown action step without assuming photon sectors? | Three bounded averages determine a candidate common amount and test equality under consistent interchangeable subdivision. No count law or exact silence measurement is needed. |
-| [73U](#from-a-wave-to-a-detector-record) | Screen whether a finite local test can replace the infinite hierarchy by tracking how the three energy statistics change on actual subdivision. Try to bound further hidden fragmentation or show it is impossible. | Next |
-| [73V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73U](LocalExchange/splitdepth.md) | Can a finite tree of balanced differences force a discrete total? | Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. |
+| [73V](#from-a-wave-to-a-detector-record) | Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount. | Next |
+| [73W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6226,7 +6227,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73T.** The spread gives the candidate step. A cubic statistic tests whether different amounts mimicked the same spread.
 
-**Next assignment, 73U.** Screen whether a finite local test can replace the infinite hierarchy by tracking how the three energy statistics change on actual subdivision. Try to bound further hidden fragmentation or show it is impossible.
+**Decision 1196, 1 January 2027.** [73U](LocalExchange/splitdepth.md) Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does. The law already carries the action scale. It allows non-binomial routes and gives no individual outcome.
+
+**Simplicity check after 73U.** The finite tree needs one local noise law and no independent routing or limit of interchangeable subdivisions.
+
+**Next assignment, 73V.** Screen whether a continuous score of simultaneous readings can bound the probability of fractional totals without estimating a conditional law at every amount.
 
 ## Define what light could minimize
 
@@ -8821,6 +8826,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73S · What can one lit counter be hiding?](LocalExchange/splitreceipt.md)** Four equal arms bound the mean excess on sole flashes by the coincidence rate divided by three times the sole rate. A positive angle between accessible output waves and individual counters is necessary and sufficient for a finite coefficient.
 
 **[73T · Three energy readings form a triangle](LocalExchange/threeenergies.md)** Three bounded averages determine a candidate common amount and test equality under consistent interchangeable subdivision. No count law or exact silence measurement is needed.
+
+**[73U · When fluctuations force whole totals](LocalExchange/splitdepth.md)** Six balanced divisions force every received total below 13 to be whole if the local conditional squared difference equals the local total in a fixed unit. At 13.5 a fractional solution exists, at 13.9 none does.
 
 ## Decide what survives
 
