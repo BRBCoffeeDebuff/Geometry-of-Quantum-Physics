@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 77K.** Ask if a phase scan and a single binary meter together exclude an ordinary fluctuating classical pulse without assuming a fixed intensity.
+**Current assignment — Note 77L.** Test the same boundary for separable quantum inputs including higher occupations, then identify what a wave with a different detector can still imitate.
 
 ## Current assessment
 
@@ -278,14 +278,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 77J |
+| Criterion | Assessment after 77K |
 |---|---|
-| Proof | [77J](LocalExchange/blankchoice.md) Two fair switches give exactly 50% correct parity guesses if at most one port is occupied and changing the empty port has no effect. One interfering photon can imitate a split at 62.5%. |
-| Simplicity | One bit suffices for this null test, even with detector memory. A linear reader can miss a split. |
-| Measurable distinction | [Design](LocalExchange/blankchoice-protocol.md) and [simulations](LocalExchange/blankchoice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [77K](LocalExchange/fringeandblank.md) At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none. |
+| Simplicity | On matched equal arms this reduces to a published two-attenuation test. The bound also covers arbitrarily correlated input waves. |
+| Measurable distinction | [Design](LocalExchange/fringeandblank-protocol.md) and [simulations](LocalExchange/fringeandblank-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Isolation and a calibrated response for power are still needed. The same calculation follows from conventional counting.
+**Current limit.** A linear detector on weak waves reproduces all six one-photon rates. No universal conversion law follows.
 
 ## Progress
 
@@ -1630,8 +1630,9 @@
 | [77H](LocalExchange/halfarray.md) | For one unit of action, which group best exposes a split? | When total action is one, a uniform group as close to half the array as possible is optimal for two scores. With nine cells, a 75% cap guarantees a mean quadratic score of at least 5/12. |
 | [77I](LocalExchange/singlemeter.md) | Can one meter separate joint deposits from action left at the center? | A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32. |
 | [77J](LocalExchange/blankchoice.md) | Can an unknown drifting detector test two-port sharing with a single bit? | Two fair switches give exactly 50% correct parity guesses if at most one port is occupied and changing the empty port has no effect. One interfering photon can imitate a split at 62.5%. |
-| [77K](#from-a-wave-to-a-detector-record) | Ask if a phase scan and a single binary meter together exclude an ordinary fluctuating classical pulse without assuming a fixed intensity. | Next |
-| [77L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [77K](LocalExchange/fringeandblank.md) | Can one counter compare sharing and interference when both incident waves fluctuate? | At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none. |
+| [77L](#from-a-wave-to-a-detector-record) | Test the same boundary for separable quantum inputs including higher occupations, then identify what a wave with a different detector can still imitate. | Next |
+| [77M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6748,7 +6749,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 77J.** One bit suffices for this null test, even with detector memory. A linear reader can miss a split.
 
-**Next assignment, 77K.** Ask if a phase scan and a single binary meter together exclude an ordinary fluctuating classical pulse without assuming a fixed intensity.
+**Decision 1290, 1 January 2027.** [77K](LocalExchange/fringeandblank.md) At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none. A linear detector on weak waves reproduces all six one-photon rates. No universal conversion law follows.
+
+**Simplicity check after 77K.** On matched equal arms this reduces to a published two-attenuation test. The bound also covers arbitrarily correlated input waves.
+
+**Next assignment, 77L.** Test the same boundary for separable quantum inputs including higher occupations, then identify what a wave with a different detector can still imitate.
 
 ## Define what light could minimize
 
@@ -9531,6 +9536,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[77I · Can one meter detect a genuine split?](LocalExchange/singlemeter.md)** A random port or sum reading witnesses joint deposits despite arbitrary action at the center. The sharp worst-case mean gap is .19597 for the original certified 70/30 alternative at duration 32.
 
 **[77J · Two switches and a blinded meter](LocalExchange/blankchoice.md)** Two fair switches give exactly 50% correct parity guesses if at most one port is occupied and changing the empty port has no effect. One interfering photon can imitate a split at 62.5%.
+
+**[77K · What a fringe costs in an ordinary wave model](LocalExchange/fringeandblank.md)** At an 80 percentage point phase contrast, classical waves with Poisson conversion need at least 30.55% overlap. A single excitation can have none.
 
 ## Decide what survives
 
