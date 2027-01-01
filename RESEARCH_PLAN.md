@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 82O.** Close the gap for weak coherent triples by optimizing cyclic output rows and finding a matching lower bound.
+**Current assignment — Note 82P.** Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection.
 
 ## Current assessment
 
@@ -408,14 +408,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 82N |
+| Criterion | Assessment after 82O |
 |---|---|
-| Proof | [82N](LocalExchange/phasecircle.md) Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss. |
-| Simplicity | A phase sum and a three-port construction separate exact preservation from perfect state discrimination. |
-| Measurable distinction | [Design](LocalExchange/phasecircle-protocol.md) and [simulations](LocalExchange/phasecircle-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [82O](LocalExchange/sharedtriple.md) One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. |
+| Simplicity | The known optimal exclusion failure rate also fixes a different overlap objective in the dim regime. |
+| Measurable distinction | [Design](LocalExchange/sharedtriple-protocol.md) and [simulations](LocalExchange/sharedtriple-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Below threshold the minimum excess overlap is bounded but its exact value is unresolved. An abstract isometry need not be easy to build.
+**Current limit.** The isometry acts on a span of coherent states. Passive optical implementation has yet to be established.
 
 ## Progress
 
@@ -1894,8 +1894,9 @@
 | [82L](LocalExchange/fringesum.md) | Can a fringe and one reading of a combined pulse fix the payment law? | The control visibility squared bounds the overlap after concentrating two copies. Equality forces a single Poisson payment under positive quadratic control response, intensity addition and a bounded error with a zero raw lower edge. |
 | [82M](LocalExchange/trinecost.md) | How much overlap must a fixed meter add for three phase directions? | For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound. |
 | [82N](LocalExchange/phasecircle.md) | Can one meter preserve all pair overlaps of three coherent pulses? | Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss. |
-| [82O](#from-a-wave-to-a-detector-record) | Close the gap for weak coherent triples by optimizing cyclic output rows and finding a matching lower bound. | Next |
-| [82P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [82O](LocalExchange/sharedtriple.md) | What is the exact cost of sharing a meter across a symmetric triple? | One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. |
+| [82P](#from-a-wave-to-a-detector-record) | Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection. | Next |
+| [82Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7548,7 +7549,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 82N.** A phase sum and a three-port construction separate exact preservation from perfect state discrimination.
 
-**Next assignment, 82O.** Close the gap for weak coherent triples by optimizing cyclic output rows and finding a matching lower bound.
+**Decision 1424, 1 January 2027.** [82O](LocalExchange/sharedtriple.md) One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961. The isometry acts on a span of coherent states. Passive optical implementation has yet to be established.
+
+**Simplicity check after 82O.** The known optimal exclusion failure rate also fixes a different overlap objective in the dim regime.
+
+**Next assignment, 82P.** Test whether an optimal meter for the dim coherent triple can be built from passive optics, coherent references and number detection.
 
 ## Define what light could minimize
 
@@ -10599,6 +10604,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[82M · One meter for three phase directions](LocalExchange/trinecost.md)** For three equally spaced relative phases of a two-mode wave, the smallest average and worst-pair overlap both equal the larger mode share. A triangle for each output proves the lower bound.
 
 **[82N · Three coherent phases and a whole circle](LocalExchange/phasecircle.md)** Three equally spaced coherent phases can share a pair-optimal meter at mean excitation at least 0.462098, or in the trivial vacuum. Every positive phase circle contains nearby triples with unavoidable loss.
+
+**[82O · The exact overlap of a symmetric triple](LocalExchange/sharedtriple.md)** One Fourier identity and at most four outputs attain the best mean and worst-pair overlaps for every pure cyclic triple. At 0.25 mean excitations the shared optimum is 0.711961.
 
 ## Decide what survives
 
