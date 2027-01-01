@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 79C.** Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law.
+**Current assignment — Note 79D.** Average over private waiting times. Seek a direct and stable reconstruction of a detector rate from the resulting contrasts and a single calibrated turn.
 
 ## Current assessment
 
@@ -320,14 +320,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 79B |
+| Criterion | Assessment after 79C |
 |---|---|
-| Proof | [79B](LocalExchange/turnthepair.md) All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. |
-| Simplicity | One fixed pattern suffices. The shortest explanation uses the two angular sine patterns of orders two and three. The photon forward law is still shorter. |
-| Measurable distinction | [Design](LocalExchange/turnthepair-protocol.md) and [simulations](LocalExchange/turnthepair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [79C](LocalExchange/onewait.md) An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors. |
+| Simplicity | The first experiment leaves one sinusoid and an unknown function of height. The second fixes that function by a geometric series. |
+| Measurable distinction | [Design](LocalExchange/onewait-protocol.md) and [simulations](LocalExchange/onewait-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Every orientation, common-phase blindness and recipe independence are premises. The squared projection law also needs perfect opposite calibrations. Mean square control alone misses isolated points.
+**Current limit.** This uses an exact irrational rotation, continuous responses, all first inputs and a meridian of second inputs. No finite common precision suffices for these comparisons.
 
 ## Progress
 
@@ -1716,8 +1716,9 @@
 | [78Z](LocalExchange/finitemeter.md) | Can finite clock calibration certify the timing assumption? | Any finite list of bounded single-launch timing averages can admit smooth replacements with fully distinguishable repeated paths for the stated nonzero offsets. A 32-peak example copies all seven spatial flag laws including blanks. |
 | [79A](LocalExchange/closepulse.md) | Does limited bandwidth force similar readings for close pulses? | Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair. |
 | [79B](LocalExchange/turnthepair.md) | Can one equal-coherence comparison determine every two-mode probability? | All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304. |
-| [79C](#from-a-wave-to-a-detector-record) | Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law. | Next |
-| [79D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [79C](LocalExchange/onewait.md) | Can two uses of one waiting time replace the rotating pattern? | An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors. |
+| [79D](#from-a-wave-to-a-detector-record) | Average over private waiting times. Seek a direct and stable reconstruction of a detector rate from the resulting contrasts and a single calibrated turn. | Next |
+| [79E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7010,7 +7011,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 79B.** One fixed pattern suffices. The shortest explanation uses the two angular sine patterns of orders two and three. The photon forward law is still shorter.
 
-**Next assignment, 79C.** Replace arbitrary relative rotations by the same fixed phase delay applied on two different axes. Test which extra controls and regularity are needed for a full probability law.
+**Decision 1334, 1 January 2027.** [79C](LocalExchange/onewait.md) An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors. This uses an exact irrational rotation, continuous responses, all first inputs and a meridian of second inputs. No finite common precision suffices for these comparisons.
+
+**Simplicity check after 79C.** The first experiment leaves one sinusoid and an unknown function of height. The second fixes that function by a geometric series.
+
+**Next assignment, 79D.** Average over private waiting times. Seek a direct and stable reconstruction of a detector rate from the resulting contrasts and a single calibrated turn.
 
 ## Define what light could minimize
 
@@ -9881,6 +9886,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[79A · Two close pulses and one detector](LocalExchange/closepulse.md)** Fixed finite action and a hard frequency band permit perfect identification by an exact field reader. One equality between randomized pulse lists suffices for the usual one-photon probability bound on a selected pair.
 
 **[79B · One pattern of four pulses](LocalExchange/turnthepair.md)** All rotations of one equal-coherence comparison at any nondegenerate separation force an affine event rate on the two-mode sphere. The best mean square sensitivity in this family is .76529848, attained at distance .37424304.
+
+**[79C · Two ways to wait, and a failure of precision](LocalExchange/onewait.md)** An exact phase delay, once directly and once between balanced mixers, forces a continuous two-mode rate to be affine under the paired preparation tests. Smooth counterexamples retain a 2.5 percentage point deviation at arbitrarily small comparison errors.
 
 ## Decide what survives
 
