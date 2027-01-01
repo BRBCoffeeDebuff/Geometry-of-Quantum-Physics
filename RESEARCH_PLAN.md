@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 74G.** Screen finite phase measurements of total as well as difference. Try to certify a common active size and exclusive delivery without a known gain or ceiling. Test near recurrences and finite precision.
+**Current assignment — Note 74H.** Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration.
 
 ## Current assessment
 
@@ -233,14 +233,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 74F |
+| Criterion | Assessment after 74G |
 |---|---|
-| Proof | [74F](LocalExchange/colorbalance.md) If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data. |
-| Simplicity | Use direct active counts if trustworthy. A relative comparison avoids an absolute phase calibration for comparing two colors. |
-| Measurable distinction | [Design](LocalExchange/colorbalance-protocol.md) and [simulations](LocalExchange/colorbalance-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [74G](LocalExchange/twochords.md) Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. |
+| Simplicity | Pooling reduces the joint question to a single positive reading size. Two circles explain the exact argument. |
+| Measurable distinction | [Design](LocalExchange/twochords-protocol.md) and [simulations](LocalExchange/twochords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Gain uncertainty and hidden splits remain separate obstacles. Agreement at two colors cannot establish universality.
+**Current limit.** Incommensurate phases remove exact repetition while leaving arbitrarily close returns. This cannot certify the source at finite precision.
 
 ## Progress
 
@@ -1503,8 +1503,9 @@
 | [74D](LocalExchange/phasemin.md) | Does minimizing delivered action at a fixed interference reading select a universal unit? | At one fixed complex phase reading, the least mean action comes from exclusive delivery with one active amount. A fixed source with blanks and both destinations can attain its separate minimum at only one positive probe strength. |
 | [74E](LocalExchange/doubleturn.md) | Can a regular and a doubled phase turn determine an unknown active amount? | Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting. |
 | [74F](LocalExchange/colorbalance.md) | Can one detector distinguish a common action from changing sensitivity with color? | If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data. |
-| [74G](#from-a-wave-to-a-detector-record) | Screen finite phase measurements of total as well as difference. Try to certify a common active size and exclusive delivery without a known gain or ceiling. Test near recurrences and finite precision. | Next |
-| [74H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [74G](LocalExchange/twochords.md) | Can a finite set of average phases certify one amount in one port without a known absolute gain? | Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. |
+| [74H](#from-a-wave-to-a-detector-record) | Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration. | Next |
+| [74I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6293,7 +6294,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 74F.** Use direct active counts if trustworthy. A relative comparison avoids an absolute phase calibration for comparing two colors.
 
-**Next assignment, 74G.** Screen finite phase measurements of total as well as difference. Try to certify a common active size and exclusive delivery without a known gain or ceiling. Test near recurrences and finite precision.
+**Decision 1208, 1 January 2027.** [74G](LocalExchange/twochords.md) Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded. Incommensurate phases remove exact repetition while leaving arbitrarily close returns. This cannot certify the source at finite precision.
+
+**Simplicity check after 74G.** Pooling reduces the joint question to a single positive reading size. Two circles explain the exact argument.
+
+**Next assignment, 74H.** Screen continuously randomized but bounded phase strengths. Seek a monotone response with no distant returns and a finite-error limit on genuine sharing without an upper gain calibration.
 
 ## Define what light could minimize
 
@@ -8912,6 +8917,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[74E · Two turns can reveal an unknown amount](LocalExchange/doubleturn.md)** Two real readings at ordinary and double strength set a sharp minimum on mean delivered action. Equality forces single-port delivery at a common size inferred from the ratio. Above the minimum even the mean and all integer harmonics can miss splitting.
 
 **[74F · When color changes a meter's sensitivity](LocalExchange/colorbalance.md)** If each active launch delivers a whole fixed amount per color, one independent energy ratio and two reference rates per color suffice to compare actions with unknown gains. Allowing splits widens the simulated ratio from 1.2 to [.72,1.60] at exact data.
+
+**[74G · Do two circles fix one amount?](LocalExchange/twochords.md)** Pool the two individual deposits and their sum. Two distinct circle constraints can force a common amount on one port with exact phase averages. At any positive tolerance even nearly equal splits can evade every fixed finite menu if gain is unbounded.
 
 ## Decide what survives
 
