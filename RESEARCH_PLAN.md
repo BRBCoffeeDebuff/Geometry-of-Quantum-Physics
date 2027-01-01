@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 71Z.** Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation.
+**Current assignment — Note 72A.** Screen a finite-time bound for unrounded energy errors on coherent inputs with separated frequencies. Compare dephasing with a single controlled wait distribution.
 
 ## Current assessment
 
@@ -201,14 +201,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 71Y |
+| Criterion | Assessment after 71Z |
 |---|---|
-| Proof | [71Y](LocalExchange/binerror.md) A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. |
-| Simplicity | When reference labels are available, keeping them can save orders of magnitude in the sufficient sample size. |
-| Measurable distinction | [Design](LocalExchange/binerror-protocol.md) and [simulations](LocalExchange/binerror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [71Z](LocalExchange/delaycheck.md) A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds. |
+| Simplicity | The half-turn is a second calibrated analyzer. Its geometry explains why the full turn fails. |
+| Measurable distinction | [Design](LocalExchange/delaycheck-protocol.md) and [simulations](LocalExchange/delaycheck-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Only energy bins on a calibrated finite space are certified. The action scale is supplied.
+**Current limit.** Raw energy accuracy at finite time needs a resolution bound. The controlled branch and action calibration remain physical inputs.
 
 ## Progress
 
@@ -1412,8 +1412,9 @@
 | [71W](LocalExchange/subsets.md) | Can three paths test the energy of each retained part of a pulse? | Three random settings give a mean square for a fixed response to each delivered subset. Thinning reveals opposite errors that cancel in a total. |
 | [71X](LocalExchange/quietoperator.md) | Does the three-setting square survive a coherent quantum input? | A rotated meter on coherent light can score zero or below. With a stationary probe of full support, exact zero certifies the energy probabilities on that space. |
 | [71Y](LocalExchange/binerror.md) | Can one stationary mixture bound a meter’s worst error on entangled inputs? | A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing. |
-| [71Z](#from-a-wave-to-a-detector-record) | Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation. | Next |
-| [72A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [71Z](LocalExchange/delaycheck.md) | Can a delayed wave and its energy reading check one another on a coherent input? | A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds. |
+| [72A](#from-a-wave-to-a-detector-record) | Screen a finite-time bound for unrounded energy errors on coherent inputs with separated frequencies. Compare dephasing with a single controlled wait distribution. | Next |
+| [72B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -5961,7 +5962,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 71Y.** When reference labels are available, keeping them can save orders of magnitude in the sufficient sample size.
 
-**Next assignment, 71Z.** Screen a controlled delay and a meter-dependent phase correction as a comparison of energy with physical time translation.
+**Decision 1149, 1 January 2027.** [71Z](LocalExchange/delaycheck.md) A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds. Raw energy accuracy at finite time needs a resolution bound. The controlled branch and action calibration remain physical inputs.
+
+**Simplicity check after 71Z.** The half-turn is a second calibrated analyzer. Its geometry explains why the full turn fails.
+
+**Next assignment, 72A.** Screen a finite-time bound for unrounded energy errors on coherent inputs with separated frequencies. Compare dephasing with a single controlled wait distribution.
 
 ## Define what light could minimize
 
@@ -8462,6 +8467,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[71X · When interference hides a meter error](LocalExchange/quietoperator.md)** A rotated meter on coherent light can score zero or below. With a stationary probe of full support, exact zero certifies the energy probabilities on that space.
 
 **[71Y · How bad can an apparently accurate meter be?](LocalExchange/binerror.md)** A square root of total reference error bounds worst label error even with an entangled companion. A weighted stationary score also works with known support and level spacing.
+
+**[71Z · Checking energy by undoing a delay](LocalExchange/delaycheck.md)** A half-turn detects binary mislabelling on a coherent input. Exact cancellation over an interval fixes the spectral measurement on the tested cyclic space under lower energy bounds.
 
 ## Decide what survives
 
