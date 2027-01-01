@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from the energy it deposits to the phase that can be recovered. [Studies and replay](LocalExchange/README.md).
+
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 
 [Can two laboratories share a changing ruler?](LocalExchange/the-gain-and-the-loop.md) Two calibrated pairs of wave components can rule out a hidden common gain in a local field model. One phase loop bounds average absolute fluctuations. [Studies and replay](LocalExchange/README.md).

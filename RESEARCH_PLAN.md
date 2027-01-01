@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 72Z | What would advance the explanation |
+| Link in the argument | What survived through 73F | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -29,13 +29,18 @@
 | From small loops to physical action | [A thermal mixture](LocalExchange/thermalcut.md) can hide a boundary. [Speed control](LocalExchange/fourthpower.md) and a sufficiently rapid return of fringe contrast force the area law. | Check the pulse domains separately from [finite errors across the rectangle](LocalExchange/movetile.md). |
 | From one tone to one energy | [Three delays and a fringe rate](LocalExchange/onefrequency.md) give the oscillator matrix elements. [A single displacement](LocalExchange/onepush.md) tests the physical energy step in equilibrium. | Remove reliance on an exact limiting rate and verify the exchange dynamics independently. |
 | Testing a common action | [One multicolor pulse](LocalExchange/manycolors.md) tests distinct frequencies. [A random exchange](LocalExchange/atomcheck.md) and [one energy alarm](LocalExchange/onealarm.md) can bound the entire equilibrium state. | Verify the exchange law and the physical meter. A quiet alarm cannot exclude [very expensive rare changes](LocalExchange/onealarm-rare.csv). |
+| From a gap to a receiver | [Exact acceptance](LocalExchange/unknownreceiver.md) forces repeated energy steps. [A finite forward test](LocalExchange/upward.md) can count some levels. | Exclude a hidden drive. Explain the gap and the coupling independently. |
+| Storing two arrivals | [Commuting operations](LocalExchange/keeporder.md) have a sharp success ceiling. [Single-input failures](LocalExchange/pairprediction.md) can predict an interference test with two arrivals. | Calibrate signed work, common blanks and identical contacts. |
+| Recovering phase after absorption | [The physical blank space](LocalExchange/blankspace.md) matters. [Two measured rates](LocalExchange/blankmode.md) suffice if the entire output can be tested. | Derive or bound the unseen part of a finite boundary recording. Separate reversible storage from a durable event. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 72Z.** A measured clock and a phase loop can reconstruct oscillator strengths under explicit assumptions. [Independent energy tests](LocalExchange/from-one-tone-to-an-energy.md) can challenge a proposed common spacing. The simplest record we found uses one bit per preparation. The meter and the reference gap still enter as physical inputs. No universal numerical action constant, mechanism for a single record, extra spacetime direction or gravitational holographic theory has emerged.
+**Decision after 73F.** Keep the [two-rate test of reversible memory](LocalExchange/when-the-output-is-blank.md). It predicts the minimum return of an entangled pair without specifying the receiver spectrum. A dark display alone can hide a complete copy of the signal. Test whether observation at a boundary is sufficient. We have no physical derivation of one irreversible outcome, a universal action scale, an extra time dimension or gravitational holography.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What is left when the signal disappears?](LocalExchange/when-the-output-is-blank.md) Follow an absorbed pulse from the energy it deposits to the phase that can be recovered. [Studies and replay](LocalExchange/README.md).
 
 [How much energy does one turn cost?](LocalExchange/from-one-tone-to-an-energy.md) Follow one tone from clock readings to oscillator strengths, compare energy across colors and see what a single warning light can test. [Studies and replay](LocalExchange/README.md).
 

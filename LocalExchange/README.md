@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much energy does one turn cost?](from-one-tone-to-an-energy.md)**
+**[New guide · What is left when the signal disappears?](when-the-output-is-blank.md)**
+
+Notes 73A–73F study energy and memory. [Ladders](unknownreceiver.md) · [Finite test](upward.md) · [Order](keeporder.md) · [Interference](pairprediction.md) · [Blank states](blankspace.md) · [Two measured rates](blankmode.md)
+
+**[Previous guide · How much energy does one turn cost?](from-one-tone-to-an-energy.md)**
 
 Notes 72X–72Z test a common energy scale. [Different frequencies](manycolors.md) · [Thermal atom](atomcheck.md) · [A single alarm](onealarm.md)
 
@@ -181,6 +185,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 73G** · Screen how to certify the occupation of an entire outgoing wave from a finite time window or boundary. Can propagation constrain the unseen modes, or can they carry a complete record?
 
 ## Replay
+
+**1 January 2027 check through 73F.** From the [72Z checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33e48b9378d7b6ffe830cfd8b1b205f0a7b2faeb) through [73F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/eadf10bf289c51e8cf3a6a27dfcca95c4da5c1f5), a clean replay of all six programs together reproduced 30 tables and six figures byte for byte. Including prior passes covers 1,299 tables and 344 figures. [Reader guide](when-the-output-is-blank.md) · [Sharp bound](blankmode.md) · [Power](blankmode-power.csv).
 
 **1 January 2027 check through 72Z.** From the [72R checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2faa7c8e433826d1fb9c726a5ced2c26470c8e4e) through [72Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a6016f64ac257b44c99d29139768aa5f36f1296c), a clean replay of the eight programs together reproduced 40 tables and eight figures byte for byte. Including prior passes covers 1,269 tables and 338 figures. [Guide](from-one-tone-to-an-energy.md) · [Latest proof](onealarm.md) · [Statistical limits](onealarm-precision.csv).
 
