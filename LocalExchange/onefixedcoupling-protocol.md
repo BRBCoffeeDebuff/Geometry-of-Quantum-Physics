@@ -16,6 +16,10 @@ Compare the usual lossless linear mixer with an exact quadratic exchange, additi
 
 One physical comparison for a two-level display with threshold one. Test exact action exchange by comparing two independently shifted grids as in [76V](betweenlines.md) on bounded inputs. Include a direct label check. For 4,000 trials, bias .005, one-sided .001 risk and .001 calibration risk, seek power .95 against .025 true double flags. Keep all events. Do not turn a successful finite sample of labels into a universal premise. Other variants are mathematical controls.
 
+## Follow-up screen for finite precision
+
+After the analytic control passed its fixed labels, ask whether approximation by an autonomous polynomial can preserve a large action error at arbitrarily low label error. [Fellhauer, Thm. 6.7](https://arxiv.org/pdf/1609.01940#page=14), preprint, gives convergence with derivatives on a cube. Use standard group averaging for symmetry and continuous dependence for the flows. This extension is an analytic check only. The four final queries were added after the main simulation.
+
 ## Search log
 
 ~~~text
@@ -58,4 +62,8 @@ Delzant 1988 Hamiltoniens périodiques images convexes application moment Delzan
 Hamiltonian circle symplectic "area" "length" moment polytope Duistermaat Heckman measure theorem
 "periodic" flows Hamiltonian time maps "finite order" analytic conjugation circle action symmetry polynomial integrable arxiv
 "Time-one" Hamiltonian diffeomorphism autonomous surface periodic points entire circle Hamiltonian map criterion
+site:arxiv.org Bernstein polynomials approximation Ck multivariate function derivatives convergence theorem on cube
+approximation compact group invariant polynomials C1 Haar averaging derivatives equivariant vector field Hamiltonian
+approximation polynomial autonomous Hamiltonian flows differentiable convergence compact sets Gronwall polynomial vector field approximation
+analytic Hamiltonian approximation polynomial finite time maps symmetry preserving group averaging dynamics class density
 ~~~
