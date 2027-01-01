@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73O.** Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference.
+**Current assignment — Note 73P.** Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection.
 
 ## Current assessment
 
@@ -225,14 +225,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73N |
+| Criterion | Assessment after 73O |
 |---|---|
-| Proof | [73N](LocalExchange/routecopy.md) For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. |
-| Simplicity | One reference direction replaces a model of the outside apparatus. Only one real optimization remains. |
-| Measurable distinction | [Design](LocalExchange/routecopy-protocol.md) and [simulations](LocalExchange/routecopy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73O](LocalExchange/darkreference.md) A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. |
+| Simplicity | One completed square replaces the two-copy phase comparison. A matched bypass reaches the same 73.7622% ceiling in the 70/30 example. |
+| Measurable distinction | [Design](LocalExchange/darkreference-protocol.md) and [simulations](LocalExchange/darkreference-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Sharing a phase register across two launches can conceal a perfect external record. The test assumes exclusive routing and a common empty state.
+**Current limit.** Revealing the choice early defeats the limit. The test assumes calibrated path measurements and at most one excitation.
 
 ## Progress
 
@@ -1477,8 +1477,9 @@
 | [73L](LocalExchange/manyexits.md) | How tightly do separate local counts determine the recoverability of a spread-out signal? | For one qubit written isometrically into binary sites, separate fixed-basis counts give the exact interval of optimal recovery from one site. At minimum occupation the interval collapses to the shared-wave value. |
 | [73M](LocalExchange/signswap.md) | Can two independent launches measure the best phase recovery of a port with unresolved internal modes? | For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes. |
 | [73N](LocalExchange/routecopy.md) | Do local phase readings constrain the best route record outside all the ports? | For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms. |
-| [73O](#from-a-wave-to-a-detector-record) | Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference. | Next |
-| [73P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73O](LocalExchange/darkreference.md) | Can a single launch test an outside route record even with a drifting reference? | A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. |
+| [73P](#from-a-wave-to-a-detector-record) | Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection. | Next |
+| [73Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6195,7 +6196,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73N.** One reference direction replaces a model of the outside apparatus. Only one real optimization remains.
 
-**Next assignment, 73O.** Screen a single-launch comparison against a calibrated reference that never enters the device. Test whether this still bounds external route knowledge under arbitrary internal modes, drift and a compromised reference.
+**Decision 1190, 1 January 2027.** [73O](LocalExchange/darkreference.md) A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift. Revealing the choice early defeats the limit. The test assumes calibrated path measurements and at most one excitation.
+
+**Simplicity check after 73O.** One completed square replaces the two-copy phase comparison. A matched bypass reaches the same 73.7622% ceiling in the 70/30 example.
+
+**Next assignment, 73P.** Screen a version of the bypass bound with arbitrary photon number, threshold counters, missed and coincident records. Check which calibration could remove the one-excitation premise without postselection.
 
 ## Define what light could minimize
 
@@ -8778,6 +8783,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[73M · Two waves can measure recoverable phase](LocalExchange/signswap.md)** For a port with a pure vacuum response and no vacuum coherence on the excited input, a population and a signed comparison of independent launches fix the best Bell return for any number of occupied modes.
 
 **[73N · Can another system know the route?](LocalExchange/routecopy.md)** For 70/30 routing with each independent phase comparison at 98% of its maximum, the best outside guess lies between 70% and 73.7622%. The exact bounds allow arbitrary route counts and internal waveforms.
+
+**[73O · One bypass can replace a second launch](LocalExchange/darkreference.md)** A probability at a dark output measures a squared distance between waves. One such test per signal path and a late random choice give a sharp linear limit on an outside route record even under drift.
 
 ## Decide what survives
 
