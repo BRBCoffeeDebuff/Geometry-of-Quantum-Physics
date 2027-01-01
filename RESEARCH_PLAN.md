@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 73B.** Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions.
+**Current assignment — Note 73C.** Screen Landauer erasure, orthogonal shifts and thermal operations. What structure and heat cost follow if several distinct incident states must reach the same blank?
 
 ## Current assessment
 
@@ -215,14 +215,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 73A |
+| Criterion | Assessment after 73B |
 |---|---|
-| Proof | [73A](LocalExchange/unknownreceiver.md) Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law. |
-| Simplicity | The test drops the assumed oscillator and exchange strengths. Its geometric coordinate counts how many transfers can be reversed. |
-| Measurable distinction | [Design](LocalExchange/unknownreceiver-protocol.md) and [simulations](LocalExchange/unknownreceiver-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [73B](LocalExchange/upward.md) One-way transfer gives a sharp minimum number of distinct energy levels. A driven wrap at the top can be almost unseen going forward and prevent every reverse run from terminating. |
+| Simplicity | Ordered matching replaces oscillator dynamics for the spectral inference. The ordinary reversible classical model already attains the bound. |
+| Measurable distinction | [Design](LocalExchange/upward-protocol.md) and [simulations](LocalExchange/upward-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Near certainty is a strong input. A finite receiver can pass, and the reference still supplies the energy unit.
+**Current limit.** A spectral chain need not follow the physical reverse process. The gap and Gibbs law are inputs.
 
 ## Progress
 
@@ -1454,8 +1454,9 @@
 | [72Y](LocalExchange/atomcheck.md) | Can one mean work test control an oscillator's entire thermal state, including hidden correlations? | Randomizing one exchange per preparation bounds the distance of the whole equilibrium state from a thermal oscillator independent of its surroundings. Any fixed finite list of pulse areas can miss a large discrepancy. |
 | [72Z](LocalExchange/onealarm.md) | Can a single yes or no about the total energy bound the error in the whole state? | A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero. |
 | [73A](LocalExchange/unknownreceiver.md) | Can a successful energy transfer reveal a ladder in a receiver of unknown structure? | Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law. |
-| [73B](#from-a-wave-to-a-detector-record) | Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions. | Next |
-| [73C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [73B](LocalExchange/upward.md) | What does a one-way transfer reveal about the size and shape of a receiver? | One-way transfer gives a sharp minimum number of distinct energy levels. A driven wrap at the top can be almost unseen going forward and prevent every reverse run from terminating. |
+| [73C](#from-a-wave-to-a-detector-record) | Screen Landauer erasure, orthogonal shifts and thermal operations. What structure and heat cost follow if several distinct incident states must reach the same blank? | Next |
+| [73D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6120,7 +6121,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 73A.** The test drops the assumed oscillator and exchange strengths. Its geometric coordinate counts how many transfers can be reversed.
 
-**Next assignment, 73B.** Screen one-way transfer tests. Determine whether the reverse checks are necessary to learn the energy spectrum or predict a later run of extractions.
+**Decision 1177, 1 January 2027.** [73B](LocalExchange/upward.md) One-way transfer gives a sharp minimum number of distinct energy levels. A driven wrap at the top can be almost unseen going forward and prevent every reverse run from terminating. A spectral chain need not follow the physical reverse process. The gap and Gibbs law are inputs.
+
+**Simplicity check after 73B.** Ordered matching replaces oscillator dynamics for the spectral inference. The ordinary reversible classical model already attains the bound.
+
+**Next assignment, 73C.** Screen Landauer erasure, orthogonal shifts and thermal operations. What structure and heat cost follow if several distinct incident states must reach the same blank?
 
 ## Define what light could minimize
 
@@ -8677,6 +8682,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[72Z · One alarm for the whole thermal state](LocalExchange/onealarm.md)** A binary comparison of joint energies can bound the whole prepared state without a work-variance assumption. A uniform bound requires every ladder step to exchange with a probability bounded away from zero.
 
 **[73A · A ladder from the ability to accept an excitation](LocalExchange/unknownreceiver.md)** Exact reliable transfer of a calibrated gap forces a shift and a thermal ladder with arbitrary multiplicity. Finite forward and reverse checks limit the error of a held-out extraction count law.
+
+**[73B · Counting levels without running the apparatus backwards](LocalExchange/upward.md)** One-way transfer gives a sharp minimum number of distinct energy levels. A driven wrap at the top can be almost unseen going forward and prevent every reverse run from terminating.
 
 ## Decide what survives
 
