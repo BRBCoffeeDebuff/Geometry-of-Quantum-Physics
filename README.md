@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much one private phase can do](LocalExchange/twoplates.md) With the original wiring any two independent private phases restore the 6/7 ceiling. With only B rotated, one report is possible every time but exact imitation of the complete photon law ends at 8/9 efficiency. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Who shares the clock?](LocalExchange/a-clock-without-a-time.md) A [common unknown angle](LocalExchange/sharedclock.md) can coordinate replies. [One private phase](LocalExchange/twoplates.md) exposes the wrong labels under explicit assumptions.
+
 [What can a receiver learn from a tiny error?](LocalExchange/what-the-receiver-sees.md) Two passive designs fail. [Independent optical variations](LocalExchange/privaterows.md) retain a conditional separation under explicit assumptions.
 
 [Can the answer be written in advance?](LocalExchange/seven-ways-to-ask.md) [Probabilistic receivers](LocalExchange/softlamp.md) still have a sharp ceiling. In a separate seven-setting test, [uniform loss can hide the entire difference](LocalExchange/lostone.md).

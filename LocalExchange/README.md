@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can a receiver learn from a tiny error?](what-the-receiver-sees.md)**
+**[New guide · Who shares the clock?](a-clock-without-a-time.md)**
+
+[78L](finiteball.md) and [78M](unsafeport.md) test imperfect repetitions. [78N](sharedclock.md) and [78O](twoplates.md) separate a random common angle from private rotations.
+
+**[Previous guide · What can a receiver learn from a tiny error?](what-the-receiver-sees.md)**
 
 [78I](fixedbank.md) counts lost light. [78J](intercept.md) checks a sequence of interferometers. [78K](privaterows.md) derives a sharp limit with independent random variations.
 
@@ -329,6 +333,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 78P** · Try rewiring the seven bases so one private phase suffices for the plain sole-report bound. Check physical and mathematical minimality separately.
 
 ## Replay
+
+**1 January 2027 check through 78O.** From the [78K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d1817c7fe4f01bc2befcb78a3a2c17b3b712bada) through [78O](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42774f6c7606d857998164201dd79879259f8ad4), an isolated replay of the four new programs reproduced 24 tables and four figures byte for byte. Together with the earlier checks this covers 2,008 tables and 484 figures. [Guide](a-clock-without-a-time.md).
 
 **1 January 2027 check through 78K.** From the [78H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9729d797684abe465e1619c1b05a10556ae0e3c3) through [78K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4744cc178274424bd465f3f833dfd269f1ed24b9), an isolated replay reproduced 20 tables and three figures byte for byte. The cumulative directory now contains 1,984 tables and 480 figures. [Guide](what-the-receiver-sees.md).
 
