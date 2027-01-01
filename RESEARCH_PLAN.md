@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 75T.** Return to the detector. Determine whether timing and the observed wave alone can constrain the action of a persistent record without inserting a detector spacing. Check existing scale and receiver results before adding a model.
+**Current assignment — Note 75U.** Test whether changing the temperatures of two stores on reversal can reveal an unknown local deposit using only the register and returning signal.
 
 ## Current assessment
 
@@ -251,14 +251,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 75S |
+| Criterion | Assessment after 75T |
 |---|---|
-| Proof | [75S](LocalExchange/threeflags.md) Three arm readings at times 0, 1 and 2.25 require a minimum steady frequency spread of about 2.00508 for perfect transfer and return. A programmed wave needs at most π/2. A three-frequency solution attains the steady bound. |
-| Simplicity | The proof uses two cancellations and one cosine inequality. The proposed noisy test reduces the launch count from eight million to 196,608. |
-| Measurable distinction | [Design](LocalExchange/threeflags-protocol.md) and [simulations](LocalExchange/threeflags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [75T](LocalExchange/sameflag.md) Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters. |
+| Simplicity | A single hidden rotation proves the equivalence for all visible records. The whole receiver still gains the supplied energy on complete absorption. |
+| Measurable distinction | [Design](LocalExchange/sameflag-protocol.md) and [simulations](LocalExchange/sameflag-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound needs one common drive per launch and independent calibration including every hidden partner. The external control and individual detector action remain unexplained.
+**Current limit.** The example permits a second energy destination and approximate retention. It is reversible and supplies no individual outcome mechanism.
 
 ## Progress
 
@@ -1560,8 +1560,9 @@
 | [75Q](LocalExchange/twolags.md) | Can two measured delays replace a spectral calibration? | The switched program predicts .9100 and .9770 on two runs where a fixed law with a complete inverse gives identical returns. Two coherent reference delays also suffice with the three signs. |
 | [75R](LocalExchange/finiteclock.md) | What energy spread lets one fixed law reproduce any finite list of arms? | A fixed finite-dimensional generator can copy any finite list of visible states. For minimum separation δ the optimal universal frequency spread is π/δ. Binary arm demands alone force the limiting cost. |
 | [75S](LocalExchange/threeflags.md) | Can just three arm readings rule out the steady drive with useful tolerance? | Three arm readings at times 0, 1 and 2.25 require a minimum steady frequency spread of about 2.00508 for perfect transfer and return. A programmed wave needs at most π/2. A three-frequency solution attains the steady bound. |
-| [75T](#from-a-wave-to-a-detector-record) | Return to the detector. Determine whether timing and the observed wave alone can constrain the action of a persistent record without inserting a detector spacing. Check existing scale and receiver results before adding a model. | Next |
-| [75U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [75T](LocalExchange/sameflag.md) | Does an enduring arm record determine the action it received? | Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters. |
+| [75U](#from-a-wave-to-a-detector-record) | Test whether changing the temperatures of two stores on reversal can reveal an unknown local deposit using only the register and returning signal. | Next |
+| [75V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -6506,7 +6507,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 75S.** The proof uses two cancellations and one cosine inequality. The proposed noisy test reduces the launch count from eight million to 196,608.
 
-**Next assignment, 75T.** Return to the detector. Determine whether timing and the observed wave alone can constrain the action of a persistent record without inserting a detector spacing. Check existing scale and receiver results before adding a model.
+**Decision 1247, 1 January 2027.** [75T](LocalExchange/sameflag.md) Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters. The example permits a second energy destination and approximate retention. It is reversible and supplies no individual outcome mechanism.
+
+**Simplicity check after 75T.** A single hidden rotation proves the equivalence for all visible records. The whole receiver still gains the supplied energy on complete absorption.
+
+**Next assignment, 75U.** Test whether changing the temperatures of two stores on reversal can reveal an unknown local deposit using only the register and returning signal.
 
 ## Define what light could minimize
 
@@ -9203,6 +9208,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[75R · A hidden clock can fit every finite list of arm readings](LocalExchange/finiteclock.md)** A fixed finite-dimensional generator can copy any finite list of visible states. For minimum separation δ the optimal universal frequency spread is π/δ. Binary arm demands alone force the limiting cost.
 
 **[75S · A slower return needs a faster clock](LocalExchange/threeflags.md)** Three arm readings at times 0, 1 and 2.25 require a minimum steady frequency spread of about 2.00508 for perfect transfer and return. A programmed wave needs at most π/2. A three-frequency solution attains the steady bound.
+
+**[75T · A lasting mark can hide the amount it received](LocalExchange/sameflag.md)** Two steady receivers conserve the same energy and give identical visible histories, including repeated reads. One takes half locally, the other takes one quarter or three quarters.
 
 ## Decide what survives
 
