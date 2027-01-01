@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83D.** Screen whether a qubit carrying distinct photon numbers can evade the count-resolving bound. Isolate what a shared phase supplies before making any claim about discrete events.
+**Current assignment — Note 83E.** Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side.
 
 ## Current assessment
 
@@ -423,14 +423,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83C |
+| Criterion | Assessment after 83D |
 |---|---|
-| Proof | [83C](LocalExchange/memoryprice.md) Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings. |
-| Simplicity | A single weighted least-squares problem replaces optimization over an unrestricted number of early flags at leading order. |
-| Measurable distinction | [Design](LocalExchange/memoryprice-protocol.md) and [simulations](LocalExchange/memoryprice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83D](LocalExchange/twonumbers.md) Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
+| Simplicity | One binomial odds ratio identifies the missing term in the recorded-count argument. |
+| Measurable distinction | [Design](LocalExchange/twonumbers-protocol.md) and [simulations](LocalExchange/twonumbers-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Resolving the early total is essential to this proof. A shared phase with coherence across early counts remains outside the bound. Counts themselves are assumed.
+**Current limit.** The paired input is a conditional calculation. It must be embedded in a complete instrument on the actual source before claiming a gain.
 
 ## Progress
 
@@ -1924,8 +1924,9 @@
 | [83A](LocalExchange/thresholdcurve.md) | Which qubit instruments preserve perfect exclusion at the threshold? | A qubit and one classical bit can preserve the exact three-phase exclusion threshold. Three equally likely settings of the smaller-root design are necessary and sufficient for the best leading accuracy within that class. |
 | [83B](LocalExchange/shiftedtarget.md) | Can tuning to a finite count beat the exact-threshold triangle? | Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect. |
 | [83C](LocalExchange/memoryprice.md) | Does any count-resolving qubit beat the shifted design at leading order? | Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings. |
-| [83D](#from-a-wave-to-a-detector-record) | Screen whether a qubit carrying distinct photon numbers can evade the count-resolving bound. Isolate what a shared phase supplies before making any claim about discrete events. | Next |
-| [83E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83D](LocalExchange/twonumbers.md) | Can one shared phase change the leading price of two coherent levels? | Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. |
+| [83E](#from-a-wave-to-a-detector-record) | Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side. | Next |
+| [83F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7638,7 +7639,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83C.** A single weighted least-squares problem replaces optimization over an unrestricted number of early flags at leading order.
 
-**Next assignment, 83D.** Screen whether a qubit carrying distinct photon numbers can evade the count-resolving bound. Isolate what a shared phase supplies before making any claim about discrete events.
+**Decision 1439, 1 January 2027.** [83D](LocalExchange/twonumbers.md) Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail. The paired input is a conditional calculation. It must be embedded in a complete instrument on the actual source before claiming a gain.
+
+**Simplicity check after 83D.** One binomial odds ratio identifies the missing term in the recorded-count argument.
+
+**Next assignment, 83E.** Screen the assembly of adjacent charges into a complete early instrument. Certify the local coefficient and count all endings, including imperfect cases on the easy side.
 
 ## Define what light could minimize
 
@@ -10719,6 +10724,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83B · Aim just short of perfect exclusion](LocalExchange/shiftedtarget.md)** Aiming the qubit at a weighted average of photon shortfalls lowers the leading penalty by about two thirds for the half-photon signal. The threshold triangle need not be optimal even when all perfect integer endings stay perfect.
 
 **[83C · A variance sets the price of a qubit](LocalExchange/memoryprice.md)** Among receivers that first record the early total, the shifted triangle attains the smallest leading excess over a joint measurement, even allowing arbitrary flags and asymmetric early operations. Its price is a weighted variance of possible endings.
+
+**[83D · A qubit between two photon numbers](LocalExchange/twonumbers.md)** Conditional on an ending, a shared phase changes the relative weights of two neighboring early numbers. With 75% early, a candidate local error coefficient falls from 0.28504 to 0.15416. Equal halves and the reversed design fail.
 
 ## Decide what survives
 
