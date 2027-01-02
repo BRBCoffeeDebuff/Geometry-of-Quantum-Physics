@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91U.** Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation.
+**Current assignment — Note 91V.** If a receiver never pays on vacuum, can it still improve by sacrificing the label? Derive the exact cost and check a passive optical realization.
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91T |
+| Criterion | Assessment after 91U |
 |---|---|
-| Proof | [91T](LocalExchange/lastlabel.md) A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port. |
-| Simplicity | Two adjustable failure probabilities have fixed product and one determines the other. |
-| Measurable distinction | [Design](LocalExchange/lastlabel-protocol.md) and [simulations](LocalExchange/lastlabel-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91U](LocalExchange/amountonly.md) For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886. |
+| Simplicity | Two Gram matrices suffice for a convergent search over all allowed readers. |
+| Measurable distinction | [Design](LocalExchange/amountonly-protocol.md) and [simulations](LocalExchange/amountonly-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The extra requirement of a perfect eventual label could cost more than making the two payments alone.
+**Current limit.** The reader can pay from an independent source even when no excitation has arrived.
 
 ## Progress
 
@@ -2317,8 +2317,9 @@
 | [91R](LocalExchange/futurepart.md) | Does an unreceived ending determine an earlier record? | For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged. |
 | [91S](LocalExchange/firstamount.md) | How accurate can a deposit be before the rest of the signal arrives? | For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. |
 | [91T](LocalExchange/lastlabel.md) | How much can the reader pay while preserving the final label? | A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port. |
-| [91U](#from-a-wave-to-a-detector-record) | Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation. | Next |
-| [91V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91U](LocalExchange/amountonly.md) | Can a reader pay more accurately by losing the label? | For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886. |
+| [91V](#from-a-wave-to-a-detector-record) | If a receiver never pays on vacuum, can it still improve by sacrificing the label? Derive the exact cost and check a passive optical realization. | Next |
+| [91W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8931,7 +8932,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91T.** Two adjustable failure probabilities have fixed product and one determines the other.
 
-**Next assignment, 91U.** Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation.
+**Decision 1664, 2 January 2027.** [91U](LocalExchange/amountonly.md) For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886. The reader can pay from an independent source even when no excitation has arrived.
+
+**Simplicity check after 91U.** Two Gram matrices suffice for a convergent search over all allowed readers.
+
+**Next assignment, 91V.** If a receiver never pays on vacuum, can it still improve by sacrificing the label? Derive the exact cost and check a passive optical realization.
 
 ## Define what light could minimize
 
@@ -12462,6 +12467,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91S · What an early deposit costs](LocalExchange/firstamount.md)** For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone.
 
 **[91T · An adjustable filter and a final label](LocalExchange/lastlabel.md)** A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port.
+
+**[91U · A better payment can lose the label](LocalExchange/amountonly.md)** For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886.
 
 ## Decide what survives
 
