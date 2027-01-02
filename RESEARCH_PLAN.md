@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83Y.** Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration.
+**Current assignment — Note 83Z.** Test whether ordinary passive routing and conservation force the response to have the exponential form used here.
 
 ## Current assessment
 
@@ -444,14 +444,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83X |
+| Criterion | Assessment after 83Y |
 |---|---|
-| Proof | [83X](LocalExchange/oneenergymean.md) For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. |
-| Simplicity | One energy average per delay cascade replaces full spectral statistics. Two edge colors fix the total even when it was allowed to vary. |
-| Measurable distinction | [Design](LocalExchange/oneenergymean-protocol.md) and [simulations](LocalExchange/oneenergymean-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83Y](LocalExchange/shiftedcolors.md) With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity. |
+| Simplicity | The unfiltered variance identifies an integer. One absolute gray-filter rate then separates a common action from every nonzero shift in the ideal model. |
+| Measurable distinction | [Design](LocalExchange/shiftedcolors-protocol.md) and [simulations](LocalExchange/shiftedcolors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The quiet rule and its common action scale are inputs. Depth attenuation alone fails even with the correct energy histogram and mean spectrum.
+**Current limit.** A common energy scale and an exponential response on a positive spectral measure remain physical assumptions.
 
 ## Progress
 
@@ -1966,8 +1966,9 @@
 | [83V](LocalExchange/pulsezeros.md) | Can the delay curve of a continuous energy reading reveal a discrete set of additive preparation sizes? | A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds. |
 | [83W](LocalExchange/carrysizes.md) | Can the allowed action sizes of one pulse carry over to other spectra using ordinary delays? | Conditional preservation through real two-path filters and closure give identical size sets for spectra with the same null sets. |
 | [83X](LocalExchange/oneenergymean.md) | Can just the mean energy after a delay filter force individual action amounts? | For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. |
-| [83Y](#from-a-wave-to-a-detector-record) | Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration. | Next |
-| [83Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83Y](LocalExchange/shiftedcolors.md) | Can an unknown color dependence in the quiet response imitate every filtered energy mean? | With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity. |
+| [83Z](#from-a-wave-to-a-detector-record) | Test whether ordinary passive routing and conservation force the response to have the exponential form used here. | Next |
+| [84A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7764,7 +7765,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83X.** One energy average per delay cascade replaces full spectral statistics. Two edge colors fix the total even when it was allowed to vary.
 
-**Next assignment, 83Y.** Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration.
+**Decision 1460, 2 January 2027.** [83Y](LocalExchange/shiftedcolors.md) With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity. A common energy scale and an exponential response on a positive spectral measure remain physical assumptions.
+
+**Simplicity check after 83Y.** The unfiltered variance identifies an integer. One absolute gray-filter rate then separates a common action from every nonzero shift in the ideal model.
+
+**Next assignment, 83Z.** Test whether ordinary passive routing and conservation force the response to have the exponential form used here.
 
 ## Define what light could minimize
 
@@ -10887,6 +10892,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83W · Which sizes survive a change of color?](LocalExchange/carrysizes.md)** Conditional preservation through real two-path filters and closure give identical size sets for spectra with the same null sets.
 
 **[83X · One energy mean per filter can force whole action](LocalExchange/oneenergymean.md)** For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws.
+
+**[83Y · A hidden background can match every accepted energy](LocalExchange/shiftedcolors.md)** With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity.
 
 ## Decide what survives
 
