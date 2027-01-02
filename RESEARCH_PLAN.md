@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84M.** Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference.
+**Current assignment — Note 84N.** Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits.
 
 ## Current assessment
 
@@ -456,14 +456,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84L |
+| Criterion | Assessment after 84M |
 |---|---|
-| Proof | [84L](LocalExchange/threemeters.md) For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
-| Simplicity | The dimension of the near-tie set and a single reduced bright mode organize all multiplicities. |
-| Measurable distinction | [Design](LocalExchange/threemeters-protocol.md) and [simulations](LocalExchange/threemeters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84M](LocalExchange/metervariance.md) Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. |
+| Simplicity | One integral over pairs gives the leading correction for every Lipschitz statistic of the outputs. |
+| Measurable distinction | [Design](LocalExchange/metervariance-protocol.md) and [simulations](LocalExchange/metervariance-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The power is asymptotic. The three-way coefficient is a numerical estimate and does not imply photon coincidences.
+**Current limit.** The correction concerns continuous deposits. A single ideal photon count gives no simultaneous products.
 
 ## Progress
 
@@ -1992,8 +1992,9 @@
 | [84J](LocalExchange/twolow.md) | Which two ports are nearest to sharing a transfer in a many-port sweep? | For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
 | [84K](LocalExchange/sharingpair.md) | Which two meters actually share the action, with any fixed number of competing branches? | For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
 | [84L](LocalExchange/threemeters.md) | How rare are simultaneous deposits above a fixed threshold at any number of meters? | For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
-| [84M](#from-a-wave-to-a-detector-record) | Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference. | Next |
-| [84N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84M](LocalExchange/metervariance.md) | Why can the mean be accurate while so many individual signals split? | Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. |
+| [84N](#from-a-wave-to-a-detector-record) | Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits. | Next |
+| [84O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7846,7 +7847,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84L.** The dimension of the near-tie set and a single reduced bright mode organize all multiplicities.
 
-**Next assignment, 84M.** Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference.
+**Decision 1474, 2 January 2027.** [84M](LocalExchange/metervariance.md) Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. The correction concerns continuous deposits. A single ideal photon count gives no simultaneous products.
+
+**Simplicity check after 84M.** One integral over pairs gives the leading correction for every Lipschitz statistic of the outputs.
+
+**Next assignment, 84N.** Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits.
 
 ## Define what light could minimize
 
@@ -10997,6 +11002,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84K · Which two meters share the transfer?](LocalExchange/sharingpair.md)** For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1.
 
 **[84L · A third meter costs another near tie](LocalExchange/threemeters.md)** For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5.
+
+**[84M · What an average hides](LocalExchange/metervariance.md)** Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff.
 
 ## Decide what survives
 
