@@ -1,0 +1,76 @@
+# 89W · Can a random pair from correlated emissions still look like a shared-clock pulse?
+
+2 January 2027 UTC · [Source 5c04e619](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c04e61909058d3cd4a817857f5a6851e377968c) · [Plan](../RESEARCH_PLAN.md)
+
+## Prior and observable
+
+Drop conditional independence. Sample two distinct arms uniformly at random from $N$ nominal one-photon systems with the same $d$ equally spaced modes. The source may be entangled. Compare the random pair, averaged over one common time origin, with a uniform mixture of two aligned pulses sharing that origin. Target trace distance for the pair. Do not infer an individual state, hidden clock, block product, or trajectory.
+
+* [van Enk and Fuchs, PRL 88 (2002), Eqs. (7–8)](https://arxiv.org/pdf/quant-ph/0104036#page=2) use a common unknown phase for a sequence of coherent optical modes. This differs from a time phase proportional to line number. [Christandl, König, Mitchison and Renner, Commun. Math. Phys., Thm. II.7](https://arxiv.org/pdf/quant-ph/0602130#page=4), [DOI](https://doi.org/10.1007/s00220-007-0189-3), approximate finite exchangeable reductions by mixtures at a cost depending on local dimension. The target here is a particular common-orbit pair, with a bound uniform in the number of lines.
+* [Singh and Cerf, Thm. 1, interpretation p. 4 and Appendix E.1](https://arxiv.org/pdf/2604.09410#page=4), [related publication DOI](https://doi.org/10.1103/df89-tdks), derive thermal mixtures from invariance under every energy-preserving unitary and discuss approximate invariance. Their [Appendix E](https://arxiv.org/pdf/2604.09410#page=21) distinguishes this from time-translation invariance. Their exactly invariant blocks are maximally mixed in a fixed energy sector. Here the pair test favors a **single coherent direction** within a sum. Compare [Leverrier and Cerf, PRA 80 (2009)](https://doi.org/10.1103/PhysRevA.80.010102) in phase space and [Kossmann and Zeiss, public 2026 manuscript §5, Thm. 5.3](https://arxiv.org/pdf/2607.23689#page=26) on local fixed point constraints.
+* Conditional prediction and finite exchangeability are established. See [finite alphabet Thm. 1](https://arxiv.org/pdf/2204.05033#page=7), [predictive convergence Thm. 1](https://arxiv.org/pdf/1001.2152#page=5), and [Cao, Jabin and Motsch §5.1 Thm. 6](https://arxiv.org/pdf/2104.01302#page=37) on propagation of chaos in a positive half-line exchange dynamics. We have a finite random sample and a static constraint. [89V](onecentroid.md) supplies a bounded-grid transport estimate for independent labels. [89T](pairarrival.md) and its screen identify the pair projector and phase average. Public versions and indexed citation paths only. No assertion of priority.
+
+## Checks fixed before analysis
+
+First try to break the pooled mean by a mixture of opposite common tilts even with arbitrarily many exchangeable emissions. Then replace that statistic by the raw centered product $C=\mathbb E[(i/(d-1)-1/2)(j/(d-1)-1/2)]$ on different emissions. Compare three levels of evidence.
+
+1. A complete frequency-sum histogram and rejection probability should directly bound all pair records invariant under common time translation.
+2. Seek a bound depending only on $N$, rejection and the positive part of $C$, uniform in $d$ and tending to zero jointly as $N$ grows and the two errors vanish. Try conditioning on a random prefix and estimating the movement of its predictive cumulative distributions. Check the lack of useful precision at small block sizes.
+3. Try to infer that the entire source is a common-clock product. Break that inference by a coherent fixed-total preparation or parity constraint. Quantify which records distinguish the preparations.
+
+Run direct small density and amplitude calculations, compare with a separate recursion counting configurations at a fixed total. Include correlated, independent, random coherent and dephased cases. Compare conditional CDF calculations against direct enumeration and refinements. Hold out $d=7$ and an odd block length with centered integral sum. Require normalized identities and trace inequalities within $10^{-9}$. Seed 89023.
+
+Prospective direct test at $d=3$, 50,000 independent blocks with one pair per block, calibrated projective outcomes resolved by sum including rejections. Bound unreported records and calibration error by total variation 0.0005. Report one simultaneous 99% bound, including calibration bias. Test whether the averaged pair can be certified within trace distance 0.10 at ideal frequencies and no recorded rejections. State exactly what is lost if a shared reference becomes available. All other calculations diagnostic.
+
+## Search log
+
+~~~text
+site:arxiv.org finite quantum de Finetti theorem coherent states symmetric subspace product span exponential Hankel conditioning dimension independent stability n particle marginal exchangeable charge fixed total
+site:arxiv.org "de Finetti" phase states Dicke global phase twirl unknown phase angular momentum frequency entropy uniform microcanonical reduced density matrix fixed excitation
+site:arxiv.org quantum de Finetti theorem exchangeable Hankel tensor rank one symmetric sum product coherent vectors completely entangled subspace
+site:arxiv.org "de Finetti" energy preserving passive bosonic states phase space orthogonal invariant microcanonical Fock uniform photon number marginals geometric iid thermal
+site:arxiv.org "finite exchangeability" microcanonical bounded integer variables given sum Diaconis Freedman geometric distribution Gibbs conditioning discrete uniform finite alphabet total sums
+site:arxiv.org finite exchangeable Gibbs canonical microcanonical conditional iid exponential families uniform sums Borel theorem quantitative truncated uniform geometric distribution mean
+site:arxiv.org "de Finetti" "geometric" uniform compositions conditional sum Markov exchangeability Bose Einstein allocations finite rate geometric distribution mixtures
+site:arxiv.org exchangeable distribution conditionally uniform sum finite Gibbs de Finetti theorem quantitative exponential family Diaconis Freedman sufficient statistics
+site:arxiv.org dimension free propagation chaos finite exchangeable distribution empirical product stationarity Wasserstein Kac model empirical measure quantitative weak convergence Boltzmann
+site:arxiv.org quantitative stationary propagation of chaos uniform redistribution Kac model invariant approximate equilibrium empirical bounded Wasserstein entropy chaotic measures
+site:arxiv.org "propagation of chaos" discrete wealth uniform reshuffling rates Cao coupling empirical measure Wasserstein exchangeable stationary distribution
+site:arxiv.org approximate invariance Kac collisions pair uniform fixed sum equilibrium quantitative de Finetti theorem exchangeable Wasserstein distribution conditional independence
+site:arxiv.org microcanonical KMP energy exchange model discrete classical exchangeability spectral gap phase covariant bounded occupations
+site:arxiv.org "exchangeable" "phase" quantum de Finetti theorem reference frames laser unknown phase state coherent source quantum optics
+site:arxiv.org permutation invariant many body pure state unknown reference quantum de finetti theorem for group coherent states irreducible representations finite bounds testing
+site:arxiv.org time translation clock-free invariant measurements product twirl phase relationships de Finetti unknown global phase single-photon coherent mixed states laser phase review
+"conditional" "finite" "de Finetti" exponential families sampling given sufficient statistic Diaconis Freedman rates conditional sums
+"Gibbs conditioning" "Diaconis" uniform conditional sum finite exchangeability de Finetti exponential families rate 1988
+site:arxiv.org "Diaconis" "Freedman" de finetti sufficient statistics exponential family conditioning on sum independent random variables finite discrete
+site:arxiv.org "finite de Finetti" quantum "coherent states" symmetry occupation Lie groups product vectors approximations representation theory general compact
+site:arxiv.org "dimension-independent" finite de Finetti theorem permutation symmetric trace norm coherent states entropic distant information
+site:arxiv.org "finite de Finetti" dimension free hypergeometric binary multinomial TV projection mixture tensors quantum marginals independent measurement
+site:arxiv.org "coherent" "de Finetti" laser phase unknown time phase repeated preparations van Enk Fuchs state
+site:arxiv.org finite "de Finetti" phase invariance Bose-Einstein mixture quantitative concentration microcanonical classical exchangeable free bosons arbitrary mean
+site:arxiv.org general quantum de Finetti theorem "coherent states" finite symmetries Koenig Mitchison coherent states exponential sequences
+site:arxiv.org "uniform reshuffling" "Wasserstein" mean-field chaos quantitative equilibrium uniform on unit simplex marginal
+site:arxiv.org "finite" "uniform redistribution" Kac walk quantitative n particles exponential law simplex conditional empirical measures Boltzmann
+site:arxiv.org "permutation symmetry" quantum conditional de Finetti fixed number Dicke state two-site marginal approximation phase averaging pair test
+site:arxiv.org coherent states "exchangeability" "phase" references resource frame quantum de Finetti clock twirling phase invariant laser optical phase conditional mixture
+site:arxiv.org "Symmetry-driven thermalization" Singh Cerf de Finetti theorem marginal geometric symmetric phase 2026
+site:arxiv.org "de Finetti" "fixed points" Kossmann channels hierarchy local two-body constraints pairwise projective testing product mixtures dimension independent
+site:arxiv.org quantum de Finetti coherent Wigner Dicke state local reduced trace distance phase random uniform dephased charge inversion parameter
+site:arxiv.org "finite exchangeability" "Gibbs" Diaconis Freedman finite marginal entropy sums exponential family
+site:arxiv.org conditioning uniform "product" "finite" dimension-independent exchangeable Gibbs de Finetti bounds mean constraints average two particle Hamiltonian frustration free permutation invariant
+site:arxiv.org "de Finetti" "frustration" permutation invariant quantum many body projections local test energy Hamiltonian ground states entangled symmetry subsystems bound mean field
+site:arxiv.org "quantum de Finetti" "phase" laser van Enk Fuchs coherent states correlated exchangeable laser output 2026
+site:arxiv.org local convergence to equilibrium spectral gap energy conserving Markov chain Kac empirical measure one-step stability chaos pair symmetric statistics
+site:arxiv.org empirical distribution proximity Wasserstein1 exchangeable convergence one sample pair heat bath coupling Efron independent uniform mean drift
+site:arxiv.org classical finite exchangeability sampling without replacement k fixed distribution counts hypergeometric total variation Diaconis Freedman optimal bound n
+site:arxiv.org empirical exchangeability conditional random pair coupling equilibrium uniform microcanonical trace distance canonical typicality reduced k subsystems coherent Gibbs states 2026
+site:arxiv.org quantum thermodynamics typicality coherent Gibbs wavefunction equal superposition fixed energy reduced density matrix coherent state sum sector degeneracy 2025
+site:arxiv.org predictive martingale finite exchangeability de Finetti Wasserstein empirical CDF forecast conditional distribution predictive classical convergence rates random prefix
+site:arxiv.org "de Finetti" Wasserstein martingale differences predictive distribution finite exchangeable pairs dimension free one dimension conditional coupling
+site:arxiv.org self decoupling via conditioning k de Finetti quantum classical random variable chain rule martingale variance covariance bounded empirical CDF
+site:arxiv.org approximate independence conditioning random subset covariance self decoupling de Finetti Wasserstein prediction error distribution correlation rounding
+site:arxiv.org finite de Finetti "predictive" exchangeability Diaconis bounded probability empirical CDF Wasserstein distance law predictive measures
+site:arxiv.org "Wasserstein" "predictive distributions" martingale convergence exchangeable conditional variance coupling mean
+site:arxiv.org "Wasserstein" "exchangeable" one dimensional Kac martingale finite conditional independent hierarchical measure quantile
+~~~
