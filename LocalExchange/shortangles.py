@@ -74,12 +74,12 @@ mom,x,w = integrate(128)
 refined,xf,wf = integrate(256)
 lp = linprog(np.zeros(len(loc)), A_eq=mom[:4], b_eq=target[:4], method="highs")
 assert lp.status == 2  # Retain infeasibility for the first bump family.
-radius = .05
-loc = np.linspace(radius*1.01, 2-radius*1.01, 501)
-mom,x,w = integrate(128)
+for radius in (.10, .02, .01, .005, .002, .05):
+    loc = np.linspace(radius*1.01, 2-radius*1.01, 501)
+    mom,x,w = integrate(128)
+    lp = linprog(np.zeros(len(loc)), A_eq=mom[:4], b_eq=target[:4], method="highs")
+    assert lp.status == (2 if radius == .10 else 0)
 refined,xf,wf = integrate(256)
-lp = linprog(np.zeros(len(loc)), A_eq=mom[:4], b_eq=target[:4], method="highs")
-assert lp.success
 keep = np.flatnonzero(lp.x>0)
 weights = np.linalg.solve(mom[:4,keep],target[:4])
 expect = refined[:,keep]@weights
@@ -115,8 +115,17 @@ for m in range(1,13):
     assert er<1e-12 and abs(odd[-1]-even[-1]-1)<1e-12
     d = 4.**(-m)
     assert abs((odd-even)[:257].max()-d)<1e-12
+    # Random processing of the pi bit, tested for both laws without fitting.
+    lam = gap[:257]/d
+    off = mean[:257]-lam*(1-d)/2
+    assert min(off)>-1e-12 and max(off+lam)<1+1e-12
+    kernel_err = max(max(abs(row[:257]-off-lam*row[256])) for row in [even,odd])
+    assert kernel_err<1e-12 and gap[-1]/d>1
+    h = mp.mpf(1)/2
+    rel = (h-d)*mp.log(1-2*d)+(h+d)*mp.log(1+2*d)
+    lower = int(mp.ceil(mp.mpf('.9')*mp.log(19)/rel))
     trials.append(dict(cap=m, pi_gap=d, even_at_pi=even[256], odd_at_pi=odd[256],
-                       path_error=er, necessary=(81*16**m+399)//400,
+                       path_error=er, pinsker=(81*16**m+399)//400, kernel_error=kernel_err, necessary=lower,
                        sufficient=ceil(2*log(20)*16**m), bias_budget=d/8,
                        sufficient_with_bias=ceil(32*log(20)/9*16**m)))
 
@@ -131,7 +140,7 @@ smooth = (1-(np.cos(uu[:,None,None]*xf[keep])@wf)@weights)/2
 a.plot(uu/np.pi,ref,color=blue,label="Integers 0, 1, 2")
 a.plot(uu/np.pi,smooth,"--",color=orange,label="Smooth distribution")
 a.scatter(angles[1:4]/np.pi,(1-target[1:4])/2,color=green,zorder=6,label="Matched waits")
-a.set(xlabel="Wait in half-cycles",ylabel="Warning probability",xlim=(0,2),ylim=(-.02,.85),
+a.set(xlabel="Wait in half-cycles",ylabel="Warning probability",xlim=(0,2),ylim=(-.02,1.025),
       title="Three exact matches and a failed prediction")
 a.legend(loc="upper left",fontsize=9)
 j = np.arange(1,10)
