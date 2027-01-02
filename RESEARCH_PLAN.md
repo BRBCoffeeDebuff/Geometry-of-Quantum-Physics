@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89R.** Test whether the mean squared intensity of a carrier band gives a finite quantitative guarantee for one delay and one common phase.
+**Current assignment — Note 89S.** Ask if one can improve the finite guarantee near perfect alignment without assuming small errors on every tone.
 
 ## Current assessment
 
@@ -561,14 +561,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89Q |
+| Criterion | Assessment after 89R |
 |---|---|
-| Proof | [89Q](LocalExchange/signedcube.md) For equal complete harmonics, one normalized voltage cube bounds squared waveform error after a time shift by at most five times the deficit from its peak. |
-| Simplicity | The third moment sums the comparisons of 89P directly. A second quadrature allows a common phase. |
-| Measurable distinction | [Design](LocalExchange/signedcube-protocol.md) and [simulations](LocalExchange/signedcube-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89R](LocalExchange/intensityfit.md) On a complete flat band the fractional deficit in mean squared intensity bounds squared error from an aligned pulse up to delay and common phase by a factor below 67. |
+| Simplicity | Long rows of a symmetric phase table reduce a fourth-power measurement to the clock test of 89P. The qualitative conclusion is established prior work. |
+| Measurable distinction | [Design](LocalExchange/intensityfit-protocol.md) and [simulations](LocalExchange/intensityfit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The signed average vanishes for every phase profile if twice the lowest frequency exceeds the highest.
+**Current limit.** A single missing line can let an incorrectly phased pulse reach the maximum. The general constant also imposes demanding precision.
 
 ## Progress
 
@@ -2232,8 +2232,9 @@
 | [89O](LocalExchange/sametone.md) | Can the same tones on both sides fix the energy origin stably? | Three independent readings from the same harmonic family bound the squared error from a line through zero by half their mean squared addition error. The factor is sharp including fluctuations. |
 | [89P](LocalExchange/wraptime.md) | Does small average error on phase triples imply one displacement in time? | The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes. |
 | [89Q](LocalExchange/signedcube.md) | Can a single averaged reading certify a time shift of a real pulse? | For equal complete harmonics, one normalized voltage cube bounds squared waveform error after a time shift by at most five times the deficit from its peak. |
-| [89R](#from-a-wave-to-a-detector-record) | Test whether the mean squared intensity of a carrier band gives a finite quantitative guarantee for one delay and one common phase. | Next |
-| [89S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89R](LocalExchange/intensityfit.md) | Can one mean squared intensity certify a pulse shape in a high band? | On a complete flat band the fractional deficit in mean squared intensity bounds squared error from an aligned pulse up to delay and common phase by a factor below 67. |
+| [89S](#from-a-wave-to-a-detector-record) | Ask if one can improve the finite guarantee near perfect alignment without assuming small errors on every tone. | Next |
+| [89T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8626,7 +8627,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89Q.** The third moment sums the comparisons of 89P directly. A second quadrature allows a common phase.
 
-**Next assignment, 89R.** Test whether the mean squared intensity of a carrier band gives a finite quantitative guarantee for one delay and one common phase.
+**Decision 1609, 2 January 2027.** [89R](LocalExchange/intensityfit.md) On a complete flat band the fractional deficit in mean squared intensity bounds squared error from an aligned pulse up to delay and common phase by a factor below 67. A single missing line can let an incorrectly phased pulse reach the maximum. The general constant also imposes demanding precision.
+
+**Simplicity check after 89R.** Long rows of a symmetric phase table reduce a fourth-power measurement to the clock test of 89P. The qualitative conclusion is established prior work.
+
+**Next assignment, 89S.** Ask if one can improve the finite guarantee near perfect alignment without assuming small errors on every tone.
 
 ## Define what light could minimize
 
@@ -12047,6 +12052,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89P · One delay from wrapped phases](LocalExchange/wraptime.md)** The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes.
 
 **[89Q · What one signed average can tell us](LocalExchange/signedcube.md)** For equal complete harmonics, one normalized voltage cube bounds squared waveform error after a time shift by at most five times the deficit from its peak.
+
+**[89R · One squared-intensity reading in a high band](LocalExchange/intensityfit.md)** On a complete flat band the fractional deficit in mean squared intensity bounds squared error from an aligned pulse up to delay and common phase by a factor below 67.
 
 ## Decide what survives
 
