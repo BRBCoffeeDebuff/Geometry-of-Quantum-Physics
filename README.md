@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which way did the wave come back?](LocalExchange/twopatterns.md) Identical first gains can hide opposite changes later. A forward and reverse intensity profile suffice for any common phase program. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Slow and long are different limits](LocalExchange/twoorders.md) For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
 
@@ -1780,6 +1780,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [87M · What do two action meters report when we repeat the finite sweep?](LocalExchange/sweepagain.md) | A reused wave can take action back. Nine pairs of signed changes obey a spectral recurrence without observing the shares. |
 | [87N · Can one total predict every subsequent signed total?](LocalExchange/twomirrors.md) | At a common half-turn the next signed total is 5q − 20q² + 16q³. The first reading q fixes the entire sequence. |
 | [87O · Do the first individual gains determine the later ones for shared phase commands?](LocalExchange/twopatterns.md) | Identical first gains can hide opposite changes later. A forward and reverse intensity profile suffice for any common phase program. |
+| [87P · Does slow transfer still act like a source after many repetitions?](LocalExchange/twoorders.md) | For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
