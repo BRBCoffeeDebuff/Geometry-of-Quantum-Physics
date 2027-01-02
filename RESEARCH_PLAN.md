@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85N.** Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives.
+**Current assignment — Note 85O.** Check whether three early response levels suffice for a verifiable near-optimal phase alarm, and certify a finite numerical separation without trusting the optimizer.
 
 ## Current assessment
 
@@ -471,14 +471,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85M |
+| Criterion | Assessment after 85N |
 |---|---|
-| Proof | [85M](LocalExchange/earlyink.md) In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately. |
-| Simplicity | A permanent early bit removes off-diagonal terms between its two answer subspaces. Even a perfect remaining memory cannot undo this while retaining the bit. |
-| Measurable distinction | [Design](LocalExchange/earlyink-protocol.md) and [simulations](LocalExchange/earlyink-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85N](LocalExchange/softalarm.md) One alarm probability per early occupation suffices for the full two-deadline optimization. At half the best early contrast the later phase contrast rises from .36166 to .38457 at background .25. |
+| Simplicity | A positive-space test in each branch gives both a receiver and an independent linear upper bound. |
+| Measurable distinction | [Design](LocalExchange/softalarm-protocol.md) and [simulations](LocalExchange/softalarm-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The vacuum light test escapes that cost. The robust thermal bound is conservative away from the endpoint.
+**Current limit.** The upper bound is analytic but its general numerical evaluations use floating point. A controlled rotation is still a separate assumption.
 
 ## Progress
 
@@ -2034,8 +2034,9 @@
 | [85K](LocalExchange/reachcost.md) | Does smooth local travel reduce the reference budget even without a sharp propagation front? | On a line of bounded local couplings, finite travel and distributed reference light have matching upper and lower scaling laws for pulse contrast. Small propagation tails cannot evade the time cost. |
 | [85L](LocalExchange/oneplace.md) | What can one station know about a spread-out wave by a physical deadline? | The phase contrast of two equal-intensity wave patterns is their restricted area times the known thermal factor. Opposite phases on late ports leave every earlier marginal identical. |
 | [85M](LocalExchange/earlyink.md) | Can one receiver keep its best early alarm and still attain its best late alarm? | In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately. |
-| [85N](#from-a-wave-to-a-detector-record) | Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives. | Next |
-| [85O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85N](LocalExchange/softalarm.md) | How much late information can survive any chosen early alarm contrast? | One alarm probability per early occupation suffices for the full two-deadline optimization. At half the best early contrast the later phase contrast rises from .36166 to .38457 at background .25. |
+| [85O](#from-a-wave-to-a-detector-record) | Check whether three early response levels suffice for a verifiable near-optimal phase alarm, and certify a finite numerical separation without trusting the optimizer. | Next |
+| [85P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7996,7 +7997,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85M.** A permanent early bit removes off-diagonal terms between its two answer subspaces. Even a perfect remaining memory cannot undo this while retaining the bit.
 
-**Next assignment, 85N.** Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives.
+**Decision 1501, 2 January 2027.** [85N](LocalExchange/softalarm.md) One alarm probability per early occupation suffices for the full two-deadline optimization. At half the best early contrast the later phase contrast rises from .36166 to .38457 at background .25. The upper bound is analytic but its general numerical evaluations use floating point. A controlled rotation is still a separate assumption.
+
+**Simplicity check after 85N.** A positive-space test in each branch gives both a receiver and an independent linear upper bound.
+
+**Next assignment, 85O.** Check whether three early response levels suffice for a verifiable near-optimal phase alarm, and certify a finite numerical separation without trusting the optimizer.
 
 ## Define what light could minimize
 
@@ -11201,6 +11206,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85L · One station by one deadline](LocalExchange/oneplace.md)** The phase contrast of two equal-intensity wave patterns is their restricted area times the known thermal factor. Opposite phases on late ports leave every earlier marginal identical.
 
 **[85M · What an early answer costs later](LocalExchange/earlyink.md)** In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately.
+
+**[85N · Which early answers preserve interference?](LocalExchange/softalarm.md)** One alarm probability per early occupation suffices for the full two-deadline optimization. At half the best early contrast the later phase contrast rises from .36166 to .38457 at background .25.
 
 ## Decide what survives
 
