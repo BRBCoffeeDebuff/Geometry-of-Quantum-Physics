@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a little loss reveals](LocalExchange/what-a-little-loss-reveals.md) [Divert one eighth](LocalExchange/missingstep.md) to expose a reversed response. [Random loss](LocalExchange/hiddenreversal.md) bounds average errors, while [two energy measurements](LocalExchange/dimexit.md) test the funding premise.
+
 [What entered before the light stopped?](LocalExchange/before-the-light-stops.md) [A passive heat store](LocalExchange/hotlayer.md) can copy the counts. [Energy already captured](LocalExchange/beforetheend.md) limits the final spread, and [a second store](LocalExchange/unannounced.md) can hide an earlier payment.
 
 [What one dark window can hide](LocalExchange/one-dark-window.md) [One fixed receiver](LocalExchange/everytable.md) can imitate the entire count table. [Independent mixing](LocalExchange/mixhistory.md) restores a test if it reaches every mode.
