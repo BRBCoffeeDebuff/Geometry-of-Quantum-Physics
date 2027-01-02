@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86E.** Check whether a time-reversal invariant device with real launch and target can attain the same early arrivals. Seek a sharp alternative or a counterexample.
+**Current assignment — Note 86F.** Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample.
 
 ## Current assessment
 
@@ -483,14 +483,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86D |
+| Criterion | Assessment after 86E |
 |---|---|
-| Proof | [86D](LocalExchange/weakdirect.md) With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve. |
-| Simplicity | A tilted line bounding a circular arc and a three-mode rotation replace optimization over hidden intermediates. |
-| Measurable distinction | [Design](LocalExchange/weakdirect-protocol.md) and [simulations](LocalExchange/weakdirect-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86E](LocalExchange/realarrival.md) One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
+| Simplicity | Three signed spectral weights suffice, regardless of the number of hidden modes. |
+| Measurable distinction | [Design](LocalExchange/realarrival-protocol.md) and [simulations](LocalExchange/realarrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The ceiling assumes a constant lossless generator and an independently bounded spectrum. The attaining loop has a physical phase.
+**Current limit.** The one-mode readout and simultaneous real representation of source, generator and target are essential premises of this proof.
 
 ## Progress
 
@@ -2063,8 +2063,9 @@
 | [86B](LocalExchange/loopbudget.md) | Does a shortest wave history or a bound on the controls fix transfer through a given link? | A bridge has a unique current. On a loop the full wave admits hidden circulation. A squared coupling budget gives a sharp interval for any one integrated link. |
 | [86C](LocalExchange/fastsupply.md) | At the fastest possible transfer under a fixed Hamiltonian, how much action has to arrive directly? | Even a fixed four-mode device can exchange the direct and stored contributions along the same fastest wave. If the input carries fraction p, at least p(2p−1) of the total arrives directly in this geometry. |
 | [86D](LocalExchange/weakdirect.md) | How much signal can arrive by a fixed time with a weak direct connection and an empty destination? | With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve. |
-| [86E](#from-a-wave-to-a-detector-record) | Check whether a time-reversal invariant device with real launch and target can attain the same early arrivals. Seek a sharp alternative or a counterexample. | Next |
-| [86F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86E](LocalExchange/realarrival.md) | Can real couplers reach the same weak-link speed limit for a single resolved pad? | One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
+| [86F](#from-a-wave-to-a-detector-record) | Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample. | Next |
+| [86G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8093,7 +8094,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86D.** A tilted line bounding a circular arc and a three-mode rotation replace optimization over hidden intermediates.
 
-**Next assignment, 86E.** Check whether a time-reversal invariant device with real launch and target can attain the same early arrivals. Seek a sharp alternative or a counterexample.
+**Decision 1518, 2 January 2027.** [86E](LocalExchange/realarrival.md) One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. The one-mode readout and simultaneous real representation of source, generator and target are essential premises of this proof.
+
+**Simplicity check after 86E.** Three signed spectral weights suffice, regardless of the number of hidden modes.
+
+**Next assignment, 86F.** Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample.
 
 ## Define what light could minimize
 
@@ -11332,6 +11337,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86C · A fastest wave can hide a swap](LocalExchange/fastsupply.md)** Even a fixed four-mode device can exchange the direct and stored contributions along the same fastest wave. If the input carries fraction p, at least p(2p−1) of the total arrives directly in this geometry.
 
 **[86D · A sharper clock test for a weak direct link](LocalExchange/weakdirect.md)** With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve.
+
+**[86E · Real couplings lose an early arrival advantage](LocalExchange/realarrival.md)** One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap.
 
 ## Decide what survives
 
