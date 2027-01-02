@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90T.** Can two equal-range readings and one interference setting avoid the late shutter and the energy ledger?
+**Current assignment — Note 90U.** Can a fixed attenuator turn this into a two-setting test of binary detectors with unknown threshold?
 
 ## Current assessment
 
@@ -579,14 +579,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90S |
+| Criterion | Assessment after 90T |
 |---|---|
-| Proof | [90S](LocalExchange/meterlimits.md) At the 40% target, separate final and escape ranges of 2.5 and 1.5 suffice for the capped score even for arbitrarily bright pulses. |
-| Simplicity | Bounding a difference before measuring removes a source ceiling and any mean budget. |
-| Measurable distinction | [Design](LocalExchange/meterlimits-protocol.md) and [simulations](LocalExchange/meterlimits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90T](LocalExchange/dimexit.md) Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass. |
+| Simplicity | Two settings and the triangle inequality replace a shutter and complete energy accounting. |
+| Measurable distinction | [Design](LocalExchange/dimexit-protocol.md) and [simulations](LocalExchange/dimexit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof depends on saturation without rollover and a complete energy ledger.
+**Current limit.** The two direct energies and one mixed energy must be calibrated. Treating threshold flags as energies gives a false violation.
 
 ## Progress
 
@@ -2278,8 +2278,9 @@
 | [90Q](LocalExchange/unannounced.md) | Can the largest spreads share a common past? | The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
 | [90R](LocalExchange/earlyfringe.md) | Can interference replace a fixed pulse profile? | Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy. |
 | [90S](LocalExchange/meterlimits.md) | Can meters with finite range close the bright-pulse loophole? | At the 40% target, separate final and escape ranges of 2.5 and 1.5 suffice for the capped score even for arbitrarily bright pulses. |
-| [90T](#from-a-wave-to-a-detector-record) | Can two equal-range readings and one interference setting avoid the late shutter and the energy ledger? | Next |
-| [90U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90T](LocalExchange/dimexit.md) | What does one dim exit tell us about two individual readings? | Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass. |
+| [90U](#from-a-wave-to-a-detector-record) | Can a fixed attenuator turn this into a two-setting test of binary detectors with unknown threshold? | Next |
+| [90V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8784,7 +8785,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90S.** Bounding a difference before measuring removes a source ceiling and any mean budget.
 
-**Next assignment, 90T.** Can two equal-range readings and one interference setting avoid the late shutter and the energy ledger?
+**Decision 1637, 2 January 2027.** [90T](LocalExchange/dimexit.md) Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass. The two direct energies and one mixed energy must be calibrated. Treating threshold flags as energies gives a false violation.
+
+**Simplicity check after 90T.** Two settings and the triangle inequality replace a shutter and complete energy accounting.
+
+**Next assignment, 90U.** Can a fixed attenuator turn this into a two-setting test of binary detectors with unknown threshold?
 
 ## Define what light could minimize
 
@@ -12261,6 +12266,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90R · How much energy could have arrived early?](LocalExchange/earlyfringe.md)** Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy.
 
 **[90S · When the meters stop climbing](LocalExchange/meterlimits.md)** At the 40% target, separate final and escape ranges of 2.5 and 1.5 suffice for the capped score even for arbitrarily bright pulses.
+
+**[90T · How dark can the difference exit be?](LocalExchange/dimexit.md)** Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass.
 
 ## Decide what survives
 
