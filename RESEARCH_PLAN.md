@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92B.** If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms?
+**Current assignment — Note 92C.** Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92A |
+| Criterion | Assessment after 92B |
 |---|---|
-| Proof | [92A](LocalExchange/twocounters.md) Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
-| Simplicity | One coincidence penalty covers an extra photon in the same wave or in a different mode. |
-| Measurable distinction | [Design](LocalExchange/twocounters-protocol.md) and [simulations](LocalExchange/twocounters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92B](LocalExchange/lastsign.md) A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
+| Simplicity | Only the imbalance between even and odd components of the unpaid branch enters the optical correction. |
+| Measurable distinction | [Design](LocalExchange/lastsign-protocol.md) and [simulations](LocalExchange/lastsign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Even perfect-source simulations need roughly a billion monitor trials for high power under the chosen calibration. An unmonitored mode defeats the test.
+**Current limit.** The delayed choice changes the experiment. Most of the example gap already follows from ignorance of the late sign.
 
 ## Progress
 
@@ -2327,8 +2327,9 @@
 | [91Y](LocalExchange/commonjump.md) | Can the best single payment always have the same size? | A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
 | [91Z](LocalExchange/blanklimit.md) | What if an empty input sometimes starts the payment? | For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
 | [92A](LocalExchange/twocounters.md) | Can two counters certify the entire input of the payment test? | Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
-| [92B](#from-a-wave-to-a-detector-record) | If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms? | Next |
-| [92C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92B](LocalExchange/lastsign.md) | Can choosing the sign late remove the single-photon premise? | A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
+| [92C](#from-a-wave-to-a-detector-record) | Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory? | Next |
+| [92D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8969,7 +8970,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92A.** One coincidence penalty covers an extra photon in the same wave or in a different mode.
 
-**Next assignment, 92B.** If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms?
+**Decision 1671, 2 January 2027.** [92B](LocalExchange/lastsign.md) A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. The delayed choice changes the experiment. Most of the example gap already follows from ignorance of the late sign.
+
+**Simplicity check after 92B.** Only the imbalance between even and odd components of the unpaid branch enters the optical correction.
+
+**Next assignment, 92C.** Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory?
 
 ## Define what light could minimize
 
@@ -12514,6 +12519,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91Z · How to use a blank that sometimes starts the meter](LocalExchange/blanklimit.md)** For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size.
 
 **[92A · Two counters and the shape of one photon](LocalExchange/twocounters.md)** Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty.
+
+**[92B · Choose the sign after the early readings](LocalExchange/lastsign.md)** A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory.
 
 ## Decide what survives
 
