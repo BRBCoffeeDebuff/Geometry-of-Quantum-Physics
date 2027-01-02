@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 88D | What would advance the explanation |
+| Link in the argument | What survived through 88H | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -135,14 +135,17 @@
 | Phase at the turn | [A balanced mixer](LocalExchange/phaseorder.md) can resolve equal powers. [The relative phases](LocalExchange/readangles.md) determine the entire share vector for the specified short sweeps. | Compare the analog reconstruction with actual single-quantum readout. Keep all missed events. |
 | One quantum at the turn | [Two candidate launches](LocalExchange/onecopy.md) give an ideal ceiling of 58.36% for one photon. [Fresh draws](LocalExchange/unknownchoice.md) lead to a different optimal receiver. | Derive a reference without fitted moments and test whether the readout adds independent physics. |
 | Copies at a crossing | A [fixed reference](LocalExchange/waveanchor.md) removes short-sweep training. The [probability array](LocalExchange/zerotrace.md) orders every branch. [One local speed](LocalExchange/zzlimit.md) fixes the leading joint error. | Count the mean cost of waiting longer for close decisions. Derive the source and readout independently. |
+| Counting visits and photons | [Shorter retries](LocalExchange/zzrescue.md) attain the order bound with loss. [A saved intermediate reading](LocalExchange/zzstores.md) changes what a fixed source can do. | Compare passive destructive receivers and account for the cost of a surviving record. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 88D.** Keep the [central reference](LocalExchange/zerotrace.md) for explaining an ordered set of readings. The [joint decision](LocalExchange/zzlimit.md) reduces the leading error near a tie to one speed in the space of states. This requires repeated identical preparations and a conventional measurement rule. Charge for the copies and the time needed to obtain them.
+**Decision after 88H.** Separate [adaptive requests](LocalExchange/zzwaiting.md), [reversible visits](LocalExchange/zzpasses.md) and [replacement photons](LocalExchange/zzstores.md). Under [complete erasure](LocalExchange/zzrescue.md) the loss model decides whether repeated visits change the error rate. Strip away the protected memory next.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Count the visits and the photons](LocalExchange/count-the-visits.md) [Waiting for more copies](LocalExchange/zzwaiting.md) and [visiting the interaction again](LocalExchange/zzpasses.md) have different costs. A [saved record](LocalExchange/zzstores.md) can survive a loss.
 
 [One speed at a crossing](LocalExchange/one-speed-at-a-crossing.md) A [calibrated reference](LocalExchange/zerotrace.md) orders the output probabilities. [One speed](LocalExchange/zzlimit.md) controls how hard it is to infer a hidden winner from repeated photon records.
 

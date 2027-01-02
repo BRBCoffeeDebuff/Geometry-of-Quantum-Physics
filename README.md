@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The first replacement photon](LocalExchange/zzstores.md) With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Count the visits and the photons](LocalExchange/count-the-visits.md) [Waiting for more copies](LocalExchange/zzwaiting.md) and [visiting the interaction again](LocalExchange/zzpasses.md) have different costs. A [saved record](LocalExchange/zzstores.md) can survive a loss.
+
 [One speed at a crossing](LocalExchange/one-speed-at-a-crossing.md) A [calibrated reference](LocalExchange/zerotrace.md) orders the output probabilities. [One speed](LocalExchange/zzlimit.md) controls how hard it is to infer a hidden winner from repeated photon records.
 
 [What can one photon reveal?](LocalExchange/one-photon-and-two-answers.md) [One known pair](LocalExchange/onecopy.md) and [a random launch](LocalExchange/unknownchoice.md) separate an analog phase record from a single photon decision.
