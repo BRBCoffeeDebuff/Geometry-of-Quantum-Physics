@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86M.** Audit whether the collective rate bound can itself be verified from optical data. Seek the smallest independent measurement needed to avoid assuming the unknown action statistics.
+**Current assignment — Note 86N.** Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first.
 
 ## Current assessment
 
@@ -486,14 +486,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86L |
+| Criterion | Assessment after 86M |
 |---|---|
-| Proof | [86L](LocalExchange/beststop.md) The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output. |
-| Simplicity | An explicit pair and one projected measurement suffice. The simpler halfway test already captures most of the advantage. |
-| Measurable distinction | [Design](LocalExchange/beststop-protocol.md) and [simulations](LocalExchange/beststop-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86M](LocalExchange/checktherate.md) Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. |
+| Simplicity | Retire first-order calibration of collective speed. Use an autocorrelation benchmark for the narrower source question. |
+| Measurable distinction | [Design](LocalExchange/checktherate-protocol.md) and [simulations](LocalExchange/checktherate-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The optimum compares upper limits for linear effects and assumes a known occupied bandwidth for the whole device within each number sector.
+**Current limit.** Unitary optical evolution with a calibrated photon counter assumes the number statistics readout. It cannot derive an action spacing or an irreversible mark.
 
 ## Progress
 
@@ -2074,8 +2074,9 @@
 | [86J](LocalExchange/almostfull.md) | How much multiple-occupation interference can a small final loss conceal? | The maximum false contrast from multiple occupations scales as twice the square root of two minus two, times the fourth root of the missing fraction. A square-root error estimate fails. |
 | [86K](LocalExchange/midfront.md) | How much halfway interference fits a measured halfway population if all pulses contain zero or at least two excitations? | The sharp interference envelope at a measured halfway population gives a single tilted output with a 13.91 percentage point gap, versus 4.07 points for a balanced splitter. |
 | [86L](LocalExchange/beststop.md) | Which one linear analyzer and stop time give the greatest gap between single and multiple occupations? | The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output. |
-| [86M](#from-a-wave-to-a-detector-record) | Audit whether the collective rate bound can itself be verified from optical data. Seek the smallest independent measurement needed to avoid assuming the unknown action statistics. | Next |
-| [86N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86M](LocalExchange/checktherate.md) | Can ordinary optical data establish the collective speed budget, and is there a simpler count test? | Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. |
+| [86N](#from-a-wave-to-a-detector-record) | Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first. | Next |
+| [86O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8136,7 +8137,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86L.** An explicit pair and one projected measurement suffice. The simpler halfway test already captures most of the advantage.
 
-**Next assignment, 86M.** Audit whether the collective rate bound can itself be verified from optical data. Seek the smallest independent measurement needed to avoid assuming the unknown action statistics.
+**Decision 1526, 2 January 2027.** [86M](LocalExchange/checktherate.md) Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. Unitary optical evolution with a calibrated photon counter assumes the number statistics readout. It cannot derive an action spacing or an irreversible mark.
+
+**Simplicity check after 86M.** Retire first-order calibration of collective speed. Use an autocorrelation benchmark for the narrower source question.
+
+**Next assignment, 86N.** Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first.
 
 ## Define what light could minimize
 
@@ -11391,6 +11396,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86K · Use the same stop for both readings](LocalExchange/midfront.md)** The sharp interference envelope at a measured halfway population gives a single tilted output with a 13.91 percentage point gap, versus 4.07 points for a balanced splitter.
 
 **[86L · The best stop and splitter for one mean reading](LocalExchange/beststop.md)** The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output.
+
+**[86M · What a perfect optical movie cannot calibrate](LocalExchange/checktherate.md)** Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input.
 
 ## Decide what survives
 
