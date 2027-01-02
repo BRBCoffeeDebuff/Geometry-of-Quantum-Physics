@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84Z.** Drop the occupation premise and find the fastest common first-contact clock allowed by a bounded ray speed, identifying what information a realization needs.
+**Current assignment — Note 85A.** Test whether a rotation built without comparing the scores can attain the quarter-turn law and retain a compatible full contact state.
 
 ## Current assessment
 
@@ -462,14 +462,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84Y |
+| Criterion | Assessment after 84Z |
 |---|---|
-| Proof | [84Y](LocalExchange/emptyface.md) The first-contact law with unchanged one-coordinate occupations forces a logarithmically divergent wave-speed cost. A regular complex flow with a volume density almost surely never hits a zero. |
-| Simplicity | The signed flow past each intensity level follows from the two endpoint laws. Occupation measurements then give a sharp lower bound. |
-| Measurable distinction | [Design](LocalExchange/emptyface-protocol.md) and [simulations](LocalExchange/emptyface-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84Z](LocalExchange/fastface.md) Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law. |
+| Simplicity | Distance to the empty subspace and the initial simplex volume give the envelope. The rotation clock from 74Q is optimal under these added conditions. |
+| Measurable distinction | [Design](LocalExchange/fastface-protocol.md) and [simulations](LocalExchange/fastface-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** These obstructions depend on the occupation or the regularity and support of the initial states. A finite threshold differs from exact extinction.
+**Current limit.** The attaining planner already knows the contact. Finite speed and this particular definition of a record are physical assumptions.
 
 ## Progress
 
@@ -2011,8 +2011,9 @@
 | [84W](LocalExchange/twosides.md) | Can a smooth, stable pointer have exactly the right label and clock? | A finite-order sign change with symmetric amplification gives an incompatible joint clock. Smooth flat seeds escape at a precision cost. Moving the cuts gives an exponential clock. |
 | [84X](LocalExchange/outward.md) | Does a joint exit law pick out a minimum-motion path to a simplex face? | The full first-contact law fixes the normal speed and divergence. The straight field uniquely minimizes mean integrated squared speed. Circulation changes individual outcomes while preserving every contact statistic. |
 | [84Y](LocalExchange/emptyface.md) | Can the outward contact coordinates really be intensities of smooth complex waves? | The first-contact law with unchanged one-coordinate occupations forces a logarithmically divergent wave-speed cost. A regular complex flow with a volume density almost surely never hits a zero. |
-| [84Z](#from-a-wave-to-a-detector-record) | Drop the occupation premise and find the fastest common first-contact clock allowed by a bounded ray speed, identifying what information a realization needs. | Next |
-| [85A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84Z](LocalExchange/fastface.md) | What is the fastest common clock for first extinction at bounded wave speed? | Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law. |
+| [85A](#from-a-wave-to-a-detector-record) | Test whether a rotation built without comparing the scores can attain the quarter-turn law and retain a compatible full contact state. | Next |
+| [85B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7917,7 +7918,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84Y.** The signed flow past each intensity level follows from the two endpoint laws. Occupation measurements then give a sharp lower bound.
 
-**Next assignment, 84Z.** Drop the occupation premise and find the fastest common first-contact clock allowed by a bounded ray speed, identifying what information a realization needs.
+**Decision 1487, 2 January 2027.** [84Z](LocalExchange/fastface.md) Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law. The attaining planner already knows the contact. Finite speed and this particular definition of a record are physical assumptions.
+
+**Simplicity check after 84Z.** Distance to the empty subspace and the initial simplex volume give the envelope. The rotation clock from 74Q is optimal under these added conditions.
+
+**Next assignment, 85A.** Test whether a rotation built without comparing the scores can attain the quarter-turn law and retain a compatible full contact state.
 
 ## Define what light could minimize
 
@@ -11094,6 +11099,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84X · A straight path and its curved imitation](LocalExchange/outward.md)** The full first-contact law fixes the normal speed and divergence. The straight field uniquely minimizes mean integrated squared speed. Circulation changes individual outcomes while preserving every contact statistic.
 
 **[84Y · Why an empty balance is different from a dark wave](LocalExchange/emptyface.md)** The first-contact law with unchanged one-coordinate occupations forces a logarithmically divergent wave-speed cost. A regular complex flow with a volume density almost surely never hits a zero.
+
+**[84Z · A sharp quarter-turn clock](LocalExchange/fastface.md)** Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law.
 
 ## Decide what survives
 
