@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much the source must carry](LocalExchange/how-much-the-source-must-carry.md) [The least expensive source](LocalExchange/sourceprice.md) has to be pure under the specified imbalance. [Finite data](LocalExchange/mixedlimit.md) give a weaker conclusion and expose a large calibration cost.
+
 [What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).
 
 [A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.

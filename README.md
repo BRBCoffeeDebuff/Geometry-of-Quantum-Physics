@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How mixed could the original source be?](LocalExchange/mixedlimit.md) A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much the source must carry](LocalExchange/how-much-the-source-must-carry.md) [The least expensive source](LocalExchange/sourceprice.md) has to be pure under the specified imbalance. [Finite data](LocalExchange/mixedlimit.md) give a weaker conclusion and expose a large calibration cost.
+
 [What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).
 
 [A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
