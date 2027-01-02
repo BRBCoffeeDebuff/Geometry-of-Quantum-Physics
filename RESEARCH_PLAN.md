@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85J.** Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light.
+**Current assignment — Note 85K.** Combine the travel limit with the reference bound and test whether smooth local propagation without exact cutoffs changes the resource scaling.
 
 ## Current assessment
 
@@ -468,14 +468,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85I |
+| Criterion | Assessment after 85J |
 |---|---|
-| Proof | [85I](LocalExchange/threemessages.md) For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order. |
-| Simplicity | The statistic compares the squared sum of signs to the number of signs. Replacing zero by a coin toss fails in dilute noise. |
-| Measurable distinction | [Design](LocalExchange/threemessages-protocol.md) and [simulations](LocalExchange/threemessages-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85J](LocalExchange/depthrows.md) On a line, d parallel nearest-neighbor layers with d positive can collect at most 2d sites per output. Collecting consecutive groups gives the most informative count record simultaneously against vacuum and a uniform site lottery. |
+| Simplicity | The support limit and a mixture of permutations replace optimization over every circuit and alarm threshold. |
+| Measurable distinction | [Design](LocalExchange/depthrows-protocol.md) and [simulations](LocalExchange/depthrows-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The protocol presupposes the incident photon and calibrated counters, and uses later communication.
+**Current limit.** The exact statement applies to ideal passive gates and later count comparison. Long links change the travel constraint.
 
 ## Progress
 
@@ -2027,8 +2027,9 @@
 | [85G](LocalExchange/localsum.md) | Must the wave paths physically meet again to keep the signal visible? | Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. |
 | [85H](LocalExchange/occupiedrefs.md) | How much independent reference light must be present to reveal coherence across a warm array? | At fixed positive thermal noise a uniform wave loses its coherent advantage under local photon-number symmetry if the mean number of occupied reference sites grows sublinearly. One shared photon approaches the vanishing upper bound. |
 | [85I](LocalExchange/threemessages.md) | Can ordinary finite reference beams attain the required scaling by local counting alone? | For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order. |
-| [85J](#from-a-wave-to-a-detector-record) | Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light. | Next |
-| [85K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85J](LocalExchange/depthrows.md) | How much does each layer of local travel buy before counting? | On a line, d parallel nearest-neighbor layers with d positive can collect at most 2d sites per output. Collecting consecutive groups gives the most informative count record simultaneously against vacuum and a uniform site lottery. |
+| [85K](#from-a-wave-to-a-detector-record) | Combine the travel limit with the reference bound and test whether smooth local propagation without exact cutoffs changes the resource scaling. | Next |
+| [85L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7973,7 +7974,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85I.** The statistic compares the squared sum of signs to the number of signs. Replacing zero by a coin toss fails in dilute noise.
 
-**Next assignment, 85J.** Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light.
+**Decision 1497, 2 January 2027.** [85J](LocalExchange/depthrows.md) On a line, d parallel nearest-neighbor layers with d positive can collect at most 2d sites per output. Collecting consecutive groups gives the most informative count record simultaneously against vacuum and a uniform site lottery. The exact statement applies to ideal passive gates and later count comparison. Long links change the travel constraint.
+
+**Simplicity check after 85J.** The support limit and a mixture of permutations replace optimization over every circuit and alarm threshold.
+
+**Next assignment, 85K.** Combine the travel limit with the reference bound and test whether smooth local propagation without exact cutoffs changes the resource scaling.
 
 ## Define what light could minimize
 
@@ -11170,6 +11175,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85H · How many sites need reference light?](LocalExchange/occupiedrefs.md)** At fixed positive thermal noise a uniform wave loses its coherent advantage under local photon-number symmetry if the mean number of occupied reference sites grows sublinearly. One shared photon approaches the vanishing upper bound.
 
 **[85I · Three local messages suffice](LocalExchange/threemessages.md)** For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order.
+
+**[85J · How far can light travel before counting?](LocalExchange/depthrows.md)** On a line, d parallel nearest-neighbor layers with d positive can collect at most 2d sites per output. Collecting consecutive groups gives the most informative count record simultaneously against vacuum and a uniform site lottery.
 
 ## Decide what survives
 
