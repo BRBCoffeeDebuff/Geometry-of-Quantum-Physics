@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85S.** Test whether finite measurements can tell a calibrated integer detuning from a continuous hidden shift, using the same coupling and a separate phase reference.
+**Current assignment — Note 85T.** Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift.
 
 ## Current assessment
 
@@ -474,14 +474,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85R |
+| Criterion | Assessment after 85S |
 |---|---|
-| Proof | [85R](LocalExchange/fixedaxis.md) With the coupling axis fixed for one turn, a finite integrated squared transverse drive realizes exactly the summable lists of transition probabilities. Their sum cannot exceed 2π times that cost. |
-| Simplicity | One inequality replaces an infinite search for pulse shapes. A single drive can realize the three early responses without changing the coupling axis. |
-| Measurable distinction | [Design](LocalExchange/fixedaxis-protocol.md) and [simulations](LocalExchange/fixedaxis-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85S](LocalExchange/whenturn.md) Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. |
+| Simplicity | A double zero and an ordinary pointer return give the same threshold. The example separates two fitted models by half the trials. |
+| Measurable distinction | [Design](LocalExchange/whenturn-protocol.md) and [simulations](LocalExchange/whenturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof requires aligned input and readout and a supplied integer detuning. It gives no universal action step.
+**Current limit.** Finite precision allows arbitrarily narrow continuous bands. The coupling must read a static shift with a calibrated zero and scale.
 
 ## Progress
 
@@ -2042,8 +2042,9 @@
 | [85P](LocalExchange/saturation.md) | When can all higher occupations give exactly the same early answer? | For 49.5% through 50.5% of the early contrast, the best phase receiver always answers yes from two photons up. A coordinated change provably beats that rule at 25%. |
 | [85Q](LocalExchange/numberturn.md) | How much linear phase coupling is needed for the optimal early response? | An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely. |
 | [85R](LocalExchange/fixedaxis.md) | Which occupation responses can a fixed dispersive coupling produce in one turn? | With the coupling axis fixed for one turn, a finite integrated squared transverse drive realizes exactly the summable lists of transition probabilities. Their sum cannot exceed 2π times that cost. |
-| [85S](#from-a-wave-to-a-detector-record) | Test whether finite measurements can tell a calibrated integer detuning from a continuous hidden shift, using the same coupling and a separate phase reference. | Next |
-| [85T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85S](LocalExchange/whenturn.md) | Can any finite set of shorter phase probes establish that the hidden shift is discrete? | Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. |
+| [85T](#from-a-wave-to-a-detector-record) | Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift. | Next |
+| [85U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8024,7 +8025,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85R.** One inequality replaces an infinite search for pulse shapes. A single drive can realize the three early responses without changing the coupling axis.
 
-**Next assignment, 85S.** Test whether finite measurements can tell a calibrated integer detuning from a continuous hidden shift, using the same coupling and a separate phase reference.
+**Decision 1506, 2 January 2027.** [85S](LocalExchange/whenturn.md) Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. Finite precision allows arbitrarily narrow continuous bands. The coupling must read a static shift with a calibrated zero and scale.
+
+**Simplicity check after 85S.** A double zero and an ordinary pointer return give the same threshold. The example separates two fitted models by half the trials.
+
+**Next assignment, 85T.** Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift.
 
 ## Define what light could minimize
 
@@ -11239,6 +11244,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85Q · One turn suffices on the photon ladder](LocalExchange/numberturn.md)** An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely.
 
 **[85R · Which switches can one fixed interaction make?](LocalExchange/fixedaxis.md)** With the coupling axis fixed for one turn, a finite integrated squared transverse drive realizes exactly the summable lists of transition probabilities. Their sum cannot exceed 2π times that cost.
+
+**[85S · When can phase reveal an integer ladder?](LocalExchange/whenturn.md)** Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability.
 
 ## Decide what survives
 
