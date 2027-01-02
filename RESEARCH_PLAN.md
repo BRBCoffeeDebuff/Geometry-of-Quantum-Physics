@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86T.** Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff.
+**Current assignment — Note 86U.** Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel.
 
 ## Current assessment
 
@@ -492,14 +492,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86S |
+| Criterion | Assessment after 86T |
 |---|---|
-| Proof | [86S](LocalExchange/fineclock.md) Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
-| Simplicity | One fast hand explains all three failures. A six-bit digit gives an explicit statistical counterexample. |
-| Measurable distinction | [Design](LocalExchange/fineclock-protocol.md) and [simulations](LocalExchange/fineclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86T](LocalExchange/sixturns.md) A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. |
+| Simplicity | The sphere obstructs every angular pattern. Merely erasing mean polarization leaves an explicit invariant. |
+| Measurable distinction | [Design](LocalExchange/sixturns-protocol.md) and [simulations](LocalExchange/sixturns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The counterexamples use unrestricted angular resolution. They do not contradict a known physical continuous channel.
+**Current limit.** The exact operations, full input distribution and absence of shared bypasses are physical premises. A finite constellation of directions fails.
 
 ## Progress
 
@@ -2087,8 +2087,9 @@
 | [86Q](LocalExchange/nextsplit.md) | Can a few attenuated settings remove the assumption of an ordered hidden response? | Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
 | [86R](LocalExchange/shakethehand.md) | How well can a continuous shared phase coordinate two counters after a private phase shift? | Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
 | [86S](LocalExchange/fineclock.md) | Can a finite phase calibration certify the continuous shift test against unlimited angular resolution? | Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
-| [86T](#from-a-wave-to-a-detector-record) | Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff. | Next |
-| [86U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86T](LocalExchange/sixturns.md) | Can six private polarization rotations frustrate a detector with unlimited angular resolution? | A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. |
+| [86U](#from-a-wave-to-a-detector-record) | Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel. | Next |
+| [86V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8177,7 +8178,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86S.** One fast hand explains all three failures. A six-bit digit gives an explicit statistical counterexample.
 
-**Next assignment, 86T.** Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff.
+**Decision 1533, 2 January 2027.** [86T](LocalExchange/sixturns.md) A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. The exact operations, full input distribution and absence of shared bypasses are physical premises. A finite constellation of directions fails.
+
+**Simplicity check after 86T.** The sphere obstructs every angular pattern. Merely erasing mean polarization leaves an explicit invariant.
+
+**Next assignment, 86U.** Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel.
 
 ## Define what light could minimize
 
@@ -11446,6 +11451,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86R · A private nudge of one clock hand](LocalExchange/shakethehand.md)** Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals.
 
 **[86S · The digit a phase meter missed](LocalExchange/fineclock.md)** Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples.
+
+**[86T · Six private turns of a polarization](LocalExchange/sixturns.md)** A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter.
 
 ## Decide what survives
 
