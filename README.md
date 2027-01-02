@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One port dark at every whole step](LocalExchange/darkdial.md) At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
+
 [Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
 
 [How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.

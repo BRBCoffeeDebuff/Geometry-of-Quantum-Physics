@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
+
 [Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
 
 [How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.

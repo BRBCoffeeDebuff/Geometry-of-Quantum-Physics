@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89C | What would advance the explanation |
+| Link in the argument | What survived through 89E | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -142,14 +142,17 @@
 | One port and one amount | [Complementary controls](LocalExchange/unusedpair.md) test the probability symmetry. A stable [blank rate](LocalExchange/positivemarks.md) or [smooth total](LocalExchange/smoothsplit.md) can rule out sharing. | A [second reader](LocalExchange/passedwave.md) needs an isolated and independently calibrated signal. |
 | What reaches the second reader | [Known energy levels](LocalExchange/quietspace.md) bound the unseen signal. [Random delays and a shift](LocalExchange/delaylift.md) can detect gapless light. | Prove coverage of the modes and check the duration and sampling assumptions for a real instrument. |
 | Evidence for steps | [A dial with a known ceiling](LocalExchange/does-the-dial-see-steps.md) separates exact identification from finite precision. | Derive the physical shift and its conversion to action. Test whether coherent control lowers the measurement cost. |
+| A direct test of spacing | [Coherent cancellation](LocalExchange/a-port-that-stays-dark.md) can test a bounded frequency grid with one output. | Compare parallel paths with mixing during the delay and derive a physical origin for the grid. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89C.** [A short delay menu](LocalExchange/finitewait.md) can assess occupancy conditional on integer shifts. [Separate exact rates](LocalExchange/shortangles.md) can establish the steps given a known ceiling, with severe sensitivity to precision. Keep the ceiling, phase law and conversion to action visible.
+**Decision after 89E.** [An oriented phase reference](LocalExchange/phasewidth.md) can make two preparations far easier to distinguish. [A single dark output](LocalExchange/darkdial.md) tests every integer distribution up to a known ceiling. Each conclusion depends on the probe and its calibration.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
 
 [Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
 
