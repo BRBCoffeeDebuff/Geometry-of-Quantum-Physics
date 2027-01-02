@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 84L | What would advance the explanation |
+| Link in the argument | What survived through 84Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -113,14 +113,17 @@
 | What does the gate switch? | [Reciprocal conversion](LocalExchange/returnlines.md) reveals a frequency ratio and quarter turn. | Identify the coordinate beyond a prescribed power law. |
 | Testing the square root | [Changing the spacing](LocalExchange/bendtest.md) exposes large errors that [fixed ratios](LocalExchange/threecalibrations.md) miss. | Establish the physical switch and explain the record separately. |
 | How many meters share the wave? | [Two large readings](LocalExchange/sharingpair.md) scale with the width of a tie. [Three](LocalExchange/threemeters.md) scale with its square. | Check why the mean can hide these events. |
+| What an average forgets | [Products of deposits](LocalExchange/unthresholded.md) reveal what cancels from averages. [Random physical wiring](LocalExchange/rewired.md) controls reader memory under a blindness assumption. | Explain the actual count and its action scale without assuming a single-excitation readout. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 84L.** Retain [the sharing hierarchy](LocalExchange/threemeters.md) as an observable prediction of the original oscillator experiment. Test how partial transfers affect mean readings.
+**Decision after 84Q.** [The mean conceals partial transfers](LocalExchange/metervariance.md). [One imperfect source](LocalExchange/onesource.md) tests the repeated-program model. The count rule remains a physical premise. Return to individual irreversible records.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What an average forgets](LocalExchange/what-an-average-forgets.md) [Partial transfers](LocalExchange/metervariance.md) cancel in the mean to leading order. [One source and a bypass](LocalExchange/onesource.md) test repeated records. See [what remains open](LocalExchange/what-an-average-forgets.md#where-the-end-to-end-explanation-stops).
 
 [How many meters share the wave?](LocalExchange/how-many-meters.md) In the [original sweep](PhaseRouting/README.md), the [6 to 2 to 1 pair rule](LocalExchange/sharingpair.md) and the [three-meter rate](LocalExchange/threemeters.md) follow from how many ties are needed.
 

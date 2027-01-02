@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How many meters share the wave?](how-many-meters.md)**
+**[New guide · What an average forgets](what-an-average-forgets.md)**
+
+[Meter products](metervariance.md) reveal sharing. [Repeated settings](unthresholded.md) and [complete click records](repeatgate.md) require a readout model. [Two wirings](rewired.md) and [one lamp](onesource.md) test that model.
+
+**[Previous guide · How many meters share the wave?](how-many-meters.md)**
 
 The [input geometry](twolow.md) and [full evolution](sharingpair.md) give observable pair frequencies. [Three-way sharing](threemeters.md) falls faster.
 
@@ -529,6 +533,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 84R** · Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit.
 
 ## Replay
+
+**2 January 2027 check through 84Q.** From the [84L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/11e84555b8d3a458d0c33e412eb866cf478ea172) through [84Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/96d588fbb0d555e1f0e08a3c6d51bc14f3b3fbf2), the five latest programs contribute 20 tables and 5 figures. An isolated combined replay from the [84C checkpoint](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/70b503d8cfc6bc4e5d26f25fae65c97e0c325cc8) covered all 14 programs from 84D through 84Q and reproduced all 52 tables and 14 figures byte for byte, including the imported star and contour solvers and the finite setting list. [Guide](what-an-average-forgets.md).
 
 **2 January 2027 check through 84L.** From the [84I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2077e0cafb29253ce98deda8ccaaf84c2785a09) through [84L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6800b14cb96bdf80c3f382108b38928ae347abbb), an isolated replay reproduced all 10 new tables and 3 figures byte for byte. [Guide](how-many-meters.md).
 

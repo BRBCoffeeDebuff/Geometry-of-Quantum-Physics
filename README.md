@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One source can serve as its own reference](LocalExchange/onesource.md) A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What an average forgets](LocalExchange/what-an-average-forgets.md) [Partial transfers](LocalExchange/metervariance.md) cancel in the mean to leading order. [One source and a bypass](LocalExchange/onesource.md) test repeated records. See [what remains open](LocalExchange/what-an-average-forgets.md#where-the-end-to-end-explanation-stops).
+
 [How many meters share the wave?](LocalExchange/how-many-meters.md) In the [original sweep](PhaseRouting/README.md), the [6 to 2 to 1 pair rule](LocalExchange/sharingpair.md) and the [three-meter rate](LocalExchange/threemeters.md) follow from how many ties are needed.
 
 [Testing the square root](LocalExchange/testing-the-square-root.md) [Fixed ratios](LocalExchange/threecalibrations.md) can miss a 22% excursion. [Two lengths](LocalExchange/shortlong.md) test the sampled tones with controlled error.
