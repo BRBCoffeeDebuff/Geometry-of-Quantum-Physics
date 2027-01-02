@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92I.** Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision?
+**Current assignment — Note 92J.** Can a trusted exchange of the two paths before an arbitrary receiver isolate the coherence of the traveling pulse itself, even with correlated memory? Test the smallest counterexample and compare an independent readout.
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92H |
+| Criterion | Assessment after 92I |
 |---|---|
-| Proof | [92H](LocalExchange/faintmonitor.md) A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
-| Simplicity | Only the overlap with the vacuum phase direction is needed. High occupations are bounded by how often they must trigger the monitor. |
-| Measurable distinction | [Design](LocalExchange/faintmonitor-protocol.md) and [simulations](LocalExchange/faintmonitor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92I](LocalExchange/singleblock.md) The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. |
+| Simplicity | One extra phase projection isolates the single sector even when much brighter inputs can interfere with it. |
+| Measurable distinction | [Design](LocalExchange/singleblock-protocol.md) and [simulations](LocalExchange/singleblock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** At .1% missing records the planned .85 test has only 48.7% simulated power. Number sectors and calibrated counting are still inputs.
+**Current limit.** Without an independent receiver this certifies joint information only. It neither identifies a waveform nor requires entanglement.
 
 ## Progress
 
@@ -2334,8 +2334,9 @@
 | [92F](LocalExchange/wholeturn.md) | How much of the whole pulse contains one excitation? | A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
 | [92G](LocalExchange/uneventurn.md) | Can any finite set of phase rotations equal the uniform circle? | Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. |
 | [92H](LocalExchange/faintmonitor.md) | Can sixteen imperfect phase settings certify most of the whole pulse? | A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
-| [92I](#from-a-wave-to-a-detector-record) | Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision? | Next |
-| [92J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92I](LocalExchange/singleblock.md) | Which part of the pulse can answer the phase question? | The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. |
+| [92J](#from-a-wave-to-a-detector-record) | Can a trusted exchange of the two paths before an arbitrary receiver isolate the coherence of the traveling pulse itself, even with correlated memory? Test the smallest counterexample and compare an independent readout. | Next |
+| [92K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9004,7 +9005,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92H.** Only the overlap with the vacuum phase direction is needed. High occupations are bounded by how often they must trigger the monitor.
 
-**Next assignment, 92I.** Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision?
+**Decision 1678, 2 January 2027.** [92I](LocalExchange/singleblock.md) The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. Without an independent receiver this certifies joint information only. It neither identifies a waveform nor requires entanglement.
+
+**Simplicity check after 92I.** One extra phase projection isolates the single sector even when much brighter inputs can interfere with it.
+
+**Next assignment, 92J.** Can a trusted exchange of the two paths before an arbitrary receiver isolate the coherence of the traveling pulse itself, even with correlated memory? Test the smallest counterexample and compare an independent readout.
 
 ## Define what light could minimize
 
@@ -12563,6 +12568,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92G · Why uneven spacing cannot close the gap](LocalExchange/uneventurn.md)** Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction.
 
 **[92H · Sixteen imperfect turns and one attenuated monitor](LocalExchange/faintmonitor.md)** A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%.
+
+**[92I · Where the sign information lives](LocalExchange/singleblock.md)** The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths.
 
 ## Decide what survives
 
