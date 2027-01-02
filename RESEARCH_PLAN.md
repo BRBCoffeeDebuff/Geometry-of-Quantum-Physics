@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88T.** Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows.
+**Current assignment — Note 88U.** Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables.
 
 ## Current assessment
 
@@ -531,14 +531,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88S |
+| Criterion | Assessment after 88T |
 |---|---|
-| Proof | [88S](LocalExchange/masksteer.md) Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
-| Simplicity | Counting how often every path is included eliminates unknown remote outcome weights. A finite grid leaves a sharp integrated error of half a cell width. |
-| Measurable distinction | [Design](LocalExchange/masksteer-protocol.md) and [simulations](LocalExchange/masksteer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88T](LocalExchange/threerays.md) Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
+| Simplicity | A single phase matches the Fourier intensities of any real split to those of an equal split. The remaining probability argument is addition. |
+| Measurable distinction | [Design](LocalExchange/threerays-protocol.md) and [simulations](LocalExchange/threerays-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Full independence requires a common threshold law across a dense set of cuts. The conditional-ray rule and setting independence remain premises.
+**Current limit.** The symmetry of each tagged response is a physical premise. A phase-sensitive table obeys both no-signalling marginals and evades the conclusion.
 
 ## Progress
 
@@ -2178,8 +2178,9 @@
 | [88Q](LocalExchange/hiddenbudget.md) | How much apparent winner tracking can a calibration error buy? | At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
 | [88R](LocalExchange/tworecords.md) | Can two records expose a shared threshold without observing it? | Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
 | [88S](LocalExchange/masksteer.md) | Can remote consistency determine the threshold law and its independence from a local record? | Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
-| [88T](#from-a-wave-to-a-detector-record) | Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows. | Next |
-| [88U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88T](LocalExchange/threerays.md) | Can two distant bases fix the whole probability law on just three paths? | Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
+| [88U](#from-a-wave-to-a-detector-record) | Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables. | Next |
+| [88V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8476,7 +8477,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88S.** Counting how often every path is included eliminates unknown remote outcome weights. A finite grid leaves a sharp integrated error of half a cell width.
 
-**Next assignment, 88T.** Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows.
+**Decision 1585, 2 January 2027.** [88T](LocalExchange/threerays.md) Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. The symmetry of each tagged response is a physical premise. A phase-sensitive table obeys both no-signalling marginals and evades the conclusion.
+
+**Simplicity check after 88T.** A single phase matches the Fourier intensities of any real split to those of an equal split. The remaining probability argument is addition.
+
+**Next assignment, 88U.** Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables.
 
 ## Define what light could minimize
 
@@ -11849,6 +11854,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88R · Two records without a visible threshold](LocalExchange/tworecords.md)** Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies.
 
 **[88S · What the distant choice cannot reveal](LocalExchange/masksteer.md)** Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal.
+
+**[88T · One phase angle fixes a three-path probability law](LocalExchange/threerays.md)** Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling.
 
 ## Decide what survives
 
