@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85G.** Test if phase-sensitive local measurements can retain the signal without physically recombining its paths.
+**Current assignment — Note 85H.** Determine the smallest phase reference that retains nonvanishing contrast when each site's readout conserves local photon number.
 
 ## Current assessment
 
@@ -465,14 +465,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85F |
+| Criterion | Assessment after 85G |
 |---|---|
-| Proof | [85F](LocalExchange/warmfront.md) At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. |
-| Simplicity | The known thermal illumination channel reduces the problem to a weighted sum of independent geometric counts. |
-| Measurable distinction | [Design](LocalExchange/warmfront-protocol.md) and [simulations](LocalExchange/warmfront-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85G](LocalExchange/localsum.md) Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. |
+| Simplicity | Classical addition reconstructs a quadrature. Only relative phase calibration matters. |
+| Measurable distinction | [Design](LocalExchange/localsum-protocol.md) and [simulations](LocalExchange/localsum-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A one-photon state and a number readout are inputs. An intensity pattern does not fix coherence.
+**Current limit.** Ideal local oscillators supply a reference, and the result requires classical communication.
 
 ## Progress
 
@@ -2021,8 +2021,9 @@
 | [85D](LocalExchange/warmkick.md) | Does a quantum equilibrium array keep visible evidence of a single unknown local pulse? | At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed. |
 | [85E](LocalExchange/forgottenwork.md) | When all alarms lose contrast, where did the energy of the kick go? | For bounded local spin pulses the entropy gained on forgetting the contact address approaches the mean work in thermal units. This proves the lattice version of the prior frame-averaging prediction under the stated assumptions. |
 | [85F](LocalExchange/warmfront.md) | Does a spatially coherent photon escape the unknown address limit? | At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. |
-| [85G](#from-a-wave-to-a-detector-record) | Test if phase-sensitive local measurements can retain the signal without physically recombining its paths. | Next |
-| [85H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85G](LocalExchange/localsum.md) | Must the wave paths physically meet again to keep the signal visible? | Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. |
+| [85H](#from-a-wave-to-a-detector-record) | Determine the smallest phase reference that retains nonvanishing contrast when each site's readout conserves local photon number. | Next |
+| [85I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7955,7 +7956,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85F.** The known thermal illumination channel reduces the problem to a weighted sum of independent geometric counts.
 
-**Next assignment, 85G.** Test if phase-sensitive local measurements can retain the signal without physically recombining its paths.
+**Decision 1494, 2 January 2027.** [85G](LocalExchange/localsum.md) Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. Ideal local oscillators supply a reference, and the result requires classical communication.
+
+**Simplicity check after 85G.** Classical addition reconstructs a quadrature. Only relative phase calibration matters.
+
+**Next assignment, 85H.** Determine the smallest phase reference that retains nonvanishing contrast when each site's readout conserves local photon number.
 
 ## Define what light could minimize
 
@@ -11146,6 +11151,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85E · Where the work went](LocalExchange/forgottenwork.md)** For bounded local spin pulses the entropy gained on forgetting the contact address approaches the mean work in thermal units. This proves the lattice version of the prior frame-averaging prediction under the stated assumptions.
 
 **[85F · One photon spread over a warm detector](LocalExchange/warmfront.md)** At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts.
+
+**[85G · A photon read by adding local measurements](LocalExchange/localsum.md)** Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count.
 
 ## Decide what survives
 
