@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83U.** Try two reference readings on the rare heralding label, using the same dark test and counting all launches.
+**Current assignment — Note 83V.** Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale.
 
 ## Current assessment
 
@@ -438,14 +438,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83T |
+| Criterion | Assessment after 83U |
 |---|---|
-| Proof | [83T](LocalExchange/halfsample.md) At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. |
-| Simplicity | Two equal samples of a product suffice. No estimate of the whole optical state or of high photon moments is needed. |
-| Measurable distinction | [Design](LocalExchange/halfsample-protocol.md) and [simulations](LocalExchange/halfsample-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83U](LocalExchange/splitreference.md) A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. |
+| Simplicity | The square-root overlap becomes a parabola and a single bounded count. Pairing direct records adds new information. |
+| Measurable distinction | [Design](LocalExchange/splitreference-protocol.md) and [simulations](LocalExchange/splitreference-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A coherent mismatch forces a square-root correction. The small gap makes calibration and the 100 million total trials demanding.
+**Current limit.** A miscalibrated split defeats the argument. The test requires an isolated reference and stable optical interference and imports quantum counting.
 
 ## Progress
 
@@ -1956,8 +1956,9 @@
 | [83R](LocalExchange/pairlabel.md) | Can the same records certify entanglement with lower efficiency and an uncalibrated signal counter? | A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. |
 | [83S](LocalExchange/twoceilings.md) | Do the same quiet-port data have different limits for separable sources and compatible devices? | At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions. |
 | [83T](LocalExchange/halfsample.md) | Can a finite experiment reject separable sources while a compatible quantum explanation still exists? | At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. |
-| [83U](#from-a-wave-to-a-detector-record) | Try two reference readings on the rare heralding label, using the same dark test and counting all launches. | Next |
-| [83V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83U](LocalExchange/splitreference.md) | Can a second reference counter replace the tap and test even a weak binary signal? | A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. |
+| [83V](#from-a-wave-to-a-detector-record) | Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale. | Next |
+| [83W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7738,7 +7739,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83T.** Two equal samples of a product suffice. No estimate of the whole optical state or of high photon moments is needed.
 
-**Next assignment, 83U.** Try two reference readings on the rare heralding label, using the same dark test and counting all launches.
+**Decision 1456, 2 January 2027.** [83U](LocalExchange/splitreference.md) A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. A miscalibrated split defeats the argument. The test requires an isolated reference and stable optical interference and imports quantum counting.
+
+**Simplicity check after 83U.** The square-root overlap becomes a parabola and a single bounded count. Pairing direct records adds new information.
+
+**Next assignment, 83V.** Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale.
 
 ## Define what light could minimize
 
@@ -10853,6 +10858,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83S · Two ceilings for the same quiet port](LocalExchange/twoceilings.md)** At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions.
 
 **[83T · When the bright sample sees half as much](LocalExchange/halfsample.md)** At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design.
+
+**[83U · A single coincidence and the quarter bound](LocalExchange/splitreference.md)** A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting.
 
 ## Decide what survives
 
