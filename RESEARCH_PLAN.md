@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90L.** Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction.
+**Current assignment — Note 90M.** When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90K |
+| Criterion | Assessment after 90L |
 |---|---|
-| Proof | [90K](LocalExchange/mixhistory.md) Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
-| Simplicity | A uniform direction at fixed energy replaces the need to know the shape of each pulse. |
-| Measurable distinction | [Design](LocalExchange/mixhistory-protocol.md) and [simulations](LocalExchange/mixhistory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90L](LocalExchange/hotlayer.md) A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
+| Simplicity | Continuous uptake and cooling replace ten separate window checks. |
+| Measurable distinction | [Design](LocalExchange/hotlayer-protocol.md) and [simulations](LocalExchange/hotlayer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proposed ten-mode test needs tight calibration. Forecast power drops to 30% if net efficiency falls to 40%.
+**Current limit.** The source probabilities are fitted. A threshold fixes the heat reading but neither the incident energy nor a universal action.
 
 ## Progress
 
@@ -2267,8 +2267,9 @@
 | [90I](LocalExchange/silentgaps.md) | Can interval counting rescue imperfect phase dials? | Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
 | [90J](LocalExchange/everytable.md) | Can one fixed counter rule reproduce every count table? | Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
 | [90K](LocalExchange/mixhistory.md) | Can random changes of pulse shape protect the test? | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
-| [90L](#from-a-wave-to-a-detector-record) | Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction. | Next |
-| [90M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90L](LocalExchange/hotlayer.md) | Does a passive absorber need a separate timer for every window? | A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
+| [90M](#from-a-wave-to-a-detector-record) | When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution. | Next |
+| [90N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8741,7 +8742,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90K.** A uniform direction at fixed energy replaces the need to know the shape of each pulse.
 
-**Next assignment, 90L.** Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction.
+**Decision 1629, 2 January 2027.** [90L](LocalExchange/hotlayer.md) A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. The source probabilities are fitted. A threshold fixes the heat reading but neither the incident energy nor a universal action.
+
+**Simplicity check after 90L.** Continuous uptake and cooling replace ten separate window checks.
+
+**Next assignment, 90M.** When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution.
 
 ## Define what light could minimize
 
@@ -12202,6 +12207,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90J · One fixed rule can reproduce every count table](LocalExchange/everytable.md)** Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix.
 
 **[90K · When pulse shape stops choosing the record](LocalExchange/mixhistory.md)** Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it.
+
+**[90L · A layer that fills and a thermometer](LocalExchange/hotlayer.md)** A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery.
 
 ## Decide what survives
 
