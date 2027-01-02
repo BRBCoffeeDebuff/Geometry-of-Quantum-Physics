@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Why even every mixer can miss the tag](LocalExchange/pathmirror.md) Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Add the two error rates](LocalExchange/freshplus.md) A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 
@@ -1965,6 +1965,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [92H · Can sixteen imperfect phase settings certify most of the whole pulse?](LocalExchange/faintmonitor.md) | A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
 | [92I · Which part of the pulse can answer the phase question?](LocalExchange/singleblock.md) | The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. |
 | [92J · Will an exchange of the paths locate the phase?](LocalExchange/pathmirror.md) | Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. |
+| [92K · Can a replacement calibrate a reader that remembers?](LocalExchange/freshplus.md) | A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

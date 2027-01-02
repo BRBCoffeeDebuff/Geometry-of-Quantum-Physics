@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92K.** If secret replacement by known plus and minus pulses calibrates the same reader, what is the sharp lower bound on the original traveling phase coherence even for quantum memory?
+**Current assignment — Note 92L.** Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector.
 
 ## Current assessment
 
@@ -597,14 +597,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92J |
+| Criterion | Assessment after 92K |
 |---|---|
-| Proof | [92J](LocalExchange/pathmirror.md) Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. |
-| Simplicity | Reversing the state and analyzer arrows together leaves their dot product unchanged. |
-| Measurable distinction | [Design](LocalExchange/pathmirror-protocol.md) and [simulations](LocalExchange/pathmirror-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92K](LocalExchange/freshplus.md) A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
+| Simplicity | The exchange converts an angle inequality into a sum of two error rates. |
+| Measurable distinction | [Design](LocalExchange/freshplus-protocol.md) and [simulations](LocalExchange/freshplus-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a consequence of Matsumoto’s theorem for one use. It assumes just two matched paths and an untrusted reader.
+**Current limit.** The calibration assumes a matched replacement in an exact two-path single-photon space.
 
 ## Progress
 
@@ -2339,8 +2339,9 @@
 | [92H](LocalExchange/faintmonitor.md) | Can sixteen imperfect phase settings certify most of the whole pulse? | A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
 | [92I](LocalExchange/singleblock.md) | Which part of the pulse can answer the phase question? | The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. |
 | [92J](LocalExchange/pathmirror.md) | Will an exchange of the paths locate the phase? | Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. |
-| [92K](#from-a-wave-to-a-detector-record) | If secret replacement by known plus and minus pulses calibrates the same reader, what is the sharp lower bound on the original traveling phase coherence even for quantum memory? | Next |
-| [92L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92K](LocalExchange/freshplus.md) | Can a replacement calibrate a reader that remembers? | A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
+| [92L](#from-a-wave-to-a-detector-record) | Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector. | Next |
+| [92M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9017,7 +9018,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92J.** Reversing the state and analyzer arrows together leaves their dot product unchanged.
 
-**Next assignment, 92K.** If secret replacement by known plus and minus pulses calibrates the same reader, what is the sharp lower bound on the original traveling phase coherence even for quantum memory?
+**Decision 1680, 2 January 2027.** [92K](LocalExchange/freshplus.md) A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. The calibration assumes a matched replacement in an exact two-path single-photon space.
+
+**Simplicity check after 92K.** The exchange converts an angle inequality into a sum of two error rates.
+
+**Next assignment, 92L.** Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector.
 
 ## Define what light could minimize
 
@@ -12580,6 +12585,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92I · Where the sign information lives](LocalExchange/singleblock.md)** The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths.
 
 **[92J · Why even every mixer can miss the tag](LocalExchange/pathmirror.md)** Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy.
+
+**[92K · Add the two error rates](LocalExchange/freshplus.md)** A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012.
 
 ## Decide what survives
 
