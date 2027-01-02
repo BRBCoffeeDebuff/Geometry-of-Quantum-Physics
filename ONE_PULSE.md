@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.
+
 [Move one counter](LocalExchange/move-one-counter.md) [Two limits](LocalExchange/twoceilings.md) distinguish source entanglement from the possibility of a common device. [One conditional coincidence](LocalExchange/splitreference.md) tests both with a weak signal counter.
 
 [Why sample the bright beam?](LocalExchange/why-sample-the-bright-beam.md) A single angle selects a physical attenuation. [Two settings](LocalExchange/vacuumtap.md) can bound source mixing. [A binary report](LocalExchange/pairlabel.md) can test whether one apparatus could supply both records.

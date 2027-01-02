@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One energy mean per filter can force whole action](LocalExchange/oneenergymean.md) For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.
+
 [Move one counter](LocalExchange/move-one-counter.md) [Two limits](LocalExchange/twoceilings.md) distinguish source entanglement from the possibility of a common device. [One conditional coincidence](LocalExchange/splitreference.md) tests both with a weak signal counter.
 
 [Why sample the bright beam?](LocalExchange/why-sample-the-bright-beam.md) A single angle selects a physical attenuation. [Two settings](LocalExchange/vacuumtap.md) can bound source mixing. [A binary report](LocalExchange/pairlabel.md) can test whether one apparatus could supply both records.
