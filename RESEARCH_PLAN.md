@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91X.** Can one retained optical mode attain the best binary payment schedule at any number of deadlines, and what controls the size of the payment?
+**Current assignment — Note 91Y.** Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size?
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91W |
+| Criterion | Assessment after 91X |
 |---|---|
-| Proof | [91W](LocalExchange/payonce.md) With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. |
-| Simplicity | A weighted average of the planned payments saves their entire squared variation. |
-| Measurable distinction | [Design](LocalExchange/payonce-protocol.md) and [simulations](LocalExchange/payonce-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91X](LocalExchange/onememory.md) For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
+| Simplicity | An identical beginning reduces the entire schedule to a single choice of how much to read early. |
+| Measurable distinction | [Design](LocalExchange/onememory-protocol.md) and [simulations](LocalExchange/onememory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This does not imply a common amount. A second excitation can make delayed correction useful.
+**Current limit.** One payment can have three different sizes. The switching law depends on a chosen accuracy objective.
 
 ## Progress
 
@@ -2320,8 +2320,9 @@
 | [91U](LocalExchange/amountonly.md) | Can a reader pay more accurately by losing the label? | For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886. |
 | [91V](LocalExchange/darkload.md) | What does a detector that stays quiet on vacuum have to pay? | Forbidding early payment on vacuum raises the best example score to .30361376. A measured vacuum excess probability gives a robust bound. |
 | [91W](LocalExchange/payonce.md) | When does a single payment beat a sequence of corrections? | With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. |
-| [91X](#from-a-wave-to-a-detector-record) | Can one retained optical mode attain the best binary payment schedule at any number of deadlines, and what controls the size of the payment? | Next |
-| [91Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91X](LocalExchange/onememory.md) | Can a binary receiver keep only one optical mode between any number of deadlines? | For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
+| [91Y](#from-a-wave-to-a-detector-record) | Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size? | Next |
+| [91Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8946,7 +8947,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91W.** A weighted average of the planned payments saves their entire squared variation.
 
-**Next assignment, 91X.** Can one retained optical mode attain the best binary payment schedule at any number of deadlines, and what controls the size of the payment?
+**Decision 1667, 2 January 2027.** [91X](LocalExchange/onememory.md) For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. One payment can have three different sizes. The switching law depends on a chosen accuracy objective.
+
+**Simplicity check after 91X.** An identical beginning reduces the entire schedule to a single choice of how much to read early.
+
+**Next assignment, 91Y.** Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size?
 
 ## Define what light could minimize
 
@@ -12483,6 +12488,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91V · A blank input and the cost of starting early](LocalExchange/darkload.md)** Forbidding early payment on vacuum raises the best example score to .30361376. A measured vacuum excess probability gives a robust bound.
 
 **[91W · When a second payment can only hurt](LocalExchange/payonce.md)** With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch.
+
+**[91X · How long to listen and what to keep](LocalExchange/onememory.md)** For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load.
 
 ## Decide what survives
 

@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When a second payment can only hurt](LocalExchange/payonce.md) With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [How long to listen and what to keep](LocalExchange/onememory.md) For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What the first half of a wave can tell us](LocalExchange/what-the-first-half-knows.md) A least distance calculated on the ending equals an uncertainty already present at the detector. Later changes leave the earlier records intact. [The three-signal test](LocalExchange/twochances.md) also shows why acting at the first opportunity can increase the average wait.
 
@@ -1948,6 +1948,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [91U · Can a reader pay more accurately by losing the label?](LocalExchange/amountonly.md) | For an equal-prior binary example, three histories lower weighted error from .270270 to .264893. An integer proof excludes values below .2648886. |
 | [91V · What does a detector that stays quiet on vacuum have to pay?](LocalExchange/darkload.md) | Forbidding early payment on vacuum raises the best example score to .30361376. A measured vacuum excess probability gives a robust bound. |
 | [91W · When does a single payment beat a sequence of corrections?](LocalExchange/payonce.md) | With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. |
+| [91X · Can a binary receiver keep only one optical mode between any number of deadlines?](LocalExchange/onememory.md) | For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
