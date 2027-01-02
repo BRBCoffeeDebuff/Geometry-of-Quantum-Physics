@@ -19,9 +19,19 @@ Use [89T](pairarrival.md) and [89Z](cappedpairs.md). Start with exactly one phot
 2. With $\gamma=4g$, seek a band-independent upper limit below $0.00002$ on the operator error after $gt=8$. Use full matrices on the pair and output states. Cross-check with direct density evolution including an absorbing record and with explicit flux integration. Reserve multiplicity 37 and a coherent state over different sums as checks. Tolerance $10^{-9}$ on exact identities and $10^{-7}$ on converged integrated probabilities. Refine the time grid independently. Include zero coupling, one altered sign, a dark input, slight differential line shifts, and a long observation. Test whether waiting always helps.
 3. Use two prepared directions for a sum with two splits, equal and opposite signs. At $gt=8$, assume calibrated efficiency 0.70, independent accidental tag on a missed signal with probability 0.001 per gate, and simultaneous residual bias at most 0.005 per setting. Use 4,000 independent triggers per sign, split total false rejection 0.01 equally across the two rates. Keep every trigger. Simulated records with seed 90001 are a readout illustration. Compare the size of this uncertainty with that required for [89Z](cappedpairs.md). No claim about a low-efficiency full-run test from a visible contrast alone.
 
+## Follow-up on the closed control
+
+After observing the collapse at nine splits in the registered closed control, check the supremum of the minimum closed response across all multiplicities. This additional analysis uses the classical consecutive-speed bound discussed by [Tao, text preceding (1.1)](https://arxiv.org/pdf/1701.02048#page=2), [Besicovitch's independence theorem, quoted as Theorem 3.4](https://arxiv.org/pdf/2006.11644#page=13), and [Kronecker's approximation theorem, Theorem 4 of Banchi et al.](https://arxiv.org/pdf/1608.04722#page=7). These are established tools. Only the consecutive speeds are needed in each squarefree group. Search terms below. Predict the squared sine of $\pi/(1+\lfloor\sqrt d\rfloor)$ and test samples through 64 frequencies, including a direct fixed-time witness when $d$ is a square. The finite controls cannot establish a supremum over unbounded time.
+
 ## Search log
 
 ~~~text
+"lonely runner" consecutive integers 1/(n+1) Kronecker square roots rational independent quantum state transfer simultaneous approximation
+site:arxiv.org simultaneous Rabi oscillations incommensurate "Kronecker" square roots number photon perfect transfer Jaynes Cummings nonlinear photon interaction number selective perfect approximation
+site:arxiv.org square roots integers simultaneous quantum state transfer pretty good fractional revival Kronecker theorem rational linearly independent squarefree pretty good state transfer
+site:arxiv.org "lonely runner" consecutive integers proof elementary gap 1/n speeds largest separation tight
+site:arxiv.org "square roots" squarefree linear independence Besicovitch exact theorem square roots distinct square-free integers over rationals Kronecker density approximation
+"linear independence" "square roots of distinct squarefree" integers theorem Besicovitch site:arxiv.org OR site:math.uchicago.edu OR site:cambridge.org
 two-photon detection joint spectral projection sum frequency conversion unit efficiency bright state quantum state measurement entangled photons SFG two photon detector
 single photon pairs upconversion sum frequency generation coherent oscillation perfect conversion two photons collective bright superposition nonlinear optics cavity sum frequency detection dark modes
 site:arxiv.org sum frequency generation measurement temporal modes projection nonlinear coupling two photons energy conservation single pass rabi frequency perfect 2026
