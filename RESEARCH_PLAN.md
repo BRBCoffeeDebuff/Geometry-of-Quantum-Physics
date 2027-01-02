@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86F.** Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample.
+**Current assignment — Note 86G.** Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad.
 
 ## Current assessment
 
@@ -483,14 +483,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86E |
+| Criterion | Assessment after 86F |
 |---|---|
-| Proof | [86E](LocalExchange/realarrival.md) One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
-| Simplicity | Three signed spectral weights suffice, regardless of the number of hidden modes. |
-| Measurable distinction | [Design](LocalExchange/realarrival-protocol.md) and [simulations](LocalExchange/realarrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86F](LocalExchange/widearrival.md) Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. |
+| Simplicity | Separate the cosine and sine responses. A single squared-norm bound works regardless of output count. |
+| Measurable distinction | [Design](LocalExchange/widearrival-protocol.md) and [simulations](LocalExchange/widearrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The one-mode readout and simultaneous real representation of source, generator and target are essential premises of this proof.
+**Current limit.** The calibrated direct strength must include all counted modes. A per-mode cap fails.
 
 ## Progress
 
@@ -2064,8 +2064,9 @@
 | [86C](LocalExchange/fastsupply.md) | At the fastest possible transfer under a fixed Hamiltonian, how much action has to arrive directly? | Even a fixed four-mode device can exchange the direct and stored contributions along the same fastest wave. If the input carries fraction p, at least p(2p−1) of the total arrives directly in this geometry. |
 | [86D](LocalExchange/weakdirect.md) | How much signal can arrive by a fixed time with a weak direct connection and an empty destination? | With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve. |
 | [86E](LocalExchange/realarrival.md) | Can real couplers reach the same weak-link speed limit for a single resolved pad? | One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
-| [86F](#from-a-wave-to-a-detector-record) | Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample. | Next |
-| [86G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86F](LocalExchange/widearrival.md) | Does summing unresolved target modes remove the early arrival test for a real generator? | Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. |
+| [86G](#from-a-wave-to-a-detector-record) | Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad. | Next |
+| [86H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8098,7 +8099,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86E.** Three signed spectral weights suffice, regardless of the number of hidden modes.
 
-**Next assignment, 86F.** Replace the resolved pad by the sum over an arbitrary real target subspace. Find a robust witness or a counterexample.
+**Decision 1519, 2 January 2027.** [86F](LocalExchange/widearrival.md) Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. The calibrated direct strength must include all counted modes. A per-mode cap fails.
+
+**Simplicity check after 86F.** Separate the cosine and sine responses. A single squared-norm bound works regardless of output count.
+
+**Next assignment, 86G.** Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad.
 
 ## Define what light could minimize
 
@@ -11339,6 +11344,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86D · A sharper clock test for a weak direct link](LocalExchange/weakdirect.md)** With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve.
 
 **[86E · Real couplings lose an early arrival advantage](LocalExchange/realarrival.md)** One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap.
+
+**[86F · A receiver that adds two powers](LocalExchange/widearrival.md)** Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example.
 
 ## Decide what survives
 
