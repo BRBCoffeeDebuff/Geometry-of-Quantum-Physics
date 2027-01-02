@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 91F | What would advance the explanation |
+| Link in the argument | What survived through 91L | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -156,14 +156,17 @@
 | Energy already captured | [An early stop](LocalExchange/before-the-light-stops.md) bounds the final spread under passive continuous uptake. [Finite recovery](LocalExchange/resetcuts.md) provides a capacity scale. | Bound variations of the incident waveform independently. Explain why any material scale should be proportional to angular frequency. |
 | Which local answers are possible? | [Controlled loss](LocalExchange/what-a-little-loss-reveals.md) can force the order of a response list. Correlated thresholds explain two-counter single-photon statistics. | Test whether that same threshold tracks the actual reserve and explains the amount transferred. |
 | Where the payment comes from | [A random shutter and measured reserves](LocalExchange/what-the-receiver-had.md) can constrain individual variation even when energy is stored and released later. | Test the same physical receiver at two carrier frequencies without resetting its energy scale to each input. |
+| How soon a signal can be identified | [A phase polygon and a strict four-signal obstruction](LocalExchange/when-the-phase-gives-it-away.md) link the clock to distinct records. | Quantify the tolerated overlap in the four-signal result. Determine which actual energy readings provide such labels. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 91F.** [The reserve](LocalExchange/firstbill.md) can select and pay under a specific calibration. [Stored energy](LocalExchange/binclock.md) limits what timing alone can show. [A measured triangle](LocalExchange/initialstock.md) bounds payment variation without assuming a fixed amount at first response. The energy reference is still supplied.
+**Decision after 91L.** [Two colors](LocalExchange/sparecolor.md) can share a reserve, at the price of a measurable leftover. [The phase polygon](LocalExchange/earliestcolor.md) gives the earliest reliable label. [One clock](LocalExchange/manyflashes.md) selects regular flashes, but [independent programs](LocalExchange/pairedflashes.md) beat that schedule at the same pairwise speed. The amount of action per event remains external.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.
 
 [What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
 

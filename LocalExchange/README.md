@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What the receiver had when it rang](what-the-receiver-had.md)**
+**[New guide · When the phase gives it away](when-the-phase-gives-it-away.md)**
+
+[91G](sparecolor.md) separates a label from the energy on hand. [91H](earliestcolor.md) gives a direct picture of the wait. [91I](fastphase.md) through [91L](pairedflashes.md) show which timing optima survive changes in how the phase clock is driven.
+
+**[Previous guide · What the receiver had when it rang](what-the-receiver-had.md)**
 
 [90Y](readybalance.md) and [90Z](firstbill.md) ask if the same coordinate can select and pay. [91A](threeaverages.md) through [91F](initialstock.md) test which measurements can reveal a variable payment even when a receiver stores energy.
 
@@ -701,6 +705,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 91M** · Can the path of four phase components force a quantitative time penalty when their measurement overlaps are small but nonzero?
 
 ## Replay
+
+**2 January 2027 check through 91L.** From the [91F guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5e6a8fed28c6b597ef97d1e875e41a04c2bc4842) through [91L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6ba90fb5b24c95a99f35832c4061fb5474c42ba3), an isolated replay reproduced all 28 new tables and six figures byte for byte. [Guide](when-the-phase-gives-it-away.md).
 
 **2 January 2027 check through 91F.** From the [90X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/765636441d3b0afa3cfb5afb67d3f617f17272a6) through [91F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/add1276f48da5ba32bc22e92d0827369987d39a9), a separate replay reproduced all 35 new tables and eight figures byte for byte. [Guide](what-the-receiver-had.md).
 

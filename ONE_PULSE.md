@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.
+
 [What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
 
 [What a little loss reveals](LocalExchange/what-a-little-loss-reveals.md) [Divert one eighth](LocalExchange/missingstep.md) to expose a reversed response. [Random loss](LocalExchange/hiddenreversal.md) bounds average errors, while [two energy measurements](LocalExchange/dimexit.md) test the funding premise.
