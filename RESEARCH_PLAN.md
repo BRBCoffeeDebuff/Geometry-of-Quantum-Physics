@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88B.** Test a pulse-based phase correction for a guaranteed ranking on every launch.
+**Current assignment — Note 88C.** Find the unavoidable error of naming the winner with a fixed number of identical photons near ties.
 
 ## Current assessment
 
@@ -519,14 +519,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88A |
+| Criterion | Assessment after 88B |
 |---|---|
-| Proof | [88A](LocalExchange/waveanchor.md) Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations. |
-| Simplicity | A fixed swap dispenses with labeled calibration for the leading term. |
-| Measurable distinction | [Design](LocalExchange/waveanchor-protocol.md) and [simulations](LocalExchange/waveanchor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88B](LocalExchange/zerotrace.md) One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
+| Simplicity | A single phase from the pulse shape replaces training and separate pair settings. The array uses additional modes. |
+| Measurable distinction | [Design](LocalExchange/zerotrace-protocol.md) and [simulations](LocalExchange/zerotrace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The receiver assumes a one-photon input and a conventional click rule.
+**Current limit.** An individual photon samples a label and need not identify the minimum.
 
 ## Progress
 
@@ -2148,8 +2148,9 @@
 | [87Y](LocalExchange/onecopy.md) | Can one photon reveal which of the equal-power preparations was used? | For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. |
 | [87Z](LocalExchange/unknownchoice.md) | What is the best one-photon decision when the whole launch is random? | For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. |
 | [88A](LocalExchange/waveanchor.md) | Can the pulse supply its own reference for identifying a winner? | Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations. |
-| [88B](#from-a-wave-to-a-detector-record) | Test a pulse-based phase correction for a guaranteed ranking on every launch. | Next |
-| [88C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88B](LocalExchange/zerotrace.md) | Can one phase make every pair of answer probabilities rank correctly? | One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
+| [88C](#from-a-wave-to-a-detector-record) | Find the unavoidable error of naming the winner with a fixed number of identical photons near ties. | Next |
+| [88D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8374,7 +8375,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88A.** A fixed swap dispenses with labeled calibration for the leading term.
 
-**Next assignment, 88B.** Test a pulse-based phase correction for a guaranteed ranking on every launch.
+**Decision 1567, 2 January 2027.** [88B](LocalExchange/zerotrace.md) One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. An individual photon samples a label and need not identify the minimum.
+
+**Simplicity check after 88B.** A single phase from the pulse shape replaces training and separate pair settings. The array uses additional modes.
+
+**Next assignment, 88C.** Find the unavoidable error of naming the winner with a fixed number of identical photons near ties.
 
 ## Define what light could minimize
 
@@ -11711,6 +11716,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87Z · One photon from an unknown launch](LocalExchange/unknownchoice.md)** For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations.
 
 **[88A · A reference from the center](LocalExchange/waveanchor.md)** Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations.
+
+**[88B · One reference ranks all branches](LocalExchange/zerotrace.md)** One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair.
 
 ## Decide what survives
 
