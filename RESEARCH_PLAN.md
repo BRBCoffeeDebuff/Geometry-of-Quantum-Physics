@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90Z.** Can a common causal prefix and mean energy curves fix the amount of a payment without assuming a unit threshold?
+**Current assignment — Note 91A.** Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold?
 
 ## Current assessment
 
@@ -582,14 +582,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90Y |
+| Criterion | Assessment after 90Z |
 |---|---|
-| Proof | [90Y](LocalExchange/readybalance.md) The sole-payment probability plus twice the rate of wrong sole predictions cannot exceed the mean clipped reserve. Near minimum supply, the same hidden cutoff tracks the two starting balances. |
-| Simplicity | Two measured affordability intervals suffice. With exact readings an underfunded payment can be checked directly. |
-| Measurable distinction | [Design](LocalExchange/readybalance-protocol.md) and [simulations](LocalExchange/readybalance-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90Z](LocalExchange/firstbill.md) Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third. |
+| Simplicity | A second-moment identity identifies the missing information without assuming fixed payments. |
+| Measurable distinction | [Design](LocalExchange/firstbill-protocol.md) and [simulations](LocalExchange/firstbill-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The unit being paid was assumed. Timing, stored supplies and the distribution of the input wave remain physical premises.
+**Current limit.** It presumes a single mark, matching prefixes, a one-pulse spare budget and immediate commitment of the amount. Delayed payment defeats it.
 
 ## Progress
 
@@ -2287,8 +2287,9 @@
 | [90W](LocalExchange/missingstep.md) | Does controlled loss force an ordered local response? | Perfect full splits and adjacent controlled losses force one shared threshold in any local share-only model. Every interior loss check is necessary on a finite grid. |
 | [90X](LocalExchange/hiddenreversal.md) | How close are the hidden answers to a single threshold? | Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals. |
 | [90Y](LocalExchange/readybalance.md) | Does the starting energy tell us who can pay? | The sole-payment probability plus twice the rate of wrong sole predictions cannot exceed the mean clipped reserve. Near minimum supply, the same hidden cutoff tracks the two starting balances. |
-| [90Z](#from-a-wave-to-a-detector-record) | Can a common causal prefix and mean energy curves fix the amount of a payment without assuming a unit threshold? | Next |
-| [91A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90Z](LocalExchange/firstbill.md) | Can a linear mean payment force a fixed amount at first response? | Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third. |
+| [91A](#from-a-wave-to-a-detector-record) | Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold? | Next |
+| [91B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8817,7 +8818,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90Y.** Two measured affordability intervals suffice. With exact readings an underfunded payment can be checked directly.
 
-**Next assignment, 90Z.** Can a common causal prefix and mean energy curves fix the amount of a payment without assuming a unit threshold?
+**Decision 1643, 2 January 2027.** [90Z](LocalExchange/firstbill.md) Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third. It presumes a single mark, matching prefixes, a one-pulse spare budget and immediate commitment of the amount. Delayed payment defeats it.
+
+**Simplicity check after 90Z.** A second-moment identity identifies the missing information without assuming fixed payments.
+
+**Next assignment, 91A.** Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold?
 
 ## Define what light could minimize
 
@@ -12306,6 +12311,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90X · Reversals below the smallest loss](LocalExchange/hiddenreversal.md)** Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals.
 
 **[90Y · When the energy predicts the answer](LocalExchange/readybalance.md)** The sole-payment probability plus twice the rate of wrong sole predictions cannot exceed the mean clipped reserve. Near minimum supply, the same hidden cutoff tracks the two starting balances.
+
+**[90Z · One mean and a continuum of individual payments](LocalExchange/firstbill.md)** Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third.
 
 ## Decide what survives
 
