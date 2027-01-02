@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Different winners, identical meters](LocalExchange/sameall.md) Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.
+
 [Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
 
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.

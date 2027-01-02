@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.
+
 [Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
 
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
