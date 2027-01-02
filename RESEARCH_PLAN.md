@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87G.** Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control.
+**Current assignment — Note 87H.** Test a finite family of possible motions without learning which occurred. Compare analog power readings with binary settings.
 
 ## Current assessment
 
@@ -501,14 +501,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87F |
+| Criterion | Assessment after 87G |
 |---|---|
-| Proof | [87F](LocalExchange/densecommands.md) Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n. |
-| Simplicity | One dense family of settings already forces an open box of independent ranks. |
-| Measurable distinction | [Design](LocalExchange/densecommands-protocol.md) and [simulations](LocalExchange/densecommands-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87G](LocalExchange/firstcap.md) The first gain 1/8 and late gains 1/8 or 7/8 force one absent joint event for a repeatable two-mode update with bounded stretch. Fresh inputs give 1/64 for each. |
+| Simplicity | The diameter of the initial cap suffices, even if the controller knows the first gain and the initial law is unknown. |
+| Measurable distinction | [Design](LocalExchange/firstcap-protocol.md) and [simulations](LocalExchange/firstcap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Finite tests require a calibrated stretch bound. A scalar folded often enough passes a prescribed grid.
+**Current limit.** Three randomly selected rotations exactly reproduce both full tables. The 2,000-start proposal tests only calibrated common motion.
 
 ## Progress
 
@@ -2109,8 +2109,9 @@
 | [87D](LocalExchange/clickalone.md) | Can feedback from the click alone replace any starting randomness? | A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available. |
 | [87E](LocalExchange/wiresize.md) | How many setting signals does the memory need? | At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. |
 | [87F](LocalExchange/densecommands.md) | Can a finite control signal hide the dimension of a smooth wave? | Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n. |
-| [87G](#from-a-wave-to-a-detector-record) | Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control. | Next |
-| [87H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87G](LocalExchange/firstcap.md) | Can two delayed settings expose a wave that cannot spread far enough? | The first gain 1/8 and late gains 1/8 or 7/8 force one absent joint event for a repeatable two-mode update with bounded stretch. Fresh inputs give 1/64 for each. |
+| [87H](#from-a-wave-to-a-detector-record) | Test a finite family of possible motions without learning which occurred. Compare analog power readings with binary settings. | Next |
+| [87I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8251,7 +8252,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87F.** One dense family of settings already forces an open box of independent ranks.
 
-**Next assignment, 87G.** Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control.
+**Decision 1546, 2 January 2027.** [87G](LocalExchange/firstcap.md) The first gain 1/8 and late gains 1/8 or 7/8 force one absent joint event for a repeatable two-mode update with bounded stretch. Fresh inputs give 1/64 for each. Three randomly selected rotations exactly reproduce both full tables. The 2,000-start proposal tests only calibrated common motion.
+
+**Simplicity check after 87G.** The diameter of the initial cap suffices, even if the controller knows the first gain and the initial law is unknown.
+
+**Next assignment, 87H.** Test a finite family of possible motions without learning which occurred. Compare analog power readings with binary settings.
 
 ## Define what light could minimize
 
@@ -11546,6 +11551,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87E · One wire, two different costs](LocalExchange/wiresize.md)** At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders.
 
 **[87F · When a countable set of commands is too small](LocalExchange/densecommands.md)** Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n.
+
+**[87G · One small patch cannot reach both poles](LocalExchange/firstcap.md)** The first gain 1/8 and late gains 1/8 or 7/8 force one absent joint event for a repeatable two-mode update with bounded stretch. Fresh inputs give 1/64 for each.
 
 ## Decide what survives
 
