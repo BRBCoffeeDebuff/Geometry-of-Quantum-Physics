@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A triangle measures the unavoidable wait](LocalExchange/initialstock.md) Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
+
 [What a little loss reveals](LocalExchange/what-a-little-loss-reveals.md) [Divert one eighth](LocalExchange/missingstep.md) to expose a reversed response. [Random loss](LocalExchange/hiddenreversal.md) bounds average errors, while [two energy measurements](LocalExchange/dimexit.md) test the funding premise.
 
 [What entered before the light stopped?](LocalExchange/before-the-light-stops.md) [A passive heat store](LocalExchange/hotlayer.md) can copy the counts. [Energy already captured](LocalExchange/beforetheend.md) limits the final spread, and [a second store](LocalExchange/unannounced.md) can hide an earlier payment.

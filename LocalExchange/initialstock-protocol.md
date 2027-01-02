@@ -24,5 +24,5 @@ moment inequalities upper partial moment excess shortfall integrated stop loss b
 site:arxiv.org inequalities first second moments positive part optimal moment inequalities downside risk stop loss excess stochastic ordering integrated tails
 optical calorimetry photon pulse deposited energy variance measured at random shutter time total divided energy initial detector reserve pulse bounds
 Cauchy Schwarz energy release variance upper bound moment random variable supported by another initial stock cumulative detector gate time light
-site:arxiv.org Estimating means of bounded random variables by betting §4 Proposition 2
+Direct manuscript lookup, arXiv:2010.09686, §4 Proposition 2
 ~~~

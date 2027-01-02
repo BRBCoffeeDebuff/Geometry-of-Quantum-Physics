@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 90X | What would advance the explanation |
+| Link in the argument | What survived through 91F | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -155,14 +155,17 @@
 | Pulse history and a click | [One dark window](LocalExchange/one-dark-window.md) can change a record even at fixed integrated coherence. [Imperfect phase rotations](LocalExchange/silentgaps.md) still test convex silence. | Derive the silent region and energy cost from a physical absorber. Check mode completeness and recovery independently. |
 | Energy already captured | [An early stop](LocalExchange/before-the-light-stops.md) bounds the final spread under passive continuous uptake. [Finite recovery](LocalExchange/resetcuts.md) provides a capacity scale. | Bound variations of the incident waveform independently. Explain why any material scale should be proportional to angular frequency. |
 | Which local answers are possible? | [Controlled loss](LocalExchange/what-a-little-loss-reveals.md) can force the order of a response list. Correlated thresholds explain two-counter single-photon statistics. | Test whether that same threshold tracks the actual reserve and explains the amount transferred. |
+| Where the payment comes from | [A random shutter and measured reserves](LocalExchange/what-the-receiver-had.md) can constrain individual variation even when energy is stored and released later. | Test the same physical receiver at two carrier frequencies without resetting its energy scale to each input. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 90X.** [Interference](LocalExchange/earlyfringe.md) bounds the early share even for variable pulses. [Direct and mixed energy](LocalExchange/dimexit.md) require different calibrations from [flags](LocalExchange/onefilter.md). [Deliberate loss](LocalExchange/missingstep.md) forces a common threshold in a local model on a finite grid. [Random loss](LocalExchange/hiddenreversal.md) gives a sharp average guarantee. The rule still presumes an individual record.
+**Decision after 91F.** [The reserve](LocalExchange/firstbill.md) can select and pay under a specific calibration. [Stored energy](LocalExchange/binclock.md) limits what timing alone can show. [A measured triangle](LocalExchange/initialstock.md) bounds payment variation without assuming a fixed amount at first response. The energy reference is still supplied.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
 
 [What a little loss reveals](LocalExchange/what-a-little-loss-reveals.md) [Divert one eighth](LocalExchange/missingstep.md) to expose a reversed response. [Random loss](LocalExchange/hiddenreversal.md) bounds average errors, while [two energy measurements](LocalExchange/dimexit.md) test the funding premise.
 

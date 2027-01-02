@@ -2,9 +2,9 @@
 
 [Index](README.md) · [Prior work and test design](initialstock-protocol.md) · [Program](initialstock.py) · [Data](initialstock-data.csv) · [Path checks](initialstock-mesh.csv) · [Mixtures](initialstock-systems.csv) · [Order](initialstock-order.csv) · [Power](initialstock-power.csv) · [Replay](README.md#replay)
 
-**A receiver can spend stored energy very quickly. It still cannot spend energy before it arrives.** Suppose the meter holds .45 pulse units at the start, and first signals after another .25 has arrived. If the final load is 1.12, at least .42 has to arrive later. Even a perfect collector needs another .42 of the pulse. The unpaid amount starts at .42 or higher and can fall no faster than the supply ceiling allows it to catch up. It must cover at least the triangle of area $.42^2/2=.0882$ in the picture.
+**A receiver can spend stored energy very quickly. It still cannot spend energy before it arrives.** Suppose the meter holds .45 pulse units at the start, and first signals after another .25 has arrived. If the final load is 1.12, at least .42 has to arrive later. Even a perfect collector needs another .42 of the pulse. Even if the receiver can empty a store instantly, the unpaid amount must stay above the sloping edge set by the incoming energy. It must cover at least the triangle of area $.42^2/2=.0882$ in the picture.
 
-A random shutter measures the average area. A separate measurement of starting balances tells us how much of each payment could have come from storage. Together they bound the average squared error of the final deposits from one reference unit. We do **not** need to know which starting balance went with which record. Nor do we have to assume that one unit was present at the first response.
+A random shutter measures the average area of unpaid energy, which includes this triangle. A separate measurement of starting balances tells us how much of each payment could have come from storage. Together they bound the average squared error of the final deposits from one reference unit. We do **not** need to know which starting balance went with which record. Nor do we have to assume that one unit was present at the first response.
 
 ![Unavoidable triangle under a supply ceiling and a case where ignoring it fails](initialstock.png)
 
@@ -40,7 +40,7 @@ $$
 $$
 Here $Y\le R+1$ ensures that the triangle ends before the pulse does. This inequality bounds only the amount that **had to be funded later**. A previously funded payment held back until later can have $x=0$ and positive area. The area cannot in general bound all post-mark heat, as the [buffer counterexample](lagarea-control.csv) shows.
 
-Integration over the shutter turns the contribution to $G$ into $T(1-T)-2(1-T)Y+2i$. Subtract the squared error from the corresponding contribution to $J$ to obtain
+Integration over the shutter turns the contribution to $G$ into $T(1-T)-2(1-T)Y+2i$. Subtracting the squared error from the corresponding contribution to $J$ gives
 $$
  (R+T-Y)(1+R+Y-T)+2i .
 $$
