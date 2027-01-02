@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92N.** Can a continuous divisible action with independently calibrated attenuation and no-click response reproduce the same monitor and route records? Separate what is excluded from what would establish quantization.
+**Current assignment — Note 92O.** Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect?
 
 ## Current assessment
 
@@ -597,14 +597,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92M |
+| Criterion | Assessment after 92N |
 |---|---|
-| Proof | [92M](LocalExchange/manyroutes.md) Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage. |
-| Simplicity | One common vector and its deviations give the optical formula. The extra hardware usually costs more than the phase switch. |
-| Measurable distinction | [Design](LocalExchange/manyroutes-protocol.md) and [simulations](LocalExchange/manyroutes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92N](LocalExchange/capwaves.md) A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. |
+| Simplicity | One elementary density reproduces the entire one-gate curve. At arbitrarily weak transmission the required brightness variance diverges. |
+| Measurable distinction | [Design](LocalExchange/capwaves-protocol.md) and [simulations](LocalExchange/capwaves-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** These are conditional simulations. A calibrated photon-counting rule remains an input.
+**Current limit.** It changes the detector response. Matched independent gates disagree on coincidences. The test alone cannot force a physical action unit.
 
 ## Progress
 
@@ -2342,8 +2342,9 @@
 | [92K](LocalExchange/freshplus.md) | Can a replacement calibrate a reader that remembers? | A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
 | [92L](LocalExchange/plussort.md) | Can a filtered pulse take the place of a calibration photon? | A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. |
 | [92M](LocalExchange/manyroutes.md) | Can the destinations replace a phase dial? | Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage. |
-| [92N](#from-a-wave-to-a-detector-record) | Can a continuous divisible action with independently calibrated attenuation and no-click response reproduce the same monitor and route records? Separate what is excluded from what would establish quantization. | Next |
-| [92O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92N](LocalExchange/capwaves.md) | Can continuous action match every route record? | A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. |
+| [92O](#from-a-wave-to-a-detector-record) | Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect? | Next |
+| [92P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9032,7 +9033,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92M.** One common vector and its deviations give the optical formula. The extra hardware usually costs more than the phase switch.
 
-**Next assignment, 92N.** Can a continuous divisible action with independently calibrated attenuation and no-click response reproduce the same monitor and route records? Separate what is excluded from what would establish quantization.
+**Decision 1683, 2 January 2027.** [92N](LocalExchange/capwaves.md) A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. It changes the detector response. Matched independent gates disagree on coincidences. The test alone cannot force a physical action unit.
+
+**Simplicity check after 92N.** One elementary density reproduces the entire one-gate curve. At arbitrarily weak transmission the required brightness variance diverges.
+
+**Next assignment, 92O.** Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect?
 
 ## Define what light could minimize
 
@@ -12601,6 +12606,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92L · Ask which way the bright output went](LocalExchange/plussort.md)** A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others.
 
 **[92M · How many destinations can replace a phase dial?](LocalExchange/manyroutes.md)** Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage.
+
+**[92N · An entire attenuation curve can conceal a continuous wave](LocalExchange/capwaves.md)** A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference.
 
 ## Decide what survives
 
