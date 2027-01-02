@@ -90,3 +90,17 @@ site:arxiv.org "parity" "phase averaging" Dicke GHZ unknown phase energy transla
 site:arxiv.org "GHZ" modular sum Fourier basis secret sharing entangled states proper subset marginalized orthonormal qudit secret sums
 site:arxiv.org "cannot be determined" reduced density matrices generalized GHZ pure mixed Walck Lyons Feng qudits
 ~~~
+
+## Direct comparison with resolved flags
+
+Also compare the elementary record bound against the separate upper trace bound for each fixed sum. This is a standard application of the [Fuchs–van de Graaf comparison](https://doi.org/10.1109/18.761271) and the pure-state trace-distance formula with two different weights. See [Lin's lecture notes, §3.5](https://math.berkeley.edu/~linlin/qasc/live_notes_0121.pdf#page=81). Test saturation using pure blocks and their incoherent versions. No novelty claim for these inequalities.
+
+~~~text
+generalized trace distance subnormalized states pure state fidelity upper lower trace distance Fuchs van de Graaf inequality non normalized Hermitian states tight
+site:arxiv.org "trace norm" positive operators rank one inequality unnormalized fidelity Fuchs van de Graaf bound unnormalized states difference weighted Helstrom pure mixed direct sum
+site:arxiv.org tight bounds trace distance pure state fixed fidelity mixed states Fuchs van de Graaf block classical quantum conditional states when attained
+site:arxiv.org quantum state certification low-rank target trace distance direct sum block diagonal classical quantum distribution flags projection hypothesis testing fixed outcome probabilities
+site:arxiv.org Helstrom distinguishability pure states subnormalized fidelity inequality Watrous positive semidefinite operators trace distance generalized classical quantum
+site:cs.uwaterloo.ca Watrous Theorem 3.33 Fuchs van de Graaf inequalities pure states trace norm equation 1.184
+site:arxiv.org Fuchs van de Graaf fidelity pure states upper bound generalized trace distance trace norm positive operators Watrous 2018
+~~~
