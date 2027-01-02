@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83N.** Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation.
+**Current assignment — Note 83O.** Bound how much source mixing can survive a small cancellation error and a finite energy tolerance.
 
 ## Current assessment
 
@@ -432,14 +432,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83M |
+| Criterion | Assessment after 83N |
 |---|---|
-| Proof | [83M](LocalExchange/quietpurity.md) Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device. |
-| Simplicity | A single input silence rate, a two-copy parity test and a joint return can replace trust in a particular entangled source for this witness. |
-| Measurable distinction | [Design](LocalExchange/quietpurity-protocol.md) and [simulations](LocalExchange/quietpurity-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83N](LocalExchange/sourceprice.md) Exact cancellation with the smaller share to the reference forces the signal entropy to exceed or equal the reference entropy. Equality requires a pure source. A thermal reference and matched minimum energy fix the pair up to number phases. |
+| Simplicity | One occupied mode gives two related losses. Strict contraction fixes equality, with no Gaussian assumption on the source. |
+| Measurable distinction | [Design](LocalExchange/sourceprice-protocol.md) and [simulations](LocalExchange/sourceprice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This certifies earlier entanglement only under isolation and calibration. A hidden label defeats it. Full device identification still requires a trusted source.
+**Current limit.** Matching phases in the box hide nontrivial source changes. At balance the purity conclusion fails.
 
 ## Progress
 
@@ -1943,8 +1943,9 @@
 | [83K](LocalExchange/ladderlaw.md) | How well can a finite number of ideal probes certify the entire count law? | With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
 | [83L](LocalExchange/darkprobe.md) | Can one dark output certify the entire conjugator or exclude near-certain single photons? | For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. |
 | [83M](LocalExchange/quietpurity.md) | Can a separable source imitate perfect cancellation through an unknown device? | Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device. |
-| [83N](#from-a-wave-to-a-detector-record) | Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation. | Next |
-| [83O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83N](LocalExchange/sourceprice.md) | Does a minimum input budget force an entangled source behind the dark port? | Exact cancellation with the smaller share to the reference forces the signal entropy to exceed or equal the reference entropy. Equality requires a pure source. A thermal reference and matched minimum energy fix the pair up to number phases. |
+| [83O](#from-a-wave-to-a-detector-record) | Bound how much source mixing can survive a small cancellation error and a finite energy tolerance. | Next |
+| [83P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7697,7 +7698,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83M.** A single input silence rate, a two-copy parity test and a joint return can replace trust in a particular entangled source for this witness.
 
-**Next assignment, 83N.** Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation.
+**Decision 1449, 2 January 2027.** [83N](LocalExchange/sourceprice.md) Exact cancellation with the smaller share to the reference forces the signal entropy to exceed or equal the reference entropy. Equality requires a pure source. A thermal reference and matched minimum energy fix the pair up to number phases. Matching phases in the box hide nontrivial source changes. At balance the purity conclusion fails.
+
+**Simplicity check after 83N.** One occupied mode gives two related losses. Strict contraction fixes equality, with no Gaussian assumption on the source.
+
+**Next assignment, 83O.** Bound how much source mixing can survive a small cancellation error and a finite energy tolerance.
 
 ## Define what light could minimize
 
@@ -10798,6 +10803,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83L · A quiet port tests an entire response](LocalExchange/darkprobe.md)** For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting.
 
 **[83M · What survives a destructive measurement](LocalExchange/quietpurity.md)** Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device.
+
+**[83N · The cheapest source behind a quiet port](LocalExchange/sourceprice.md)** Exact cancellation with the smaller share to the reference forces the signal entropy to exceed or equal the reference entropy. Equality requires a pure source. A thermal reference and matched minimum energy fix the pair up to number phases.
 
 ## Decide what survives
 
