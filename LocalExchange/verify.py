@@ -23,7 +23,7 @@ with TemporaryDirectory() as scratch:
     # 61F reads 61E's cells. The alphabetical pass also puts 62B before 62C.
     # 78V reads the 78T checks, generated after 78S. Run it after the alphabetical group.
     # 84M and 84O reuse the star propagator in 84K after its alphabetical run.
-    deferred = {"exceptions.py", "clockerror.py", "metervariance.py", "repeatgate.py"}
+    deferred = {"exceptions.py", "clockerror.py", "metervariance.py", "repeatgate.py", "rewired.py"}
     for p in sorted(root.glob("*.py"), key=lambda p: (p.name in deferred, p.name)):
         if p.name in {"common.py","verify.py"}:
             continue
