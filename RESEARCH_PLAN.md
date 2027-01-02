@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88S.** Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition.
+**Current assignment — Note 88T.** Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows.
 
 ## Current assessment
 
@@ -531,14 +531,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88R |
+| Criterion | Assessment after 88S |
 |---|---|
-| Proof | [88R](LocalExchange/tworecords.md) Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
-| Simplicity | The same joint density matrix fixes every quantum pattern. Independent signs and a single photon in each input are essential. |
-| Measurable distinction | [Design](LocalExchange/tworecords-protocol.md) and [simulations](LocalExchange/tworecords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88S](LocalExchange/masksteer.md) Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
+| Simplicity | Counting how often every path is included eliminates unknown remote outcome weights. A finite grid leaves a sharp integrated error of half a cell width. |
+| Measurable distinction | [Design](LocalExchange/masksteer-protocol.md) and [simulations](LocalExchange/masksteer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Reusing a threshold is an extra assumption. Common phase, extra photons or preparation leakage can produce an ordinary contrast.
+**Current limit.** Full independence requires a common threshold law across a dense set of cuts. The conditional-ray rule and setting independence remain premises.
 
 ## Progress
 
@@ -2177,8 +2177,9 @@
 | [88P](LocalExchange/honestcounts.md) | Can an exactly calibrated count follow the hidden comparison? | One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. |
 | [88Q](LocalExchange/hiddenbudget.md) | How much apparent winner tracking can a calibration error buy? | At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
 | [88R](LocalExchange/tworecords.md) | Can two records expose a shared threshold without observing it? | Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
-| [88S](#from-a-wave-to-a-detector-record) | Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition. | Next |
-| [88T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88S](LocalExchange/masksteer.md) | Can remote consistency determine the threshold law and its independence from a local record? | Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
+| [88T](#from-a-wave-to-a-detector-record) | Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows. | Next |
+| [88U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8471,7 +8472,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88R.** The same joint density matrix fixes every quantum pattern. Independent signs and a single photon in each input are essential.
 
-**Next assignment, 88S.** Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition.
+**Decision 1584, 2 January 2027.** [88S](LocalExchange/masksteer.md) Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. Full independence requires a common threshold law across a dense set of cuts. The conditional-ray rule and setting independence remain premises.
+
+**Simplicity check after 88S.** Counting how often every path is included eliminates unknown remote outcome weights. A finite grid leaves a sharp integrated error of half a cell width.
+
+**Next assignment, 88T.** Try one fixed three-path pair, two distant bases and arbitrary local rank-one projections. Allow thresholds to depend on the distant label and test whether the full law follows.
 
 ## Define what light could minimize
 
@@ -11842,6 +11847,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88Q · What finite calibration can conceal](LocalExchange/hiddenbudget.md)** At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase.
 
 **[88R · Two records without a visible threshold](LocalExchange/tworecords.md)** Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies.
+
+**[88S · What the distant choice cannot reveal](LocalExchange/masksteer.md)** Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal.
 
 ## Decide what survives
 
