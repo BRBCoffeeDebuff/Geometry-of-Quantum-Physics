@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90I.** Can a finer, imperfect phase grid recover the sensitivity of exact random rotations? Count whole gaps between silent angles and give an explicit finite design.
+**Current assignment — Note 90J.** With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction.
 
 ## Current assessment
 
@@ -573,14 +573,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90H |
+| Criterion | Assessment after 90I |
 |---|---|
-| Proof | [90H](LocalExchange/twodials.md) Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control. |
-| Simplicity | A triangle of inequalities replaces a symmetry assumption about the two detectors. |
-| Measurable distinction | [Design](LocalExchange/twodials-protocol.md) and [simulations](LocalExchange/twodials-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90I](LocalExchange/silentgaps.md) Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
+| Simplicity | One chord and one count replace repeated interpolation at each target. |
+| Measurable distinction | [Design](LocalExchange/silentgaps-protocol.md) and [simulations](LocalExchange/silentgaps-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The first finite-error proof gives only 13% matched power at 4,000 triggers. The test still presumes scalar mixing across the pulse.
+**Current limit.** A 1% loss of squared overlap reduces power to 85.35%. Calibration and real convex silent regions remain physical premises.
 
 ## Progress
 
@@ -2261,8 +2261,9 @@
 | [90F](LocalExchange/pulsearcs.md) | How much of a pulse history may the counter keep? | A phase coverage bound handles sharp counters with separate time windows. A nearly ideal filter can still give a full false excess. |
 | [90G](LocalExchange/threequiet.md) | Can three mixtures test a counter that sees a whole waveform? | Three phases give a sharp 37.5% limit for arbitrary pulse shapes when each counter's silent waveforms form a convex phase-invariant set. |
 | [90H](LocalExchange/twodials.md) | Can independent output phases cover phase-sensitive counters? | Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control. |
-| [90I](#from-a-wave-to-a-detector-record) | Can a finer, imperfect phase grid recover the sensitivity of exact random rotations? Count whole gaps between silent angles and give an explicit finite design. | Next |
-| [90J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90I](LocalExchange/silentgaps.md) | Can interval counting rescue imperfect phase dials? | Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
+| [90J](#from-a-wave-to-a-detector-record) | With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction. | Next |
+| [90K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8723,7 +8724,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90H.** A triangle of inequalities replaces a symmetry assumption about the two detectors.
 
-**Next assignment, 90I.** Can a finer, imperfect phase grid recover the sensitivity of exact random rotations? Count whole gaps between silent angles and give an explicit finite design.
+**Decision 1626, 2 January 2027.** [90I](LocalExchange/silentgaps.md) Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. A 1% loss of squared overlap reduces power to 85.35%. Calibration and real convex silent regions remain physical premises.
+
+**Simplicity check after 90I.** One chord and one count replace repeated interpolation at each target.
+
+**Next assignment, 90J.** With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction.
 
 ## Define what light could minimize
 
@@ -12178,6 +12183,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90G · What two silent waveforms tell us](LocalExchange/threequiet.md)** Three phases give a sharp 37.5% limit for arbitrary pulse shapes when each counter's silent waveforms form a convex phase-invariant set.
 
 **[90H · Two phase dials and a counter with a reference](LocalExchange/twodials.md)** Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control.
+
+**[90I · The gaps between silent angles](LocalExchange/silentgaps.md)** Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors.
 
 ## Decide what survives
 
