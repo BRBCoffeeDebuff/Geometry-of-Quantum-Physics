@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The price of programming a phase with source copies](LocalExchange/phasecopies.md) For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Exact rates and the hidden winner](LocalExchange/honestcounts.md) One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. [Limits and next step](LocalExchange/README.md#research-record)
 
 [The brighter port and the photon](LocalExchange/the-brighter-port.md) explains why identifying the brighter output can still leave a [biased count rate](LocalExchange/twodrifts.md).
 
@@ -1820,6 +1820,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [88M · Do two visits help if their common duration can change?](LocalExchange/twinphase.md) | Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration. |
 | [88N · How long is one uninterrupted drift optimal against arbitrary subdivisions?](LocalExchange/driftlimit.md) | A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
 | [88O · Can the source wave itself program the difference phase?](LocalExchange/phasecopies.md) | For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. |
+| [88P · Can an exactly calibrated count follow the hidden comparison?](LocalExchange/honestcounts.md) | One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
