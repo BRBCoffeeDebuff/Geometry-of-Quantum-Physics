@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 90E | What would advance the explanation |
+| Link in the argument | What survived through 90K | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -152,14 +152,17 @@
 | Photon preparations and a common origin | [Two photons](LocalExchange/two-photons-one-start.md) can preserve a phase comparison lost from the single-photon state. | Can repeated emissions distinguish unknown clock drift from other source correlations? |
 | Global correlations | [What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) identifies the missing frequency remainder and bounds errors using pairs and totals. | How much precision must the pair instrument gain as the photon number increases? |
 | Interference and a counter record | [Four phase choices and a dim route](LocalExchange/when-dimmer-gives-more.md) test classical fields even with correlated threshold memory. | Bound the influence of unresolved time bins without assuming a smooth counter response. |
+| Pulse history and a click | [One dark window](LocalExchange/one-dark-window.md) can change a record even at fixed integrated coherence. [Imperfect phase rotations](LocalExchange/silentgaps.md) still test convex silence. | Derive the silent region and energy cost from a physical absorber. Check mode completeness and recovery independently. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 90E.** The [sharp pair guarantee](LocalExchange/cappedpairs.md) and [translated coincidence test](LocalExchange/shiftflags.md) bound preparation errors. [Coordinated thresholds](LocalExchange/quarterflags.md) defeat the first two-power test. The [dim direct route](LocalExchange/dimroute.md) restores a comparison under a gated-energy law, with a concrete failure for [two time bins](LocalExchange/dimroute-bins.csv).
+**Decision after 90K.** [Ten windows](LocalExchange/everytable.md) can reproduce every count table in the four-route comparison at fixed positive-definite input coherence. [Three phase choices](LocalExchange/threequiet.md) give a shorter test under a convexity premise. [Complete temporal mixing](LocalExchange/mixhistory.md) trades that premise for demanding control of the admitted modes.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What one dark window can hide](LocalExchange/one-dark-window.md) [One fixed receiver](LocalExchange/everytable.md) can imitate the entire count table. [Independent mixing](LocalExchange/mixhistory.md) restores a test if it reaches every mode.
 
 [When dimmer light gives more double clicks](LocalExchange/when-dimmer-gives-more.md) [Four phase choices](LocalExchange/dimroute.md) put a limit on classical double clicks. [A counter with two time bins](LocalExchange/dimroute-bins.csv) exposes a boundary of the argument.
 
