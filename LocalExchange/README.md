@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What one dark window can hide](one-dark-window.md)**
+**[New guide · What entered before the light stopped?](before-the-light-stops.md)**
+
+[One saturation threshold](hotlayer.md), [the static cutoff](heatcurve.md) and [finite recovery](resetcuts.md) test the physical receiver. [Identical mean curves](sameheating.md), [an early stop](beforetheend.md) and [one common past](unannounced.md) separate the measured energy from the reported event.
+
+**[Previous guide · What one dark window can hide](one-dark-window.md)**
 
 [Four raw counts per route](everytable.md) can be reproduced with a fitted temporal ensemble. [Three mixtures](threequiet.md) or [independent temporal mixing](mixhistory.md) recover different conditional tests.
 
@@ -689,6 +693,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 90R** · Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence.
 
 ## Replay
+
+**2 January 2027 check through 90Q.** From the [90K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3567bbcf54cf0816f37d26f31e3f432c44270eec) through [90Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a3523fddfa485f265ef4322860558799ec22fc37), a separate replay reproduced all 42 tables and six figures byte for byte. [Guide](before-the-light-stops.md).
 
 **2 January 2027 check through 90K.** From the [90E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5a69b6c1d5e4a373fc87c5dd59feb0f1a2f597ea) through [90K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2b7023091c6278470e3d4e3d6d77c1151a37597), a separate replay reproduced all 37 tables and six figures byte for byte. [Guide](one-dark-window.md).
 

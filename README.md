@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One past for every stopping point](LocalExchange/unannounced.md) The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What entered before the light stopped?](LocalExchange/before-the-light-stops.md) [A passive heat store](LocalExchange/hotlayer.md) can copy the counts. [Energy already captured](LocalExchange/beforetheend.md) limits the final spread, and [a second store](LocalExchange/unannounced.md) can hide an earlier payment.
+
 [What one dark window can hide](LocalExchange/one-dark-window.md) [One fixed receiver](LocalExchange/everytable.md) can imitate the entire count table. [Independent mixing](LocalExchange/mixhistory.md) restores a test if it reaches every mode.
 
 [When dimmer light gives more double clicks](LocalExchange/when-dimmer-gives-more.md) [Four phase choices](LocalExchange/dimroute.md) put a limit on classical double clicks. [A counter with two time bins](LocalExchange/dimroute-bins.csv) exposes a boundary of the argument.
