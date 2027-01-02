@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88Y.** Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first.
+**Current assignment — Note 88Z.** Test whether an uncontrolled continuous action can evade the return test through a physically conserved degree of freedom. Identify a minimal independent calibration or a counterexample before further reconstruction.
 
 ## Current assessment
 
@@ -534,14 +534,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88X |
+| Criterion | Assessment after 88Y |
 |---|---|
-| Proof | [88X](LocalExchange/smoothsplit.md) One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. |
-| Simplicity | Two kinds of optical controls replace all tagged response laws for exclusivity. The direct score is cheaper to measure. |
-| Measurable distinction | [Design](LocalExchange/smoothsplit-protocol.md) and [simulations](LocalExchange/smoothsplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88Y](LocalExchange/passedwave.md) If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats. |
+| Simplicity | The entire joint table has a sharp purity ceiling. A scalar bound uses an independent pair comparison and a repeat error rate. |
+| Measurable distinction | [Design](LocalExchange/passedwave-protocol.md) and [simulations](LocalExchange/passedwave-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The total score must also be controlled. Any common size distribution is still allowed.
+**Current limit.** The signal must be complete. A hidden label defeats the inference and a constant reading by itself does not calibrate a physical action.
 
 ## Progress
 
@@ -2186,8 +2186,9 @@
 | [88V](LocalExchange/unusedpair.md) | Which changes on the other two paths suffice to enforce projection symmetry? | Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
 | [88W](LocalExchange/positivemarks.md) | Can geometry force one analog deposit while leaving its size entirely free? | With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. |
 | [88X](LocalExchange/smoothsplit.md) | Can one smooth sum exclude splits without exact zero readings or any tagged response law? | One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. |
-| [88Y](#from-a-wave-to-a-detector-record) | Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first. | Next |
-| [88Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88Y](LocalExchange/passedwave.md) | Can identical outgoing waves and a second independent reading force a common amount? | If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats. |
+| [88Z](#from-a-wave-to-a-detector-record) | Test whether an uncontrolled continuous action can evade the return test through a physically conserved degree of freedom. Identify a minimal independent calibration or a counterexample before further reconstruction. | Next |
+| [89A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8504,7 +8505,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88X.** Two kinds of optical controls replace all tagged response laws for exclusivity. The direct score is cheaper to measure.
 
-**Next assignment, 88Y.** Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first.
+**Decision 1590, 2 January 2027.** [88Y](LocalExchange/passedwave.md) If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats. The signal must be complete. A hidden label defeats the inference and a constant reading by itself does not calibrate a physical action.
+
+**Simplicity check after 88Y.** The entire joint table has a sharp purity ceiling. A scalar bound uses an independent pair comparison and a repeat error rate.
+
+**Next assignment, 88Z.** Test whether an uncontrolled continuous action can evade the return test through a physically conserved degree of freedom. Identify a minimal independent calibration or a counterexample before further reconstruction.
 
 ## Define what light could minimize
 
@@ -11887,6 +11892,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88W · Blank launches and single-port transfer](LocalExchange/positivemarks.md)** With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits.
 
 **[88X · A smooth test of sharing with one reference wave](LocalExchange/smoothsplit.md)** One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances.
+
+**[88Y · How much can the returned wave tell a second reader?](LocalExchange/passedwave.md)** If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats.
 
 ## Decide what survives
 
