@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83K.** Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level.
+**Current assignment — Note 83L.** Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device.
 
 ## Current assessment
 
@@ -429,14 +429,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83J |
+| Criterion | Assessment after 83K |
 |---|---|
-| Proof | [83J](LocalExchange/secondprobe.md) An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
-| Simplicity | One projection gives a sharp failure probability. Requiring the minimum mean on all number inputs gives the thermal count law. |
-| Measurable distinction | [Design](LocalExchange/secondprobe-protocol.md) and [simulations](LocalExchange/secondprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83K](LocalExchange/ladderlaw.md) With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
+| Simplicity | Counting residual photons after selecting a pair gives a short answer for one probability. The bound on all probabilities is experimentally demanding. |
+| Measurable distinction | [Design](LocalExchange/ladderlaw-protocol.md) and [simulations](LocalExchange/ladderlaw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The count scale, pump and oscillator algebra are inputs. Bright rare outputs can hide from a threshold counter. The construction is a channel, without an identified material source.
+**Current limit.** Finite samples do not establish exact mean saturation. The count scale and number algebra are assumptions.
 
 ## Progress
 
@@ -1937,8 +1937,9 @@
 | [83H](LocalExchange/turnspeed.md) | Does the fastest turn fix the most work per unit action? | For rational turns of a single handedness, the peak speed gives the sharp work per unit action. A smooth reversal exceeds that ceiling by at least 3.7% for a constructed pulse, with a numerical excess of 7.9%. |
 | [83I](LocalExchange/turnnoise.md) | Does one prescribed turn of the mean field require one photon? | The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
 | [83J](LocalExchange/secondprobe.md) | How close to one certain photon can an exact mean conjugator get? | An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
-| [83K](#from-a-wave-to-a-detector-record) | Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level. | Next |
-| [83L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83K](LocalExchange/ladderlaw.md) | How well can a finite number of ideal probes certify the entire count law? | With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
+| [83L](#from-a-wave-to-a-detector-record) | Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device. | Next |
+| [83M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7679,7 +7680,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83J.** One projection gives a sharp failure probability. Requiring the minimum mean on all number inputs gives the thermal count law.
 
-**Next assignment, 83K.** Screen whether a few calibrated number inputs and an independently justified limit on response suffice to constrain the full count law, including rare bright outputs. Start with a finite bound on the first unmeasured level.
+**Decision 1446, 2 January 2027.** [83K](LocalExchange/ladderlaw.md) With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. Finite samples do not establish exact mean saturation. The count scale and number algebra are assumptions.
+
+**Simplicity check after 83K.** Counting residual photons after selecting a pair gives a short answer for one probability. The bound on all probabilities is experimentally demanding.
+
+**Next assignment, 83L.** Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device.
 
 ## Define what light could minimize
 
@@ -10774,6 +10779,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83I · What one turn costs on vacuum](LocalExchange/turnnoise.md)** The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average.
 
 **[83J · A two-photon probe bounds single-photon certainty](LocalExchange/secondprobe.md)** An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3.
+
+**[83K · How many probes certify a count law?](LocalExchange/ladderlaw.md)** With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response.
 
 ## Decide what survives
 
