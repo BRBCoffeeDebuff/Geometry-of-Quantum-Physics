@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 86U | What would advance the explanation |
+| Link in the argument | What survived through 86Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -126,14 +126,17 @@
 | Amount in one pulse | [Pair ceiling](LocalExchange/fringecost.md), [fourth-root error](LocalExchange/almostfull.md) and [optimal setting](LocalExchange/beststop.md) | [Why first-order optical calibration fails](LocalExchange/checktherate.md) |
 | Instructions at two counters | [Sharp floors](LocalExchange/fewthresholds.md), [finite data](LocalExchange/ninecuts.md), [minimal cuts](LocalExchange/fourcuts.md) and [arbitrary responses](LocalExchange/nextsplit.md) | Calibrate the shared phase law and isolate the two detectors. |
 | Private changes to the wave | [Continuous shifts](LocalExchange/shakethehand.md), [calibration failure](LocalExchange/fineclock.md), [sphere](LocalExchange/sixturns.md) and [full Jones phase](LocalExchange/keepthephase.md) | Mix the modes and bound uncontrolled shared information. |
+| A retained wave | [Unique equilibrium](LocalExchange/stirtherace.md), [three-reading test](LocalExchange/keeptheresidual.md), [adjacent-pair classification](LocalExchange/allthepairs.md) and [all-pairs failure](LocalExchange/beyondpairs.md) | Supply the fresh choices and account for the cost of erasure or access to new inputs. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 86U.** [Any finite clock shift menu](LocalExchange/fineclock.md) admits fine-pattern imitations. [Six polarization rotations](LocalExchange/sixturns.md) limit arbitrary responses even with [the scalar phase retained](LocalExchange/keepthephase.md), under specified ensemble and command laws. A second jointly rotated mode restores the escape.
+**Decision after 86Z.** [Pair mixing](LocalExchange/mixpairs.md) gives a [conditional equilibrium and finite winner guarantee](LocalExchange/stirtherace.md). It leaves the action scale arbitrary. [Every pair of labels](LocalExchange/beyondpairs.md) can look independent while triples retain a signal. The physical origin of fresh randomness and reset is open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
 
 [A dial and a sphere](LocalExchange/a-dial-and-a-sphere.md) [A finite phase menu](LocalExchange/fineclock.md) and [six turns of a polarization](LocalExchange/sixturns.md) differ even with unlimited detector resolution. [Another mode](LocalExchange/keepthephase.md) can undo the gain.
 

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · A dial and a sphere](a-dial-and-a-sphere.md)**
+**[New guide · When the wave remembers](when-the-wave-remembers.md)**
+
+[86V](mixpairs.md) mixes different modes. [86W](stirtherace.md) returns to the minimum race. [86X](keeptheresidual.md), [86Y](allthepairs.md) and [86Z](beyondpairs.md) test the reset.
+
+**[Previous guide · A dial and a sphere](a-dial-and-a-sphere.md)**
 
 [86R](shakethehand.md) tests one noisy phase. [86S](fineclock.md) defeats finite calibration. [86T](sixturns.md) uses a sphere and [86U](keepthephase.md) retains optical phase.
 
@@ -581,6 +585,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 87A** · Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost.
 
 ## Replay
+
+**2 January 2027 check through 86Z.** From the [86U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/573ba767813f001dc87c45e4188b0566e47303e7) through [86Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/51869b98d2094330a1853c24fa7153f0267ea2e7), an isolated replay reproduced 20 tables and five figures byte for byte. [Guide](when-the-wave-remembers.md).
 
 **2 January 2027 check through 86U.** From the [86Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f778a9629f2d3108069a75d86342f910834f4f5d) through [86U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a56c38a871be5bee5972488e8d43c3b3ba39592d), an isolated replay reproduced 16 tables and four figures byte for byte. [Guide](a-dial-and-a-sphere.md).
 

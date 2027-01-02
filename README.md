@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What every pair can miss](LocalExchange/beyondpairs.md) Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. [Limits and next step](LocalExchange/README.md#research-record)
 
+[When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
+
 [A dial and a sphere](LocalExchange/a-dial-and-a-sphere.md) [A finite phase menu](LocalExchange/fineclock.md) and [six turns of a polarization](LocalExchange/sixturns.md) differ even with unlimited detector resolution. [Another mode](LocalExchange/keepthephase.md) can undo the gain.
 
 [Could two counters share a clock?](LocalExchange/could-two-counters-share-a-clock.md) [Four full splits](LocalExchange/fourcuts.md) and [three partial ones](LocalExchange/nextsplit.md) probe how much shared information could hide a divided wave.
