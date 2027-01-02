@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92C.** Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory?
+**Current assignment — Note 92D.** For a trusted final phase flip, can the success and one monitor click rate separate coherent mixtures from a delocalized excitation at a more useful operating point?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92B |
+| Criterion | Assessment after 92C |
 |---|---|
-| Proof | [92B](LocalExchange/lastsign.md) A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
-| Simplicity | Only the imbalance between even and odd components of the unpaid branch enters the optical correction. |
-| Measurable distinction | [Design](LocalExchange/lastsign-protocol.md) and [simulations](LocalExchange/lastsign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92C](LocalExchange/latemonitor.md) One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
+| Simplicity | An angle to the empty component replaces the parity model for this different comparison. |
+| Measurable distinction | [Design](LocalExchange/latemonitor-protocol.md) and [simulations](LocalExchange/latemonitor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The delayed choice changes the experiment. Most of the example gap already follows from ignorance of the late sign.
+**Current limit.** The planned finite test missed its deliberately broken control. A common side signal can pass.
 
 ## Progress
 
@@ -2328,8 +2328,9 @@
 | [91Z](LocalExchange/blanklimit.md) | What if an empty input sometimes starts the payment? | For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
 | [92A](LocalExchange/twocounters.md) | Can two counters certify the entire input of the payment test? | Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
 | [92B](LocalExchange/lastsign.md) | Can choosing the sign late remove the single-photon premise? | A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
-| [92C](#from-a-wave-to-a-detector-record) | Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory? | Next |
-| [92D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92C](LocalExchange/latemonitor.md) | How much can a last input change an answer with a retained memory? | One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
+| [92D](#from-a-wave-to-a-detector-record) | For a trusted final phase flip, can the success and one monitor click rate separate coherent mixtures from a delocalized excitation at a more useful operating point? | Next |
+| [92E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8974,7 +8975,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92B.** Only the imbalance between even and odd components of the unpaid branch enters the optical correction.
 
-**Next assignment, 92C.** Can a single on/off monitor replace a parity counter and bound the information carried by an arbitrary late encoder, even with entangled memory?
+**Decision 1672, 2 January 2027.** [92C](LocalExchange/latemonitor.md) One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. The planned finite test missed its deliberately broken control. A common side signal can pass.
+
+**Simplicity check after 92C.** An angle to the empty component replaces the parity model for this different comparison.
+
+**Next assignment, 92D.** For a trusted final phase flip, can the success and one monitor click rate separate coherent mixtures from a delocalized excitation at a more useful operating point?
 
 ## Define what light could minimize
 
@@ -12521,6 +12526,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92A · Two counters and the shape of one photon](LocalExchange/twocounters.md)** Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty.
 
 **[92B · Choose the sign after the early readings](LocalExchange/lastsign.md)** A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory.
+
+**[92C · Close the shutter and keep the memory](LocalExchange/latemonitor.md)** One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement.
 
 ## Decide what survives
 
