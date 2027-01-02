@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88V.** Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible.
+**Current assignment — Note 88W.** Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model.
 
 ## Current assessment
 
@@ -534,14 +534,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88U |
+| Criterion | Assessment after 88V |
 |---|---|
-| Proof | [88U](LocalExchange/spliterrors.md) For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
-| Simplicity | The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions. |
-| Measurable distinction | [Design](LocalExchange/spliterrors-protocol.md) and [simulations](LocalExchange/spliterrors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88V](LocalExchange/unusedpair.md) Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
+| Simplicity | Two mixers suffice and are sometimes needed. This gives the symmetry a physical test while keeping its full logical strength. |
+| Measurable distinction | [Design](LocalExchange/unusedpair-protocol.md) and [simulations](LocalExchange/unusedpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
+**Current limit.** The apparatus could respond to the implementation, and finite scans cannot establish a universal symmetry.
 
 ## Progress
 
@@ -2183,8 +2183,9 @@
 | [88S](LocalExchange/masksteer.md) | Can remote consistency determine the threshold law and its independence from a local record? | Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
 | [88T](LocalExchange/threerays.md) | Can two distant bases fix the whole probability law on just three paths? | Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
 | [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
-| [88V](#from-a-wave-to-a-detector-record) | Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible. | Next |
-| [88W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88V](LocalExchange/unusedpair.md) | Which changes on the other two paths suffice to enforce projection symmetry? | Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
+| [88W](#from-a-wave-to-a-detector-record) | Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model. | Next |
+| [88X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8489,7 +8490,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88U.** The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions.
 
-**Next assignment, 88V.** Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible.
+**Decision 1587, 2 January 2027.** [88V](LocalExchange/unusedpair.md) Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. The apparatus could respond to the implementation, and finite scans cannot establish a universal symmetry.
+
+**Simplicity check after 88V.** Two mixers suffice and are sometimes needed. This gives the symmetry a physical test while keeping its full logical strength.
+
+**Next assignment, 88W.** Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model.
 
 ## Define what light could minimize
 
@@ -11866,6 +11871,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88T · One phase angle fixes a three-path probability law](LocalExchange/threerays.md)** Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling.
 
 **[88U · A sharp finite probability test](LocalExchange/spliterrors.md)** For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total.
+
+**[88V · Two controls on the unused paths](LocalExchange/unusedpair.md)** Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals.
 
 ## Decide what survives
 
