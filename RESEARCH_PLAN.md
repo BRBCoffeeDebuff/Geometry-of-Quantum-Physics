@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87Z.** Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares.
+**Current assignment — Note 88A.** Derive a receiver from the pulse alone without fitted training moments. Compare its short-duration advantage with the optimal and direct decisions.
 
 ## Current assessment
 
@@ -516,14 +516,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87Y |
+| Criterion | Assessment after 87Z |
 |---|---|
-| Proof | [87Y](LocalExchange/onecopy.md) For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. |
-| Simplicity | The overlap of two normalized columns fixes the ideal binary decision and the number of copies. |
-| Measurable distinction | [Design](LocalExchange/onecopy-protocol.md) and [simulations](LocalExchange/onecopy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87Z](LocalExchange/unknownchoice.md) For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. |
+| Simplicity | Interfering a single common mode with leaf differences implements the five fitted optima. |
+| Measurable distinction | [Design](LocalExchange/unknownchoice-protocol.md) and [simulations](LocalExchange/unknownchoice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparator encodes the chosen phases in a single photon. It neither derives the click law nor measures every branch angle on one copy.
+**Current limit.** Exact probabilities require the conditional ensemble. The improvement is predicted by ordinary quantum theory.
 
 ## Progress
 
@@ -2143,8 +2143,9 @@
 | [87W](LocalExchange/readangles.md) | Do relative phases alone give a globally stable inverse of all shares? | For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
 | [87X](LocalExchange/solveangles.md) | Can we reconstruct the shares without a starting neighborhood or any power readings? | One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
 | [87Y](LocalExchange/onecopy.md) | Can one photon reveal which of the equal-power preparations was used? | For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. |
-| [87Z](#from-a-wave-to-a-detector-record) | Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares. | Next |
-| [88A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87Z](LocalExchange/unknownchoice.md) | What is the best one-photon decision when the whole launch is random? | For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. |
+| [88A](#from-a-wave-to-a-detector-record) | Derive a receiver from the pulse alone without fitted training moments. Compare its short-duration advantage with the optimal and direct decisions. | Next |
+| [88B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8361,7 +8362,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87Y.** The overlap of two normalized columns fixes the ideal binary decision and the number of copies.
 
-**Next assignment, 87Z.** Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares.
+**Decision 1565, 2 January 2027.** [87Z](LocalExchange/unknownchoice.md) For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. Exact probabilities require the conditional ensemble. The improvement is predicted by ordinary quantum theory.
+
+**Simplicity check after 87Z.** Interfering a single common mode with leaf differences implements the five fitted optima.
+
+**Next assignment, 88A.** Derive a receiver from the pulse alone without fitted training moments. Compare its short-duration advantage with the optimal and direct decisions.
 
 ## Define what light could minimize
 
@@ -11694,6 +11699,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87X · Recovering the shares from angles](LocalExchange/solveangles.md)** One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty.
 
 **[87Y · What can a single photon tell us?](LocalExchange/onecopy.md)** For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance.
+
+**[87Z · One photon from an unknown launch](LocalExchange/unknownchoice.md)** For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations.
 
 ## Decide what survives
 
