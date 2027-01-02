@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · A port that stays dark](a-port-that-stays-dark.md)**
+**[New guide · A triangle during the wait](a-triangle-during-the-wait.md)**
+
+[89F](mixeddial.md) gives the optimal continuously mixed response between two zeros and the limit with imperfect calibration.
+
+**[Previous guide · A port that stays dark](a-port-that-stays-dark.md)**
 
 [89D](phasewidth.md) isolates the role of phase direction. [89E](darkdial.md) designs a port that is dark at every allowed integer.
 
@@ -649,6 +653,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89G** · Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale.
 
 ## Replay
+
+**2 January 2027 check through 89F.** From the [89E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e04537904db9d8cf7fab2558c34bbc47b34124ab) through [89F](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1acecf27c3d6bafe3399ead37f25249b6b3af3f4), a separate replay reproduced all four tables and the figure byte for byte. A combined run of 89B through 89F with the same verifier reproduced all 21 tables and five figures byte for byte. [Guide](a-triangle-during-the-wait.md).
 
 **2 January 2027 check through 89E.** From the [89C guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/012fe61940f554bdfa62d4e7eea3d133c2cd79bf) through [89E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ccd71603de8a89522d76f8fdf67b6f93e6f5fc43), a separate replay reproduced all seven tables and both figures byte for byte. [Guide](a-port-that-stays-dark.md).
 

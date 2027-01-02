@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89E | What would advance the explanation |
+| Link in the argument | What survived through 89F | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -143,14 +143,17 @@
 | What reaches the second reader | [Known energy levels](LocalExchange/quietspace.md) bound the unseen signal. [Random delays and a shift](LocalExchange/delaylift.md) can detect gapless light. | Prove coverage of the modes and check the duration and sampling assumptions for a real instrument. |
 | Evidence for steps | [A dial with a known ceiling](LocalExchange/does-the-dial-see-steps.md) separates exact identification from finite precision. | Derive the physical shift and its conversion to action. Test whether coherent control lowers the measurement cost. |
 | A direct test of spacing | [Coherent cancellation](LocalExchange/a-port-that-stays-dark.md) can test a bounded frequency grid with one output. | Compare parallel paths with mixing during the delay and derive a physical origin for the grid. |
+| Mixing during a wait | [A right triangle](LocalExchange/a-triangle-during-the-wait.md) gives the optimal two-zero response in a driven probe. | Check a third zero. Identify a separate observable sensitive to action per step. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89E.** [An oriented phase reference](LocalExchange/phasewidth.md) can make two preparations far easier to distinguish. [A single dark output](LocalExchange/darkdial.md) tests every integer distribution up to a known ceiling. Each conclusion depends on the probe and its calibration.
+**Decision after 89F.** [Constant mixing](LocalExchange/mixeddial.md) solves the optimum between two dark settings, including a tolerance for imperfect zeros. The comparison budgets phase from the unknown shift. It needs a separate physical drive and leaves the conversion to action open.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.
 
 [A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
 

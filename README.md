@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A constant coupling attains the best response between two zeros](LocalExchange/mixeddial.md) A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.
+
 [A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
 
 [Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
