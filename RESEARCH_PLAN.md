@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84H.** Vary the spacing to recover magnitude and phase stably and determine which frequencies can reveal the constant phase.
+**Current assignment — Note 84I.** Test whether adjacent and endpoint comparisons can fix phase wrapping and give a uniform bound on sampled tones.
 
 ## Current assessment
 
@@ -450,14 +450,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84G |
+| Criterion | Assessment after 84H |
 |---|---|
-| Proof | [84G](LocalExchange/threecalibrations.md) A continuous exact sweep of triples identifies the half-order response up to real scale and time shift on a ninefold band. Every smaller band admits an imitation. Positive tolerance defeats uniform recovery even with every triple. |
-| Simplicity | Two incommensurate ratios replace a power-law assumption only with exact continuous data. |
-| Measurable distinction | [Design](LocalExchange/threecalibrations-protocol.md) and [simulations](LocalExchange/threecalibrations-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84H](LocalExchange/bendtest.md) Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it. |
+| Simplicity | One midpoint comparison eliminates delay. Sum and difference overlap is an established optical principle. |
+| Measurable distinction | [Design](LocalExchange/bendtest-protocol.md) and [simulations](LocalExchange/bendtest-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The response is unrestricted outside the band. A 22% excursion can hide inside 0.01 log error on every triple.
+**Current limit.** The continuous bound cannot control unmeasured frequencies from a finite grid alone.
 
 ## Progress
 
@@ -1981,8 +1981,9 @@
 | [84E](LocalExchange/foldedsigns.md) | Can one receiver tell which field is gated when the drive phase is unknown? | One output frequency suffices for a power ratio, and two sign-weighted complex averages distinguish coordinate phases even with unknown drive phase. |
 | [84F](LocalExchange/returnlines.md) | Can the quarter turn survive unknown reciprocal line phases and losses? | A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines. |
 | [84G](LocalExchange/threecalibrations.md) | Can a sweep of three-frequency comparisons determine the wave coordinate without a power-law ansatz? | A continuous exact sweep of triples identifies the half-order response up to real scale and time shift on a ninefold band. Every smaller band admits an imitation. Positive tolerance defeats uniform recovery even with every triple. |
-| [84H](#from-a-wave-to-a-detector-record) | Vary the spacing to recover magnitude and phase stably and determine which frequencies can reveal the constant phase. | Next |
-| [84I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84H](LocalExchange/bendtest.md) | Can varying the spacing stabilize the comparison and reduce the required band? | Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it. |
+| [84I](#from-a-wave-to-a-detector-record) | Test whether adjacent and endpoint comparisons can fix phase wrapping and give a uniform bound on sampled tones. | Next |
+| [84J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7815,7 +7816,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84G.** Two incommensurate ratios replace a power-law assumption only with exact continuous data.
 
-**Next assignment, 84H.** Vary the spacing to recover magnitude and phase stably and determine which frequencies can reveal the constant phase.
+**Decision 1469, 2 January 2027.** [84H](LocalExchange/bendtest.md) Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it. The continuous bound cannot control unmeasured frequencies from a finite grid alone.
+
+**Simplicity check after 84H.** One midpoint comparison eliminates delay. Sum and difference overlap is an established optical principle.
+
+**Next assignment, 84I.** Test whether adjacent and endpoint comparisons can fix phase wrapping and give a uniform bound on sampled tones.
 
 ## Define what light could minimize
 
@@ -10956,6 +10961,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84F · A return trip removes the cable phase](LocalExchange/returnlines.md)** A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines.
 
 **[84G · Three tones can miss a large error](LocalExchange/threecalibrations.md)** A continuous exact sweep of triples identifies the half-order response up to real scale and time shift on a ninefold band. Every smaller band admits an imitation. Positive tolerance defeats uniform recovery even with every triple.
+
+**[84H · Slide one end of the ruler](LocalExchange/bendtest.md)** Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it.
 
 ## Decide what survives
 
