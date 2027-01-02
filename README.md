@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [The price of staying silent](LocalExchange/silenceprice.md) With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [One reader cannot win at both deadlines](LocalExchange/twochances.md) With three phase signals in four slots, taking every safe early answer raises the shortest mean wait from 3.6381 to 3.6667 slots. [Limits and next step](LocalExchange/README.md#research-record)
 
 [When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.
 
@@ -1937,6 +1937,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [91L · Does finite brightness force an extra wait for independent phase programs?](LocalExchange/pairedflashes.md) | With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions. |
 | [91M · Does the four-phase obstruction force a measurable excess return?](LocalExchange/phaseecho.md) | At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. |
 | [91N · How many answers must be missed or wrong?](LocalExchange/silenceprice.md) | With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. |
+| [91O · Can one reader be earliest at all deadlines for three signals?](LocalExchange/twochances.md) | With three phase signals in four slots, taking every safe early answer raises the shortest mean wait from 3.6381 to 3.6667 slots. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
