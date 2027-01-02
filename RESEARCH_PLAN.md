@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89G.** Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale.
+**Current assignment — Note 89H.** Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them.
 
 ## Current assessment
 
@@ -549,14 +549,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89F |
+| Criterion | Assessment after 89G |
 |---|---|
-| Proof | [89F](LocalExchange/mixeddial.md) A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
-| Simplicity | A right triangle of two generator components replaces an optimization over time-dependent controls. The same triangle follows from standard spin evolution. |
-| Measurable distinction | [Design](LocalExchange/mixeddial-protocol.md) and [simulations](LocalExchange/mixeddial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89G](LocalExchange/threedark.md) One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
+| Simplicity | The state stays simple. The control becomes harder to realize and ordinary coherent waves give the same normalized signals. |
+| Measurable distinction | [Design](LocalExchange/threedark-protocol.md) and [simulations](LocalExchange/threedark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The charged resource is relative phase from the unknown shift. The independent drive, known frequency scale, calibrated endpoints and recorded outcome remain physical inputs.
+**Current limit.** The exact optimizer permits measurable controls and counts phase width. A signal from a gap still supplies no calibration of the transferred action.
 
 ## Progress
 
@@ -2209,8 +2209,9 @@
 | [89D](LocalExchange/phasewidth.md) | Can a more elaborate coherent probe beat a straight phase rotation? | A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
 | [89E](LocalExchange/darkdial.md) | How well can a fixed interferometer reject every whole step? | At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
 | [89F](LocalExchange/mixeddial.md) | Can mixing during a wait improve the best dark output? | A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
-| [89G](#from-a-wave-to-a-detector-record) | Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale. | Next |
-| [89H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89G](LocalExchange/threedark.md) | Does a two-state probe still suffice for the best response between three exact zeros? | One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
+| [89H](#from-a-wave-to-a-detector-record) | Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them. | Next |
+| [89I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8559,7 +8560,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89F.** A right triangle of two generator components replaces an optimization over time-dependent controls. The same triangle follows from standard spin evolution.
 
-**Next assignment, 89G.** Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale.
+**Decision 1598, 2 January 2027.** [89G](LocalExchange/threedark.md) One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. The exact optimizer permits measurable controls and counts phase width. A signal from a gap still supplies no calibration of the transferred action.
+
+**Simplicity check after 89G.** The state stays simple. The control becomes harder to realize and ordinary coherent waves give the same normalized signals.
+
+**Next assignment, 89H.** Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them.
 
 ## Define what light could minimize
 
@@ -11958,6 +11963,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89E · One port dark at every whole step](LocalExchange/darkdial.md)** At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response.
 
 **[89F · A constant coupling attains the best response between two zeros](LocalExchange/mixeddial.md)** A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%.
+
+**[89G · Two gaps need changing control](LocalExchange/threedark.md)** One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count.
 
 ## Decide what survives
 
