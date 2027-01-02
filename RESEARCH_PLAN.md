@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 84F | What would advance the explanation |
+| Link in the argument | What survived through 84I | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -111,14 +111,17 @@
 | What the colors carry | [The two edge colors](LocalExchange/oneenergymean.md) pin down a previously variable total. The depth-only comparison fails. | Test whether the quiet response can have an unknown dependence on color. |
 | Where did the light go? | [A clear reference](LocalExchange/halffield.md) shows that a fixed tenth of the input can escape all finitely many monitored modes. | Replace the assumed collection floor by a physical resource bound or show that the proposed resource cannot provide it. |
 | What does the gate switch? | [Reciprocal conversion](LocalExchange/returnlines.md) reveals a frequency ratio and quarter turn. | Identify the coordinate beyond a prescribed power law. |
+| Testing the square root | [Changing the spacing](LocalExchange/bendtest.md) exposes large errors that [fixed ratios](LocalExchange/threecalibrations.md) miss. | Establish the physical switch and explain the record separately. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 84F.** [A work bound](LocalExchange/workwindow.md) needs an action gate. [Four tones](LocalExchange/foldedsigns.md) can distinguish it from a field gate given source phase calibration. [Reciprocal paths](LocalExchange/returnlines.md) remove the line factors but directional losses can imitate the entire transfer.
+**Decision after 84I.** [Short and long comparisons](LocalExchange/shortlong.md) give a finite test of the square-root transformation up to scale, delay and line signs. Return to the [many-port detector](PhaseRouting/README.md).
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Testing the square root](LocalExchange/testing-the-square-root.md) [Fixed ratios](LocalExchange/threecalibrations.md) can miss a 22% excursion. [Two lengths](LocalExchange/shortlong.md) test the sampled tones with controlled error.
 
 [What does the gate switch?](LocalExchange/what-does-the-gate-switch.md) The [work comparison](LocalExchange/workwindow.md) depends on the field the gate multiplies. A [return path](LocalExchange/returnlines.md) tests that choice.
 

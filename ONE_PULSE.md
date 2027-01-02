@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Testing the square root](LocalExchange/testing-the-square-root.md) [Fixed ratios](LocalExchange/threecalibrations.md) can miss a 22% excursion. [Two lengths](LocalExchange/shortlong.md) test the sampled tones with controlled error.
+
 [What does the gate switch?](LocalExchange/what-does-the-gate-switch.md) The [work comparison](LocalExchange/workwindow.md) depends on the field the gate multiplies. A [return path](LocalExchange/returnlines.md) tests that choice.
 
 [Where did the light go?](LocalExchange/where-the-dark-port-went.md) A [binary screen](LocalExchange/halffield.md) can put a tenth of the light into modes the receiver misses. A [four-meter comparison](LocalExchange/randomexits.md) tests action without assuming what an empty display means.
