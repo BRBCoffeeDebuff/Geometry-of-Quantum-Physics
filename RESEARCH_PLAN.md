@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85M.** Test whether one receiver can irreversibly report the best early decision and also attain the best later decision on the same pulse.
+**Current assignment — Note 85N.** Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives.
 
 ## Current assessment
 
@@ -468,14 +468,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85L |
+| Criterion | Assessment after 85M |
 |---|---|
-| Proof | [85L](LocalExchange/oneplace.md) The phase contrast of two equal-intensity wave patterns is their restricted area times the known thermal factor. Opposite phases on late ports leave every earlier marginal identical. |
-| Simplicity | Use the part of each input that has reached the recorder. Two vectors and a geometric count distribution suffice. |
-| Measurable distinction | [Design](LocalExchange/oneplace-protocol.md) and [simulations](LocalExchange/oneplace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85M](LocalExchange/earlyink.md) In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately. |
+| Simplicity | A permanent early bit removes off-diagonal terms between its two answer subspaces. Even a perfect remaining memory cannot undo this while retaining the bit. |
+| Measurable distinction | [Design](LocalExchange/earlyink-protocol.md) and [simulations](LocalExchange/earlyink-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Each optimum so far allows choosing the measurement for a particular deadline. It need not leave a usable wave for later.
+**Current limit.** The vacuum light test escapes that cost. The robust thermal bound is conservative away from the endpoint.
 
 ## Progress
 
@@ -2030,8 +2030,9 @@
 | [85J](LocalExchange/depthrows.md) | How much does each layer of local travel buy before counting? | On a line, d parallel nearest-neighbor layers with d positive can collect at most 2d sites per output. Collecting consecutive groups gives the most informative count record simultaneously against vacuum and a uniform site lottery. |
 | [85K](LocalExchange/reachcost.md) | Does smooth local travel reduce the reference budget even without a sharp propagation front? | On a line of bounded local couplings, finite travel and distributed reference light have matching upper and lower scaling laws for pulse contrast. Small propagation tails cannot evade the time cost. |
 | [85L](LocalExchange/oneplace.md) | What can one station know about a spread-out wave by a physical deadline? | The phase contrast of two equal-intensity wave patterns is their restricted area times the known thermal factor. Opposite phases on late ports leave every earlier marginal identical. |
-| [85M](#from-a-wave-to-a-detector-record) | Test whether one receiver can irreversibly report the best early decision and also attain the best later decision on the same pulse. | Next |
-| [85N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85M](LocalExchange/earlyink.md) | Can one receiver keep its best early alarm and still attain its best late alarm? | In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately. |
+| [85N](#from-a-wave-to-a-detector-record) | Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives. | Next |
+| [85O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7988,7 +7989,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85L.** Use the part of each input that has reached the recorder. Two vectors and a geometric count distribution suffice.
 
-**Next assignment, 85M.** Test whether one receiver can irreversibly report the best early decision and also attain the best later decision on the same pulse.
+**Decision 1500, 2 January 2027.** [85M](LocalExchange/earlyink.md) In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately. The vacuum light test escapes that cost. The robust thermal bound is conservative away from the endpoint.
+
+**Simplicity check after 85M.** A permanent early bit removes off-diagonal terms between its two answer subspaces. Even a perfect remaining memory cannot undo this while retaining the bit.
+
+**Next assignment, 85N.** Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives.
 
 ## Define what light could minimize
 
@@ -11191,6 +11196,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85K · How travel time changes the reference budget](LocalExchange/reachcost.md)** On a line of bounded local couplings, finite travel and distributed reference light have matching upper and lower scaling laws for pulse contrast. Small propagation tails cannot evade the time cost.
 
 **[85L · One station by one deadline](LocalExchange/oneplace.md)** The phase contrast of two equal-intensity wave patterns is their restricted area times the known thermal factor. Opposite phases on late ports leave every earlier marginal identical.
+
+**[85M · What an early answer costs later](LocalExchange/earlyink.md)** In the thermal example keeping the best halfway alarm reduces the best final light contrast from .384 to .30829 and the phase contrast from .400 to .10956. The two final objectives are optimized separately.
 
 ## Decide what survives
 
