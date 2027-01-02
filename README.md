@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [What a perfect optical movie cannot calibrate](LocalExchange/checktherate.md) Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How much was in one pulse?](LocalExchange/how-much-was-in-one-pulse.md) An [optimal timing test](LocalExchange/beststop.md) depends on information a [complete optical intensity movie cannot supply](LocalExchange/checktherate.md).
+
 [What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
 
 [Which connection fed the detector?](LocalExchange/which-link-fed-the-pad.md) A shortest path leaves the route ambiguous. Starting with an empty store gives a sharp [clock test](LocalExchange/weakdirect.md).

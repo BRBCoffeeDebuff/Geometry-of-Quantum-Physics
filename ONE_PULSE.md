@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much was in one pulse?](LocalExchange/how-much-was-in-one-pulse.md) An [optimal timing test](LocalExchange/beststop.md) depends on information a [complete optical intensity movie cannot supply](LocalExchange/checktherate.md).
+
 [What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
 
 [Which connection fed the detector?](LocalExchange/which-link-fed-the-pad.md) A shortest path leaves the route ambiguous. Starting with an empty store gives a sharp [clock test](LocalExchange/weakdirect.md).
