@@ -73,74 +73,76 @@ def labels(q):
     cap=(leaves.max(axis=1)<=.75)
     num=(leaves>=.20).sum(axis=1)
     return np.where(cap & (num>=2),10*pair[:,0]+pair[:,1],0),cap,num
-nom=np.array([.6,.3,.1])
-hold=np.array([.5,.25,.15,.10])
-design=[(nom,t,2,False) for t in (128,512,2048)]+[(hold,512,2,False),(nom,512,1,False),(nom,512,2,True)]
-data,checks,parts,probes=[],[],[],[]
-for p,T,r,broken in design:
-    m=len(p)
-    base=dict(m=m,T=T,taper=r,last_off=int(broken))
-    X=simplex(m,14,8411+m)
-    Y=np.vstack((p,X[:31],(1-1/T)*p+np.eye(m)/T))
-    c=pulse(Y,p,T,r,1.25,broken)
-    f=pulse(Y,p,T,r,.625,broken)
-    # sample exact tie and an off-tie case independently
-    for j in (0,1,len(Y)-1):
-        o=ode(Y[j],p,T,r,broken)
-        checks.append(dict(**base,index=j,coarse=max(abs(o-c[j])),fine=max(abs(o-f[j])),
-                        mesh=abs(c-f).max(),mass=abs(f.sum(axis=1)-1).max()))
-    print(checks[-1],flush=True)
-    q=pulse(X,p,T,r,1.25,broken)
-    k,v=coeff(p,r)
-    scale=T**(-2*r/(2*r+1))
-    id0,cap,num=labels(q)
-    # Discretization control for rows closest to the two decision thresholds.
-    margin=np.minimum(abs(q[:,1:].max(axis=1)-.75),abs(np.sort(q[:,1:],axis=1)[:,-2]-.20))
-    near=np.argsort(margin)[:96]
-    fine=pulse(X[near],p,T,r,.625,broken)
-    id2,cap2,_=labels(fine)
-    probes.append(dict(**base,rows=len(near),max_change=abs(fine-q[near]).max(),
-        pair_changes=sum(id0[near]!=id2),cap_changes=sum(cap[near]!=cap2),norm=abs(q.sum(axis=1)-1).max()))
-    for N in (4096,8192,16384):
-        inc=id0[:N]>0
-        C=cap[:N]
-        count=inc.sum()
-        common=dict(**base,points=N)
-        estimate=(1-p@p)*k*v*scale
-        data.append(dict(**common,cap=C.mean(),two=inc.mean(),three=np.mean(C & (num[:N]>=3)),
-                      incomplete=np.mean(C & ~inc),q0=q[:N,0].mean(),
-                      center_over_2pct=np.mean(q[:N,0]>.02),max_q0=q[:N,0].max(),
-                      nominal=estimate,low=estimate*(1-.00025/k),high=estimate*(1+.00025/k),
-                      scaled=C.mean()/scale,constant=estimate/scale))
-        for i,j in combinations(range(m),2):
-            code=(i+1)*10+j+1
-            n=sum(id0[:N]==code)
-            frac=2*p[i]*p[j]/(1-p@p)
-            parts.append(dict(**common,pair=code,events=n,mass=n/N,fraction=n/count if count else 0.,
-                              nominal=estimate*frac,ratio_target=frac))
-save(name+'-data',data)
-save(name+'-trials',parts)
-save(name+'-ode',checks)
-save(name+'-mesh',probes)
-fig,(a,b)=figure(name,'Which two meters share the transfer?',(10.45,4.1))
-keep=lambda z:z['points']==16384 and z['m']==3 and z['taper']==2 and z['last_off']==0
-nominal=[z for z in data if keep(z)]
-t=[z['T'] for z in nominal]
-a.loglog(t,[z['nominal'] for z in nominal],ls='--',color=gray,label='Leading prediction')
-a.loglog(t,[z['two'] for z in nominal],'o',color=blue,ms=6,label='Two meters ≥ 20%, max ≤ 75%')
-a.set_xticks(t,[str(z) for z in t],minor=False)
-a.set_yticks([.01,.02,.04,.08,.16],['1%','2%','4%','8%','16%'])
-a.minorticks_off()
-a.set(xlabel='Sweep duration',ylabel='Fraction of all inputs',title='60 / 30 / 10 preparation')
-a.legend(fontsize=9)
-for i,code,c in [(0,12,blue),(1,13,green),(2,23,orange)]:
-    rows=[z for z in parts if keep(z) and z['pair']==code]
-    b.plot(t,[z['fraction'] for z in rows],'o-',color=c,label=f'{code//10} and {code%10}')
-    b.axhline(rows[0]['ratio_target'],ls=':',color=c)
-b.set_xscale('log')
-b.set_xticks(t,[str(z) for z in t])
-b.minorticks_off()
-b.set(ylim=(0,.85),xlabel='Sweep duration',ylabel='Fraction of sharing records',title='Dotted lines give the limiting ratios')
-b.legend(ncol=3,fontsize=9,loc='upper center')
-finish(fig,name)
-print(max(z['coarse'] for z in checks),max(z['max_change'] for z in probes))
+
+if __name__=='__main__':
+    nom=np.array([.6,.3,.1])
+    hold=np.array([.5,.25,.15,.10])
+    design=[(nom,t,2,False) for t in (128,512,2048)]+[(hold,512,2,False),(nom,512,1,False),(nom,512,2,True)]
+    data,checks,parts,probes=[],[],[],[]
+    for p,T,r,broken in design:
+        m=len(p)
+        base=dict(m=m,T=T,taper=r,last_off=int(broken))
+        X=simplex(m,14,8411+m)
+        Y=np.vstack((p,X[:31],(1-1/T)*p+np.eye(m)/T))
+        c=pulse(Y,p,T,r,1.25,broken)
+        f=pulse(Y,p,T,r,.625,broken)
+        # sample exact tie and an off-tie case independently
+        for j in (0,1,len(Y)-1):
+            o=ode(Y[j],p,T,r,broken)
+            checks.append(dict(**base,index=j,coarse=max(abs(o-c[j])),fine=max(abs(o-f[j])),
+                            mesh=abs(c-f).max(),mass=abs(f.sum(axis=1)-1).max()))
+        print(checks[-1],flush=True)
+        q=pulse(X,p,T,r,1.25,broken)
+        k,v=coeff(p,r)
+        scale=T**(-2*r/(2*r+1))
+        id0,cap,num=labels(q)
+        # Discretization control for rows closest to the two decision thresholds.
+        margin=np.minimum(abs(q[:,1:].max(axis=1)-.75),abs(np.sort(q[:,1:],axis=1)[:,-2]-.20))
+        near=np.argsort(margin)[:96]
+        fine=pulse(X[near],p,T,r,.625,broken)
+        id2,cap2,_=labels(fine)
+        probes.append(dict(**base,rows=len(near),max_change=abs(fine-q[near]).max(),
+            pair_changes=sum(id0[near]!=id2),cap_changes=sum(cap[near]!=cap2),norm=abs(q.sum(axis=1)-1).max()))
+        for N in (4096,8192,16384):
+            inc=id0[:N]>0
+            C=cap[:N]
+            count=inc.sum()
+            common=dict(**base,points=N)
+            estimate=(1-p@p)*k*v*scale
+            data.append(dict(**common,cap=C.mean(),two=inc.mean(),three=np.mean(C & (num[:N]>=3)),
+                          incomplete=np.mean(C & ~inc),q0=q[:N,0].mean(),
+                          center_over_2pct=np.mean(q[:N,0]>.02),max_q0=q[:N,0].max(),
+                          nominal=estimate,low=estimate*(1-.00025/k),high=estimate*(1+.00025/k),
+                          scaled=C.mean()/scale,constant=estimate/scale))
+            for i,j in combinations(range(m),2):
+                code=(i+1)*10+j+1
+                n=sum(id0[:N]==code)
+                frac=2*p[i]*p[j]/(1-p@p)
+                parts.append(dict(**common,pair=code,events=n,mass=n/N,fraction=n/count if count else 0.,
+                                  nominal=estimate*frac,ratio_target=frac))
+    save(name+'-data',data)
+    save(name+'-trials',parts)
+    save(name+'-ode',checks)
+    save(name+'-mesh',probes)
+    fig,(a,b)=figure(name,'Which two meters share the transfer?',(10.45,4.1))
+    keep=lambda z:z['points']==16384 and z['m']==3 and z['taper']==2 and z['last_off']==0
+    nominal=[z for z in data if keep(z)]
+    t=[z['T'] for z in nominal]
+    a.loglog(t,[z['nominal'] for z in nominal],ls='--',color=gray,label='Leading prediction')
+    a.loglog(t,[z['two'] for z in nominal],'o',color=blue,ms=6,label='Two meters ≥ 20%, max ≤ 75%')
+    a.set_xticks(t,[str(z) for z in t],minor=False)
+    a.set_yticks([.01,.02,.04,.08,.16],['1%','2%','4%','8%','16%'])
+    a.minorticks_off()
+    a.set(xlabel='Sweep duration',ylabel='Fraction of all inputs',title='60 / 30 / 10 preparation')
+    a.legend(fontsize=9)
+    for i,code,c in [(0,12,blue),(1,13,green),(2,23,orange)]:
+        rows=[z for z in parts if keep(z) and z['pair']==code]
+        b.plot(t,[z['fraction'] for z in rows],'o-',color=c,label=f'{code//10} and {code%10}')
+        b.axhline(rows[0]['ratio_target'],ls=':',color=c)
+    b.set_xscale('log')
+    b.set_xticks(t,[str(z) for z in t])
+    b.minorticks_off()
+    b.set(ylim=(0,.85),xlabel='Sweep duration',ylabel='Fraction of sharing records',title='Dotted lines give the limiting ratios')
+    b.legend(ncol=3,fontsize=9,loc='upper center')
+    finish(fig,name)
+    print(max(z['coarse'] for z in checks),max(z['max_change'] for z in probes))

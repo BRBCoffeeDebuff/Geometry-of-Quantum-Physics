@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84L.** Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it.
+**Current assignment — Note 84M.** Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference.
 
 ## Current assessment
 
@@ -453,14 +453,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84K |
+| Criterion | Assessment after 84L |
 |---|---|
-| Proof | [84K](LocalExchange/sharingpair.md) For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
-| Simplicity | One binary profile and one common integral suffice for all pairs. A uniform bound controls additional nearby levels. |
-| Measurable distinction | [Design](LocalExchange/sharingpair-protocol.md) and [simulations](LocalExchange/sharingpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84L](LocalExchange/threemeters.md) For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
+| Simplicity | The dimension of the near-tie set and a single reduced bright mode organize all multiplicities. |
+| Measurable distinction | [Design](LocalExchange/threemeters-protocol.md) and [simulations](LocalExchange/threemeters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a slow-sweep statement for calibrated continuous deposits. It does not give photon coincidences or a universal amount.
+**Current limit.** The power is asymptotic. The three-way coefficient is a numerical estimate and does not imply photon coincidences.
 
 ## Progress
 
@@ -1988,8 +1988,9 @@
 | [84I](LocalExchange/shortlong.md) | Can a linear number of wrapped phase comparisons certify the sampled waveform? | A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible. |
 | [84J](LocalExchange/twolow.md) | Which two ports are nearest to sharing a transfer in a many-port sweep? | For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
 | [84K](LocalExchange/sharingpair.md) | Which two meters actually share the action, with any fixed number of competing branches? | For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
-| [84L](#from-a-wave-to-a-detector-record) | Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it. | Next |
-| [84M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84L](LocalExchange/threemeters.md) | How rare are simultaneous deposits above a fixed threshold at any number of meters? | For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
+| [84M](#from-a-wave-to-a-detector-record) | Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference. | Next |
+| [84N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7838,7 +7839,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84K.** One binary profile and one common integral suffice for all pairs. A uniform bound controls additional nearby levels.
 
-**Next assignment, 84L.** Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it.
+**Decision 1473, 2 January 2027.** [84L](LocalExchange/threemeters.md) For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. The power is asymptotic. The three-way coefficient is a numerical estimate and does not imply photon coincidences.
+
+**Simplicity check after 84L.** The dimension of the near-tie set and a single reduced bright mode organize all multiplicities.
+
+**Next assignment, 84M.** Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference.
 
 ## Define what light could minimize
 
@@ -10987,6 +10992,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84J · Which two frequencies almost tie?](LocalExchange/twolow.md)** For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law.
 
 **[84K · Which two meters share the transfer?](LocalExchange/sharingpair.md)** For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1.
+
+**[84L · A third meter costs another near tie](LocalExchange/threemeters.md)** For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5.
 
 ## Decide what survives
 
