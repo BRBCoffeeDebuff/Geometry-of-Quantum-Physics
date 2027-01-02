@@ -68,3 +68,25 @@ site:arxiv.org "phase masks" "three modes" Fourier matrices 3 2026 phase masks o
 Cheung Lo characterizing mutual exclusivity strongest negative multivariate dependence 2014 DOI 55 180 190
 Jakobsons Han Wang General Convex Order Risk Aggregation doi 2016 Scandinavian actuarial equation 4.6
 ~~~
+
+## More specific optical test before numerical work
+
+Check if the second basis needs just one tunable phase on its flat ray. Look for a finite construction from differences of two equal-length phasors and a uniform reference shift. Test dimension four and the concentrated fifth-mode obstruction separately. Do not claim the control count minimal.
+
+* [Hsueh and Sawchuk, Appl. Opt. 17, 3874 (1978)](https://doi.org/10.1364/AO.17.003874), [record and abstract](https://pubmed.ncbi.nlm.nih.gov/20208629/), use double-phase holograms. [Spatial qudits on one modulator](https://doi.org/10.1364/OL.38.004762), [pp. 1–2](https://arxiv.org/pdf/1311.4122#page=1), encode complex coefficients with diffraction. Compare [generalized phase contrast](https://doi.org/10.1364/OE.16.002740) and [a two-region design](https://doi.org/10.1364/OPTCON.607918) for amplitude control. Interference with a synthetic reference and the two-phasor construction are prior. Some full optical texts were unavailable. The finite question here is whether a single **unitary phase shift of the uniform component**, between two diagonal banks, can implement the required reference displacement exactly.
+* [Høyer, PRA](https://doi.org/10.1103/PhysRevA.62.052304), [Theorem 1 and Eq. (5)](https://arxiv.org/pdf/quant-ph/0006031#page=2), studies adjustable phases in two-subspace amplitude amplification. The concentrated target is related to the small search space case. Here the input bank is allowed independent phases depending on the full known target. No search or complexity advantage is proposed.
+
+~~~text
+site:arxiv.org rank one "phase only" flat vector state preparation arbitrary qutrit phase Grover diagonal Synthesizing phase mask reflected vector beam optical amplitude modulation dimensions
+site:arxiv.org equally weighted uniform state arbitrary amplitude qudit state preparation one diffusion step generalized Grover phase phase-only complex double phase hologram
+site:arxiv.org arbitrary complex amplitudes two phase holograms double phase encoding phase only hologram superimpose two phasors holography 2 cosine
+site:arxiv.org arbitrary amplitude wavefront phase only conversion generalized phase contrast common path interferometry spatial light modulator phase shift zero order contrast reference wave
+site:arxiv.org single phase step Grover iterations state preparation generalized diffusion phase oracle chosen arbitrary initial phases nonuniform target complex amplitudes
+site:arxiv.org diagonal phase and Grover diffusion matrix exact universal synthesis arbitrary unitary rank one Hamiltonian construction phases
+generalized phase contrast optical phase-only synthesis arbitrary intensity exact uniform reference phase modulation complex field zero mode GPC Glueckstad holography
+"generalized phase contrast" "zero-order" "phase shift" equation arbitrary intensity mapping synthetic reference beam complex amplitude coefficient Glückstad
+"generalized phase contrast" analytical "phase" zero frequency Fourier transform synthetic reference wave 1 phase shift variable equation efficiency GPC encoded light shaping theory
+"double-phase holograms" Hsueh Sawchuk two phasors phase precise amplitude 1978 DOI equation
+site:arxiv.org qutrit phase gate selective phase Grover generalized diffusion arbitrary superposition phase projection flat vector 4 amplitudes uniform exact state preparation
+site:arxiv.org one iteration grover search success N=4 oracle quantum state preparation Hoyer optimal phases amplitude amplification
+~~~
