@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87R.** Can the central remainder have a constant positive plateau at some duration? Decide whether the total also has a density.
+**Current assignment — Note 87S.** Find the dimension of the simultaneous first deposit law. Can any m−1 measured leaves locally recover all share coordinates?
 
 ## Current assessment
 
@@ -510,14 +510,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87Q |
+| Criterion | Assessment after 87R |
 |---|---|
-| Proof | [87Q](LocalExchange/nonzero.md) At each positive finite duration the center and every active port have positive intensity almost surely. Every single leaf has a continuous distribution under a share density. |
-| Simplicity | One analytically continued frequency and two endpoint estimates remove the exceptional-duration loophole. |
-| Measurable distinction | [Design](LocalExchange/nonzero-protocol.md) and [simulations](LocalExchange/nonzero-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87R](LocalExchange/plateaufree.md) The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. |
+| Simplicity | An odd harmonic function cannot carry the logarithmic term produced by both ends of the pulse. |
+| Measurable distinction | [Design](LocalExchange/plateaufree-protocol.md) and [simulations](LocalExchange/plateaufree-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** There is no uniform resolution floor. Thresholds and exact isolated inputs are separate questions.
+**Current limit.** A density can be sharply concentrated and a whole sequence can occupy a single curve.
 
 ## Progress
 
@@ -2129,8 +2129,9 @@
 | [87O](LocalExchange/twopatterns.md) | Do the first individual gains determine the later ones for shared phase commands? | Identical first gains can hide opposite changes later. A forward and reverse intensity profile suffice for any common phase program. |
 | [87P](LocalExchange/twoorders.md) | Does slow transfer still act like a source after many repetitions? | For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain. |
 | [87Q](LocalExchange/nonzero.md) | Can any finite sweep empty the center on a positive fraction of the ensemble? | At each positive finite duration the center and every active port have positive intensity almost surely. Every single leaf has a continuous distribution under a share density. |
-| [87R](#from-a-wave-to-a-detector-record) | Can the central remainder have a constant positive plateau at some duration? Decide whether the total also has a density. | Next |
-| [87S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87R](LocalExchange/plateaufree.md) | Does the total transfer also have a density for every finite duration? | The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. |
+| [87S](#from-a-wave-to-a-detector-record) | Find the dimension of the simultaneous first deposit law. Can any m−1 measured leaves locally recover all share coordinates? | Next |
+| [87T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8315,7 +8316,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87Q.** One analytically continued frequency and two endpoint estimates remove the exceptional-duration loophole.
 
-**Next assignment, 87R.** Can the central remainder have a constant positive plateau at some duration? Decide whether the total also has a density.
+**Decision 1557, 2 January 2027.** [87R](LocalExchange/plateaufree.md) The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. A density can be sharply concentrated and a whole sequence can occupy a single curve.
+
+**Simplicity check after 87R.** An odd harmonic function cannot carry the logarithmic term produced by both ends of the pulse.
+
+**Next assignment, 87S.** Find the dimension of the simultaneous first deposit law. Can any m−1 measured leaves locally recover all share coordinates?
 
 ## Define what light could minimize
 
@@ -11632,6 +11637,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87P · Slow and long are different limits](LocalExchange/twoorders.md)** For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain.
 
 **[87Q · Every branch retains a signal](LocalExchange/nonzero.md)** At each positive finite duration the center and every active port have positive intensity almost surely. Every single leaf has a continuous distribution under a share density.
+
+**[87R · No plateau in the total](LocalExchange/plateaufree.md)** The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density.
 
 ## Decide what survives
 
