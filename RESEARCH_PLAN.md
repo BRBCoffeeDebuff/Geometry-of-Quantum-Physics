@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86U.** Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel.
+**Current assignment — Note 86V.** Mix different optical modes and determine what common information survives a finite sequence of two-mode operations.
 
 ## Current assessment
 
@@ -492,14 +492,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86T |
+| Criterion | Assessment after 86U |
 |---|---|
-| Proof | [86T](LocalExchange/sixturns.md) A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. |
-| Simplicity | The sphere obstructs every angular pattern. Merely erasing mean polarization leaves an explicit invariant. |
-| Measurable distinction | [Design](LocalExchange/sixturns-protocol.md) and [simulations](LocalExchange/sixturns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86U](LocalExchange/keepthephase.md) Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. |
+| Simplicity | Squaring a matrix element cancels unmeasured scalar phases. The price is a weaker bound and a second private choice. |
+| Measurable distinction | [Design](LocalExchange/keepthephase-protocol.md) and [simulations](LocalExchange/keepthephase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact operations, full input distribution and absence of shared bypasses are physical premises. A finite constellation of directions fails.
+**Current limit.** Uniform input on a single fixed-norm mode pair and no bypass are physical assumptions. Conditional pulse shape can carry a surviving phase.
 
 ## Progress
 
@@ -2088,8 +2088,9 @@
 | [86R](LocalExchange/shakethehand.md) | How well can a continuous shared phase coordinate two counters after a private phase shift? | Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
 | [86S](LocalExchange/fineclock.md) | Can a finite phase calibration certify the continuous shift test against unlimited angular resolution? | Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
 | [86T](LocalExchange/sixturns.md) | Can six private polarization rotations frustrate a detector with unlimited angular resolution? | A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. |
-| [86U](#from-a-wave-to-a-detector-record) | Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel. | Next |
-| [86V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86U](LocalExchange/keepthephase.md) | Does access to the full optical phase defeat the six-turn argument? | Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. |
+| [86V](#from-a-wave-to-a-detector-record) | Mix different optical modes and determine what common information survives a finite sequence of two-mode operations. | Next |
+| [86W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8182,7 +8183,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86T.** The sphere obstructs every angular pattern. Merely erasing mean polarization leaves an explicit invariant.
 
-**Next assignment, 86U.** Keep the overall phase of the two-component light wave and test whether it restores a hidden coordination channel.
+**Decision 1534, 2 January 2027.** [86U](LocalExchange/keepthephase.md) Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. Uniform input on a single fixed-norm mode pair and no bypass are physical assumptions. Conditional pulse shape can carry a surviving phase.
+
+**Simplicity check after 86U.** Squaring a matrix element cancels unmeasured scalar phases. The price is a weaker bound and a second private choice.
+
+**Next assignment, 86V.** Mix different optical modes and determine what common information survives a finite sequence of two-mode operations.
 
 ## Define what light could minimize
 
@@ -11453,6 +11458,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86S · The digit a phase meter missed](LocalExchange/fineclock.md)** Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples.
 
 **[86T · Six private turns of a polarization](LocalExchange/sixturns.md)** A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter.
+
+**[86U · Keep the optical phase](LocalExchange/keepthephase.md)** Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double.
 
 ## Decide what survives
 
