@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89M.** Decide the uniform path convergence rate at very late times. Distinguish slow convergence of a full distribution from sensitivity to energy errors.
+**Current assignment — Note 89N.** Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted.
 
 ## Current assessment
 
@@ -555,14 +555,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89L |
+| Criterion | Assessment after 89M |
 |---|---|
-| Proof | [89L](LocalExchange/walksplit.md) A uniform random wait up to eight times the row length plus eight in link units exposes energy curvature with a size-independent guarantee. A sublinear wait fails at fixed link strength. |
-| Simplicity | One frequency exchange coupling replaces a controller choosing a second pair. Exact balance asks only whether adjacent changes have equal cost. |
-| Measurable distinction | [Design](LocalExchange/walksplit-protocol.md) and [simulations](LocalExchange/walksplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89M](LocalExchange/laterow.md) The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. |
+| Simplicity | One position average and the endpoint suppression of slow modes separate two clock claims. The fixed-accuracy energy proof survives. |
+| Measurable distinction | [Design](LocalExchange/laterow-protocol.md) and [simulations](LocalExchange/laterow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The model prescribes coherent evolution, equal links and resolved readings. Two intermediate estimates in an earlier path proof fail. Its stronger rate needs a separate check.
+**Current limit.** Late aligned phases can be impractical to reach. No new light propagation law or detector mechanism follows.
 
 ## Progress
 
@@ -2221,8 +2221,9 @@
 | [89J](LocalExchange/twoshifts.md) | Can two physical shifts calibrate energy without assuming a linear ruler? | Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. |
 | [89K](LocalExchange/resplit.md) | Can a random split test a common energy scale without ordered energies? | Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. |
 | [89L](LocalExchange/walksplit.md) | Can a single local exchange probe a common scale in time proportional to the band size? | A uniform random wait up to eight times the row length plus eight in link units exposes energy curvature with a size-independent guarantee. A sublinear wait fails at fixed link strength. |
-| [89M](#from-a-wave-to-a-detector-record) | Decide the uniform path convergence rate at very late times. Distinguish slow convergence of a full distribution from sensitivity to energy errors. | Next |
-| [89N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89M](LocalExchange/laterow.md) | Does the inverse-time error for an open path hold uniformly over starting sites? | The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. |
+| [89N](#from-a-wave-to-a-detector-record) | Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted. | Next |
+| [89O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8595,7 +8596,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89L.** One frequency exchange coupling replaces a controller choosing a second pair. Exact balance asks only whether adjacent changes have equal cost.
 
-**Next assignment, 89M.** Decide the uniform path convergence rate at very late times. Distinguish slow convergence of a full distribution from sensitivity to energy errors.
+**Decision 1604, 2 January 2027.** [89M](LocalExchange/laterow.md) The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. Late aligned phases can be impractical to reach. No new light propagation law or detector mechanism follows.
+
+**Simplicity check after 89M.** One position average and the endpoint suppression of slow modes separate two clock claims. The fixed-accuracy energy proof survives.
+
+**Next assignment, 89N.** Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted.
 
 ## Define what light could minimize
 
@@ -12006,6 +12011,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89K · Split a sum twice](LocalExchange/resplit.md)** Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band.
 
 **[89L · One exchange link at a time](LocalExchange/walksplit.md)** A uniform random wait up to eight times the row length plus eight in link units exposes energy curvature with a size-independent guarantee. A sublinear wait fails at fixed link strength.
+
+**[89M · Where a wave starts matters](LocalExchange/laterow.md)** The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference.
 
 ## Decide what survives
 
