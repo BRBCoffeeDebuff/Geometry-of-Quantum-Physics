@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90N.** Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width.
+**Current assignment — Note 90O.** Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90M |
+| Criterion | Assessment after 90N |
 |---|---|
-| Proof | [90M](LocalExchange/heatcurve.md) For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
-| Simplicity | One tangent calculation works for any number of slots and arbitrary complex phases. |
-| Measurable distinction | [Design](LocalExchange/heatcurve-protocol.md) and [simulations](LocalExchange/heatcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90N](LocalExchange/resetcuts.md) The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
+| Simplicity | Random cuts of the time line give a second calculation of continuous saturation without choosing a physical bin size. |
+| Measurable distinction | [Design](LocalExchange/resetcuts-protocol.md) and [simulations](LocalExchange/resetcuts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result depends on physical time resolution. A slower layer changes even the order of the probe readings.
+**Current limit.** The exact cutoff between the two bounds is unresolved. Final recovery energy must be counted.
 
 ## Progress
 
@@ -2269,8 +2269,9 @@
 | [90K](LocalExchange/mixhistory.md) | Can random changes of pulse shape protect the test? | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
 | [90L](LocalExchange/hotlayer.md) | Does a passive absorber need a separate timer for every window? | A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
 | [90M](LocalExchange/heatcurve.md) | How low must the heat threshold be for convex silence? | For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
-| [90N](#from-a-wave-to-a-detector-record) | Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width. | Next |
-| [90O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90N](LocalExchange/resetcuts.md) | What can be proved without choosing time bins? | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
+| [90O](#from-a-wave-to-a-detector-record) | Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records. | Next |
+| [90P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8751,7 +8752,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90M.** One tangent calculation works for any number of slots and arbitrary complex phases.
 
-**Next assignment, 90N.** Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width.
+**Decision 1631, 2 January 2027.** [90N](LocalExchange/resetcuts.md) The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. The exact cutoff between the two bounds is unresolved. Final recovery energy must be counted.
+
+**Simplicity check after 90N.** Random cuts of the time line give a second calculation of continuous saturation without choosing a physical bin size.
+
+**Next assignment, 90O.** Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records.
 
 ## Define what light could minimize
 
@@ -12216,6 +12221,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90L · A layer that fills and a thermometer](LocalExchange/hotlayer.md)** A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery.
 
 **[90M · How the heat threshold changes the shape of silence](LocalExchange/heatcurve.md)** For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat.
+
+**[90N · A capacity bound with no time grid](LocalExchange/resetcuts.md)** The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%.
 
 ## Decide what survives
 

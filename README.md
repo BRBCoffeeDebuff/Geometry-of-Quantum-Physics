@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How the heat threshold changes the shape of silence](LocalExchange/heatcurve.md) For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A capacity bound with no time grid](LocalExchange/resetcuts.md) The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What one dark window can hide](LocalExchange/one-dark-window.md) [One fixed receiver](LocalExchange/everytable.md) can imitate the entire count table. [Independent mixing](LocalExchange/mixhistory.md) restores a test if it reaches every mode.
 
@@ -1902,6 +1902,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [90K · Can random changes of pulse shape protect the test?](LocalExchange/mixhistory.md) | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
 | [90L · Does a passive absorber need a separate timer for every window?](LocalExchange/hotlayer.md) | A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
 | [90M · How low must the heat threshold be for convex silence?](LocalExchange/heatcurve.md) | For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
+| [90N · What can be proved without choosing time bins?](LocalExchange/resetcuts.md) | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
