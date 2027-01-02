@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91I.** With bounded relative phase speed and equal illumination, which histories give an error-free label soonest?
+**Current assignment — Note 91J.** For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history?
 
 ## Current assessment
 
@@ -585,14 +585,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91H |
+| Criterion | Assessment after 91I |
 |---|---|
-| Proof | [91H](LocalExchange/earliestcolor.md) With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
-| Simplicity | The polygon predicts the whole earliest decision curve and the mean wait. |
-| Measurable distinction | [Design](LocalExchange/earliestcolor-protocol.md) and [simulations](LocalExchange/earliestcolor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91I](LocalExchange/fastphase.md) If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. |
+| Simplicity | Projection along one middle arrow replaces a trajectory optimization. |
+| Measurable distinction | [Design](LocalExchange/fastphase-protocol.md) and [simulations](LocalExchange/fastphase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The memory requires lossless timed controls. A mode label alone supplies no measured amount of action.
+**Current limit.** A phase reset in darkness removes the delay. The shortest time to certainty can sacrifice earlier answers.
 
 ## Progress
 
@@ -2299,8 +2299,9 @@
 | [91F](LocalExchange/initialstock.md) | Can we measure the starting reserve instead of assuming what is on hand at the mark? | Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
 | [91G](LocalExchange/sparecolor.md) | What must be left after the lower color rings? | One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
 | [91H](LocalExchange/earliestcolor.md) | How soon can a pulse identify its own phase pattern? | With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
-| [91I](#from-a-wave-to-a-detector-record) | With bounded relative phase speed and equal illumination, which histories give an error-free label soonest? | Next |
-| [91J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91I](LocalExchange/fastphase.md) | Which phase history gives the earliest reliable answer? | If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. |
+| [91J](#from-a-wave-to-a-detector-record) | For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history? | Next |
+| [91K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8865,7 +8866,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91H.** The polygon predicts the whole earliest decision curve and the mean wait.
 
-**Next assignment, 91I.** With bounded relative phase speed and equal illumination, which histories give an error-free label soonest?
+**Decision 1652, 2 January 2027.** [91I](LocalExchange/fastphase.md) If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. A phase reset in darkness removes the delay. The shortest time to certainty can sacrifice earlier answers.
+
+**Simplicity check after 91I.** Projection along one middle arrow replaces a trajectory optimization.
+
+**Next assignment, 91J.** For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history?
 
 ## Define what light could minimize
 
@@ -12372,6 +12377,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91G · What the lower color must leave behind](LocalExchange/sparecolor.md)** One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable.
 
 **[91H · How far the phase arrows have walked](LocalExchange/earliestcolor.md)** With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin.
+
+**[91I · When darkness shortens the wait](LocalExchange/fastphase.md)** If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2.
 
 ## Decide what survives
 
