@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can one fixed meter rule out?](what-one-meter-can-rule-out.md)**
+**[New guide · Which connection fed the detector?](which-link-fed-the-pad.md)**
+
+[86A](lastlink.md) separates net supply from final delivery. [86B](loopbudget.md) bounds loop currents. [86C](fastsupply.md) finds a hidden swap at top speed. [86D](weakdirect.md) bounds incomplete arrival with an empty target.
+
+**[Previous guide · What can one fixed meter rule out?](what-one-meter-can-rule-out.md)**
 
 [85W](manymeters.md) bounds the port products, [85X](twogroups.md) groups the array, and [85Y](onefraction.md) and [85Z](memorymeter.md) test one fraction under fresh or history-dependent operation.
 
@@ -561,6 +565,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 86E** · Check whether a time-reversal invariant device with real launch and target can attain the same early arrivals. Seek a sharp alternative or a counterexample.
 
 ## Replay
+
+**2 January 2027 check through 86D.** From the [85Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/599c2294ec69c349deea0045a33a972fb1352ec4) through [86D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e733b625a15d37192ed49df4a1176c745e73143e), an isolated replay reproduced all ten new tables and four figures byte for byte. [Guide](which-link-fed-the-pad.md).
 
 **2 January 2027 check through 85Z.** From the [85V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/65ca17d25f0047798834f80d83e165fb813975dd) through [85Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/50d1a38429fda80c5a7d8ff239ebd639963c2e4a), an isolated replay reproduced ten tables and four figures byte for byte. The one-meter check includes independent enumeration and CDF evaluation of the matched exclusive control. [Guide](what-one-meter-can-rule-out.md).
 
