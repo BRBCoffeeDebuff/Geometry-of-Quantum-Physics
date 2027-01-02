@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85T.** Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift.
+**Current assignment — Note 85U.** Return to the uniform two-component residual and ask whether a bound on its response to motion can replace a bound on the shift density.
 
 ## Current assessment
 
@@ -474,14 +474,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85S |
+| Criterion | Assessment after 85T |
 |---|---|
-| Proof | [85S](LocalExchange/whenturn.md) Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. |
-| Simplicity | A double zero and an ordinary pointer return give the same threshold. The example separates two fitted models by half the trials. |
-| Measurable distinction | [Design](LocalExchange/whenturn-protocol.md) and [simulations](LocalExchange/whenturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85T](LocalExchange/broadshift.md) For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor. |
+| Simplicity | A threshold on one sloping periodic curve gives the sharp answer, including all distant intervals. |
+| Measurable distinction | [Design](LocalExchange/broadshift-protocol.md) and [simulations](LocalExchange/broadshift-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Finite precision allows arbitrarily narrow continuous bands. The coupling must read a static shift with a calibrated zero and scale.
+**Current limit.** Mean and density bounds need independent support. Either one alone allows an arbitrarily small dark rate.
 
 ## Progress
 
@@ -2043,8 +2043,9 @@
 | [85Q](LocalExchange/numberturn.md) | How much linear phase coupling is needed for the optimal early response? | An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely. |
 | [85R](LocalExchange/fixedaxis.md) | Which occupation responses can a fixed dispersive coupling produce in one turn? | With the coupling axis fixed for one turn, a finite integrated squared transverse drive realizes exactly the summable lists of transition probabilities. Their sum cannot exceed 2π times that cost. |
 | [85S](LocalExchange/whenturn.md) | Can any finite set of shorter phase probes establish that the hidden shift is discrete? | Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. |
-| [85T](#from-a-wave-to-a-detector-record) | Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift. | Next |
-| [85U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85T](LocalExchange/broadshift.md) | How dark can a continuous shift look under a density cap and a mean budget? | For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor. |
+| [85U](#from-a-wave-to-a-detector-record) | Return to the uniform two-component residual and ask whether a bound on its response to motion can replace a bound on the shift density. | Next |
+| [85V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8029,7 +8030,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85S.** A double zero and an ordinary pointer return give the same threshold. The example separates two fitted models by half the trials.
 
-**Next assignment, 85T.** Use an independently bounded density and mean to ask for the smallest possible dark rate of a continuous shift.
+**Decision 1507, 2 January 2027.** [85T](LocalExchange/broadshift.md) For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor. Mean and density bounds need independent support. Either one alone allows an arbitrarily small dark rate.
+
+**Simplicity check after 85T.** A threshold on one sloping periodic curve gives the sharp answer, including all distant intervals.
+
+**Next assignment, 85U.** Return to the uniform two-component residual and ask whether a bound on its response to motion can replace a bound on the shift density.
 
 ## Define what light could minimize
 
@@ -11246,6 +11251,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85R · Which switches can one fixed interaction make?](LocalExchange/fixedaxis.md)** With the coupling axis fixed for one turn, a finite integrated squared transverse drive realizes exactly the summable lists of transition probabilities. Their sum cannot exceed 2π times that cost.
 
 **[85S · When can phase reveal an integer ladder?](LocalExchange/whenturn.md)** Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability.
+
+**[85T · How much darkness can a broad shift fake?](LocalExchange/broadshift.md)** For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor.
 
 ## Decide what survives
 
