@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91Z.** Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility?
+**Current assignment — Note 92A.** Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage?
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91Y |
+| Criterion | Assessment after 91Z |
 |---|---|
-| Proof | [91Y](LocalExchange/commonjump.md) A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
-| Simplicity | One size suffices at complete certainty or complete ignorance. Intermediate timing gives a strict penalty. |
-| Measurable distinction | [Design](LocalExchange/commonjump-protocol.md) and [simulations](LocalExchange/commonjump-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91Z](LocalExchange/blanklimit.md) For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
+| Simplicity | Measure one early probability on interleaved blanks to bound performance even when the common jump size is fitted. |
+| Measurable distinction | [Design](LocalExchange/blanklimit-protocol.md) and [simulations](LocalExchange/blanklimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The targets are externally powered load levels. The calculation assumes a silent blank.
+**Current limit.** The result fails for informative early modes. It assumes a single excitation and a calibrated load.
 
 ## Progress
 
@@ -2322,8 +2322,9 @@
 | [91W](LocalExchange/payonce.md) | When does a single payment beat a sequence of corrections? | With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. |
 | [91X](LocalExchange/onememory.md) | Can a binary receiver keep only one optical mode between any number of deadlines? | For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
 | [91Y](LocalExchange/commonjump.md) | Can the best single payment always have the same size? | A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
-| [91Z](#from-a-wave-to-a-detector-record) | Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility? | Next |
-| [92A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91Z](LocalExchange/blanklimit.md) | What if an empty input sometimes starts the payment? | For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
+| [92A](#from-a-wave-to-a-detector-record) | Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage? | Next |
+| [92B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8956,7 +8957,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91Y.** One size suffices at complete certainty or complete ignorance. Intermediate timing gives a strict penalty.
 
-**Next assignment, 91Z.** Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility?
+**Decision 1669, 2 January 2027.** [91Z](LocalExchange/blanklimit.md) For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. The result fails for informative early modes. It assumes a single excitation and a calibrated load.
+
+**Simplicity check after 91Z.** Measure one early probability on interleaved blanks to bound performance even when the common jump size is fitted.
+
+**Next assignment, 92A.** Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage?
 
 ## Define what light could minimize
 
@@ -12497,6 +12502,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91X · How long to listen and what to keep](LocalExchange/onememory.md)** For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load.
 
 **[91Y · One payment need not mean one size](LocalExchange/commonjump.md)** A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625.
+
+**[91Z · How to use a blank that sometimes starts the meter](LocalExchange/blanklimit.md)** For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size.
 
 ## Decide what survives
 
