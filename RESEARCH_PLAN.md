@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83Q.** Look for a short bounded readout of the same resource, or isolate the physical premise that makes indirect certification expensive.
+**Current assignment — Note 83R.** Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements.
 
 ## Current assessment
 
@@ -435,14 +435,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83P |
+| Criterion | Assessment after 83Q |
 |---|---|
-| Proof | [83P](LocalExchange/mixedlimit.md) A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks. |
-| Simplicity | Missing the joint vacuum changes just two energies in the entropy minimum. Direct exchange wins on experimental simplicity when the source is accessible. |
-| Measurable distinction | [Design](LocalExchange/mixedlimit-protocol.md) and [simulations](LocalExchange/mixedlimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83Q](LocalExchange/vacuumtap.md) Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. |
+| Simplicity | The no-click weight on the tap equals an overlap of two vacuum directions. Simultaneous local source readings replace entropy, energy and tail estimates. |
+| Measurable distinction | [Design](LocalExchange/vacuumtap-protocol.md) and [simulations](LocalExchange/vacuumtap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One sufficient calibration costs over five quadrillion preparations and needs independent tail guarantees. This is a stability theorem inside quantum optics.
+**Current limit.** A miscalibrated tap or a hidden phase message can fake success. The design assumes 99% direct sensitivity and standard quantum optics.
 
 ## Progress
 
@@ -1949,8 +1949,9 @@
 | [83N](LocalExchange/sourceprice.md) | Does a minimum input budget force an entangled source behind the dark port? | Exact cancellation with the smaller share to the reference forces the signal entropy to exceed or equal the reference entropy. Equality requires a pure source. A thermal reference and matched minimum energy fix the pair up to number phases. |
 | [83O](LocalExchange/anglecost.md) | Can we turn a small cancellation error into a conditional entropy budget with infinitely many photon levels? | A number-resolved variance estimate bounds changes of conditional entropy linearly in the state angle at finite mean energy, with arbitrary memory. A quiet port bounds this angle directly. |
 | [83P](LocalExchange/mixedlimit.md) | How far from pure could the source be after a finite quiet-port test? | A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks. |
-| [83Q](#from-a-wave-to-a-detector-record) | Look for a short bounded readout of the same resource, or isolate the physical premise that makes indirect certification expensive. | Next |
-| [83R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83Q](LocalExchange/vacuumtap.md) | Can two settings with on/off counters replace the entropy and tail checks? | Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. |
+| [83R](#from-a-wave-to-a-detector-record) | Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements. | Next |
+| [83S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7715,7 +7716,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83P.** Missing the joint vacuum changes just two energies in the entropy minimum. Direct exchange wins on experimental simplicity when the source is accessible.
 
-**Next assignment, 83Q.** Look for a short bounded readout of the same resource, or isolate the physical premise that makes indirect certification expensive.
+**Decision 1452, 2 January 2027.** [83Q](LocalExchange/vacuumtap.md) Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. A miscalibrated tap or a hidden phase message can fake success. The design assumes 99% direct sensitivity and standard quantum optics.
+
+**Simplicity check after 83Q.** The no-click weight on the tap equals an overlap of two vacuum directions. Simultaneous local source readings replace entropy, energy and tail estimates.
+
+**Next assignment, 83R.** Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements.
 
 ## Define what light could minimize
 
@@ -10822,6 +10827,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83O · A finite uncertainty budget for infinitely many levels](LocalExchange/anglecost.md)** A number-resolved variance estimate bounds changes of conditional entropy linearly in the state angle at finite mean energy, with arbitrary memory. A quiet port bounds this angle directly.
 
 **[83P · How mixed could the original source be?](LocalExchange/mixedlimit.md)** A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks.
+
+**[83Q · A weak sample of the bright beam replaces the energy check](LocalExchange/vacuumtap.md)** Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration.
 
 ## Decide what survives
 
