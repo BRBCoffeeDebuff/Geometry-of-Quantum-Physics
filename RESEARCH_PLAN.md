@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89D.** Test whether coherent probes with freely varying coupling axes and the same total phase width can beat the short-wait comparison. Distinguish access to a signed phase from the cosine-only case.
+**Current assignment — Note 89E.** Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width.
 
 ## Current assessment
 
@@ -543,14 +543,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89C |
+| Criterion | Assessment after 89D |
 |---|---|
-| Proof | [89C](LocalExchange/shortangles.md) With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors. |
-| Simplicity | The geometry of the measured averages explains the information needed. The conventional amplitude difference gives the same warning rate in one line. |
-| Measurable distinction | [Design](LocalExchange/shortangles-protocol.md) and [simulations](LocalExchange/shortangles-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89D](LocalExchange/phasewidth.md) A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
+| Simplicity | The phase width summarizes the cost for this contrast. Extra control can still give a rare event that a single optimal bit cannot simulate. |
+| Measurable distinction | [Design](LocalExchange/phasewidth-protocol.md) and [simulations](LocalExchange/phasewidth-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A known ceiling, a common shift distribution, a scale and exact cosine readings are essential to the threshold. This gives no physical origin for action spacing.
+**Current limit.** The sign and distribution of the shift remain input. A bound on one-launch contrast does not imply a sharp trial count.
 
 ## Progress
 
@@ -2200,8 +2200,9 @@
 | [89A](LocalExchange/delaylift.md) | Can a delay and a frequency lift certify an empty channel without an energy gap? | Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation. |
 | [89B](LocalExchange/finitewait.md) | How many waits and how much time does an exact optical vacuum comparison need? | For seven possible positive counts, two waits guarantee at least half sensitivity, four give exactly half, and four different waits give the best uniform rate of four sevenths. A full half-cycle is necessary without a cap. |
 | [89C](LocalExchange/shortangles.md) | Can short waits establish integer spacing if the shift is bounded? | With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors. |
-| [89D](#from-a-wave-to-a-detector-record) | Test whether coherent probes with freely varying coupling axes and the same total phase width can beat the short-wait comparison. Distinguish access to a signed phase from the cosine-only case. | Next |
-| [89E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89D](LocalExchange/phasewidth.md) | Can a more elaborate coherent probe beat a straight phase rotation? | A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
+| [89E](#from-a-wave-to-a-detector-record) | Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width. | Next |
+| [89F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8538,7 +8539,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89C.** The geometry of the measured averages explains the information needed. The conventional amplitude difference gives the same warning rate in one line.
 
-**Next assignment, 89D.** Test whether coherent probes with freely varying coupling axes and the same total phase width can beat the short-wait comparison. Distinguish access to a signed phase from the cosine-only case.
+**Decision 1595, 2 January 2027.** [89D](LocalExchange/phasewidth.md) A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. The sign and distribution of the shift remain input. A bound on one-launch contrast does not imply a sharp trial count.
+
+**Simplicity check after 89D.** The phase width summarizes the cost for this contrast. Extra control can still give a rare event that a single optimal bit cannot simulate.
+
+**Next assignment, 89E.** Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width.
 
 ## Define what light could minimize
 
@@ -11931,6 +11936,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89B · How many waits are enough?](LocalExchange/finitewait.md)** For seven possible positive counts, two waits guarantee at least half sensitivity, four give exactly half, and four different waits give the best uniform rate of four sevenths. A full half-cycle is necessary without a cap.
 
 **[89C · When do short waits establish integer spacing?](LocalExchange/shortangles.md)** With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors.
+
+**[89D · When a straight rotation is optimal](LocalExchange/phasewidth.md)** A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points.
 
 ## Decide what survives
 
