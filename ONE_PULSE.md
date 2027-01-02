@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Why sample the bright beam?](LocalExchange/why-sample-the-bright-beam.md) A single angle selects a physical attenuation. [Two settings](LocalExchange/vacuumtap.md) can bound source mixing. [A binary report](LocalExchange/pairlabel.md) can test whether one apparatus could supply both records.
+
 [How much the source must carry](LocalExchange/how-much-the-source-must-carry.md) [The least expensive source](LocalExchange/sourceprice.md) has to be pure under the specified imbalance. [Finite data](LocalExchange/mixedlimit.md) give a weaker conclusion and expose a large calibration cost.
 
 [What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).

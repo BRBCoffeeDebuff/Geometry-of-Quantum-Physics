@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Could one device give both records?](LocalExchange/pairlabel.md) A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why sample the bright beam?](LocalExchange/why-sample-the-bright-beam.md) A single angle selects a physical attenuation. [Two settings](LocalExchange/vacuumtap.md) can bound source mixing. [A binary report](LocalExchange/pairlabel.md) can test whether one apparatus could supply both records.
+
 [How much the source must carry](LocalExchange/how-much-the-source-must-carry.md) [The least expensive source](LocalExchange/sourceprice.md) has to be pure under the specified imbalance. [Finite data](LocalExchange/mixedlimit.md) give a weaker conclusion and expose a large calibration cost.
 
 [What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).

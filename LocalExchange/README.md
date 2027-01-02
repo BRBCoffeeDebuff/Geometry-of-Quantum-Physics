@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much the source must carry](how-much-the-source-must-carry.md)**
+**[New guide · Why sample the bright beam?](why-sample-the-bright-beam.md)**
+
+[83Q](vacuumtap.md) replaces entropy estimates with local vacuum coincidences and a weak optical sample. [83R](pairlabel.md) uses the same records to test incompatibility with an uncalibrated signal counter.
+
+**[Previous guide · How much the source must carry](how-much-the-source-must-carry.md)**
 
 [83N](sourceprice.md) identifies the minimum-entropy input. [83O](anglecost.md) controls infinite photon ladders by one measured budget. [83P](mixedlimit.md) bounds how much mixing can remain and counts the calibration cost.
 
@@ -501,6 +505,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 83S** · Determine whether the joint-label comparison is optimal for these bounded data. Compare a separable simulation with an arbitrary compatible extension and look for a missing experimental distinction.
 
 ## Replay
+
+**2 January 2027 check through 83R.** From the [83P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8f1d0342aae9c28843d28121cc077de602d50425) through [83R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1cde90f962bbee82428fc0239eeba1a7b4fcf5ef), isolated replays of two new programs regenerated 14 tables and two figures byte for byte. [Guide](why-sample-the-bright-beam.md).
 
 **2 January 2027 check through 83P.** From the [83M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/661900e1320f647deeabd9faad598717a90931af) through [83P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cc99e46679b4fae5ac2bce11a53e46393480e235), isolated replays of three new programs regenerated 17 tables and three figures byte for byte. [Guide](how-much-the-source-must-carry.md).
 
