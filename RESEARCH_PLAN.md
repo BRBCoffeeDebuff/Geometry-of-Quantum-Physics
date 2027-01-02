@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 91Z | What would advance the explanation |
+| Link in the argument | What survived through 92I | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -159,14 +159,17 @@
 | How soon a signal can be identified | [A phase polygon and a strict four-signal obstruction](LocalExchange/when-the-phase-gives-it-away.md) link the clock to distinct records. | Quantify the tolerated overlap in the four-signal result. Determine which actual energy readings provide such labels. |
 | Earliest records and a future boundary | [Four probes](LocalExchange/phaseecho.md) force a finite return excess. [A canceled ending](LocalExchange/what-the-first-half-knows.md) measures early confidence, also fixed by the received part alone. | Bound errors in an irreversible continuous payment before the receiver can identify the input. |
 | When and how much to pay | [One stored mode](LocalExchange/onememory.md) suffices between deadlines for two pure signals. [One jump](LocalExchange/payonce.md) can be optimal with [several possible amounts](LocalExchange/commonjump.md). | Bound contamination of the incident state, including missing modes. Derive the physical record and the load scale independently. |
+| Source, phase and memory | [A private rotation and a weak monitor](LocalExchange/faintmonitor.md) test single occupation. [One extra bit](LocalExchange/singleblock.md) can restore a missing fringe. | Separate the coherence of the pulse from information retained by the receiver. Establish the physical count law. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 91Z.** [A powered meter](LocalExchange/one-payment-many-sizes.md) minimizing cumulative squared error pays at most once under a single-excitation and silent-blank assumption. [A fixed payment size](LocalExchange/commonjump.md) generally costs more even after fitting. [Interleaved blanks](LocalExchange/blanklimit.md) bound that comparison. Retire this error criterion as an explanation of universal spacing. Test the incident excitation assumption directly.
+**Decision after 92I.** [An attenuated monitor and a phase decision](LocalExchange/faintmonitor.md) constrain the probability of a single photon without assuming a brightness cutoff. [The phase information](LocalExchange/singleblock.md) may live in a correlation between the pulse and a classical tag. Keep this as a test of a source under quantum optics. Number, the detector law and the conversion to action still need independent explanations.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 
 [Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
 

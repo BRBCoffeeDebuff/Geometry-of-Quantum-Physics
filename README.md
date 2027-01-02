@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Where the sign information lives](LocalExchange/singleblock.md) The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
+
 [Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
 
 [What the first half of a wave can tell us](LocalExchange/what-the-first-half-knows.md) A least distance calculated on the ending equals an uncertainty already present at the detector. Later changes leave the earlier records intact. [The three-signal test](LocalExchange/twochances.md) also shows why acting at the first opportunity can increase the average wait.
