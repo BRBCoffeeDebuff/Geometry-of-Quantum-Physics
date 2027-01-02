@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Who kept the phase?](who-kept-the-phase.md)**
+**[New guide · Could the detectors agree in advance?](six-stations.md)**
+
+[92J](pathmirror.md) through [92O](threecaps.md) test phase and counting assumptions. [92P](stationurn.md) through [92S](totaldark.md) replace the detector model by sampling from a list and locate the roles of group choice, loss and noise.
+
+**[Previous guide · Who kept the phase?](who-kept-the-phase.md)**
 
 [92A](twocounters.md) through [92I](singleblock.md) test how much of a single-photon premise can be checked by changing the phase after preparation. [92G](uneventurn.md) explains the problem with finite choices and [92H](faintmonitor.md) bounds it using physical attenuation.
 
@@ -717,6 +721,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 92T** · Can independent optical measurements bound leakage of the chosen station group through phase, delay or pulse shape tightly enough for the six-station test? Identify the smallest additional response assumption if waveform distance alone fails.
 
 ## Replay
+
+**2 January 2027 check through 92S.** From the [92I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ad33eb8770e19674dde4fcca11a00b0a4d123b19) through [92S](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e0da47525e70c3057a8f783ba0395f2a5b361248), a separate clean replay of ten programs reproduced all 47 new tables and ten figures byte for byte. [Guide](six-stations.md).
 
 **2 January 2027 check through 92I.** From the [91Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/abd29b0b3b7c963a1851c54e80c220a6fc925570) through [92I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fca7aad6a53c5e4c13fa831d81eab211d736f3e2), a clean replay of the nine new programs reproduced all 36 new tables and nine figures byte for byte. [Guide](who-kept-the-phase.md).
 

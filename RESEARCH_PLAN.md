@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 92I | What would advance the explanation |
+| Link in the argument | What survived through 92S | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -160,14 +160,17 @@
 | Earliest records and a future boundary | [Four probes](LocalExchange/phaseecho.md) force a finite return excess. [A canceled ending](LocalExchange/what-the-first-half-knows.md) measures early confidence, also fixed by the received part alone. | Bound errors in an irreversible continuous payment before the receiver can identify the input. |
 | When and how much to pay | [One stored mode](LocalExchange/onememory.md) suffices between deadlines for two pure signals. [One jump](LocalExchange/payonce.md) can be optimal with [several possible amounts](LocalExchange/commonjump.md). | Bound contamination of the incident state, including missing modes. Derive the physical record and the load scale independently. |
 | Source, phase and memory | [A private rotation and a weak monitor](LocalExchange/faintmonitor.md) test single occupation. [One extra bit](LocalExchange/singleblock.md) can restore a missing fringe. | Separate the coherence of the pulse from information retained by the receiver. Establish the physical count law. |
+| Local waves and shared answers | [Three active stations](LocalExchange/threeslips.md) expose a conflict invisible to pairs. A [fixed noise level](LocalExchange/totaldark.md) has different consequences depending on how the background enters. | Bound disclosure of the active group through phase, pulse shape or timing. Measure actual deposits independently of the binary record. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 92I.** [An attenuated monitor and a phase decision](LocalExchange/faintmonitor.md) constrain the probability of a single photon without assuming a brightness cutoff. [The phase information](LocalExchange/singleblock.md) may live in a correlation between the pulse and a classical tag. Keep this as a test of a source under quantum optics. Number, the detector law and the conversion to action still need independent explanations.
+**Decision after 92S.** [A hidden exchange with a known replacement](LocalExchange/freshplus.md) tests phase in a matched path qubit. [A continuous wave](LocalExchange/capwaves.md) with different calibrated gates can imitate the direct route records. [Six stations](LocalExchange/six-stations.md) expose a limitation of arbitrary shared instructions given repeated local inputs. [Sampling and loss](LocalExchange/activeshare.md) explain when that conflict disappears. Test the repeated-input assumption before proposing a physical experiment.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Could the detectors agree in advance?](LocalExchange/six-stations.md) A source can pass every balanced pair comparison and fail for three out of six stations. The margin is small enough that a timing leak could matter.
 
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 

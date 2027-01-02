@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When accidental marks can restore agreement](LocalExchange/totaldark.md) For finite-support sources a polynomial positivity test decides whether finite Poisson background can restore raw list compatibility. Requiring an independent dark channel on both sides preserves the underlying restriction. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Could the detectors agree in advance?](LocalExchange/six-stations.md) A source can pass every balanced pair comparison and fail for three out of six stations. The margin is small enough that a timing leak could matter.
+
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 
 [Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
