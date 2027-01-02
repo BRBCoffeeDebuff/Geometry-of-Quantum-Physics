@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Two photons and one unknown start](LocalExchange/two-photons-one-start.md) Two synchronized preparations preserve a phase comparison that disappears from each photon alone. One mean frequency constrains the remaining spectral tilt.
+
 [How bright is close?](LocalExchange/how-bright-is-close.md) A squared-intensity average can bound the distance between pulse histories. A single missing tone can erase the test.
 
 [Three tones and one clock](LocalExchange/three-tones-one-clock.md) A common time shift can be tested without counting full turns. A separate three-reading test constrains energy variation, provided the reference is fresh.

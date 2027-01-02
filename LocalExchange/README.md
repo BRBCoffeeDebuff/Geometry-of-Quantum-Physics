@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How bright is close?](how-bright-is-close.md)**
+**[New guide · Two photons and one unknown start](two-photons-one-start.md)**
+
+[89T](pairarrival.md) compares detector labels. [89U](samepulse.md) treats mixed states. [89V](onecentroid.md) replaces calibration of every line strength by a pooled mean.
+
+**[Previous guide · How bright is close?](how-bright-is-close.md)**
 
 [89Q](signedcube.md) tests a signed waveform. [89R](intensityfit.md) uses squared intensity. [89S](brightlimit.md) identifies a sharp limit on the phase information it can supply.
 
@@ -673,6 +677,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89W** · Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference.
 
 ## Replay
+
+**2 January 2027 check through 89V.** From the [89S guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6911db41f9c933c10f6ff0a8ac3e3ca15e141200) through [89V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/298a9066ff3cc885e0e7883a8afca3b425d463a3), an independent replay reproduced all 20 tables and three figures byte for byte. [Guide](two-photons-one-start.md).
 
 **2 January 2027 check through 89S.** From the [89P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/12893605f51384c7c3fa8e6f88f9f44573031d57) through [89S](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a00b62b0bce0d11e0e0c08651daf23b7c75d1d47), a separate replay reproduced all 19 tables and three figures byte for byte. [Guide](how-bright-is-close.md).
 
