@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86J.** Replace exact complete arrival by an imperfect final mean. Determine how fast the halfway inference deteriorates and whether rare large pulses defeat it.
+**Current assignment — Note 86K.** Can a second reading at the halfway stop replace the final measurement and remove the fourth-root loss? Check how much one fixed analyzer can reveal.
 
 ## Current assessment
 
@@ -486,14 +486,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86I |
+| Criterion | Assessment after 86J |
 |---|---|
-| Proof | [86I](LocalExchange/fringecost.md) With a whole-device frequency cap in every number sector, multiple occupations alone give at most 91.86% halfway contrast. With exact fastest complete transfer the contrast bounds the single-occupation share directly. |
-| Simplicity | A two-particle calculation works for any larger occupation. A passive multiple input defeats the inference under optical bandwidth alone. |
-| Measurable distinction | [Design](LocalExchange/fringecost-protocol.md) and [simulations](LocalExchange/fringecost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86J](LocalExchange/almostfull.md) The maximum false contrast from multiple occupations scales as twice the square root of two minus two, times the fourth root of the missing fraction. A square-root error estimate fails. |
+| Simplicity | A three-frequency two-particle counterexample attains the leading coefficient. The two-particle bound remains valid at any occupation. |
+| Measurable distinction | [Design](LocalExchange/almostfull-protocol.md) and [simulations](LocalExchange/almostfull-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This uses the standard bosonic number ladder and a strong rate calibration. It cannot explain the unit itself.
+**Current limit.** The stable bound still requires number conservation and a fully calibrated sector bandwidth. The fourth root is costly to measure.
 
 ## Progress
 
@@ -2071,8 +2071,9 @@
 | [86G](LocalExchange/switchends.md) | Does a high early arrival force a different reading after exchanging source and pad? | The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. |
 | [86H](LocalExchange/earlytrace.md) | How much of the time trace does a single optimal forward reading fix? | At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails. |
 | [86I](LocalExchange/fringecost.md) | Can one interference reading during a fast transfer bound how much input came in single excitations? | With a whole-device frequency cap in every number sector, multiple occupations alone give at most 91.86% halfway contrast. With exact fastest complete transfer the contrast bounds the single-occupation share directly. |
-| [86J](#from-a-wave-to-a-detector-record) | Replace exact complete arrival by an imperfect final mean. Determine how fast the halfway inference deteriorates and whether rare large pulses defeat it. | Next |
-| [86K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86J](LocalExchange/almostfull.md) | How much multiple-occupation interference can a small final loss conceal? | The maximum false contrast from multiple occupations scales as twice the square root of two minus two, times the fourth root of the missing fraction. A square-root error estimate fails. |
+| [86K](#from-a-wave-to-a-detector-record) | Can a second reading at the halfway stop replace the final measurement and remove the fourth-root loss? Check how much one fixed analyzer can reveal. | Next |
+| [86L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8121,7 +8122,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86I.** A two-particle calculation works for any larger occupation. A passive multiple input defeats the inference under optical bandwidth alone.
 
-**Next assignment, 86J.** Replace exact complete arrival by an imperfect final mean. Determine how fast the halfway inference deteriorates and whether rare large pulses defeat it.
+**Decision 1523, 2 January 2027.** [86J](LocalExchange/almostfull.md) The maximum false contrast from multiple occupations scales as twice the square root of two minus two, times the fourth root of the missing fraction. A square-root error estimate fails. The stable bound still requires number conservation and a fully calibrated sector bandwidth. The fourth root is costly to measure.
+
+**Simplicity check after 86J.** A three-frequency two-particle counterexample attains the leading coefficient. The two-particle bound remains valid at any occupation.
+
+**Next assignment, 86K.** Can a second reading at the halfway stop replace the final measurement and remove the fourth-root loss? Check how much one fixed analyzer can reveal.
 
 ## Define what light could minimize
 
@@ -11370,6 +11375,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86H · How far can one arrival predict?](LocalExchange/earlytrace.md)** At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails.
 
 **[86I · What a halfway fringe can say about one excitation](LocalExchange/fringecost.md)** With a whole-device frequency cap in every number sector, multiple occupations alone give at most 91.86% halfway contrast. With exact fastest complete transfer the contrast bounds the single-occupation share directly.
+
+**[86J · A fourth root limits the halfway test](LocalExchange/almostfull.md)** The maximum false contrast from multiple occupations scales as twice the square root of two minus two, times the fourth root of the missing fraction. A square-root error estimate fails.
 
 ## Decide what survives
 
