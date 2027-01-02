@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Three tones and one clock](LocalExchange/three-tones-one-clock.md) A common time shift can be tested without counting full turns. A separate three-reading test constrains energy variation, provided the reference is fresh.
+
 [One step per exchange](LocalExchange/one-step-per-exchange.md) One coupling and a clock can expose energy curvature. A separate proof shows why [the starting position](LocalExchange/laterow.md) changes the guarantee at late times.
 
 [What fixes the slope?](LocalExchange/what-fixes-the-slope.md) Two ways of changing tone settings can test a common energy scale. Even perfectly straight lines leave the size of the action unit open.

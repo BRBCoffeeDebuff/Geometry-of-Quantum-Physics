@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · One step per exchange](one-step-per-exchange.md)**
+**[New guide · Three tones and one clock](three-tones-one-clock.md)**
+
+[89N](joinpair.md) resolves an inverse conversion. [89O](sametone.md) tests the same energy family. [89P](wraptime.md) fits a common displacement to wrapped phases.
+
+**[Previous guide · One step per exchange](one-step-per-exchange.md)**
 
 [89L](walksplit.md) supplies a finite exchange mechanism. [89M](laterow.md) separates ordinary observation windows from the worst late-time errors.
 
@@ -665,6 +669,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89Q** · Ask whether one time-averaged reading of a real boundary waveform can certify this same geometry. Test the need for spectral and detector calibration.
 
 ## Replay
+
+**2 January 2027 check through 89P.** From the [89M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8c0be6a40fb26ef6356c916a46066017b4c45b32) through [89P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e99e3d9a4b36c2ce2b65767319c24af5afc7655e), a separate replay reproduced all 17 tables and three figures byte for byte. [Guide](three-tones-one-clock.md).
 
 **2 January 2027 check through 89M.** From the [89K guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/404af263444328dd665117a4ad5352de6e1b84f8) through [89M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/de552079b138d7268f20b7255cb2daf7944b2335), a separate replay reproduced all 11 tables and two figures byte for byte. [Guide](one-step-per-exchange.md).
 
