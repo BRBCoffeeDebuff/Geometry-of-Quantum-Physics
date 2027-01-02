@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89F | What would advance the explanation |
+| Link in the argument | What survived through 89I | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -144,14 +144,17 @@
 | Evidence for steps | [A dial with a known ceiling](LocalExchange/does-the-dial-see-steps.md) separates exact identification from finite precision. | Derive the physical shift and its conversion to action. Test whether coherent control lowers the measurement cost. |
 | A direct test of spacing | [Coherent cancellation](LocalExchange/a-port-that-stays-dark.md) can test a bounded frequency grid with one output. | Compare parallel paths with mixing during the delay and derive a physical origin for the grid. |
 | Mixing during a wait | [A right triangle](LocalExchange/a-triangle-during-the-wait.md) gives the optimal two-zero response in a driven probe. | Check a third zero. Identify a separate observable sensitive to action per step. |
+| The cost of a frequency shift | [Coherent supplies](LocalExchange/what-paid-for-the-shift.md) can hide fractional sequential changes under exact energy conservation. | Check which physical exchanges force the same energy per angular frequency. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89F.** [Constant mixing](LocalExchange/mixeddial.md) solves the optimum between two dark settings, including a tolerance for imperfect zeros. The comparison budgets phase from the unknown shift. It needs a separate physical drive and leaves the conversion to action open.
+**Decision after 89I.** [Three zeros](LocalExchange/threedark.md) can be optimized simultaneously by a steered probe. [A complete phase scan](LocalExchange/delaywork.md) can miss fractional sequential changes. [An independent stationary supply](LocalExchange/supplygrid.md) closes this loophole under total energy conservation. Examine the common energy scale next.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What paid for the shift?](LocalExchange/what-paid-for-the-shift.md) A full phase scan can hide half steps. Randomizing the starting time or accounting for an independent stationary energy supply restores the connection to sequential measurements.
 
 [A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.
 

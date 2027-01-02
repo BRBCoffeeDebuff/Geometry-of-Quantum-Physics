@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A supply can conceal half steps while conserving energy](LocalExchange/supplygrid.md) A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What paid for the shift?](LocalExchange/what-paid-for-the-shift.md) A full phase scan can hide half steps. Randomizing the starting time or accounting for an independent stationary energy supply restores the connection to sequential measurements.
+
 [A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.
 
 [A port that stays dark](LocalExchange/a-port-that-stays-dark.md) Three paths suffice to test shifts between zero and one. More steps make the necessary sensitivity much harder to achieve.
