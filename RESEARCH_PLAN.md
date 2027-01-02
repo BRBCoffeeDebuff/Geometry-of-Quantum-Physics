@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83M.** Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap.
+**Current assignment — Note 83N.** Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation.
 
 ## Current assessment
 
@@ -429,14 +429,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83L |
+| Criterion | Assessment after 83M |
 |---|---|
-| Proof | [83L](LocalExchange/darkprobe.md) For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. |
-| Simplicity | A projection and the overlap of square roots of probabilities replace a long list of ideal number tests for this comparison. |
-| Measurable distinction | [Design](LocalExchange/darkprobe-protocol.md) and [simulations](LocalExchange/darkprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83M](LocalExchange/quietpurity.md) Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device. |
+| Simplicity | A single input silence rate, a two-copy parity test and a joint return can replace trust in a particular entangled source for this witness. |
+| Measurable distinction | [Design](LocalExchange/quietpurity-protocol.md) and [simulations](LocalExchange/quietpurity-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This uses a trusted two-mode squeezed input and isolated reference. Finite darkness gives a quantitative test of one statistic, not complete tomography.
+**Current limit.** This certifies earlier entanglement only under isolation and calibration. A hidden label defeats it. Full device identification still requires a trusted source.
 
 ## Progress
 
@@ -1939,8 +1939,9 @@
 | [83J](LocalExchange/secondprobe.md) | How close to one certain photon can an exact mean conjugator get? | An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
 | [83K](LocalExchange/ladderlaw.md) | How well can a finite number of ideal probes certify the entire count law? | With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
 | [83L](LocalExchange/darkprobe.md) | Can one dark output certify the entire conjugator or exclude near-certain single photons? | For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. |
-| [83M](#from-a-wave-to-a-detector-record) | Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap. | Next |
-| [83N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83M](LocalExchange/quietpurity.md) | Can a separable source imitate perfect cancellation through an unknown device? | Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device. |
+| [83N](#from-a-wave-to-a-detector-record) | Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation. | Next |
+| [83O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7689,7 +7690,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83L.** A projection and the overlap of square roots of probabilities replace a long list of ideal number tests for this comparison.
 
-**Next assignment, 83M.** Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap.
+**Decision 1448, 2 January 2027.** [83M](LocalExchange/quietpurity.md) Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device. This certifies earlier entanglement only under isolation and calibration. A hidden label defeats it. Full device identification still requires a trusted source.
+
+**Simplicity check after 83M.** A single input silence rate, a two-copy parity test and a joint return can replace trust in a particular entangled source for this witness.
+
+**Next assignment, 83N.** Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation.
 
 ## Define what light could minimize
 
@@ -10788,6 +10793,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83K · How many probes certify a count law?](LocalExchange/ladderlaw.md)** With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response.
 
 **[83L · A quiet port tests an entire response](LocalExchange/darkprobe.md)** For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting.
+
+**[83M · What survives a destructive measurement](LocalExchange/quietpurity.md)** Any separable source with isolated reference and local device must pay a dark-port error for lowering the signal purity. In the ideal example the exact lower bound is 2.394%, while an entangled source can give zero even through a measure-and-prepare device.
 
 ## Decide what survives
 
