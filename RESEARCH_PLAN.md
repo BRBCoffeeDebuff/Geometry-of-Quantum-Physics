@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86Q.** Use attenuated settings to test arbitrary local responses with no hidden monotonicity premise.
+**Current assignment — Note 86R.** Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response.
 
 ## Current assessment
 
@@ -489,14 +489,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86P |
+| Criterion | Assessment after 86Q |
 |---|---|
-| Proof | [86P](LocalExchange/fourcuts.md) The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency. |
-| Simplicity | A strip divided into pieces gives both an exact model and a short test. Every cut is needed for the ideal target. |
-| Measurable distinction | [Design](LocalExchange/fourcuts-protocol.md) and [simulations](LocalExchange/fourcuts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86Q](LocalExchange/nextsplit.md) Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
+| Simplicity | A cumulative set of previously used labels makes the argument independent of response ordering. |
+| Measurable distinction | [Design](LocalExchange/nextsplit-protocol.md) and [simulations](LocalExchange/nextsplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Reversals of a conditional response can defeat the argument even when the aggregate is smooth.
+**Current limit.** A continuous shared phase or a setting leak escapes the test. The result does not explain action quantization.
 
 ## Progress
 
@@ -2081,8 +2081,9 @@
 | [86N](LocalExchange/fewthresholds.md) | How many shared settings do two monotone threshold detectors need to hide a split wave? | A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. |
 | [86O](LocalExchange/ninecuts.md) | Can a finite list of splitters test the shared instruction limit with calibration errors? | Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance. |
 | [86P](LocalExchange/fourcuts.md) | What is the smallest splitter menu that can exclude four shared instructions? | The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency. |
-| [86Q](#from-a-wave-to-a-detector-record) | Use attenuated settings to test arbitrary local responses with no hidden monotonicity premise. | Next |
-| [86R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86Q](LocalExchange/nextsplit.md) | Can a few attenuated settings remove the assumption of an ordered hidden response? | Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
+| [86R](#from-a-wave-to-a-detector-record) | Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response. | Next |
+| [86S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8159,7 +8160,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86P.** A strip divided into pieces gives both an exact model and a short test. Every cut is needed for the ideal target.
 
-**Next assignment, 86Q.** Use attenuated settings to test arbitrary local responses with no hidden monotonicity premise.
+**Decision 1530, 2 January 2027.** [86Q](LocalExchange/nextsplit.md) Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. A continuous shared phase or a setting leak escapes the test. The result does not explain action quantization.
+
+**Simplicity check after 86Q.** A cumulative set of previously used labels makes the argument independent of response ordering.
+
+**Next assignment, 86R.** Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response.
 
 ## Define what light could minimize
 
@@ -11422,6 +11427,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86O · Nine splits and a finite error budget](LocalExchange/ninecuts.md)** Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance.
 
 **[86P · Four cuts in one strip](LocalExchange/fourcuts.md)** The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency.
+
+**[86Q · Three checks for a reversing detector](LocalExchange/nextsplit.md)** Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation.
 
 ## Decide what survives
 
