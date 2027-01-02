@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91H.** How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit?
+**Current assignment — Note 91I.** With bounded relative phase speed and equal illumination, which histories give an error-free label soonest?
 
 ## Current assessment
 
@@ -585,14 +585,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91G |
+| Criterion | Assessment after 91H |
 |---|---|
-| Proof | [91G](LocalExchange/sparecolor.md) One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
-| Simplicity | A threshold on two measured balances replaces prior knowledge of the hidden store. |
-| Measurable distinction | [Design](LocalExchange/sparecolor-protocol.md) and [simulations](LocalExchange/sparecolor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91H](LocalExchange/earliestcolor.md) With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
+| Simplicity | The polygon predicts the whole earliest decision curve and the mean wait. |
+| Measurable distinction | [Design](LocalExchange/earliestcolor-protocol.md) and [simulations](LocalExchange/earliestcolor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The construction supplies the energy law and requires timely access to the color.
+**Current limit.** The memory requires lossless timed controls. A mode label alone supplies no measured amount of action.
 
 ## Progress
 
@@ -2298,8 +2298,9 @@
 | [91E](LocalExchange/binclock.md) | What can a clock with just a few bins hide? | Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. |
 | [91F](LocalExchange/initialstock.md) | Can we measure the starting reserve instead of assuming what is on hand at the mark? | Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
 | [91G](LocalExchange/sparecolor.md) | What must be left after the lower color rings? | One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
-| [91H](#from-a-wave-to-a-detector-record) | How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit? | Next |
-| [91I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91H](LocalExchange/earliestcolor.md) | How soon can a pulse identify its own phase pattern? | With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
+| [91I](#from-a-wave-to-a-detector-record) | With bounded relative phase speed and equal illumination, which histories give an error-free label soonest? | Next |
+| [91J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8860,7 +8861,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91G.** A threshold on two measured balances replaces prior knowledge of the hidden store.
 
-**Next assignment, 91H.** How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit?
+**Decision 1651, 2 January 2027.** [91H](LocalExchange/earliestcolor.md) With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. The memory requires lossless timed controls. A mode label alone supplies no measured amount of action.
+
+**Simplicity check after 91H.** The polygon predicts the whole earliest decision curve and the mean wait.
+
+**Next assignment, 91I.** With bounded relative phase speed and equal illumination, which histories give an error-free label soonest?
 
 ## Define what light could minimize
 
@@ -12365,6 +12370,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91F · A triangle measures the unavoidable wait](LocalExchange/initialstock.md)** Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction.
 
 **[91G · What the lower color must leave behind](LocalExchange/sparecolor.md)** One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable.
+
+**[91H · How far the phase arrows have walked](LocalExchange/earliestcolor.md)** With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin.
 
 ## Decide what survives
 
