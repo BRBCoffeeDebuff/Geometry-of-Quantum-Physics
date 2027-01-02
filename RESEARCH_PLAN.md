@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89Y.** Determine whether a total histogram plus overlapping coherent tests can give stable full-run bounds for an arbitrary number of lines. Check the limits of measuring only frequency probabilities.
+**Current assignment — Note 89Z.** Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion.
 
 ## Current assessment
 
@@ -567,14 +567,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89X |
+| Criterion | Assessment after 89Y |
 |---|---|
-| Proof | [89X](LocalExchange/oneomitted.md) For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability. |
-| Simplicity | Keeping the whole frequency total avoids the instability. An independent symmetry test still matters. |
-| Measurable distinction | [Design](LocalExchange/oneomitted-protocol.md) and [simulations](LocalExchange/oneomitted-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89Y](LocalExchange/overlapclock.md) A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
+| Simplicity | A one-coordinate transport calculation controls every consecutive band without assuming independent photons. |
+| Measurable distinction | [Design](LocalExchange/overlapclock-protocol.md) and [simulations](LocalExchange/overlapclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof uses binary frequency labels. Noisy full-state inference for more lines needs a different argument.
+**Current limit.** The binary constant fails on three lines. A missing frequency can defeat every pair test.
 
 ## Progress
 
@@ -2245,8 +2245,9 @@
 | [89V](LocalExchange/onecentroid.md) | Can one measured spectral mean replace every line-strength calibration? | In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. |
 | [89W](LocalExchange/randompair.md) | Can a random pair from correlated emissions still look like a shared-clock pulse? | After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test. |
 | [89X](LocalExchange/oneomitted.md) | How much can small errors on every smaller sample hide, even with the correct total parity? | For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability. |
-| [89Y](#from-a-wave-to-a-detector-record) | Determine whether a total histogram plus overlapping coherent tests can give stable full-run bounds for an arbitrary number of lines. Check the limits of measuring only frequency probabilities. | Next |
-| [89Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89Y](LocalExchange/overlapclock.md) | Do overlapping checks and a complete frequency total control a whole run on many lines? | A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
+| [89Z](#from-a-wave-to-a-detector-record) | Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion. | Next |
+| [90A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8667,7 +8668,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89X.** Keeping the whole frequency total avoids the instability. An independent symmetry test still matters.
 
-**Next assignment, 89Y.** Determine whether a total histogram plus overlapping coherent tests can give stable full-run bounds for an arbitrary number of lines. Check the limits of measuring only frequency probabilities.
+**Decision 1616, 2 January 2027.** [89Y](LocalExchange/overlapclock.md) A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. The binary constant fails on three lines. A missing frequency can defeat every pair test.
+
+**Simplicity check after 89Y.** A one-coordinate transport calculation controls every consecutive band without assuming independent photons.
+
+**Next assignment, 89Z.** Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion.
 
 ## Define what light could minimize
 
@@ -12102,6 +12107,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89W · A hidden constraint on an entire run](LocalExchange/randompair.md)** After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test.
 
 **[89X · What one omitted frequency can hide](LocalExchange/oneomitted.md)** For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability.
+
+**[89Y · How a pair check can constrain an entire run](LocalExchange/overlapclock.md)** A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error.
 
 ## Decide what survives
 
