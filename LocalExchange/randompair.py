@@ -173,6 +173,52 @@ for n in (5000,50000,500000):
     v = np.sum(abs(t-c/n))/2
     budget.append(dict(N_trials=n,counts=" ".join(map(str,c)),observed_TV=v,TV_radius=radius,
                   bias=.0005,rejection_upper=eps,trace_upper=v+radius+.0005+np.sqrt(eps)))
+classes = []
+for d,n in ((2,5),(3,4),(4,3),(5,8),(8,11)):
+    # Map total probabilities to the reduced sum distribution by
+    # counting all completions of each prefix sum.
+    full,less = counts(d,n),counts(d,n-1)
+    k = np.arange(len(full))
+    M = np.zeros((len(less),len(full)))
+    for s in range(len(less)):
+        M[s,s:s+d] = less[s]/(d*full[s:s+d])
+    rank = np.linalg.matrix_rank(M,tol=1e-12)
+    assert len(full)-rank==d-1
+    vertices = np.array([d*full*(k%d==j) for j in range(d)])
+    assert np.linalg.norm(M@vertices.T-less[:,None])<tol
+    assert np.max(abs(abs(vertices-full).sum(axis=1)/2-(1-1/d)))<tol
+    mix = rng.dirichlet(np.ones(d))
+    example = mix@vertices
+    back = np.bincount(k%d,weights=example)
+    assert np.max(abs(back-mix))<tol
+    # Exact connectivity by unit transfers, independently of rank calculation.
+    sites = list(product(range(d),repeat=n)) if d**n<=1000 else []
+    components = ""
+    if sites:
+        left = set(sites)
+        components = 0
+        while left:
+            w = left.pop()
+            s = sum(w)
+            stack = [w]
+            components += 1
+            while stack:
+                w = stack.pop()
+                assert sum(w)==s
+                for i in range(n):
+                    for j in range(n):
+                        if i!=j and w[i]>0 and w[j]<d-1:
+                            v = list(w)
+                            v[i] -= 1
+                            v[j] += 1
+                            a = tuple(v)
+                            if a in left:
+                                left.remove(a)
+                                stack.append(a)
+        assert components==len(full)
+    classes.append(dict(d=d,N=n,sums=len(full),components=components,rank=rank,
+                free_dimension=len(full)-rank,max_trace=1-1/d,recovery_error=max(abs(back-mix))))
+save(name+"-classes",classes)
 for tag,rows in (("data",data),("marginals",marginal),("prefix",prefixes),
                  ("trials",checks),("size",scales),("budget",budget)):
     save(name+"-"+tag,rows)

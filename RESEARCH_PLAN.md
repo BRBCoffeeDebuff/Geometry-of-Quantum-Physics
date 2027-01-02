@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89W.** Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference.
+**Current assignment — Note 89X.** Does the modular classification survive small measurement errors? Compare the best possible stability with a direct measurement of the total remainder.
 
 ## Current assessment
 
@@ -567,14 +567,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89V |
+| Criterion | Assessment after 89W |
 |---|---|
-| Proof | [89V](LocalExchange/onecentroid.md) In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. |
-| Simplicity | Uniformly redistributing a frequency sum links the mean to the whole spectrum. The leading squared-mean coefficient one quarter is necessary. |
-| Measurable distinction | [Design](LocalExchange/onecentroid-protocol.md) and [simulations](LocalExchange/onecentroid-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89W](LocalExchange/randompair.md) After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test. |
+| Simplicity | One sliding sum classifies the full ambiguity. A histogram and the rejected fraction bound every clock-invariant pair event without a product-source assumption. |
+| Measurable distinction | [Design](LocalExchange/randompair-protocol.md) and [simulations](LocalExchange/randompair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The joint detector still needs all its modes. Correlated pairs defeat both tests, and the illustrative precision budget requires 120 million trials.
+**Current limit.** The classification needs exact large reductions. A two-number alternative for pairs is dimension independent but loose for modest block sizes.
 
 ## Progress
 
@@ -2243,8 +2243,9 @@
 | [89T](LocalExchange/pairarrival.md) | What can two one-photon arrivals tell us without a launch clock? | Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights. |
 | [89U](LocalExchange/samepulse.md) | Does passing the sum projection force two independent mixed photons close to a common pulse? | For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. |
 | [89V](LocalExchange/onecentroid.md) | Can one measured spectral mean replace every line-strength calibration? | In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. |
-| [89W](#from-a-wave-to-a-detector-record) | Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference. | Next |
-| [89X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89W](LocalExchange/randompair.md) | Can a random pair from correlated emissions still look like a shared-clock pulse? | After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test. |
+| [89X](#from-a-wave-to-a-detector-record) | Does the modular classification survive small measurement errors? Compare the best possible stability with a direct measurement of the total remainder. | Next |
+| [89Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8657,7 +8658,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89V.** Uniformly redistributing a frequency sum links the mean to the whole spectrum. The leading squared-mean coefficient one quarter is necessary.
 
-**Next assignment, 89W.** Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference.
+**Decision 1614, 2 January 2027.** [89W](LocalExchange/randompair.md) After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test. The classification needs exact large reductions. A two-number alternative for pairs is dimension independent but loose for modest block sizes.
+
+**Simplicity check after 89W.** One sliding sum classifies the full ambiguity. A histogram and the rejected fraction bound every clock-invariant pair event without a product-source assumption.
+
+**Next assignment, 89X.** Does the modular classification survive small measurement errors? Compare the best possible stability with a direct measurement of the total remainder.
 
 ## Define what light could minimize
 
@@ -12088,6 +12093,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89U · Do the sources send the same pulse?](LocalExchange/samepulse.md)** For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs.
 
 **[89V · One mean frequency instead of every line strength](LocalExchange/onecentroid.md)** In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed.
+
+**[89W · A hidden constraint on an entire run](LocalExchange/randompair.md)** After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test.
 
 ## Decide what survives
 
