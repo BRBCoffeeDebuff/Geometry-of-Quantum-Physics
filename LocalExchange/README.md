@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What the whole run keeps](what-the-whole-run-keeps.md)**
+**[New guide · When dimmer light gives more double clicks](when-dimmer-gives-more.md)**
+
+[89Z](cappedpairs.md) sharpens the pair comparison. [90A](pairdrain.md) and [90B](shiftflags.md) compare receivers. [90C](quarterflags.md), [90D](taggedcontrol.md) and [90E](dimroute.md) challenge the conversion of classical energy into a record.
+
+**[Previous guide · What the whole run keeps](what-the-whole-run-keeps.md)**
 
 [89W](randompair.md) identifies a correlation invisible to every proper subset. [89X](oneomitted.md) quantifies how one lost count hides errors. [89Y](overlapclock.md) uses the whole total and a pair interference test to bound invariant probabilities.
 
@@ -681,6 +685,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 90F** · Can a common physical mode filter or a weaker, testable condition on pulse shapes close the time-bin counterexample? Seek a finite-error guarantee without assuming a discontinuous threshold is smooth.
 
 ## Replay
+
+**2 January 2027 check through 90E.** From the [89Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/672534fed5ab9c71af16307b508e25104eb29ff6) through [90E](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5663a3e4e8e3bb09c17dd9f947bb23818f4e94b4), a separate replay reproduced all 47 tables and six figures byte for byte. [Guide](when-dimmer-gives-more.md).
 
 **2 January 2027 check through 89Y.** From the [89V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c04e61909058d3cd4a817857f5a6851e377968c) through [89Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/98d44c3a39f63765d13532f13d2e30c00395921a), a separate replay reproduced all 18 tables and three figures byte for byte. [Guide](what-the-whole-run-keeps.md).
 
@@ -8829,7 +8835,7 @@ Next step at this checkpoint — Can a frequency shift, a balanced beam splitter
 
 ### [90B · Which coincidences expose a hidden phase error?](shiftflags.md)
 
-Can two detected frequencies flag a failure without a nonlinear receiver? A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator.
+Can two detected frequencies flag a failure without a nonlinear receiver? A balanced mixer and random frequency shifts flag every departure from the coherent directions with optimal worst-case sensitivity asymptotic to $3/(4\log d)$ for $d$ frequencies.
 
 The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record. The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
 

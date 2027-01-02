@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89Y | What would advance the explanation |
+| Link in the argument | What survived through 90E | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -151,14 +151,17 @@
 | A boundary pulse and a timing reference | [One nonlinear reading](LocalExchange/how-bright-is-close.md) can tightly bound the distance from an aligned pulse up to two phase freedoms. | Which one-photon preparations and references can test the same geometry? |
 | Photon preparations and a common origin | [Two photons](LocalExchange/two-photons-one-start.md) can preserve a phase comparison lost from the single-photon state. | Can repeated emissions distinguish unknown clock drift from other source correlations? |
 | Global correlations | [What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) identifies the missing frequency remainder and bounds errors using pairs and totals. | How much precision must the pair instrument gain as the photon number increases? |
+| Interference and a counter record | [Four phase choices and a dim route](LocalExchange/when-dimmer-gives-more.md) test classical fields even with correlated threshold memory. | Bound the influence of unresolved time bins without assuming a smooth counter response. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89Y.** [Every smaller sample](LocalExchange/randompair.md) can agree while a global count distinguishes preparations. [Small errors](LocalExchange/oneomitted.md) can conceal much more. Keep the full frequency total and use [a random pair interference check](LocalExchange/overlapclock.md) on a complete band to bound every event probability accessible without a launch clock.
+**Decision after 90E.** The [sharp pair guarantee](LocalExchange/cappedpairs.md) and [translated coincidence test](LocalExchange/shiftflags.md) bound preparation errors. [Coordinated thresholds](LocalExchange/quarterflags.md) defeat the first two-power test. The [dim direct route](LocalExchange/dimroute.md) restores a comparison under a gated-energy law, with a concrete failure for [two time bins](LocalExchange/dimroute-bins.csv).
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When dimmer light gives more double clicks](LocalExchange/when-dimmer-gives-more.md) [Four phase choices](LocalExchange/dimroute.md) put a limit on classical double clicks. [A counter with two time bins](LocalExchange/dimroute-bins.csv) exposes a boundary of the argument.
 
 [What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) [Any six of seven photons](LocalExchange/randompair.md) can give identical predictions while all seven distinguish the sources with success probability 5/6. [A total and a pair test](LocalExchange/overlapclock.md) control the error even with correlated photons.
 
@@ -2251,7 +2254,7 @@
 | [89Y](LocalExchange/overlapclock.md) | Do overlapping checks and a complete frequency total control a whole run on many lines? | A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
 | [89Z](LocalExchange/cappedpairs.md) | Does the upper frequency limit weaken a random pair test? | For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
 | [90A](LocalExchange/pairdrain.md) | Can one receiver test all frequency sums? | A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
-| [90B](LocalExchange/shiftflags.md) | Can two detected frequencies flag a failure without a nonlinear receiver? | A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
+| [90B](LocalExchange/shiftflags.md) | Can two detected frequencies flag a failure without a nonlinear receiver? | A balanced mixer and random frequency shifts flag every departure from the coherent directions with optimal worst-case sensitivity asymptotic to $3/(4\log d)$ for $d$ frequencies. |
 | [90C](LocalExchange/quarterflags.md) | Can classical phase fluctuations and two counters reproduce the records? | Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
 | [90D](LocalExchange/taggedcontrol.md) | Can a dimmer comparison expose even coordinated counter thresholds? | Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation. |
 | [90E](LocalExchange/dimroute.md) | Can the two paths supply the comparison without a polarization label? | The two-path coherence ball gives a sharp 42.68% transmission ceiling for the four-angle comparison. The proposed 40% direct gate works without changing polarization. |
@@ -8689,7 +8692,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90A.** The open receiver removes separate timing choices by adding an absorbing channel.
 
-**Decision 1619, 2 January 2027.** [90B](LocalExchange/shiftflags.md) A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
+**Decision 1619, 2 January 2027.** [90B](LocalExchange/shiftflags.md) A balanced mixer and random frequency shifts flag every departure from the coherent directions with optimal worst-case sensitivity asymptotic to $3/(4\log d)$ for $d$ frequencies. The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
 
 **Simplicity check after 90B.** The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record.
 
@@ -12147,7 +12150,7 @@ Recover ray optics, classical field transport and detector behavior in their app
 
 **[90A · One receiver for many frequency sums](LocalExchange/pairdrain.md)** A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens.
 
-**[90B · Which coincidences expose a hidden phase error?](LocalExchange/shiftflags.md)** A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator.
+**[90B · Which coincidences expose a hidden phase error?](LocalExchange/shiftflags.md)** A balanced mixer and random frequency shifts flag every departure from the coherent directions with optimal worst-case sensitivity asymptotic to $3/(4\log d)$ for $d$ frequencies.
 
 **[90C · A quarter turn and two counters](LocalExchange/quarterflags.md)** Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly.
 

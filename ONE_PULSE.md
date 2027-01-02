@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When dimmer light gives more double clicks](LocalExchange/when-dimmer-gives-more.md) [Four phase choices](LocalExchange/dimroute.md) put a limit on classical double clicks. [A counter with two time bins](LocalExchange/dimroute-bins.csv) exposes a boundary of the argument.
+
 [What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) [Any six of seven photons](LocalExchange/randompair.md) can give identical predictions while all seven distinguish the sources with success probability 5/6. [A total and a pair test](LocalExchange/overlapclock.md) control the error even with correlated photons.
 
 [Two photons and one unknown start](LocalExchange/two-photons-one-start.md) Two synchronized preparations preserve a phase comparison that disappears from each photon alone. One mean frequency constrains the remaining spectral tilt.
