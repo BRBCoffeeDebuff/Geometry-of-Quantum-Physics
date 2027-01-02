@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89K.** Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families.
+**Current assignment — Note 89L.** Determine whether a single, local, energy-audited interaction can replace the programmed random split and retain a useful bound as the band grows.
 
 ## Current assessment
 
@@ -552,14 +552,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89J |
+| Criterion | Assessment after 89K |
 |---|---|
-| Proof | [89J](LocalExchange/twoshifts.md) Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. |
-| Simplicity | Following one rotation replaces an unknown curve by a shortest path bound and explains why the choice of frequencies matters. |
-| Measurable distinction | [Design](LocalExchange/twoshifts-protocol.md) and [simulations](LocalExchange/twoshifts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89K](LocalExchange/resplit.md) Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. |
+| Simplicity | A single residual comparison replaces two arbitrary energy curves by two offsets and a shared slope in the zero-error case. |
+| Measurable distinction | [Design](LocalExchange/resplit-protocol.md) and [simulations](LocalExchange/resplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A smooth unordered curve can hide a 20% deviation. The action scale, energy offset and preparation remain inputs.
+**Current limit.** A swap alone misses any common bend. The test needs access to redistributions and leaves the action scale and individual records open.
 
 ## Progress
 
@@ -2216,8 +2216,9 @@
 | [89H](LocalExchange/delaywork.md) | Does a whole-step phase scan certify whole energy changes? | A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
 | [89I](LocalExchange/supplygrid.md) | How much can a finite energy supply hide in a whole-step phase scan? | A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. |
 | [89J](LocalExchange/twoshifts.md) | Can two physical shifts calibrate energy without assuming a linear ruler? | Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. |
-| [89K](#from-a-wave-to-a-detector-record) | Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families. | Next |
-| [89L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89K](LocalExchange/resplit.md) | Can a random split test a common energy scale without ordered energies? | Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. |
+| [89L](#from-a-wave-to-a-detector-record) | Determine whether a single, local, energy-audited interaction can replace the programmed random split and retain a useful bound as the band grows. | Next |
+| [89M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8582,7 +8583,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89J.** Following one rotation replaces an unknown curve by a shortest path bound and explains why the choice of frequencies matters.
 
-**Next assignment, 89K.** Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families.
+**Decision 1602, 2 January 2027.** [89K](LocalExchange/resplit.md) Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. A swap alone misses any common bend. The test needs access to redistributions and leaves the action scale and individual records open.
+
+**Simplicity check after 89K.** A single residual comparison replaces two arbitrary energy curves by two offsets and a shared slope in the zero-error case.
+
+**Next assignment, 89L.** Determine whether a single, local, energy-audited interaction can replace the programmed random split and retain a useful bound as the band grows.
 
 ## Define what light could minimize
 
@@ -11989,6 +11994,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89I · A supply can conceal half steps while conserving energy](LocalExchange/supplygrid.md)** A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations.
 
 **[89J · Two shifts and a ruler](LocalExchange/twoshifts.md)** Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%.
+
+**[89K · Split a sum twice](LocalExchange/resplit.md)** Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band.
 
 ## Decide what survives
 
