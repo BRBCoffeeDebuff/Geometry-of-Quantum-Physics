@@ -23,3 +23,12 @@ site:arxiv.org shortest tight frame curve optimal temporal phase coding zero cor
 Hadamard orthogonal modulation fast phase transitions constant envelope phase shaping orthogonality Walsh functions continuous phase trajectory slew-rate phase only shaping Hadamard optical code
 orthogonal waveforms chirp Lipschitz bounded phase functions minimum time constant envelope Walsh phase transitions finitely supported unit amplitude MIMO radar phase ramps
 ~~~
+
+## Exploratory follow-up after seeing the mesh
+
+The optimized reference in the numerical test concentrated near three interior points below duration 1.65 and the discrete optimum was close to .25 at 1.65. Examine only the four-label .60 case at that duration. Try to prove an exact exposure bound using three reference points, then test whether its equality conditions are compatible with four independent phase programs. This follow-up was chosen after inspecting numerical results. No additional statistical decision. The [minimax literature on sums of translates, §4 and following results](https://doi.org/10.1112/tlm3.12010) treats, among other cases, strictly concave kernels on a torus. The clipped cosine squared here has a flat tail and the unknown illumination has a density ceiling. Only indexed text of the follow-up paper was used. Additional queries were
+
+~~~text
+optimal polarization positive definite compactly supported raised cosine kernel interval capacitated measure max min potential Chebyshev quadrature translated kernel maximin
+linear programming kernel polarization interval concave convex translates optimal equioscillation Fejer Farkas level sets minima peaks upper constraint measure
+~~~
