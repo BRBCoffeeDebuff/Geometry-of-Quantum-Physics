@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89F.** Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width.
+**Current assignment — Note 89G.** Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale.
 
 ## Current assessment
 
@@ -546,14 +546,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89E |
+| Criterion | Assessment after 89F |
 |---|---|
-| Proof | [89E](LocalExchange/darkdial.md) At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
-| Simplicity | One fixed port replaces separate rate estimates. Its sensitivity is governed by a classical approximation error and can be extremely small. |
-| Measurable distinction | [Design](LocalExchange/darkdial-protocol.md) and [simulations](LocalExchange/darkdial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89F](LocalExchange/mixeddial.md) A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
+| Simplicity | A right triangle of two generator components replaces an optimization over time-dependent controls. The same triangle follows from standard spin evolution. |
+| Measurable distinction | [Design](LocalExchange/mixeddial-protocol.md) and [simulations](LocalExchange/mixeddial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof uses a calibrated upper bound and a single parallel exposure. The even-ceiling optimum and the value of interleaved control are open.
+**Current limit.** The charged resource is relative phase from the unknown shift. The independent drive, known frequency scale, calibrated endpoints and recorded outcome remain physical inputs.
 
 ## Progress
 
@@ -2205,8 +2205,9 @@
 | [89C](LocalExchange/shortangles.md) | Can short waits establish integer spacing if the shift is bounded? | With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors. |
 | [89D](LocalExchange/phasewidth.md) | Can a more elaborate coherent probe beat a straight phase rotation? | A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
 | [89E](LocalExchange/darkdial.md) | How well can a fixed interferometer reject every whole step? | At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
-| [89F](#from-a-wave-to-a-detector-record) | Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width. | Next |
-| [89G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89F](LocalExchange/mixeddial.md) | Can mixing during a wait improve the best dark output? | A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
+| [89G](#from-a-wave-to-a-detector-record) | Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale. | Next |
+| [89H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8551,7 +8552,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89E.** One fixed port replaces separate rate estimates. Its sensitivity is governed by a classical approximation error and can be extremely small.
 
-**Next assignment, 89F.** Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width.
+**Decision 1597, 2 January 2027.** [89F](LocalExchange/mixeddial.md) A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. The charged resource is relative phase from the unknown shift. The independent drive, known frequency scale, calibrated endpoints and recorded outcome remain physical inputs.
+
+**Simplicity check after 89F.** A right triangle of two generator components replaces an optimization over time-dependent controls. The same triangle follows from standard spin evolution.
+
+**Next assignment, 89G.** Add a third calibrated integer zero and check which features of the optimal two-state construction survive. Reassess the link between a measured phase grid and a universal action scale.
 
 ## Define what light could minimize
 
@@ -11948,6 +11953,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89D · When a straight rotation is optimal](LocalExchange/phasewidth.md)** A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points.
 
 **[89E · One port dark at every whole step](LocalExchange/darkdial.md)** At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response.
+
+**[89F · A constant coupling attains the best response between two zeros](LocalExchange/mixeddial.md)** A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%.
 
 ## Decide what survives
 
