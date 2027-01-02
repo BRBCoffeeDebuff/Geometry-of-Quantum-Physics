@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85F.** Replace the randomly selected contact with a coherent spatial input and test whether the same visibility limit applies.
+**Current assignment — Note 85G.** Test if phase-sensitive local measurements can retain the signal without physically recombining its paths.
 
 ## Current assessment
 
@@ -465,14 +465,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85E |
+| Criterion | Assessment after 85F |
 |---|---|
-| Proof | [85E](LocalExchange/forgottenwork.md) For bounded local spin pulses the entropy gained on forgetting the contact address approaches the mean work in thermal units. This proves the lattice version of the prior frame-averaging prediction under the stated assumptions. |
-| Simplicity | A short imaginary-time estimate controls rare energy changes without a global energy cutoff. |
-| Measurable distinction | [Design](LocalExchange/forgottenwork-protocol.md) and [simulations](LocalExchange/forgottenwork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85F](LocalExchange/warmfront.md) At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. |
+| Simplicity | The known thermal illumination channel reduces the problem to a weighted sum of independent geometric counts. |
+| Measurable distinction | [Design](LocalExchange/warmfront-protocol.md) and [simulations](LocalExchange/warmfront-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Rare array-wide flips have the same mean work and vanishing contrast but a different entropy limit. Forgetting an address is still an operation we supplied.
+**Current limit.** A one-photon state and a number readout are inputs. An intensity pattern does not fix coherence.
 
 ## Progress
 
@@ -2020,8 +2020,9 @@
 | [85C](LocalExchange/oneflip.md) | Can a warm detector notice a single local change anywhere on a large surface? | For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. |
 | [85D](LocalExchange/warmkick.md) | Does a quantum equilibrium array keep visible evidence of a single unknown local pulse? | At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed. |
 | [85E](LocalExchange/forgottenwork.md) | When all alarms lose contrast, where did the energy of the kick go? | For bounded local spin pulses the entropy gained on forgetting the contact address approaches the mean work in thermal units. This proves the lattice version of the prior frame-averaging prediction under the stated assumptions. |
-| [85F](#from-a-wave-to-a-detector-record) | Replace the randomly selected contact with a coherent spatial input and test whether the same visibility limit applies. | Next |
-| [85G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85F](LocalExchange/warmfront.md) | Does a spatially coherent photon escape the unknown address limit? | At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. |
+| [85G](#from-a-wave-to-a-detector-record) | Test if phase-sensitive local measurements can retain the signal without physically recombining its paths. | Next |
+| [85H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7950,7 +7951,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85E.** A short imaginary-time estimate controls rare energy changes without a global energy cutoff.
 
-**Next assignment, 85F.** Replace the randomly selected contact with a coherent spatial input and test whether the same visibility limit applies.
+**Decision 1493, 2 January 2027.** [85F](LocalExchange/warmfront.md) At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. A one-photon state and a number readout are inputs. An intensity pattern does not fix coherence.
+
+**Simplicity check after 85F.** The known thermal illumination channel reduces the problem to a weighted sum of independent geometric counts.
+
+**Next assignment, 85G.** Test if phase-sensitive local measurements can retain the signal without physically recombining its paths.
 
 ## Define what light could minimize
 
@@ -11139,6 +11144,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85D · Losing the address on a quantum lattice](LocalExchange/warmkick.md)** At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed.
 
 **[85E · Where the work went](LocalExchange/forgottenwork.md)** For bounded local spin pulses the entropy gained on forgetting the contact address approaches the mean work in thermal units. This proves the lattice version of the prior frame-averaging prediction under the stated assumptions.
+
+**[85F · One photon spread over a warm detector](LocalExchange/warmfront.md)** At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts.
 
 ## Decide what survives
 
