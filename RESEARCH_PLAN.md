@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88U.** Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables.
+**Current assignment — Note 88V.** Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible.
 
 ## Current assessment
 
@@ -531,14 +531,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88T |
+| Criterion | Assessment after 88U |
 |---|---|
-| Proof | [88T](LocalExchange/threerays.md) Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
-| Simplicity | A single phase matches the Fourier intensities of any real split to those of an equal split. The remaining probability argument is addition. |
-| Measurable distinction | [Design](LocalExchange/threerays-protocol.md) and [simulations](LocalExchange/threerays-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88U](LocalExchange/spliterrors.md) For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. |
+| Simplicity | The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions. |
+| Measurable distinction | [Design](LocalExchange/spliterrors-protocol.md) and [simulations](LocalExchange/spliterrors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The symmetry of each tagged response is a physical premise. A phase-sensitive table obeys both no-signalling marginals and evades the conclusion.
+**Current limit.** This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
 
 ## Progress
 
@@ -2179,8 +2179,9 @@
 | [88R](LocalExchange/tworecords.md) | Can two records expose a shared threshold without observing it? | Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
 | [88S](LocalExchange/masksteer.md) | Can remote consistency determine the threshold law and its independence from a local record? | Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
 | [88T](LocalExchange/threerays.md) | Can two distant bases fix the whole probability law on just three paths? | Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
-| [88U](#from-a-wave-to-a-detector-record) | Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables. | Next |
-| [88V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. |
+| [88V](#from-a-wave-to-a-detector-record) | Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible. | Next |
+| [88W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8481,7 +8482,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88T.** A single phase matches the Fourier intensities of any real split to those of an equal split. The remaining probability argument is addition.
 
-**Next assignment, 88U.** Derive finite-error guarantees for the three-path phase construction and test them against exact extremal tables.
+**Decision 1586, 2 January 2027.** [88U](LocalExchange/spliterrors.md) For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
+
+**Simplicity check after 88U.** The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions.
+
+**Next assignment, 88V.** Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible.
 
 ## Define what light could minimize
 
@@ -11856,6 +11861,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88S · What the distant choice cannot reveal](LocalExchange/masksteer.md)** Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal.
 
 **[88T · One phase angle fixes a three-path probability law](LocalExchange/threerays.md)** Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling.
+
+**[88U · A sharp finite probability test](LocalExchange/spliterrors.md)** For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice.
 
 ## Decide what survives
 
