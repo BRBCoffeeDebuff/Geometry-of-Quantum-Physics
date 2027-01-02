@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84C.** Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time.
+**Current assignment — Note 84D.** Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive.
 
 ## Current assessment
 
@@ -444,14 +444,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84B |
+| Criterion | Assessment after 84C |
 |---|---|
-| Proof | [84B](LocalExchange/shutterpair.md) Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. |
-| Simplicity | Only threshold clicks, coincidences and a phase flip are required. A single-photon input alone can give exact agreement. |
-| Measurable distinction | [Design](LocalExchange/shutterpair-protocol.md) and [simulations](LocalExchange/shutterpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84C](LocalExchange/halffield.md) A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. |
+| Simplicity | One field subtraction and a collection bound replace timing assumptions. The same geometry explains a binary hologram and a blind detector. |
+| Measurable distinction | [Design](LocalExchange/halffield-protocol.md) and [simulations](LocalExchange/halffield-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Synchronous gating within a pulse reproduces the integrated records. Source-dependent opening can also defeat the test.
+**Current limit.** Finite mode access or a compact detector can miss the entire discrepancy. An all-mode efficiency guarantee is a physical input.
 
 ## Progress
 
@@ -1970,8 +1970,9 @@
 | [83Z](LocalExchange/randomexits.md) | Can four randomized energy totals test one action across colors without a model of detector silence? | One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law. |
 | [84A](LocalExchange/finerquiet.md) | Does a vanishing four-meter score imply whole contributions and the quiet law as resolution improves? | A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
 | [84B](LocalExchange/shutterpair.md) | Can correlated whole-path switches imitate coherent filtering in both interference and coincidences? | Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. |
-| [84C](#from-a-wave-to-a-detector-record) | Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time. | Next |
-| [84D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84C](LocalExchange/halffield.md) | Can a reference beam distinguish arbitrarily fine binary gates from uniform attenuation? | A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. |
+| [84D](#from-a-wave-to-a-detector-record) | Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive. | Next |
+| [84E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7784,7 +7785,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84B.** Only threshold clicks, coincidences and a phase flip are required. A single-photon input alone can give exact agreement.
 
-**Next assignment, 84C.** Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time.
+**Decision 1464, 2 January 2027.** [84C](LocalExchange/halffield.md) A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. Finite mode access or a compact detector can miss the entire discrepancy. An all-mode efficiency guarantee is a physical input.
+
+**Simplicity check after 84C.** One field subtraction and a collection bound replace timing assumptions. The same geometry explains a binary hologram and a blind detector.
+
+**Next assignment, 84D.** Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive.
 
 ## Define what light could minimize
 
@@ -10915,6 +10920,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84A · What a finer grid of energy readings can prove](LocalExchange/finerquiet.md)** A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit.
 
 **[84B · Can coordinated shutters look like coherent loss?](LocalExchange/shutterpair.md)** Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser.
+
+**[84C · A dark exit can hide a tenth of the light](LocalExchange/halffield.md)** A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation.
 
 ## Decide what survives
 
