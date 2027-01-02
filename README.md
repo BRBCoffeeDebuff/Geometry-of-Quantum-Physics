@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Relative angles identify the whole preparation](LocalExchange/readangles.md) For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Recovering the shares from angles](LocalExchange/solveangles.md) One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.
 
@@ -1792,6 +1792,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [87U · How often must a noisy intensity decoder miss the winner?](LocalExchange/noisypair.md) | Under specified independent Gaussian noise no intensity decoder can always identify the hidden winner. A paired assignment gives a quantitative floor. |
 | [87V · Does a single relative-phase measurement order branches that power cannot distinguish?](LocalExchange/phaseorder.md) | For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores. |
 | [87W · Do relative phases alone give a globally stable inverse of all shares?](LocalExchange/readangles.md) | For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
+| [87X · Can we reconstruct the shares without a starting neighborhood or any power readings?](LocalExchange/solveangles.md) | One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87X.** Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts.
+**Current assignment — Note 87Y.** Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches.
 
 ## Current assessment
 
@@ -513,14 +513,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87W |
+| Criterion | Assessment after 87X |
 |---|---|
-| Proof | [87W](LocalExchange/readangles.md) For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
-| Simplicity | Bounding two passages through the links controls the change of the center without fitting its history. |
-| Measurable distinction | [Design](LocalExchange/readangles-protocol.md) and [simulations](LocalExchange/readangles-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87X](LocalExchange/solveangles.md) One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
+| Simplicity | Order alone needs only the relative angles. Iteration adds share estimates without fitting initial powers. |
+| Measurable distinction | [Design](LocalExchange/solveangles-protocol.md) and [simulations](LocalExchange/solveangles-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unknown independent offsets can hide the entire effect. Relative angles are additional data beyond the deposits.
+**Current limit.** The inverse presumes calibrated coherent observations. It cannot read a complete phase list from a single unknown quantum.
 
 ## Progress
 
@@ -2138,8 +2138,9 @@
 | [87U](LocalExchange/noisypair.md) | How often must a noisy intensity decoder miss the winner? | Under specified independent Gaussian noise no intensity decoder can always identify the hidden winner. A paired assignment gives a quantitative floor. |
 | [87V](LocalExchange/phaseorder.md) | Does a single relative-phase measurement order branches that power cannot distinguish? | For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores. |
 | [87W](LocalExchange/readangles.md) | Do relative phases alone give a globally stable inverse of all shares? | For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
-| [87X](#from-a-wave-to-a-detector-record) | Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts. | Next |
-| [87Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87X](LocalExchange/solveangles.md) | Can we reconstruct the shares without a starting neighborhood or any power readings? | One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
+| [87Y](#from-a-wave-to-a-detector-record) | Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches. | Next |
+| [87Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8348,7 +8349,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87W.** Bounding two passages through the links controls the change of the center without fitting its history.
 
-**Next assignment, 87X.** Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts.
+**Decision 1563, 2 January 2027.** [87X](LocalExchange/solveangles.md) One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. The inverse presumes calibrated coherent observations. It cannot read a complete phase list from a single unknown quantum.
+
+**Simplicity check after 87X.** Order alone needs only the relative angles. Iteration adds share estimates without fitting initial powers.
+
+**Next assignment, 87Y.** Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches.
 
 ## Define what light could minimize
 
@@ -11677,6 +11682,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87V · A quarter-turn reveals the order](LocalExchange/phaseorder.md)** For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores.
 
 **[87W · Relative angles identify the whole preparation](LocalExchange/readangles.md)** For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound.
+
+**[87X · Recovering the shares from angles](LocalExchange/solveangles.md)** One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty.
 
 ## Decide what survives
 
