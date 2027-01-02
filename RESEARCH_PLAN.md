@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90O.** Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records.
+**Current assignment — Note 90P.** If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90N |
+| Criterion | Assessment after 90O |
 |---|---|
-| Proof | [90N](LocalExchange/resetcuts.md) The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
-| Simplicity | Random cuts of the time line give a second calculation of continuous saturation without choosing a physical bin size. |
-| Measurable distinction | [Design](LocalExchange/resetcuts-protocol.md) and [simulations](LocalExchange/resetcuts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90O](LocalExchange/sameheating.md) Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
+| Simplicity | A known occupancy identity separates variation in the recovery times from variation in the amounts. |
+| Measurable distinction | [Design](LocalExchange/sameheating-protocol.md) and [simulations](LocalExchange/sameheating-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact cutoff between the two bounds is unresolved. Final recovery energy must be counted.
+**Current limit.** Full-site uptake requires enough energy at that site on each trial. It gives no derivation of a universal quantum.
 
 ## Progress
 
@@ -2270,8 +2270,9 @@
 | [90L](LocalExchange/hotlayer.md) | Does a passive absorber need a separate timer for every window? | A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
 | [90M](LocalExchange/heatcurve.md) | How low must the heat threshold be for convex silence? | For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
 | [90N](LocalExchange/resetcuts.md) | What can be proved without choosing time bins? | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
-| [90O](#from-a-wave-to-a-detector-record) | Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records. | Next |
-| [90P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90O](LocalExchange/sameheating.md) | Can the same mean heat come in different amounts? | Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
+| [90P](#from-a-wave-to-a-detector-record) | If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule. | Next |
+| [90Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8756,7 +8757,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90N.** Random cuts of the time line give a second calculation of continuous saturation without choosing a physical bin size.
 
-**Next assignment, 90O.** Does the same uptake law determine an individual deposit or only the mean? Compare continuous absorption with finite random sites at fixed capacity, including the complete energy and timing records.
+**Decision 1632, 2 January 2027.** [90O](LocalExchange/sameheating.md) Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. Full-site uptake requires enough energy at that site on each trial. It gives no derivation of a universal quantum.
+
+**Simplicity check after 90O.** A known occupancy identity separates variation in the recovery times from variation in the amounts.
+
+**Next assignment, 90P.** If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule.
 
 ## Define what light could minimize
 
@@ -12223,6 +12228,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90M · How the heat threshold changes the shape of silence](LocalExchange/heatcurve.md)** For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat.
 
 **[90N · A capacity bound with no time grid](LocalExchange/resetcuts.md)** The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%.
+
+**[90O · One mean heat curve, three different kinds of release](LocalExchange/sameheating.md)** Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step.
 
 ## Decide what survives
 
