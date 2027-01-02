@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 85P | What would advance the explanation |
+| Link in the argument | What survived through 85V | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -119,14 +119,17 @@
 | Which wave reached the detector | [Sorting modes](LocalExchange/warmfront.md) or [adding calibrated local readings](LocalExchange/localsum.md) can retain contrast on a large surface. | Account for the reference and the physical selection of an outcome. |
 | When one station can know | The [arrived part of the pattern](LocalExchange/oneplace.md) gives sharp contrasts. An [early record](LocalExchange/earlyink.md) can remove the interference a later test needs. | Explain the physical origin of a record and the action supplied to it. |
 | One early bit | [Three angles](LocalExchange/threeangles.md) retain .38457 of .40000 phase contrast while giving half the best early alarm. [Grouping](LocalExchange/saturation.md) fails at one quarter. | Derive or constrain the required coupling. |
+| One turn and the action ladder | [Shorter menus](LocalExchange/whenturn.md) admit continuous fits. [Two observed rates](LocalExchange/twoturns.md) test a common smooth residual. [Existing meters](LocalExchange/turnmeters.md) suffice for a finite sweep. | Establish what physical quantity turns the pointer and calibrate its scale. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 85P.** The [full early and late tradeoff](LocalExchange/softalarm.md) reduces to one probability per occupation. [Three angles](LocalExchange/threeangles.md) suffice in a [certified interval](LocalExchange/saturation.md). A weaker early requirement can make the best receiver more complicated. Check which rotations a linear coupling can supply.
+**Decision after 85V.** [Building a detector on a ladder](LocalExchange/fixedaxis.md) and [determining that a ladder exists](LocalExchange/whenturn.md) are separate tasks. [A finite sensitivity bound](LocalExchange/twoturns.md) connects phase tests directly to the [original deposit products](LocalExchange/turnmeters.md). The central remainder must still be measured.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When does one turn matter?](LocalExchange/when-one-turn-matters.md) [One full turn](LocalExchange/whenturn.md) can test a proposed integer ladder. [Two products](LocalExchange/turnmeters.md) test continuous sharing without identifying a winner.
 
 [How much can one early bit preserve?](LocalExchange/one-bit-many-angles.md) [Three pointer angles](LocalExchange/threeangles.md) preserve most of the available interference in one example. [The same grouping fails](LocalExchange/saturation.md) when the early demand changes.
 

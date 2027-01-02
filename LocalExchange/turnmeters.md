@@ -38,7 +38,7 @@ $$
  \frac14 D_K(\mathbb E q_1)-\mathbb E(q_1q_0).
 $$
 
-Also take the maximum with zero. One may swap the ports. As an exploratory third choice take $Q=q_1+q_0/2$, with the center weighted by one half in the effect. Then $Q(1-Q)=q_1q_2+q_0(2-q_0)/4$. The [data](turnmeters-data.csv) report the primary bound separately from the best of all three. For finite trials select one ahead of time or use joint error bounds. No denominator conditions away missed transfers. The identity requires normalized nonnegative fractions summing to one on each trial.
+Also take the maximum with zero. One may swap the ports. As an exploratory third choice take $Q=q_1+q_0/2$, with the center weighted by one half in the effect. Then $Q(1-Q)=q_1q_2+q_0(2-q_0)/4$. The [data](turnmeters-data.csv) report the primary bound separately from the best of all three. For finite trials select one ahead of time or use joint error bounds. Every trial stays in the averages, including missed transfers. The identity requires normalized nonnegative fractions summing to one on each trial.
 
 | Duration | First mean | Required sum | Center product | Port product | Primary port floor |
 |---:|---:|---:|---:|---:|---:|

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much can one early bit preserve?](one-bit-many-angles.md)**
+**[New guide · When does one turn matter?](when-one-turn-matters.md)**
+
+[85Q–R](fixedaxis.md) constrain the coupling. [85S–T](whenturn.md) ask what phase reveals about steps. [85U](twoturns.md) and [85V](turnmeters.md) return to the original residual and the measured deposits.
+
+**[Previous guide · How much can one early bit preserve?](one-bit-many-angles.md)**
 
 [85N](softalarm.md) optimizes the whole receiver. [85O](threeangles.md) certifies a simple example. [85P](saturation.md) proves an interval and gives a counterexample.
 
@@ -553,6 +557,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 85W** · Seek a separate many-port argument for the same measurable obstruction without assuming a two-way tie.
 
 ## Replay
+
+**2 January 2027 check through 85V.** From the [85P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/cb699570ca336db60b8771308ab864a23367f16e) through [85V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fd5a918a4b3d69a6bad8f89033611b3c31024983), an isolated replay reproduced eighteen tables and six figures byte for byte. The primary density bound passed an independent standard-library arithmetic check. [Guide](when-one-turn-matters.md).
 
 **2 January 2027 check through 85P.** From the [85M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a517b0ef04c8efbc8253f9fa11c121809006bc7) through [85P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ee46f7148a46163c01b01dda37c4b6e76aac35d), an isolated replay reproduced eight tables and three figures byte for byte. The standard library alone also verified the two exact certificates. [Guide](one-bit-many-angles.md).
 

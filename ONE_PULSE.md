@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When does one turn matter?](LocalExchange/when-one-turn-matters.md) [One full turn](LocalExchange/whenturn.md) can test a proposed integer ladder. [Two products](LocalExchange/turnmeters.md) test continuous sharing without identifying a winner.
+
 [How much can one early bit preserve?](LocalExchange/one-bit-many-angles.md) [Three pointer angles](LocalExchange/threeangles.md) preserve most of the available interference in one example. [The same grouping fails](LocalExchange/saturation.md) when the early demand changes.
 
 [When can one station know?](LocalExchange/when-can-one-station-know.md) [Travel time and reference light](LocalExchange/reachcost.md) set a resource tradeoff. [An early answer](LocalExchange/earlyink.md) can limit later interference.
