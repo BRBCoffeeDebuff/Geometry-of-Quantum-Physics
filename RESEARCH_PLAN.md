@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86X.** Test dependence between successive labels if the equilibrium residual is kept between launches.
+**Current assignment — Note 86Y.** Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility.
 
 ## Current assessment
 
@@ -495,14 +495,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86W |
+| Criterion | Assessment after 86X |
 |---|---|
-| Proof | [86W](LocalExchange/stirtherace.md) The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point. |
-| Simplicity | The equilibrium shares now follow from an independent mixing assumption. A direct outcome calculation is shorter. |
-| Measurable distinction | [Design](LocalExchange/stirtherace-protocol.md) and [simulations](LocalExchange/stirtherace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86X](LocalExchange/keeptheresidual.md) With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
+| Simplicity | A three-reading test separates stationarity from independence without access to the residual. |
+| Measurable distinction | [Design](LocalExchange/keeptheresidual-protocol.md) and [simulations](LocalExchange/keeptheresidual-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The random commands, gain rule, physical record and total action remain unexplained. Approximate winner probabilities cannot justify arbitrary receiver statistics.
+**Current limit.** This tests an undisturbed retained state and a specified reversible update. An ordinary wave computer gives the same correlation.
 
 ## Progress
 
@@ -2094,8 +2094,9 @@
 | [86U](LocalExchange/keepthephase.md) | Does access to the full optical phase defeat the six-turn argument? | Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. |
 | [86V](LocalExchange/mixpairs.md) | Can a finite menu of two-mode transformations reach all the information in a multimode wave? | Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates. |
 | [86W](LocalExchange/stirtherace.md) | Can repeated pair mixing explain the original residual shares, and how soon does the minimum rule see them? | The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point. |
-| [86X](#from-a-wave-to-a-detector-record) | Test dependence between successive labels if the equilibrium residual is kept between launches. | Next |
-| [86Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86X](LocalExchange/keeptheresidual.md) | Can an equilibrium residual be reused between trials without leaving a trace in the labels? | With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
+| [86Y](#from-a-wave-to-a-detector-record) | Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility. | Next |
+| [86Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8200,7 +8201,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86W.** The equilibrium shares now follow from an independent mixing assumption. A direct outcome calculation is shorter.
 
-**Next assignment, 86X.** Test dependence between successive labels if the equilibrium residual is kept between launches.
+**Decision 1537, 2 January 2027.** [86X](LocalExchange/keeptheresidual.md) With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. This tests an undisturbed retained state and a specified reversible update. An ordinary wave computer gives the same correlation.
+
+**Simplicity check after 86X.** A three-reading test separates stationarity from independence without access to the residual.
+
+**Next assignment, 86Y.** Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility.
 
 ## Define what light could minimize
 
@@ -11477,6 +11482,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86V · Mix different pairs of modes](LocalExchange/mixpairs.md)** Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates.
 
 **[86W · Stir the original minimum race](LocalExchange/stirtherace.md)** The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point.
+
+**[86X · A perfectly fair sequence can remember](LocalExchange/keeptheresidual.md)** With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory.
 
 ## Decide what survives
 
