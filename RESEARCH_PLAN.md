@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88H.** Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers.
+**Current assignment — Note 88I.** Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags.
 
 ## Current assessment
 
@@ -522,14 +522,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88G |
+| Criterion | Assessment after 88H |
 |---|---|
-| Proof | [88G](LocalExchange/zzrescue.md) The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
-| Simplicity | A local bound on state speed and a concrete retry schedule account for the change of scaling. |
-| Measurable distinction | [Design](LocalExchange/zzrescue-protocol.md) and [simulations](LocalExchange/zzrescue-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88H](LocalExchange/zzstores.md) With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. |
+| Simplicity | A geometric lifetime and the longer of two surviving histories account for the change in resource law. |
+| Measurable distinction | [Design](LocalExchange/zzstores-protocol.md) and [simulations](LocalExchange/zzstores-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The bound assumes independent complete erasure of the carrier on each lost visit. The source and detector are supplied.
+**Current limit.** The model grants transfer into fresh protected memory without consuming the surviving photon. It takes photon supply as an input.
 
 ## Progress
 
@@ -2157,8 +2157,9 @@
 | [88E](LocalExchange/zzwaiting.md) | Can a receiver save photons by waiting only on difficult launches? | Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
 | [88F](LocalExchange/zzpasses.md) | How does access to the whole reversible interaction change the cost? | Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
 | [88G](LocalExchange/zzrescue.md) | When do lost photons change the best possible pass law? | The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
-| [88H](#from-a-wave-to-a-detector-record) | Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers. | Next |
-| [88I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88H](LocalExchange/zzstores.md) | Does one replacement photon change the best error law? | With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. |
+| [88I](#from-a-wave-to-a-detector-record) | Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags. | Next |
+| [88J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8407,7 +8408,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88G.** A local bound on state speed and a concrete retry schedule account for the change of scaling.
 
-**Next assignment, 88H.** Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers.
+**Decision 1573, 2 January 2027.** [88H](LocalExchange/zzstores.md) With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. The model grants transfer into fresh protected memory without consuming the surviving photon. It takes photon supply as an input.
+
+**Simplicity check after 88H.** A geometric lifetime and the longer of two surviving histories account for the change in resource law.
+
+**Next assignment, 88I.** Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags.
 
 ## Define what light could minimize
 
@@ -11756,6 +11761,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88F · One photon and many visits](LocalExchange/zzpasses.md)** Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage.
 
 **[88G · A lost photon and a shorter retry](LocalExchange/zzrescue.md)** The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order.
+
+**[88H · The first replacement photon](LocalExchange/zzstores.md)** With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits.
 
 ## Decide what survives
 
