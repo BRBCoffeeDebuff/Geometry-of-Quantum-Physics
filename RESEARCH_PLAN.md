@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90M.** When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution.
+**Current assignment — Note 90N.** Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90L |
+| Criterion | Assessment after 90M |
 |---|---|
-| Proof | [90L](LocalExchange/hotlayer.md) A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
-| Simplicity | Continuous uptake and cooling replace ten separate window checks. |
-| Measurable distinction | [Design](LocalExchange/hotlayer-protocol.md) and [simulations](LocalExchange/hotlayer-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90M](LocalExchange/heatcurve.md) For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
+| Simplicity | One tangent calculation works for any number of slots and arbitrary complex phases. |
+| Measurable distinction | [Design](LocalExchange/heatcurve-protocol.md) and [simulations](LocalExchange/heatcurve-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The source probabilities are fitted. A threshold fixes the heat reading but neither the incident energy nor a universal action.
+**Current limit.** The result depends on physical time resolution. A slower layer changes even the order of the probe readings.
 
 ## Progress
 
@@ -2268,8 +2268,9 @@
 | [90J](LocalExchange/everytable.md) | Can one fixed counter rule reproduce every count table? | Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
 | [90K](LocalExchange/mixhistory.md) | Can random changes of pulse shape protect the test? | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
 | [90L](LocalExchange/hotlayer.md) | Does a passive absorber need a separate timer for every window? | A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery. |
-| [90M](#from-a-wave-to-a-detector-record) | When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution. | Next |
-| [90N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90M](LocalExchange/heatcurve.md) | How low must the heat threshold be for convex silence? | For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
+| [90N](#from-a-wave-to-a-detector-record) | Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width. | Next |
+| [90O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8746,7 +8747,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90L.** Continuous uptake and cooling replace ten separate window checks.
 
-**Next assignment, 90M.** When does the saturated heat law preserve convexity of silent fields? Seek the sharp threshold for resolved constant-power intervals and check whether it survives a change of temporal resolution.
+**Decision 1630, 2 January 2027.** [90M](LocalExchange/heatcurve.md) For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. The result depends on physical time resolution. A slower layer changes even the order of the probe readings.
+
+**Simplicity check after 90M.** One tangent calculation works for any number of slots and arbitrary complex phases.
+
+**Next assignment, 90N.** Can finite recovery give a convexity guarantee independent of the number of time slots? Count all energy captured through final relaxation and check pulses of arbitrary width.
 
 ## Define what light could minimize
 
@@ -12209,6 +12214,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90K · When pulse shape stops choosing the record](LocalExchange/mixhistory.md)** Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it.
 
 **[90L · A layer that fills and a thermometer](LocalExchange/hotlayer.md)** A passive saturating layer and a single heat threshold can realize every count table of the four-route comparison, even with finite recovery.
+
+**[90M · How the heat threshold changes the shape of silence](LocalExchange/heatcurve.md)** For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat.
 
 ## Decide what survives
 
