@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86R.** Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response.
+**Current assignment — Note 86S.** Determine what finite phase calibration can certify when the local response can vary arbitrarily fast.
 
 ## Current assessment
 
@@ -492,14 +492,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86Q |
+| Criterion | Assessment after 86R |
 |---|---|
-| Proof | [86Q](LocalExchange/nextsplit.md) Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
-| Simplicity | A cumulative set of previously used labels makes the argument independent of response ordering. |
-| Measurable distinction | [Design](LocalExchange/nextsplit-protocol.md) and [simulations](LocalExchange/nextsplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86R](LocalExchange/shakethehand.md) Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
+| Simplicity | A known circle inequality replaces the finite-label assumption by one specified noisy phase channel. |
+| Measurable distinction | [Design](LocalExchange/shakethehand-protocol.md) and [simulations](LocalExchange/shakethehand-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A continuous shared phase or a setting leak escapes the test. The result does not explain action quantization.
+**Current limit.** An equally spaced digital shift can be ignored by a fast periodic response, and a second shared input also defeats the inference.
 
 ## Progress
 
@@ -2085,8 +2085,9 @@
 | [86O](LocalExchange/ninecuts.md) | Can a finite list of splitters test the shared instruction limit with calibration errors? | Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance. |
 | [86P](LocalExchange/fourcuts.md) | What is the smallest splitter menu that can exclude four shared instructions? | The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency. |
 | [86Q](LocalExchange/nextsplit.md) | Can a few attenuated settings remove the assumption of an ordered hidden response? | Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
-| [86R](#from-a-wave-to-a-detector-record) | Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response. | Next |
-| [86S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86R](LocalExchange/shakethehand.md) | How well can a continuous shared phase coordinate two counters after a private phase shift? | Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
+| [86S](#from-a-wave-to-a-detector-record) | Determine what finite phase calibration can certify when the local response can vary arbitrarily fast. | Next |
+| [86T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8167,7 +8168,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86Q.** A cumulative set of previously used labels makes the argument independent of response ordering.
 
-**Next assignment, 86R.** Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response.
+**Decision 1531, 2 January 2027.** [86R](LocalExchange/shakethehand.md) Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. An equally spaced digital shift can be ignored by a fast periodic response, and a second shared input also defeats the inference.
+
+**Simplicity check after 86R.** A known circle inequality replaces the finite-label assumption by one specified noisy phase channel.
+
+**Next assignment, 86S.** Determine what finite phase calibration can certify when the local response can vary arbitrarily fast.
 
 ## Define what light could minimize
 
@@ -11432,6 +11437,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86P · Four cuts in one strip](LocalExchange/fourcuts.md)** The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency.
 
 **[86Q · Three checks for a reversing detector](LocalExchange/nextsplit.md)** Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation.
+
+**[86R · A private nudge of one clock hand](LocalExchange/shakethehand.md)** Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals.
 
 ## Decide what survives
 
