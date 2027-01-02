@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89N.** Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted.
+**Current assignment — Note 89O.** Use the same physical family at overlapping harmonic inputs and outputs. Quantify how accurately addition then removes the energy offset without extrapolating to zero frequency.
 
 ## Current assessment
 
@@ -558,14 +558,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89M |
+| Criterion | Assessment after 89N |
 |---|---|
-| Proof | [89M](LocalExchange/laterow.md) The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. |
-| Simplicity | One position average and the endpoint suppression of slow modes separate two clock claims. The fixed-accuracy energy proof survives. |
-| Measurable distinction | [Design](LocalExchange/laterow-protocol.md) and [simulations](LocalExchange/laterow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89N](LocalExchange/joinpair.md) A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope. |
+| Simplicity | One measured overlap controls several errors. A direct input energy measurement is simpler when available. |
+| Measurable distinction | [Design](LocalExchange/joinpair-protocol.md) and [simulations](LocalExchange/joinpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Late aligned phases can be impractical to reach. No new light propagation law or detector mechanism follows.
+**Current limit.** Independent addition of energy laws already allows continuous examples. A sharp reverse test requires a resolved physical output and leaves two arbitrary offsets and the common slope free.
 
 ## Progress
 
@@ -2225,8 +2225,9 @@
 | [89K](LocalExchange/resplit.md) | Can a random split test a common energy scale without ordered energies? | Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. |
 | [89L](LocalExchange/walksplit.md) | Can a single local exchange probe a common scale in time proportional to the band size? | A uniform random wait up to eight times the row length plus eight in link units exposes energy curvature with a size-independent guarantee. A sublinear wait fails at fixed link strength. |
 | [89M](LocalExchange/laterow.md) | Does the inverse-time error for an open path hold uniformly over starting sites? | The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. |
-| [89N](#from-a-wave-to-a-detector-record) | Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted. | Next |
-| [89O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89N](LocalExchange/joinpair.md) | What can a successful two-to-one conversion tell us about energy fluctuations? | A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope. |
+| [89O](#from-a-wave-to-a-detector-record) | Use the same physical family at overlapping harmonic inputs and outputs. Quantify how accurately addition then removes the energy offset without extrapolating to zero frequency. | Next |
+| [89P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8603,7 +8604,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89M.** One position average and the endpoint suppression of slow modes separate two clock claims. The fixed-accuracy energy proof survives.
 
-**Next assignment, 89N.** Return to action per event. Test whether fusing independently prepared signals at their summed frequency fixes the offsets and suppresses hidden amplitude variation when every attempt is counted.
+**Decision 1605, 2 January 2027.** [89N](LocalExchange/joinpair.md) A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope. Independent addition of energy laws already allows continuous examples. A sharp reverse test requires a resolved physical output and leaves two arbitrary offsets and the common slope free.
+
+**Simplicity check after 89N.** One measured overlap controls several errors. A direct input energy measurement is simpler when available.
+
+**Next assignment, 89O.** Use the same physical family at overlapping harmonic inputs and outputs. Quantify how accurately addition then removes the energy offset without extrapolating to zero frequency.
 
 ## Define what light could minimize
 
@@ -12016,6 +12021,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89L · One exchange link at a time](LocalExchange/walksplit.md)** A uniform random wait up to eight times the row length plus eight in link units exposes energy curvature with a size-independent guarantee. A sublinear wait fails at fixed link strength.
 
 **[89M · Where a wave starts matters](LocalExchange/laterow.md)** The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference.
+
+**[89N · Run the converter backwards](LocalExchange/joinpair.md)** A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope.
 
 ## Decide what survives
 
