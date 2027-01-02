@@ -56,3 +56,23 @@ site:arxiv.org "Maldague" "quantitative analysis" Fourier stability constrained 
 "Fourier transform" "quantitative" majorized discrete phase stability spectral gap discrete Hessian bounded coefficients interference phase Maldague interval 2026
 site:arxiv.org Hessian "SHG" phase estimation boundary stability near transform limited pulse Hessian second harmonic generation Shir Rabitz linear spectral phase
 ~~~
+
+## Follow-up after initial spectrum inspection
+
+The first 9 computed gaps of the projected quadratic matrix agreed with $1+1/d$ to displayed precision, larger than the registered elementary lower estimate. This stronger claim is **exploratory**. Screened it before further analysis. The weighted second difference on partial sums is classical. See [NIST DLMF §18.22(ii), Eqs. 18.22.9–11](https://dlmf.nist.gov/18.22.ii), citing Ismail (2009), specialized to zero parameters, and [Stable Calculation of Discrete Hahn Functions, Symmetry 14 (2022)](https://doi.org/10.3390/sym14030437). Test whether reflection and a partial sum put the optical quadratic form into exactly these two parity classes. Compare the extension with the optical Hessian and continuous stability references above. No priority inference.
+
+Check the exact gap with **unseen** sizes 6, 13, 23, 52 and 178, an independent equal-sum argument using integer arithmetic and a symmetric perturbation confined to both band edges. Require integer identities exactly, normalized eigenvalue differences below $10^{-9}$. If it holds, test whether $F\le0.68e$ at $e\le0.0032$ and whether the limiting coefficient $2/3$ can be improved uniformly. Keep the original primary decision and 0.0022 threshold separate. Record both the original projected bound and later correction.
+
+~~~text
+site:dlmf.nist.gov Hahn polynomial eigenvalue difference equation x(N-x+1) 18.22 discrete eigenvalues
+site:arxiv.org discrete Chebyshev polynomials Gram polynomials operator eigenvalues difference equation Hahn polynomial second difference n(n+1)
+site:arxiv.org "Hahn" phase Hessian pulse second harmonic generation integrated Dirichlet kernel Fourier phase affine spectral gap optical arbitrary d flat phase laser pulse
+site:arxiv.org "Hahn" "Maldague" eigenfunctions Fourier phase optimization quantitative second variation ball interval orthogonal polynomial spectral gap
+"SHG Hessian" "eigenvalues" "flat" spectral phase second harmonic generation square pulse integrated uniform rectangular spectrum discrete Chebyshev quadratic eigenvalues
+site:arxiv.org "Hahn polynomials" "Poincaré" finite path discrete weighted gradient eigenvalues symmetric n(n+1) difference
+site:arxiv.org discrete Chebyshev polynomial eigenfunctions "Hessian" interval phase local optimal pulse shaping sharp parallel affine time
+"eigenvalues" "Hessian" "second-harmonic generation" optimal phase uniform spectra pulse shaping discrete Hessian affine slope spectral phase eigenvectors
+"discrete" "Hahn" Gram polynomials recurrence discrete weighted second derivative finite interval uniform measure weight discrete Legendre Legendre eigenvalues
+site:dlmf.nist.gov 18.22 Hahn difference equation B x N alpha beta D x difference equation eigenvalue
+"integrated" "second harmonic generation" "Hessian" Dirichlet kernel rectangular spectrum pulse phase response eigenvalues exact quantum control shaping Fourier modes
+~~~
