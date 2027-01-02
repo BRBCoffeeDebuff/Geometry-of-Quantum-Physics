@@ -87,6 +87,9 @@ def measure(z,case,res=512):
     assert exact+tol>=f*(ell(d)-8.5*f)
     if e<=.0022:
         assert grid-g<=e+tol and f<=e+tol
+    assert exact+tol>=f*(1+1/d-8.5*f)
+    if e<=.0032:
+        assert grid-g<=.68*e+tol and f<=.68*e+tol
     return dict(d=d,case=case,deficit=e,stationary_fit=f,grid=grid,grid_allowance=g,
                 deficit_scaled=exact,lower_at_stationary=f*(ell(d)-8.5*f),
                 older_cap=100*(2*d*d+1)/(3*d*(d+1))*e,
@@ -150,6 +153,39 @@ for n in (8,12,16,32,64,100,400,1600):
                        at_one_tight=margin if margin<=.0022 else "",
                        suffices_old=K*margin<.04,suffices_tight=margin<=.0022,
                        sufficient_mean_new=1-.0022+margin,sufficient_mean_old=1-.04/K+margin))
+# Exploratory follow-up. Exact quadruple form built from integer pair-sum bins.
+newchecks, edges = [],[]
+for d in (6,13,23,52,178):
+    h = np.zeros((d,d),dtype=np.int64)
+    for s in range(2*d-1):
+        i = np.arange(max(0,s-d+1),min(d,s+1))
+        # Rows give the coefficient vectors for y_i+y_{s-i}.
+        block = np.zeros((len(i),d),dtype=np.int64)
+        block[np.arange(len(i)),i] += 1
+        block[np.arange(len(i)),s-i] += 1
+        h += len(i)*(block.T@block)-np.outer(block.sum(axis=0),block.sum(axis=0))
+    I = np.eye(d,dtype=np.int64)
+    M = I[:,:-1]-I[:,1:]
+    L = M.T@np.diag(np.arange(d)*np.arange(d-1,-1,-1))@M
+    E = np.eye(d-1,dtype=np.int64)
+    diff = M.T@(h-d*(d+1)*I)@M - (2*L-8*E-4*E[:,::-1])
+    assert np.all(diff==0)
+    lam = np.linalg.eigvalsh(h/d**2)[2]
+    v = 2*np.ones(d,dtype=np.int64)
+    v[[0,-1]] -= d
+    assert np.all(h@v==d*(d+1)*v)
+    assert abs(lam-1-1/d)<tol
+    newchecks.append(dict(d=d,exact_matrix_residual=abs(diff).max(),
+                          measured_gap=lam,predicted_gap=1+1/d,edge_ratio=(2+1/d**2)/(3*(1+1/d))))
+for d in (6,13,23,52,178,4097,8193):
+    for angle in (.1,.01,pi):
+        z = np.ones(d,complex)
+        z[[0,-1]] = np.exp(1j*angle)
+        rec = measure(z,"edge_pair",128)
+        edges.append(dict(d=d,angle=angle,deficit=rec["deficit"],fit=rec["stationary_fit"],
+                          ratio=rec["fit_over_deficit"],small_angle_limit=(2+1/d**2)/(3*(1+1/d))))
+save(name+"-exact",newchecks)
+save(name+"-edges",edges)
 for label,rs in (("data",data),("trials",trials),("gaps",gaps),("controls",controls),
                  ("budget",budget),("grid",grids)):
     save(name+"-"+label,rs)
@@ -160,9 +196,10 @@ a.plot(t*100,100*np.sqrt((100*513/(3*16*17))*t),color=gray,label="General bound"
 a.plot(t*100,100*np.sqrt(t),color=green,lw=2.5,label="Near the maximum")
 a.set(xlabel="Deficit in squared intensity (%)",ylabel="RMS waveform error allowed (%)",title="16 equally strong tones")
 a.legend(fontsize=9)
-b.plot([x["d"] for x in gaps],[x["projected_gap"] for x in gaps],color=blue,marker="o",label="Smallest measured curvature coefficient")
-b.plot([x["d"] for x in gaps],[x["analytic"] for x in gaps],color=orange,marker="s",label="Proved lower bound")
+b.plot([x["d"] for x in gaps],[x["projected_gap"] for x in gaps],color=blue,marker="o",label="Projected matrix")
+b.plot([x["d"] for x in gaps],[1+1/x["d"] for x in gaps],color=green,ls="--",lw=2.6,label="Exact coefficient")
+b.plot([x["d"] for x in gaps],[x["analytic"] for x in gaps],color=orange,marker="s",label="Initial lower bound")
 b.set_xscale("log")
-b.set(xlabel="Number of tones (log scale)",ylabel="Normalized quadratic coefficient",title="After removing phase and delay",ylim=(.58,1.97))
-b.legend(fontsize=8)
+b.set(xlabel="Number of tones (log scale)",ylabel="Normalized quadratic coefficient",title="After removing phase and delay",ylim=(.58,1.56))
+b.legend(fontsize=8,loc="upper right")
 finish(fig,name)
