@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What can one fixed meter rule out?](LocalExchange/what-one-meter-can-rule-out.md) [The many-port test](LocalExchange/manymeters.md) reduces to a [one-meter rule](LocalExchange/onefraction.md) under specified preparation and calibration. [Memory can defeat it](LocalExchange/memorymeter.md).
+
 [When does one turn matter?](LocalExchange/when-one-turn-matters.md) [One full turn](LocalExchange/whenturn.md) can test a proposed integer ladder. [Two products](LocalExchange/turnmeters.md) test continuous sharing without identifying a winner.
 
 [How much can one early bit preserve?](LocalExchange/one-bit-many-angles.md) [Three pointer angles](LocalExchange/threeangles.md) preserve most of the available interference in one example. [The same grouping fails](LocalExchange/saturation.md) when the early demand changes.
