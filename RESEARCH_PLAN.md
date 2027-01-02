@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84F.** Try to remove input phase and power calibration by exchanging source and receiver through reciprocal lines.
+**Current assignment — Note 84G.** Classify the coordinate functions consistent with reciprocal frequency comparisons, without assuming a fractional order.
 
 ## Current assessment
 
@@ -447,14 +447,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84E |
+| Criterion | Assessment after 84F |
 |---|---|
-| Proof | [84E](LocalExchange/foldedsigns.md) One output frequency suffices for a power ratio, and two sign-weighted complex averages distinguish coordinate phases even with unknown drive phase. |
-| Simplicity | A paired frequency crossing converts a half-order filter into a relative quarter turn without a comparison of receiver gains. |
-| Measurable distinction | [Design](LocalExchange/foldedsigns-protocol.md) and [simulations](LocalExchange/foldedsigns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84F](LocalExchange/returnlines.md) A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines. |
+| Simplicity | Three frequencies replace detailed line calibration. The cancellation uses only real modulation and complex reciprocity. |
+| Measurable distinction | [Design](LocalExchange/returnlines-protocol.md) and [simulations](LocalExchange/returnlines-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An input phase error can imitate the quarter turn. Scrambled readout phases can hide it.
+**Current limit.** Directional line gains can imitate every transfer. Finite probes cannot establish a unique broadband law.
 
 ## Progress
 
@@ -1976,8 +1976,9 @@
 | [84C](LocalExchange/halffield.md) | Can a reference beam distinguish arbitrarily fine binary gates from uniform attenuation? | A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. |
 | [84D](LocalExchange/workwindow.md) | Can a drive budget force a visible signal in a narrow receiver? | For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal. |
 | [84E](LocalExchange/foldedsigns.md) | Can one receiver tell which field is gated when the drive phase is unknown? | One output frequency suffices for a power ratio, and two sign-weighted complex averages distinguish coordinate phases even with unknown drive phase. |
-| [84F](#from-a-wave-to-a-detector-record) | Try to remove input phase and power calibration by exchanging source and receiver through reciprocal lines. | Next |
-| [84G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84F](LocalExchange/returnlines.md) | Can the quarter turn survive unknown reciprocal line phases and losses? | A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines. |
+| [84G](#from-a-wave-to-a-detector-record) | Classify the coordinate functions consistent with reciprocal frequency comparisons, without assuming a fractional order. | Next |
+| [84H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7802,7 +7803,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84E.** A paired frequency crossing converts a half-order filter into a relative quarter turn without a comparison of receiver gains.
 
-**Next assignment, 84F.** Try to remove input phase and power calibration by exchanging source and receiver through reciprocal lines.
+**Decision 1467, 2 January 2027.** [84F](LocalExchange/returnlines.md) A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines. Directional line gains can imitate every transfer. Finite probes cannot establish a unique broadband law.
+
+**Simplicity check after 84F.** Three frequencies replace detailed line calibration. The cancellation uses only real modulation and complex reciprocity.
+
+**Next assignment, 84G.** Classify the coordinate functions consistent with reciprocal frequency comparisons, without assuming a fractional order.
 
 ## Define what light could minimize
 
@@ -10939,6 +10944,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84D · Two work readings bound a dark port](LocalExchange/workwindow.md)** For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal.
 
 **[84E · Four sign changes reveal a quarter turn](LocalExchange/foldedsigns.md)** One output frequency suffices for a power ratio, and two sign-weighted complex averages distinguish coordinate phases even with unknown drive phase.
+
+**[84F · A return trip removes the cable phase](LocalExchange/returnlines.md)** A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines.
 
 ## Decide what survives
 
