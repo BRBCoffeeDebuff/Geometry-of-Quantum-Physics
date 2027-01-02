@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83R.** Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements.
+**Current assignment — Note 83S.** Determine whether the joint-label comparison is optimal for these bounded data. Compare a separable simulation with an arbitrary compatible extension and look for a missing experimental distinction.
 
 ## Current assessment
 
@@ -435,14 +435,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83Q |
+| Criterion | Assessment after 83R |
 |---|---|
-| Proof | [83Q](LocalExchange/vacuumtap.md) Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. |
-| Simplicity | The no-click weight on the tap equals an overlap of two vacuum directions. Simultaneous local source readings replace entropy, energy and tail estimates. |
-| Measurable distinction | [Design](LocalExchange/vacuumtap-protocol.md) and [simulations](LocalExchange/vacuumtap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83R](LocalExchange/pairlabel.md) A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. |
+| Simplicity | A single overlap fixes the tap. An average of four possible direct scores replaces the spectral and entropy estimates if only entanglement is needed. |
+| Measurable distinction | [Design](LocalExchange/pairlabel-protocol.md) and [simulations](LocalExchange/pairlabel-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A miscalibrated tap or a hidden phase message can fake success. The design assumes 99% direct sensitivity and standard quantum optics.
+**Current limit.** This narrower test gives no purity bound. It still trusts the reference response and returned optics and excludes hidden communication.
 
 ## Progress
 
@@ -1950,8 +1950,9 @@
 | [83O](LocalExchange/anglecost.md) | Can we turn a small cancellation error into a conditional entropy budget with infinitely many photon levels? | A number-resolved variance estimate bounds changes of conditional entropy linearly in the state angle at finite mean energy, with arbitrary memory. A quiet port bounds this angle directly. |
 | [83P](LocalExchange/mixedlimit.md) | How far from pure could the source be after a finite quiet-port test? | A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks. |
 | [83Q](LocalExchange/vacuumtap.md) | Can two settings with on/off counters replace the entropy and tail checks? | Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. |
-| [83R](#from-a-wave-to-a-detector-record) | Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements. | Next |
-| [83S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83R](LocalExchange/pairlabel.md) | Can the same records certify entanglement with lower efficiency and an uncalibrated signal counter? | A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. |
+| [83S](#from-a-wave-to-a-detector-record) | Determine whether the joint-label comparison is optimal for these bounded data. Compare a separable simulation with an arbitrary compatible extension and look for a missing experimental distinction. | Next |
+| [83T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7720,7 +7721,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83Q.** The no-click weight on the tap equals an overlap of two vacuum directions. Simultaneous local source readings replace entropy, energy and tail estimates.
 
-**Next assignment, 83R.** Determine how far efficiency requirements can be relaxed using the same binary records. Seek a separable countermodel before adding measurements.
+**Decision 1453, 2 January 2027.** [83R](LocalExchange/pairlabel.md) A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. This narrower test gives no purity bound. It still trusts the reference response and returned optics and excludes hidden communication.
+
+**Simplicity check after 83R.** A single overlap fixes the tap. An average of four possible direct scores replaces the spectral and entropy estimates if only entanglement is needed.
+
+**Next assignment, 83S.** Determine whether the joint-label comparison is optimal for these bounded data. Compare a separable simulation with an arbitrary compatible extension and look for a missing experimental distinction.
 
 ## Define what light could minimize
 
@@ -10829,6 +10834,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83P · How mixed could the original source be?](LocalExchange/mixedlimit.md)** A finite cancellation test with local energy and entropy checks bounds the weight outside one pure state. A faint-reference example certifies at least 93.84% against a separable ceiling of 91.21%, conditional on the stated checks.
 
 **[83Q · A weak sample of the bright beam replaces the energy check](LocalExchange/vacuumtap.md)** Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration.
+
+**[83R · Could one device give both records?](LocalExchange/pairlabel.md)** A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation.
 
 ## Decide what survives
 
