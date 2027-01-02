@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86O.** Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error.
+**Current assignment — Note 86P.** Find the smallest finite menu for exact exclusion and test the effect of rare doubles.
 
 ## Current assessment
 
@@ -489,14 +489,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86N |
+| Criterion | Assessment after 86O |
 |---|---|
-| Proof | [86N](LocalExchange/fewthresholds.md) A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. |
-| Simplicity | A partition of one interval attains both bounds. The photon calculation is shorter given its input. |
-| Measurable distinction | [Design](LocalExchange/fewthresholds-protocol.md) and [simulations](LocalExchange/fewthresholds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86O](LocalExchange/ninecuts.md) Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance. |
+| Simplicity | Only one monotone end is needed and the margin test needs no efficiency fit. |
+| Measurable distinction | [Design](LocalExchange/ninecuts-protocol.md) and [simulations](LocalExchange/ninecuts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Exact linear marginals and independence conditional on the shared label are substantial premises.
+**Current limit.** Private monotonicity cannot be inferred from monotone averages. A continuous shared threshold also violates this four-label bound.
 
 ## Progress
 
@@ -2079,8 +2079,9 @@
 | [86L](LocalExchange/beststop.md) | Which one linear analyzer and stop time give the greatest gap between single and multiple occupations? | The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output. |
 | [86M](LocalExchange/checktherate.md) | Can ordinary optical data establish the collective speed budget, and is there a simpler count test? | Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. |
 | [86N](LocalExchange/fewthresholds.md) | How many shared settings do two monotone threshold detectors need to hide a split wave? | A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. |
-| [86O](#from-a-wave-to-a-detector-record) | Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error. | Next |
-| [86P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86O](LocalExchange/ninecuts.md) | Can a finite list of splitters test the shared instruction limit with calibration errors? | Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance. |
+| [86P](#from-a-wave-to-a-detector-record) | Find the smallest finite menu for exact exclusion and test the effect of rare doubles. | Next |
+| [86Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8149,7 +8150,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86N.** A partition of one interval attains both bounds. The photon calculation is shorter given its input.
 
-**Next assignment, 86O.** Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error.
+**Decision 1528, 2 January 2027.** [86O](LocalExchange/ninecuts.md) Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance. Private monotonicity cannot be inferred from monotone averages. A continuous shared threshold also violates this four-label bound.
+
+**Simplicity check after 86O.** Only one monotone end is needed and the margin test needs no efficiency fit.
+
+**Next assignment, 86P.** Find the smallest finite menu for exact exclusion and test the effect of rare doubles.
 
 ## Define what light could minimize
 
@@ -11408,6 +11413,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86M · What a perfect optical movie cannot calibrate](LocalExchange/checktherate.md)** Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input.
 
 **[86N · How much must two counters share?](LocalExchange/fewthresholds.md)** A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible.
+
+**[86O · Nine splits and a finite error budget](LocalExchange/ninecuts.md)** Ordered marginal steps bound the maximum double rate. A simulated photon source rules out four monotone shared labels despite the registered error allowance.
 
 ## Decide what survives
 
