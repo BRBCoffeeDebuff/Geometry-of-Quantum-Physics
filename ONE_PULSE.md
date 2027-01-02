@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How much can one early bit preserve?](LocalExchange/one-bit-many-angles.md) [Three pointer angles](LocalExchange/threeangles.md) preserve most of the available interference in one example. [The same grouping fails](LocalExchange/saturation.md) when the early demand changes.
+
 [When can one station know?](LocalExchange/when-can-one-station-know.md) [Travel time and reference light](LocalExchange/reachcost.md) set a resource tradeoff. [An early answer](LocalExchange/earlyink.md) can limit later interference.
 
 [Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.

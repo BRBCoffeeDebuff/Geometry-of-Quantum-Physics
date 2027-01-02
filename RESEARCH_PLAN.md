@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 85M | What would advance the explanation |
+| Link in the argument | What survived through 85P | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -118,14 +118,17 @@
 | How fast a wave can go dark | [A quarter turn](LocalExchange/fastface.md) sets the fastest law for the specified contact. The [rotation](LocalExchange/allzeros.md) achieves it without sorting the scores. | Explain how the detector pays for and stores one outcome without leaking the residual information. |
 | Which wave reached the detector | [Sorting modes](LocalExchange/warmfront.md) or [adding calibrated local readings](LocalExchange/localsum.md) can retain contrast on a large surface. | Account for the reference and the physical selection of an outcome. |
 | When one station can know | The [arrived part of the pattern](LocalExchange/oneplace.md) gives sharp contrasts. An [early record](LocalExchange/earlyink.md) can remove the interference a later test needs. | Explain the physical origin of a record and the action supplied to it. |
+| One early bit | [Three angles](LocalExchange/threeangles.md) retain .38457 of .40000 phase contrast while giving half the best early alarm. [Grouping](LocalExchange/saturation.md) fails at one quarter. | Derive or constrain the required coupling. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 85M.** [Travel time](LocalExchange/reachcost.md) and [finite reference light](LocalExchange/threemessages.md) control the ability to compare a wave across an array. Keep the [deadline bound](LocalExchange/oneplace.md) separate from the [cost of keeping an early answer](LocalExchange/earlyink.md). Optimizing a new receiver for every time overstates what one record can achieve.
+**Decision after 85P.** The [full early and late tradeoff](LocalExchange/softalarm.md) reduces to one probability per occupation. [Three angles](LocalExchange/threeangles.md) suffice in a [certified interval](LocalExchange/saturation.md). A weaker early requirement can make the best receiver more complicated. Check which rotations a linear coupling can supply.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How much can one early bit preserve?](LocalExchange/one-bit-many-angles.md) [Three pointer angles](LocalExchange/threeangles.md) preserve most of the available interference in one example. [The same grouping fails](LocalExchange/saturation.md) when the early demand changes.
 
 [When can one station know?](LocalExchange/when-can-one-station-know.md) [Travel time and reference light](LocalExchange/reachcost.md) set a resource tradeoff. [An early answer](LocalExchange/earlyink.md) can limit later interference.
 

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · When can one station know?](when-can-one-station-know.md)**
+**[New guide · How much can one early bit preserve?](one-bit-many-angles.md)**
+
+[85N](softalarm.md) optimizes the whole receiver. [85O](threeangles.md) certifies a simple example. [85P](saturation.md) proves an interval and gives a counterexample.
+
+**[Previous guide · When can one station know?](when-can-one-station-know.md)**
 
 [Three messages per site](threemessages.md) work with finite reference beams. [One station](oneplace.md) has a deadline and [an early answer](earlyink.md) has a cost.
 
@@ -549,6 +553,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 85Q** · Ask what phase range a probe coupled linearly to photon number needs to implement the early response.
 
 ## Replay
+
+**2 January 2027 check through 85P.** From the [85M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a517b0ef04c8efbc8253f9fa11c121809006bc7) through [85P](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1ee46f7148a46163c01b01dda37c4b6e76aac35d), an isolated replay reproduced eight tables and three figures byte for byte. The standard library alone also verified the two exact certificates. [Guide](one-bit-many-angles.md).
 
 **2 January 2027 check through 85M.** From the [85G guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/25a3b37f3018a0892114c9d7f2c01b29aed7b897) through [85M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f0b89401faa2ad643a8b37b5680abe183805aad0), isolated replays of six programs reproduced 19 tables and six figures byte for byte. [Guide](when-can-one-station-know.md).
 
