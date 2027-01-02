@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84K.** Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two.
+**Current assignment — Note 84L.** Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it.
 
 ## Current assessment
 
@@ -453,14 +453,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84J |
+| Criterion | Assessment after 84K |
 |---|---|
-| Proof | [84J](LocalExchange/twolow.md) For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
-| Simplicity | A simplex slice explains the pair product and the quadratic rarity of three close tones. |
-| Measurable distinction | [Design](LocalExchange/twolow-protocol.md) and [simulations](LocalExchange/twolow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84K](LocalExchange/sharingpair.md) For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
+| Simplicity | One binary profile and one common integral suffice for all pairs. A uniform bound controls additional nearby levels. |
+| Measurable distinction | [Design](LocalExchange/sharingpair-protocol.md) and [simulations](LocalExchange/sharingpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The programmed frequencies can be hidden. The pair of meters receiving actual transfers needs a separate argument.
+**Current limit.** This is a slow-sweep statement for calibrated continuous deposits. It does not give photon coincidences or a universal amount.
 
 ## Progress
 
@@ -1987,8 +1987,9 @@
 | [84H](LocalExchange/bendtest.md) | Can varying the spacing stabilize the comparison and reduce the required band? | Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it. |
 | [84I](LocalExchange/shortlong.md) | Can a linear number of wrapped phase comparisons certify the sampled waveform? | A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible. |
 | [84J](LocalExchange/twolow.md) | Which two ports are nearest to sharing a transfer in a many-port sweep? | For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
-| [84K](#from-a-wave-to-a-detector-record) | Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two. | Next |
-| [84L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84K](LocalExchange/sharingpair.md) | Which two meters actually share the action, with any fixed number of competing branches? | For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
+| [84L](#from-a-wave-to-a-detector-record) | Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it. | Next |
+| [84M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7833,7 +7834,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84J.** A simplex slice explains the pair product and the quadratic rarity of three close tones.
 
-**Next assignment, 84K.** Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two.
+**Decision 1472, 2 January 2027.** [84K](LocalExchange/sharingpair.md) For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. This is a slow-sweep statement for calibrated continuous deposits. It does not give photon coincidences or a universal amount.
+
+**Simplicity check after 84K.** One binary profile and one common integral suffice for all pairs. A uniform bound controls additional nearby levels.
+
+**Next assignment, 84L.** Determine how fast genuine sharing among three or more meters disappears and whether there is a label law for it.
 
 ## Define what light could minimize
 
@@ -10980,6 +10985,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84I · Short and long phase checks](LocalExchange/shortlong.md)** A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible.
 
 **[84J · Which two frequencies almost tie?](LocalExchange/twolow.md)** For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law.
+
+**[84K · Which two meters share the transfer?](LocalExchange/sharingpair.md)** For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1.
 
 ## Decide what survives
 
