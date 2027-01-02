@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85X.** Try to remove the individual mean fits using the shape of the comparison curve and only a bound on the largest mean.
+**Current assignment — Note 85Y.** Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product.
 
 ## Current assessment
 
@@ -477,14 +477,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85W |
+| Criterion | Assessment after 85X |
 |---|---|
-| Proof | [85W](LocalExchange/manymeters.md) A projective-space comparison gives a bound on the actual pair products after subtracting center retention. Three, four and eight ports pass the numerical checks, including the zero floor with one connected link. |
-| Simplicity | The many-port derivation uses one sensitivity constant and the measured means. It needs no classification of ties or winning channel. |
-| Measurable distinction | [Design](LocalExchange/manymeters-protocol.md) and [simulations](LocalExchange/manymeters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85X](LocalExchange/twogroups.md) Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. |
+| Simplicity | A chord replaces the comparison curve. Changing groups between the launches destroys the mean-overlap estimate. |
+| Measurable distinction | [Design](LocalExchange/twogroups-protocol.md) and [simulations](LocalExchange/twogroups-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison is conservative. Very small gains weaken it, and the result does not create an action unit.
+**Current limit.** This simplification needs independent launches and intensity sums. It loses part of the lower bound.
 
 ## Progress
 
@@ -2050,8 +2050,9 @@
 | [85U](LocalExchange/twoturns.md) | Can two pointer settings directly bound the sensitivity of the original residual model? | At 70% dark on a half turn, one common shift with sensitivity at most four per ray radian must give at least 11.39% dark on a full turn. Two opposite caps joined by a linear angular ramp attain the sharp floor. |
 | [85V](LocalExchange/turnmeters.md) | Does the finite sweep itself constrain two ordinary deposit moments? | A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing. |
 | [85W](LocalExchange/manymeters.md) | Do finite-time deposit products have a separate bound with many ports? | A projective-space comparison gives a bound on the actual pair products after subtracting center retention. Three, four and eight ports pass the numerical checks, including the zero floor with one connected link. |
-| [85X](#from-a-wave-to-a-detector-record) | Try to remove the individual mean fits using the shape of the comparison curve and only a bound on the largest mean. | Next |
-| [85Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85X](LocalExchange/twogroups.md) | Can the many-port bound use two summed detector readings and the center? | Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. |
+| [85Y](#from-a-wave-to-a-detector-record) | Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product. | Next |
+| [85Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8052,7 +8053,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85W.** The many-port derivation uses one sensitivity constant and the measured means. It needs no classification of ties or winning channel.
 
-**Next assignment, 85X.** Try to remove the individual mean fits using the shape of the comparison curve and only a bound on the largest mean.
+**Decision 1511, 2 January 2027.** [85X](LocalExchange/twogroups.md) Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. This simplification needs independent launches and intensity sums. It loses part of the lower bound.
+
+**Simplicity check after 85X.** A chord replaces the comparison curve. Changing groups between the launches destroys the mean-overlap estimate.
+
+**Next assignment, 85Y.** Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product.
 
 ## Define what light could minimize
 
@@ -11277,6 +11282,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85V · Two ordinary products test a finite sweep](LocalExchange/turnmeters.md)** A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing.
 
 **[85W · A separate finite-time floor for many ports](LocalExchange/manymeters.md)** A projective-space comparison gives a bound on the actual pair products after subtracting center retention. Three, four and eight ports pass the numerical checks, including the zero floor with one connected link.
+
+**[85X · Two groups and the center can test the whole array](LocalExchange/twogroups.md)** Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means.
 
 ## Decide what survives
 
