@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why sample the bright beam?](why-sample-the-bright-beam.md)**
+**[New guide · Move one counter](move-one-counter.md)**
+
+[83S](twoceilings.md) gives exact regions. [83T](halfsample.md) allows imperfect cancellation. [83U](splitreference.md) replaces a demanding brightness comparison with one bounded coincidence.
+
+**[Previous guide · Why sample the bright beam?](why-sample-the-bright-beam.md)**
 
 [83Q](vacuumtap.md) replaces entropy estimates with local vacuum coincidences and a weak optical sample. [83R](pairlabel.md) uses the same records to test incompatibility with an uncalibrated signal counter.
 
@@ -505,6 +509,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 83V** · Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale.
 
 ## Replay
+
+**2 January 2027 check through 83U.** From the [83R guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/326b2d8d2953f2aa6f748913ce2bd6cf838eedaf) through [83U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/90afddaa849ef406842329d9456bb96f3e2abf50), isolated replays of three programs regenerated 20 tables and three figures byte for byte. [Guide](move-one-counter.md).
 
 **2 January 2027 check through 83R.** From the [83P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8f1d0342aae9c28843d28121cc077de602d50425) through [83R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1cde90f962bbee82428fc0239eeba1a7b4fcf5ef), isolated replays of two new programs regenerated 14 tables and two figures byte for byte. [Guide](why-sample-the-bright-beam.md).
 

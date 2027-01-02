@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Move one counter](LocalExchange/move-one-counter.md) [Two limits](LocalExchange/twoceilings.md) distinguish source entanglement from the possibility of a common device. [One conditional coincidence](LocalExchange/splitreference.md) tests both with a weak signal counter.
+
 [Why sample the bright beam?](LocalExchange/why-sample-the-bright-beam.md) A single angle selects a physical attenuation. [Two settings](LocalExchange/vacuumtap.md) can bound source mixing. [A binary report](LocalExchange/pairlabel.md) can test whether one apparatus could supply both records.
 
 [How much the source must carry](LocalExchange/how-much-the-source-must-carry.md) [The least expensive source](LocalExchange/sourceprice.md) has to be pure under the specified imbalance. [Finite data](LocalExchange/mixedlimit.md) give a weaker conclusion and expose a large calibration cost.
