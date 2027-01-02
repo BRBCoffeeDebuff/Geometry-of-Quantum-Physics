@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87C.** Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives.
+**Current assignment — Note 87D.** Separate a detected label from information about the setting itself. Bound the cost of limiting that signal.
 
 ## Current assessment
 
@@ -498,14 +498,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87B |
+| Criterion | Assessment after 87C |
 |---|---|
-| Proof | [87B](LocalExchange/feedbackcost.md) Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. |
-| Simplicity | An integer packing attains the entropy and support minima together. |
-| Measurable distinction | [Design](LocalExchange/feedbackcost-protocol.md) and [simulations](LocalExchange/feedbackcost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87C](LocalExchange/stillwheel.md) Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16. |
+| Simplicity | Preserving the prepared distribution is weaker than replacing the state. The old label is recoverable. |
+| Measurable distinction | [Design](LocalExchange/stillwheel-protocol.md) and [simulations](LocalExchange/stillwheel-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The construction permits unequal weights and merging. Equiprobable initial microstates restore the full square cost.
+**Current limit.** Individual bins can make all the needed sums and still fail to exchange weights consistently. Unequal weights and knowledge of the command remain inputs.
 
 ## Progress
 
@@ -2102,8 +2102,9 @@
 | [86Z](LocalExchange/beyondpairs.md) | Can all pairs at all separations be independent while three optical labels remember? | Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
 | [87A](LocalExchange/howmanyseeds.md) | How long can a closed classical reservoir supply fresh detector choices? | With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. |
 | [87B](LocalExchange/feedbackcost.md) | How much does gain feedback save for two launches? | Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. |
-| [87C](#from-a-wave-to-a-detector-record) | Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives. | Next |
-| [87D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87C](LocalExchange/stillwheel.md) | Can a reversible stationary wheel keep the saving? | Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16. |
+| [87D](#from-a-wave-to-a-detector-record) | Separate a detected label from information about the setting itself. Bound the cost of limiting that signal. | Next |
+| [87E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8228,7 +8229,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87B.** An integer packing attains the entropy and support minima together.
 
-**Next assignment, 87C.** Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives.
+**Decision 1542, 2 January 2027.** [87C](LocalExchange/stillwheel.md) Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16. Individual bins can make all the needed sums and still fail to exchange weights consistently. Unequal weights and knowledge of the command remain inputs.
+
+**Simplicity check after 87C.** Preserving the prepared distribution is weaker than replacing the state. The old label is recoverable.
+
+**Next assignment, 87D.** Separate a detected label from information about the setting itself. Bound the cost of limiting that signal.
 
 ## Define what light could minimize
 
@@ -11515,6 +11520,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87A · How many choices fit in one initial state?](LocalExchange/howmanyseeds.md)** With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback.
 
 **[87B · The price of a late setting](LocalExchange/feedbackcost.md)** Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276.
+
+**[87C · A stationary wheel can still remember](LocalExchange/stillwheel.md)** Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16.
 
 ## Decide what survives
 
