@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89K | What would advance the explanation |
+| Link in the argument | What survived through 89M | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -146,14 +146,17 @@
 | Mixing during a wait | [A right triangle](LocalExchange/a-triangle-during-the-wait.md) gives the optimal two-zero response in a driven probe. | Check a third zero. Identify a separate observable sensitive to action per step. |
 | The cost of a frequency shift | [Coherent supplies](LocalExchange/what-paid-for-the-shift.md) can hide fractional sequential changes under exact energy conservation. | Check which physical exchanges force the same energy per angular frequency. |
 | Common slope | [Two exchange tests](LocalExchange/what-fixes-the-slope.md) isolate how a shared energy scale can follow from access to equal-total pairs. | Determine which dynamics generate enough of these exchanges and at what cost. |
+| Access to frequency exchanges | [A one-step interaction](LocalExchange/one-step-per-exchange.md) tests the common slope with one clock and both energy readings. | Can a two-to-one conversion constrain the amount per independent excitation? |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89K.** [Two shifts](LocalExchange/twoshifts.md) constrain ordered energies pointwise. [Randomly redistributing a fixed total](LocalExchange/resplit.md) controls the typical error from a common slope without assuming order. Neither determines the scale. Replace programmed comparisons with an actual interaction next.
+**Decision after 89M.** [One coupling](LocalExchange/walksplit.md) can expose departures from a common energy slope in time proportional to row length. [A late-time correction](LocalExchange/laterow.md) is needed for arbitrary starting sites, while the endpoint estimate survives. Test changes in the number of signals next.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[One step per exchange](LocalExchange/one-step-per-exchange.md) One coupling and a clock can expose energy curvature. A separate proof shows why [the starting position](LocalExchange/laterow.md) changes the guarantee at late times.
 
 [What fixes the slope?](LocalExchange/what-fixes-the-slope.md) Two ways of changing tone settings can test a common energy scale. Even perfectly straight lines leave the size of the action unit open.
 

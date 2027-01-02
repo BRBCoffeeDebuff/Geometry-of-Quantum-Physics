@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Where a wave starts matters](LocalExchange/laterow.md) The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. [Limits and next step](LocalExchange/README.md#research-record)
 
+[One step per exchange](LocalExchange/one-step-per-exchange.md) One coupling and a clock can expose energy curvature. A separate proof shows why [the starting position](LocalExchange/laterow.md) changes the guarantee at late times.
+
 [What fixes the slope?](LocalExchange/what-fixes-the-slope.md) Two ways of changing tone settings can test a common energy scale. Even perfectly straight lines leave the size of the action unit open.
 
 [What paid for the shift?](LocalExchange/what-paid-for-the-shift.md) A full phase scan can hide half steps. Randomizing the starting time or accounting for an independent stationary energy supply restores the connection to sequential measurements.
