@@ -30,3 +30,18 @@ site:arxiv.org directional optimal transport across barrier crossing marginal ga
 maximal variance fixed mean random upper bound support quantile selection optimal threshold bathtub principle Jensen bound Edmundson Madansky random interval endpoints
 directional optimal transport monotone constraints cdf gap Chen Lin Wang risk aggregation ordered risks section
 ~~~
+
+## Exploratory extension after the original calculation
+
+The first timing calculation in [91D](lagarea.md) fails if stored material can be released suddenly. The original rate-constrained simulations in 91E are complete. For the new check, remove that instantaneous rate limit, keep the available cumulative energy cap at each time after the tag and test whether a buffer can attain the coarser endpoint bound even when every earlier mean is given. Check all prefixes by integration within each cell, include a shutter before the intended release and compare the rate that would be required with the original cap. The original decision and trial counts are unchanged.
+
+The bounded interval variance step is [Bhatia and Davis, The American Mathematical Monthly 107 (2000), pp. 353–357, main inequality](https://doi.org/10.1080/00029890.2000.12005203), also [this direct proof](https://www.fixedpoint.jp/2018/10/10/a-proof-of-the-bhatia-davis-inequality.html). Their support interval has no energy measured across its upper end. The [inventory screen in 90Q](unannounced-protocol.md) treats interval budgets and the [network calculus literature](https://leboudec.github.io/netcal/) treats service and arrival bounds. One upper limit on cumulative stock after first response need not bound every short increment. I checked the indexed statement of the variance result and open resources, without a comprehensive full-text citation index. No priority claim.
+
+~~~text
+Bhatia Davis variance inequality bounded random variable mean maximum minimum eq proof support exceedances
+network calculus token bucket burst arrival curve deterministic upper bound cumulative first arrival delay backlog source Le Boudec theorem 1
+photon detector causal energy conservation cumulative energy cap calorimeter finite gate variance photon trigger pileup time of absorption TES
+variance inequality with support violation tail first absolute moment excess Bhatia Davis tail calibration bound
+"Bhatia" "Davis" a better bound on the variance 2000 Theorem 1 equality arxiv bound variance Eq
+site:arxiv.org excess variance bounds variables support Bhatia Davis inequality mean Sharma
+~~~
