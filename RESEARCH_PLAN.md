@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91Y.** Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size?
+**Current assignment — Note 91Z.** Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility?
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91X |
+| Criterion | Assessment after 91Y |
 |---|---|
-| Proof | [91X](LocalExchange/onememory.md) For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
-| Simplicity | An identical beginning reduces the entire schedule to a single choice of how much to read early. |
-| Measurable distinction | [Design](LocalExchange/onememory-protocol.md) and [simulations](LocalExchange/onememory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91Y](LocalExchange/commonjump.md) A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
+| Simplicity | One size suffices at complete certainty or complete ignorance. Intermediate timing gives a strict penalty. |
+| Measurable distinction | [Design](LocalExchange/commonjump-protocol.md) and [simulations](LocalExchange/commonjump-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One payment can have three different sizes. The switching law depends on a chosen accuracy objective.
+**Current limit.** The targets are externally powered load levels. The calculation assumes a silent blank.
 
 ## Progress
 
@@ -2321,8 +2321,9 @@
 | [91V](LocalExchange/darkload.md) | What does a detector that stays quiet on vacuum have to pay? | Forbidding early payment on vacuum raises the best example score to .30361376. A measured vacuum excess probability gives a robust bound. |
 | [91W](LocalExchange/payonce.md) | When does a single payment beat a sequence of corrections? | With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch. |
 | [91X](LocalExchange/onememory.md) | Can a binary receiver keep only one optical mode between any number of deadlines? | For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
-| [91Y](#from-a-wave-to-a-detector-record) | Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size? | Next |
-| [91Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91Y](LocalExchange/commonjump.md) | Can the best single payment always have the same size? | A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
+| [91Z](#from-a-wave-to-a-detector-record) | Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility? | Next |
+| [92A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8951,7 +8952,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91X.** An identical beginning reduces the entire schedule to a single choice of how much to read early.
 
-**Next assignment, 91Y.** Can any one calibrated payment size attain the same optimum if silence is allowed, or is there a measurable penalty even after fitting the size?
+**Decision 1668, 2 January 2027.** [91Y](LocalExchange/commonjump.md) A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. The targets are externally powered load levels. The calculation assumes a silent blank.
+
+**Simplicity check after 91Y.** One size suffices at complete certainty or complete ignorance. Intermediate timing gives a strict penalty.
+
+**Next assignment, 91Z.** Can false starts on vacuum erase this gap, and can an interleaved blank measurement put a sharp limit on that possibility?
 
 ## Define what light could minimize
 
@@ -12490,6 +12495,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91W · When a second payment can only hurt](LocalExchange/payonce.md)** With one excitation, a silent blank and unrestricted processing, every minimum-error load makes at most one positive payment per launch.
 
 **[91X · How long to listen and what to keep](LocalExchange/onememory.md)** For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load.
+
+**[91Y · One payment need not mean one size](LocalExchange/commonjump.md)** A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625.
 
 ## Decide what survives
 
