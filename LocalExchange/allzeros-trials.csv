@@ -1,0 +1,3 @@
+model,N_per,cut,tests,exceeded
+endpoints,93587,0.01215,20000,20000
+fixed,93587,0.01215,20000,0
