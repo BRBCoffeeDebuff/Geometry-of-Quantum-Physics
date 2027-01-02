@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
+
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
 
 [One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.

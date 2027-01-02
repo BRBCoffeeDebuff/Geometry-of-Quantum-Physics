@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Slow and long are different limits](LocalExchange/twoorders.md) For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
+
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
 
 [One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.

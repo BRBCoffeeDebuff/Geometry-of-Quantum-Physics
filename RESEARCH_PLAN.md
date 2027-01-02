@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 87L | What would advance the explanation |
+| Link in the argument | What survived through 87P | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -130,14 +130,17 @@
 | Feedback to the detector | [Four bins](LocalExchange/what-comes-back.md) require 16 starting states with click feedback, 14 with invariant setting-controlled permutations and 12 with unrestricted gain control. | Determine how much gain information actually passes back. Establish a precision and entropy budget for a physical reservoir. |
 | Two late choices | [One joint event must be missing](LocalExchange/firstcap.md) under calibrated bounded motion. [Three turns](LocalExchange/threepatches.md) defeat that comparison and can be tested with the final power. | Identify the physical update, bound its stability and account for any external randomness. |
 | A repeating wave | [Long-run information](LocalExchange/yearafteryear.md) limits fixed rotation switches. [The initial phase](LocalExchange/turnentropy.md) can supply the apparent control variability of a single update. | Test recurrence with continuous deposits, account for changes to the intermediary at reset and calibrate the actual power readout. |
+| Reuse of the intermediary | [A common half-turn](LocalExchange/twomirrors.md) makes the first total determine every later total. [Long trials](LocalExchange/twoorders.md) can reveal a transfer from one detector to the other. | Test the role of exact transfer at fixed duration and the effect of noise or losses on the long mean. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 87L.** [A finite experiment can be mimicked](LocalExchange/cutthecap.md) by a specially designed measurable switch. [One stationary wheel](LocalExchange/yearafteryear.md) needs fresh information or expansion to sustain independent nontrivial labels. [Nearby starts](LocalExchange/nearstart.md) offer a finite calibration test.
+**Decision after 87P.** The [first signed total](LocalExchange/twomirrors.md) fixes the later totals for a common half-turn. [The two intensity patterns](LocalExchange/twopatterns.md) predict each individual meter. Nearly complete transfer can hide [exchange between the detectors](LocalExchange/twoorders.md). This tests the reset and leaves the action scale free.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
 
 [What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
 
