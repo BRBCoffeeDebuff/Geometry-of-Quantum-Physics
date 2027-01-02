@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84J.** Return to the original multiport sweep. Determine which two meters share a nearly tied transfer without reading hidden scores.
+**Current assignment — Note 84K.** Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two.
 
 ## Current assessment
 
@@ -453,14 +453,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84I |
+| Criterion | Assessment after 84J |
 |---|---|
-| Proof | [84I](LocalExchange/shortlong.md) A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible. |
-| Simplicity | Small second differences of the wrapping integers remove the need for a smoothness assumption on the grid. |
-| Measurable distinction | [Design](LocalExchange/shortlong-protocol.md) and [simulations](LocalExchange/shortlong-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84J](LocalExchange/twolow.md) For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
+| Simplicity | A simplex slice explains the pair product and the quadratic rarity of three close tones. |
+| Measurable distinction | [Design](LocalExchange/twolow-protocol.md) and [simulations](LocalExchange/twolow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The procedure tests a converter. Its response does not select a record or fix the action scale.
+**Current limit.** The programmed frequencies can be hidden. The pair of meters receiving actual transfers needs a separate argument.
 
 ## Progress
 
@@ -1986,8 +1986,9 @@
 | [84G](LocalExchange/threecalibrations.md) | Can a sweep of three-frequency comparisons determine the wave coordinate without a power-law ansatz? | A continuous exact sweep of triples identifies the half-order response up to real scale and time shift on a ninefold band. Every smaller band admits an imitation. Positive tolerance defeats uniform recovery even with every triple. |
 | [84H](LocalExchange/bendtest.md) | Can varying the spacing stabilize the comparison and reduce the required band? | Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it. |
 | [84I](LocalExchange/shortlong.md) | Can a linear number of wrapped phase comparisons certify the sampled waveform? | A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible. |
-| [84J](#from-a-wave-to-a-detector-record) | Return to the original multiport sweep. Determine which two meters share a nearly tied transfer without reading hidden scores. | Next |
-| [84K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84J](LocalExchange/twolow.md) | Which two ports are nearest to sharing a transfer in a many-port sweep? | For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. |
+| [84K](#from-a-wave-to-a-detector-record) | Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two. | Next |
+| [84L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7828,7 +7829,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84I.** Small second differences of the wrapping integers remove the need for a smoothness assumption on the grid.
 
-**Next assignment, 84J.** Return to the original multiport sweep. Determine which two meters share a nearly tied transfer without reading hidden scores.
+**Decision 1471, 2 January 2027.** [84J](LocalExchange/twolow.md) For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law. The programmed frequencies can be hidden. The pair of meters receiving actual transfers needs a separate argument.
+
+**Simplicity check after 84J.** A simplex slice explains the pair product and the quadratic rarity of three close tones.
+
+**Next assignment, 84K.** Derive a many-port observable pair law, including uniform error control when a third frequency approaches the first two.
 
 ## Define what light could minimize
 
@@ -10973,6 +10978,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84H · Slide one end of the ruler](LocalExchange/bendtest.md)** Changing the tone spacing bounds response errors on a continuous band. An unknown gate phase can conceal a constant rotation below a threefold band. At threefold, a shared harmonic fixes it.
 
 **[84I · Short and long phase checks](LocalExchange/shortlong.md)** A linear number of phase and magnitude comparisons bounds the response on sampled tones. Independent signs, scale and delay remain invisible.
+
+**[84J · Which two frequencies almost tie?](LocalExchange/twolow.md)** For fixed positive weights the limiting close pair has the law of two independent weighted draws conditioned distinct. Ordinary first and second places have a different law.
 
 ## Decide what survives
 
