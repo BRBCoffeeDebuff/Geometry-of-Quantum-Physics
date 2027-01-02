@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 84V | What would advance the explanation |
+| Link in the argument | What survived through 85B | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -115,14 +115,17 @@
 | How many meters share the wave? | [Two large readings](LocalExchange/sharingpair.md) scale with the width of a tie. [Three](LocalExchange/threemeters.md) scale with its square. | Check why the mean can hide these events. |
 | What an average forgets | [Products of deposits](LocalExchange/unthresholded.md) reveal what cancels from averages. [Random physical wiring](LocalExchange/rewired.md) controls reader memory under a blindness assumption. | Explain the actual count and its action scale without assuming a single-excitation readout. |
 | What the clock gives away | [A single bit](LocalExchange/latebit.md) excludes the powered clock on two equal mixtures. [A sphere](LocalExchange/powered.md) describes the competition. | Derive a stable record with a valid timing law and an independently paid action. |
+| How fast a wave can go dark | [A quarter turn](LocalExchange/fastface.md) sets the fastest law for the specified contact. The [rotation](LocalExchange/allzeros.md) achieves it without sorting the scores. | Explain how the detector pays for and stores one outcome without leaking the residual information. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 84V.** Keep the [early analog ordering](LocalExchange/earlyorder.md) and [delay prediction](LocalExchange/longdecisions.md) for an engineered competition. Reject the [visible powered clock](LocalExchange/latebit.md) as a law for an unknown excitation. Investigate whether an independent local recording mechanism can preserve a consistent time law without assuming a mark or an amount.
+**Decision after 85B.** Keep the [conditional speed bound](LocalExchange/fastface.md). The straight rule minimizes motion of [balances](LocalExchange/outward.md), but its wave cost [diverges](LocalExchange/emptyface.md). Abandon the scheduled residual as a quantum output because [one later probe](LocalExchange/aftermark.md) can distinguish equal mixtures.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
 
 [What the clock gives away](LocalExchange/what-the-clock-gives-away.md) [One deadline](LocalExchange/latebit.md) rejects a proposed detector even though it gives the right label frequencies. [The model](LocalExchange/powered.md) predicts measurable delays in a programmed analogue.
 

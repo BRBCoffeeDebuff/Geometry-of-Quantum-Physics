@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One later probe is enough](LocalExchange/aftermark.md) The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
+
 [What the clock gives away](LocalExchange/what-the-clock-gives-away.md) [One deadline](LocalExchange/latebit.md) rejects a proposed detector even though it gives the right label frequencies. [The model](LocalExchange/powered.md) predicts measurable delays in a programmed analogue.
 
 [What an average forgets](LocalExchange/what-an-average-forgets.md) [Partial transfers](LocalExchange/metervariance.md) cancel in the mean to leading order. [One source and a bypass](LocalExchange/onesource.md) test repeated records. See [what remains open](LocalExchange/what-an-average-forgets.md#where-the-end-to-end-explanation-stops).

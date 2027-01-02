@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What the clock gives away](what-the-clock-gives-away.md)**
+**[New guide · How fast can a wave go dark?](how-fast-can-a-wave-go-dark.md)**
+
+[Straight motion](outward.md) is economical for balances and [singular for waves](emptyface.md). A [quarter-turn bound](fastface.md) survives. [One later probe](aftermark.md) rules out the scheduled residual as a visible output.
+
+**[Previous guide · What the clock gives away](what-the-clock-gives-away.md)**
 
 [Early signals](earlyorder.md) can seed a [competition](powered.md). The [time it takes](longdecisions.md) fails a [single-photon test](latebit.md).
 
@@ -537,6 +541,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 85C** · Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output.
 
 ## Replay
+
+**2 January 2027 check through 85B.** From the [84V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aeb5678bebea9cb5abecb329d2ccd75266ffc4aa) through [85B](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7b3f7ba0e650166d07aa310abbe0794601d3071a), isolated replays of the six new scripts regenerated 20 tables and six figures byte for byte. [Guide](how-fast-can-a-wave-go-dark.md).
 
 **2 January 2027 check through 84V.** From the [84Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e64c52545896c77a20b580641edfffa5c6dd2c95) through [84V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5ec39d4cb728e0d773dd3db22d25dbd7a26ace8e), isolated replays of all five new scripts regenerated 16 tables and five figures byte for byte. [Guide](what-the-clock-gives-away.md).
 

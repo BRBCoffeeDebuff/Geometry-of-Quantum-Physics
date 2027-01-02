@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
+
 [What the clock gives away](LocalExchange/what-the-clock-gives-away.md) [One deadline](LocalExchange/latebit.md) rejects a proposed detector even though it gives the right label frequencies. [The model](LocalExchange/powered.md) predicts measurable delays in a programmed analogue.
 
 [What an average forgets](LocalExchange/what-an-average-forgets.md) [Partial transfers](LocalExchange/metervariance.md) cancel in the mean to leading order. [One source and a bypass](LocalExchange/onesource.md) test repeated records. See [what remains open](LocalExchange/what-an-average-forgets.md#where-the-end-to-end-explanation-stops).
