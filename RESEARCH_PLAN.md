@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88I.** Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags.
+**Current assignment — Note 88J.** Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls.
 
 ## Current assessment
 
@@ -525,14 +525,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88H |
+| Criterion | Assessment after 88I |
 |---|---|
-| Proof | [88H](LocalExchange/zzstores.md) With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. |
-| Simplicity | A geometric lifetime and the longer of two surviving histories account for the change in resource law. |
-| Measurable distinction | [Design](LocalExchange/zzstores-protocol.md) and [simulations](LocalExchange/zzstores-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88I](LocalExchange/zzsilent.md) A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. |
+| Simplicity | A local analytic bound links the width of the silent band to the cost of early decisions. |
+| Measurable distinction | [Design](LocalExchange/zzsilent-protocol.md) and [simulations](LocalExchange/zzsilent-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The model grants transfer into fresh protected memory without consuming the surviving photon. It takes photon supply as an input.
+**Current limit.** The proof charges only visits. Its explicit upper construction uses a very large number of optical paths.
 
 ## Progress
 
@@ -2161,8 +2161,9 @@
 | [88F](LocalExchange/zzpasses.md) | How does access to the whole reversible interaction change the cost? | Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
 | [88G](LocalExchange/zzrescue.md) | When do lost photons change the best possible pass law? | The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
 | [88H](LocalExchange/zzstores.md) | Does one replacement photon change the best error law? | With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. |
-| [88I](#from-a-wave-to-a-detector-record) | Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags. | Next |
-| [88J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88I](LocalExchange/zzsilent.md) | Can a passive single photon save a logarithm without a protected memory? | A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. |
+| [88J](#from-a-wave-to-a-detector-record) | Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls. | Next |
+| [88K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8415,7 +8416,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88H.** A geometric lifetime and the longer of two surviving histories account for the change in resource law.
 
-**Next assignment, 88I.** Remove protected intermediate records and bound one passive photon with destructive outputs and complete loss flags.
+**Decision 1574, 2 January 2027.** [88I](LocalExchange/zzsilent.md) A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. The proof charges only visits. Its explicit upper construction uses a very large number of optical paths.
+
+**Simplicity check after 88I.** A local analytic bound links the width of the silent band to the cost of early decisions.
+
+**Next assignment, 88J.** Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls.
 
 ## Define what light could minimize
 
@@ -11766,6 +11771,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88G · A lost photon and a shorter retry](LocalExchange/zzrescue.md)** The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order.
 
 **[88H · The first replacement photon](LocalExchange/zzstores.md)** With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits.
+
+**[88I · The cost of keeping only silence](LocalExchange/zzsilent.md)** A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error.
 
 ## Decide what survives
 
