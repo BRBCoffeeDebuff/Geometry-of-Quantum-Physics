@@ -64,7 +64,10 @@ save(name+'-trials',trials)
 N=20000
 def upper(k):
     u,idx=np.unique(k,return_inverse=True)
-    return beta.ppf(.9975,u+1,N-u)[idx].reshape(k.shape)
+    values=np.ones(len(u))
+    mask=u<N
+    values[mask]=beta.ppf(.9975,u[mask]+1,N-u[mask])
+    return values[idx].reshape(k.shape)
 
 
 powers=[]
@@ -84,7 +87,7 @@ for eta,v,p,d in [(1,0,0,0),(.999,.0005,.0005,.00001),(.995,.001,.0005,.00001),
 save(name+'-power',powers)
 fig,(ax,bx)=figure(name,'An answer can reverse inside an unseen interval',(10.6,3.9))
 x=np.linspace(0,1,2001)
-start,h,k=.28,.25,4
+start,h,k=.20,.25,4
 a=(x>=start+h)|((x>=start)&(np.floor(2*k*(x-start)/h)%2==0))
 ax.step(x,a.astype(int),where='post',color=blue)
 ax.axvspan(start,start+h,color=orange,alpha=.15)
