@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89Z.** Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion.
+**Current assignment — Note 90A.** Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require?
 
 ## Current assessment
 
@@ -570,14 +570,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89Y |
+| Criterion | Assessment after 89Z |
 |---|---|
-| Proof | [89Y](LocalExchange/overlapclock.md) A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
-| Simplicity | A one-coordinate transport calculation controls every consecutive band without assuming independent photons. |
-| Measurable distinction | [Design](LocalExchange/overlapclock-protocol.md) and [simulations](LocalExchange/overlapclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89Z](LocalExchange/cappedpairs.md) For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
+| Simplicity | A single change of endpoints in the three-arm average settles the cap question. |
+| Measurable distinction | [Design](LocalExchange/cappedpairs-protocol.md) and [simulations](LocalExchange/cappedpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The binary constant fails on three lines. A missing frequency can defeat every pair test.
+**Current limit.** Unequal bands defeat this guarantee. An ideal coherent pair measurement is still assumed.
 
 ## Progress
 
@@ -2249,8 +2249,9 @@
 | [89W](LocalExchange/randompair.md) | Can a random pair from correlated emissions still look like a shared-clock pulse? | After common time averaging, all proper reductions can match the shared-clock model exactly. The only remaining freedom is the total frequency index modulo the number of lines. A random pair has an independent finite error test. |
 | [89X](LocalExchange/oneomitted.md) | How much can small errors on every smaller sample hide, even with the correct total parity? | For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability. |
 | [89Y](LocalExchange/overlapclock.md) | Do overlapping checks and a complete frequency total control a whole run on many lines? | A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
-| [89Z](#from-a-wave-to-a-detector-record) | Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion. | Next |
-| [90A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89Z](LocalExchange/cappedpairs.md) | Does the upper frequency limit weaken a random pair test? | For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
+| [90A](#from-a-wave-to-a-detector-record) | Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require? | Next |
+| [90B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8675,7 +8676,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89Y.** A one-coordinate transport calculation controls every consecutive band without assuming independent photons.
 
-**Next assignment, 89Z.** Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion.
+**Decision 1617, 2 January 2027.** [89Z](LocalExchange/cappedpairs.md) For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. Unequal bands defeat this guarantee. An ideal coherent pair measurement is still assumed.
+
+**Simplicity check after 89Z.** A single change of endpoints in the three-arm average settles the cap question.
+
+**Next assignment, 90A.** Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require?
 
 ## Define what light could minimize
 
@@ -12112,6 +12117,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89X · What one omitted frequency can hide](LocalExchange/oneomitted.md)** For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability.
 
 **[89Y · How a pair check can constrain an entire run](LocalExchange/overlapclock.md)** A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error.
+
+**[89Z · The sharp price of checking one pair](LocalExchange/cappedpairs.md)** For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case.
 
 ## Decide what survives
 
