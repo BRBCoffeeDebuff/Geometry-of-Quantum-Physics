@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 91L | What would advance the explanation |
+| Link in the argument | What survived through 91R | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -157,14 +157,17 @@
 | Which local answers are possible? | [Controlled loss](LocalExchange/what-a-little-loss-reveals.md) can force the order of a response list. Correlated thresholds explain two-counter single-photon statistics. | Test whether that same threshold tracks the actual reserve and explains the amount transferred. |
 | Where the payment comes from | [A random shutter and measured reserves](LocalExchange/what-the-receiver-had.md) can constrain individual variation even when energy is stored and released later. | Test the same physical receiver at two carrier frequencies without resetting its energy scale to each input. |
 | How soon a signal can be identified | [A phase polygon and a strict four-signal obstruction](LocalExchange/when-the-phase-gives-it-away.md) link the clock to distinct records. | Quantify the tolerated overlap in the four-signal result. Determine which actual energy readings provide such labels. |
+| Earliest records and a future boundary | [Four probes](LocalExchange/phaseecho.md) force a finite return excess. [A canceled ending](LocalExchange/what-the-first-half-knows.md) measures early confidence, also fixed by the received part alone. | Bound errors in an irreversible continuous payment before the receiver can identify the input. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 91L.** [Two colors](LocalExchange/sparecolor.md) can share a reserve, at the price of a measurable leftover. [The phase polygon](LocalExchange/earliestcolor.md) gives the earliest reliable label. [One clock](LocalExchange/manyflashes.md) selects regular flashes, but [independent programs](LocalExchange/pairedflashes.md) beat that schedule at the same pairwise speed. The amount of action per event remains external.
+**Decision after 91R.** [A minimum mismatch](LocalExchange/futurepart.md) on missing time slots predicts the confidence of an early answer and can be computed entirely from arrived waves. [Three signals](LocalExchange/twochances.md) refute a common earliest-answer prescription. [One unused wave](LocalExchange/unusedwave.md) restores a simple compatible timing rule. The causal calculation needs no physical backward influence. The amount recorded remains a separate problem.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What the first half of a wave can tell us](LocalExchange/what-the-first-half-knows.md) A least distance calculated on the ending equals an uncertainty already present at the detector. Later changes leave the earlier records intact. [The three-signal test](LocalExchange/twochances.md) also shows why acting at the first opportunity can increase the average wait.
 
 [When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.
 

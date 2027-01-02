@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What the first half of a wave can tell us](LocalExchange/what-the-first-half-knows.md) A least distance calculated on the ending equals an uncertainty already present at the detector. Later changes leave the earlier records intact. [The three-signal test](LocalExchange/twochances.md) also shows why acting at the first opportunity can increase the average wait.
+
 [When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.
 
 [What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
