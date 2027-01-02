@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87Y.** Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches.
+**Current assignment — Note 87Z.** Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares.
 
 ## Current assessment
 
@@ -516,14 +516,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87X |
+| Criterion | Assessment after 87Y |
 |---|---|
-| Proof | [87X](LocalExchange/solveangles.md) One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
-| Simplicity | Order alone needs only the relative angles. Iteration adds share estimates without fitting initial powers. |
-| Measurable distinction | [Design](LocalExchange/solveangles-protocol.md) and [simulations](LocalExchange/solveangles-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87Y](LocalExchange/onecopy.md) For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. |
+| Simplicity | The overlap of two normalized columns fixes the ideal binary decision and the number of copies. |
+| Measurable distinction | [Design](LocalExchange/onecopy-protocol.md) and [simulations](LocalExchange/onecopy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The inverse presumes calibrated coherent observations. It cannot read a complete phase list from a single unknown quantum.
+**Current limit.** The comparator encodes the chosen phases in a single photon. It neither derives the click law nor measures every branch angle on one copy.
 
 ## Progress
 
@@ -2142,8 +2142,9 @@
 | [87V](LocalExchange/phaseorder.md) | Does a single relative-phase measurement order branches that power cannot distinguish? | For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores. |
 | [87W](LocalExchange/readangles.md) | Do relative phases alone give a globally stable inverse of all shares? | For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
 | [87X](LocalExchange/solveangles.md) | Can we reconstruct the shares without a starting neighborhood or any power readings? | One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. |
-| [87Y](#from-a-wave-to-a-detector-record) | Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches. | Next |
-| [87Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87Y](LocalExchange/onecopy.md) | Can one photon reveal which of the equal-power preparations was used? | For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. |
+| [87Z](#from-a-wave-to-a-detector-record) | Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares. | Next |
+| [88A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8356,7 +8357,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87X.** Order alone needs only the relative angles. Iteration adds share estimates without fitting initial powers.
 
-**Next assignment, 87Y.** Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches.
+**Decision 1564, 2 January 2027.** [87Y](LocalExchange/onecopy.md) For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance. The comparator encodes the chosen phases in a single photon. It neither derives the click law nor measures every branch angle on one copy.
+
+**Simplicity check after 87Y.** The overlap of two normalized columns fixes the ideal binary decision and the number of copies.
+
+**Next assignment, 87Z.** Determine the best one-photon winner decision for an unknown uniform draw with equal gains, including all nonwinning shares.
 
 ## Define what light could minimize
 
@@ -11687,6 +11692,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87W · Relative angles identify the whole preparation](LocalExchange/readangles.md)** For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound.
 
 **[87X · Recovering the shares from angles](LocalExchange/solveangles.md)** One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty.
+
+**[87Y · What can a single photon tell us?](LocalExchange/onecopy.md)** For the equal-power pair, optimal single-photon accuracy is 58.36%. The quarter-turn mixer reaches 54.82%. Direct counting is at chance.
 
 ## Decide what survives
 
