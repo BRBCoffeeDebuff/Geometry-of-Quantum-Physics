@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90V.** Can another optical setting remove the matched-response assumption and retain a useful single-photon comparison?
+**Current assignment — Note 90W.** Do controlled losses force the complementary threshold rule even if no monotone response is assumed? Quantify what approximate data would imply.
 
 ## Current assessment
 
@@ -579,14 +579,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90U |
+| Criterion | Assessment after 90V |
 |---|---|
-| Proof | [90U](LocalExchange/onefilter.md) At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%. |
-| Simplicity | The triangle inequality and a four-row construction replace calibration of the response curve. |
-| Measurable distinction | [Design](LocalExchange/onefilter-protocol.md) and [simulations](LocalExchange/onefilter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90V](LocalExchange/tradeplaces.md) Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. |
+| Simplicity | If one optical input can be guaranteed empty, ordinary anticorrelation is simpler. |
+| Measurable distinction | [Design](LocalExchange/tradeplaces-protocol.md) and [simulations](LocalExchange/tradeplaces-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unequal thresholds or anticorrelated noise defeat this criterion. It tests a detector model.
+**Current limit.** The proposed effect falls rapidly with difference leakage and multiphoton contamination. No click law alone pays for a record.
 
 ## Progress
 
@@ -2280,8 +2280,9 @@
 | [90S](LocalExchange/meterlimits.md) | Can meters with finite range close the bright-pulse loophole? | At the 40% target, separate final and escape ranges of 2.5 and 1.5 suffice for the capped score even for arbitrarily bright pulses. |
 | [90T](LocalExchange/dimexit.md) | What does one dim exit tell us about two individual readings? | Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass. |
 | [90U](LocalExchange/onefilter.md) | What can two on/off detectors say without a known response curve? | At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%. |
-| [90V](#from-a-wave-to-a-detector-record) | Can another optical setting remove the matched-response assumption and retain a useful single-photon comparison? | Next |
-| [90W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90V](LocalExchange/tradeplaces.md) | Can different counters still test the two incoming fields? | Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. |
+| [90W](#from-a-wave-to-a-detector-record) | Do controlled losses force the complementary threshold rule even if no monotone response is assumed? Quantify what approximate data would imply. | Next |
+| [90X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8794,7 +8795,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90U.** The triangle inequality and a four-row construction replace calibration of the response curve.
 
-**Next assignment, 90V.** Can another optical setting remove the matched-response assumption and retain a useful single-photon comparison?
+**Decision 1639, 2 January 2027.** [90V](LocalExchange/tradeplaces.md) Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. The proposed effect falls rapidly with difference leakage and multiphoton contamination. No click law alone pays for a record.
+
+**Simplicity check after 90V.** If one optical input can be guaranteed empty, ordinary anticorrelation is simpler.
+
+**Next assignment, 90W.** Do controlled losses force the complementary threshold rule even if no monotone response is assumed? Quantify what approximate data would imply.
 
 ## Define what light could minimize
 
@@ -12275,6 +12280,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90T · How dark can the difference exit be?](LocalExchange/dimexit.md)** Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass.
 
 **[90U · A filter and two unknown counters](LocalExchange/onefilter.md)** At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%.
+
+**[90V · When the counters differ](LocalExchange/tradeplaces.md)** Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics.
 
 ## Decide what survives
 

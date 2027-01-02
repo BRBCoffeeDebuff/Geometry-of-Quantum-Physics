@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [A filter and two unknown counters](LocalExchange/onefilter.md) At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [When the counters differ](LocalExchange/tradeplaces.md) Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What entered before the light stopped?](LocalExchange/before-the-light-stops.md) [A passive heat store](LocalExchange/hotlayer.md) can copy the counts. [Energy already captured](LocalExchange/beforetheend.md) limits the final spread, and [a second store](LocalExchange/unannounced.md) can hide an earlier payment.
 
@@ -1912,6 +1912,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [90S · Can meters with finite range close the bright-pulse loophole?](LocalExchange/meterlimits.md) | At the 40% target, separate final and escape ranges of 2.5 and 1.5 suffice for the capped score even for arbitrarily bright pulses. |
 | [90T · What does one dim exit tell us about two individual readings?](LocalExchange/dimexit.md) | Each direct pair gives a full interval of compatible difference energies. An exact distribution test can fail even when all one-sided tails pass. |
 | [90U · What can two on/off detectors say without a known response curve?](LocalExchange/onefilter.md) | At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%. |
+| [90V · Can different counters still test the two incoming fields?](LocalExchange/tradeplaces.md) | Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
