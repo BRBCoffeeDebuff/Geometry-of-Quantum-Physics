@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88L.** Find the optimal uniform rate error after a fixed number of identical phase visits.
+**Current assignment — Note 88M.** Test the even-visit plateau when the phase scale is free, starting with two visits.
 
 ## Current assessment
 
@@ -525,14 +525,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88K |
+| Criterion | Assessment after 88L |
 |---|---|
-| Proof | [88K](LocalExchange/twodrifts.md) A free differential phase orders two branches but the best single interaction misses the desired average somewhere by at least 13.77 percentage points. Every exact bounded difference-only rule must implement a step almost everywhere. |
-| Simplicity | A single signed drift replaces the binary ordering calculation. The two extreme gains bound the entire average response. |
-| Measurable distinction | [Design](LocalExchange/twodrifts-protocol.md) and [simulations](LocalExchange/twodrifts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88L](LocalExchange/halffringe.md) For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points. |
+| Simplicity | A quadrature identity replaces an optimization over every binary quantum receiver of this form. |
+| Measurable distinction | [Design](LocalExchange/halffringe-protocol.md) and [simulations](LocalExchange/halffringe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The registers and their coupling are supplied. Correct brightness order does not imply correct photon frequencies or a fixed action quantum.
+**Current limit.** The exact solution assumes a fixed half-turn scale, a uniform hidden share and no other information about the gain.
 
 ## Progress
 
@@ -2164,8 +2164,9 @@
 | [88I](LocalExchange/zzsilent.md) | Can a passive single photon save a logarithm without a protected memory? | A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. |
 | [88J](LocalExchange/zzthin.md) | Can twelve live modes replace the full tree of silent paths? | A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits. |
 | [88K](LocalExchange/twodrifts.md) | Can a single differential phase replace the whole binary sweep? | A free differential phase orders two branches but the best single interaction misses the desired average somewhere by at least 13.77 percentage points. Every exact bounded difference-only rule must implement a step almost everywhere. |
-| [88L](#from-a-wave-to-a-detector-record) | Find the optimal uniform rate error after a fixed number of identical phase visits. | Next |
-| [88M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88L](LocalExchange/halffringe.md) | What is the exact best average-rate calibration after n half-turn visits? | For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points. |
+| [88M](#from-a-wave-to-a-detector-record) | Test the even-visit plateau when the phase scale is free, starting with two visits. | Next |
+| [88N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8430,7 +8431,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88K.** A single signed drift replaces the binary ordering calculation. The two extreme gains bound the entire average response.
 
-**Next assignment, 88L.** Find the optimal uniform rate error after a fixed number of identical phase visits.
+**Decision 1577, 2 January 2027.** [88L](LocalExchange/halffringe.md) For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points. The exact solution assumes a fixed half-turn scale, a uniform hidden share and no other information about the gain.
+
+**Simplicity check after 88L.** A quadrature identity replaces an optimization over every binary quantum receiver of this form.
+
+**Next assignment, 88M.** Test the even-visit plateau when the phase scale is free, starting with two visits.
 
 ## Define what light could minimize
 
@@ -11787,6 +11792,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88J · Twelve live modes suffice](LocalExchange/zzthin.md)** A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits.
 
 **[88K · The brighter port and the wrong count](LocalExchange/twodrifts.md)** A free differential phase orders two branches but the best single interaction misses the desired average somewhere by at least 13.77 percentage points. Every exact bounded difference-only rule must implement a step almost everywhere.
+
+**[88L · Why an extra phase visit can buy nothing](LocalExchange/halffringe.md)** For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points.
 
 ## Decide what survives
 
