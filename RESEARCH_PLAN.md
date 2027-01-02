@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 88M | What would advance the explanation |
+| Link in the argument | What survived through 88Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -137,14 +137,17 @@
 | Copies at a crossing | A [fixed reference](LocalExchange/waveanchor.md) removes short-sweep training. The [probability array](LocalExchange/zerotrace.md) orders every branch. [One local speed](LocalExchange/zzlimit.md) fixes the leading joint error. | Count the mean cost of waiting longer for close decisions. Derive the source and readout independently. |
 | Counting visits and photons | [Shorter retries](LocalExchange/zzrescue.md) attain the order bound with loss. [A saved intermediate reading](LocalExchange/zzstores.md) changes what a fixed source can do. | Compare passive destructive receivers and account for the cost of a surviving record. |
 | Turning phase into counts | [A destructive receiver](LocalExchange/zzsilent.md) pays for every silent stage. [Two equal waits](LocalExchange/twinphase.md) improve the phase comparator but leave 12.98 points of worst bias. | Compare arbitrary controls at fixed total duration. Identify what information an independent boundary record would add. |
+| Who can know the gain | [Exact rates](LocalExchange/honestcounts.md) at one copy force independence of the share. [Imperfect calibration](LocalExchange/hiddenbudget.md) can hide agreement, especially with a known phase. | Test two independent receivers with the same share without observing its numerical value. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 88M.** Keep the [difference comparison](LocalExchange/twodrifts.md) as a picture of the ordering. A continuous detector using that difference alone fails to reproduce all rates. The [half-turn plateau](LocalExchange/halffringe.md) weakens when we [change the duration](LocalExchange/twinphase.md). Count the total exposure next.
+**Decision after 88Q.** Keep the [clock limit](LocalExchange/driftlimit.md) and charge the cost of [supplying the gain](LocalExchange/phasecopies.md). A [single sharp quantum measurement](LocalExchange/honestcounts.md) cannot use an independent share to track the proposed decision. [Finite calibration](LocalExchange/hiddenbudget.md) gives a direct test when the share is controlled. Seek a comparison using only the receivers’ own records.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Who knows the gain?](LocalExchange/who-knows-the-gain.md) shows why [42% disagreement](LocalExchange/honestcounts.md) can survive two perfect 70/30 histograms, even when the detector receives the random share.
 
 [The brighter port and the photon](LocalExchange/the-brighter-port.md) explains why identifying the brighter output can still leave a [biased count rate](LocalExchange/twodrifts.md).
 

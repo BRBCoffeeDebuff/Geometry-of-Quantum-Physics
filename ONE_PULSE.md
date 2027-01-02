@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Who knows the gain?](LocalExchange/who-knows-the-gain.md) shows why [42% disagreement](LocalExchange/honestcounts.md) can survive two perfect 70/30 histograms, even when the detector receives the random share.
+
 [The brighter port and the photon](LocalExchange/the-brighter-port.md) explains why identifying the brighter output can still leave a [biased count rate](LocalExchange/twodrifts.md).
 
 [Count the visits and the photons](LocalExchange/count-the-visits.md) [Waiting for more copies](LocalExchange/zzwaiting.md) and [visiting the interaction again](LocalExchange/zzpasses.md) have different costs. A [saved record](LocalExchange/zzstores.md) can survive a loss.
