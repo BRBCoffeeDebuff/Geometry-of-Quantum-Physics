@@ -1,0 +1,14 @@
+matrix,variant,patterns
+orthogonal,integrate,1
+orthogonal,coarse,1
+orthogonal,repeat,128
+near,integrate,1
+near,coarse,1
+near,repeat,128
+almost,integrate,1
+almost,coarse,1
+almost,repeat,128
+complex,integrate,1
+complex,coarse,1
+complex,repeat,128
+equal rank one,all positive thresholds,at most 128

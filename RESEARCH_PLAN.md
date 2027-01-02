@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90J.** With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction.
+**Current assignment — Note 90K.** Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched.
 
 ## Current assessment
 
@@ -573,14 +573,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90I |
+| Criterion | Assessment after 90J |
 |---|---|
-| Proof | [90I](LocalExchange/silentgaps.md) Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
-| Simplicity | One chord and one count replace repeated interpolation at each target. |
-| Measurable distinction | [Design](LocalExchange/silentgaps-protocol.md) and [simulations](LocalExchange/silentgaps-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90J](LocalExchange/everytable.md) Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
+| Simplicity | An exact cancellation in one window per desired miss explains why fitting every count is possible. |
+| Measurable distinction | [Design](LocalExchange/everytable-protocol.md) and [simulations](LocalExchange/everytable-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A 1% loss of squared overlap reduces power to 85.35%. Calibration and real convex silent regions remain physical premises.
+**Current limit.** The construction fits the source distribution and uses jointly controlled fields. It does not explain the probabilities or cover remote choices.
 
 ## Progress
 
@@ -2262,8 +2262,9 @@
 | [90G](LocalExchange/threequiet.md) | Can three mixtures test a counter that sees a whole waveform? | Three phases give a sharp 37.5% limit for arbitrary pulse shapes when each counter's silent waveforms form a convex phase-invariant set. |
 | [90H](LocalExchange/twodials.md) | Can independent output phases cover phase-sensitive counters? | Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control. |
 | [90I](LocalExchange/silentgaps.md) | Can interval counting rescue imperfect phase dials? | Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
-| [90J](#from-a-wave-to-a-detector-record) | With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction. | Next |
-| [90K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90J](LocalExchange/everytable.md) | Can one fixed counter rule reproduce every count table? | Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
+| [90K](#from-a-wave-to-a-detector-record) | Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched. | Next |
+| [90L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8728,7 +8729,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90I.** One chord and one count replace repeated interpolation at each target.
 
-**Next assignment, 90J.** With only monotonicity in temporal bins, can a fixed classical receiver simulate the entire count table, even at fixed input energies? Seek a sharp obstruction or construction.
+**Decision 1627, 2 January 2027.** [90J](LocalExchange/everytable.md) Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. The construction fits the source distribution and uses jointly controlled fields. It does not explain the probabilities or cover remote choices.
+
+**Simplicity check after 90J.** An exact cancellation in one window per desired miss explains why fitting every count is possible.
+
+**Next assignment, 90K.** Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched.
 
 ## Define what light could minimize
 
@@ -12185,6 +12190,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90H · Two phase dials and a counter with a reference](LocalExchange/twodials.md)** Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control.
 
 **[90I · The gaps between silent angles](LocalExchange/silentgaps.md)** Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors.
+
+**[90J · One fixed rule can reproduce every count table](LocalExchange/everytable.md)** Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix.
 
 ## Decide what survives
 
