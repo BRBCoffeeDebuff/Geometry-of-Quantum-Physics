@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83T.** Turn the separable ceiling into a finite test of the gap, with no assumed upper bound on brightness.
+**Current assignment — Note 83U.** Try two reference readings on the rare heralding label, using the same dark test and counting all launches.
 
 ## Current assessment
 
@@ -438,14 +438,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83S |
+| Criterion | Assessment after 83T |
 |---|---|
-| Proof | [83S](LocalExchange/twoceilings.md) At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions. |
-| Simplicity | The two ceilings follow by reversing a splitter and mixing points in a plane. |
-| Measurable distinction | [Design](LocalExchange/twoceilings-protocol.md) and [simulations](LocalExchange/twoceilings-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83T](LocalExchange/halfsample.md) At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. |
+| Simplicity | Two equal samples of a product suffice. No estimate of the whole optical state or of high photon moments is needed. |
+| Measurable distinction | [Design](LocalExchange/halfsample-protocol.md) and [simulations](LocalExchange/halfsample-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The constructions use an uncalibrated label and a free local device. Perfect cancellation is an idealization.
+**Current limit.** A coherent mismatch forces a square-root correction. The small gap makes calibration and the 100 million total trials demanding.
 
 ## Progress
 
@@ -1955,8 +1955,9 @@
 | [83Q](LocalExchange/vacuumtap.md) | Can two settings with on/off counters replace the entropy and tail checks? | Two on/off settings can bound the main weight of an unknown source. A 200,000-launch design would certify at least 80.75% against a separable ceiling below 78%, conditional on calibration. |
 | [83R](LocalExchange/pairlabel.md) | Can the same records certify entanglement with lower efficiency and an uncalibrated signal counter? | A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation. |
 | [83S](LocalExchange/twoceilings.md) | Do the same quiet-port data have different limits for separable sources and compatible devices? | At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions. |
-| [83T](#from-a-wave-to-a-detector-record) | Turn the separable ceiling into a finite test of the gap, with no assumed upper bound on brightness. | Next |
-| [83U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83T](LocalExchange/halfsample.md) | Can a finite experiment reject separable sources while a compatible quantum explanation still exists? | At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. |
+| [83U](#from-a-wave-to-a-detector-record) | Try two reference readings on the rare heralding label, using the same dark test and counting all launches. | Next |
+| [83V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7733,7 +7734,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83S.** The two ceilings follow by reversing a splitter and mixing points in a plane.
 
-**Next assignment, 83T.** Turn the separable ceiling into a finite test of the gap, with no assumed upper bound on brightness.
+**Decision 1455, 2 January 2027.** [83T](LocalExchange/halfsample.md) At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. A coherent mismatch forces a square-root correction. The small gap makes calibration and the 100 million total trials demanding.
+
+**Simplicity check after 83T.** Two equal samples of a product suffice. No estimate of the whole optical state or of high photon moments is needed.
+
+**Next assignment, 83U.** Try two reference readings on the rare heralding label, using the same dark test and counting all launches.
 
 ## Define what light could minimize
 
@@ -10846,6 +10851,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83R · Could one device give both records?](LocalExchange/pairlabel.md)** A joint return beam and input label obey a square-root bound. Its violation certifies entanglement and incompatible operations under local assumptions, with no signal-counter calibration. A 90% design passes in the ideal calculation.
 
 **[83S · Two ceilings for the same quiet port](LocalExchange/twoceilings.md)** At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions.
+
+**[83T · When the bright sample sees half as much](LocalExchange/halfsample.md)** At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design.
 
 ## Decide what survives
 
