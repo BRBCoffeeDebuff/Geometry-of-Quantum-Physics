@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90C.** Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration.
+**Current assignment — Note 90D.** Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory.
 
 ## Current assessment
 
@@ -570,14 +570,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90B |
+| Criterion | Assessment after 90C |
 |---|---|
-| Proof | [90B](LocalExchange/shiftflags.md) A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
-| Simplicity | The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record. |
-| Measurable distinction | [Design](LocalExchange/shiftflags-protocol.md) and [simulations](LocalExchange/shiftflags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90C](LocalExchange/quarterflags.md) Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
+| Simplicity | The same quarter-turn controls two complementary intensities and yields an exact bound for Poisson counters. |
+| Measurable distinction | [Design](LocalExchange/quarterflags-protocol.md) and [simulations](LocalExchange/quarterflags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
+**Current limit.** Matching mean efficiencies cannot establish a matched conditional response. A stored threshold pair can evade the test.
 
 ## Progress
 
@@ -2252,8 +2252,9 @@
 | [89Z](LocalExchange/cappedpairs.md) | Does the upper frequency limit weaken a random pair test? | For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
 | [90A](LocalExchange/pairdrain.md) | Can one receiver test all frequency sums? | A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
 | [90B](LocalExchange/shiftflags.md) | Can two detected frequencies flag a failure without a nonlinear receiver? | A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
-| [90C](#from-a-wave-to-a-detector-record) | Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration. | Next |
-| [90D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90C](LocalExchange/quarterflags.md) | Can classical phase fluctuations and two counters reproduce the records? | Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
+| [90D](#from-a-wave-to-a-detector-record) | Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory. | Next |
+| [90E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8690,7 +8691,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90B.** The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record.
 
-**Next assignment, 90C.** Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration.
+**Decision 1620, 2 January 2027.** [90C](LocalExchange/quarterflags.md) Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. Matching mean efficiencies cannot establish a matched conditional response. A stored threshold pair can evade the test.
+
+**Simplicity check after 90C.** The same quarter-turn controls two complementary intensities and yields an exact bound for Poisson counters.
+
+**Next assignment, 90D.** Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory.
 
 ## Define what light could minimize
 
@@ -12133,6 +12138,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90A · One receiver for many frequency sums](LocalExchange/pairdrain.md)** A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens.
 
 **[90B · Which coincidences expose a hidden phase error?](LocalExchange/shiftflags.md)** A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator.
+
+**[90C · A quarter turn and two counters](LocalExchange/quarterflags.md)** Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly.
 
 ## Decide what survives
 
