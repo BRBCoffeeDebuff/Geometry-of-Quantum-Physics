@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90R.** Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence.
+**Current assignment — Note 90S.** Can bounded readings remove the incident ceiling and still give an exact test when the receiver saturates?
 
 ## Current assessment
 
@@ -579,14 +579,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90Q |
+| Criterion | Assessment after 90R |
 |---|---|
-| Proof | [90Q](LocalExchange/unannounced.md) The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
-| Simplicity | A common quantile and an energy ledger replace any need to consult a future boundary. |
-| Measurable distinction | [Design](LocalExchange/unannounced-protocol.md) and [simulations](LocalExchange/unannounced-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90R](LocalExchange/earlyfringe.md) Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy. |
+| Simplicity | A rescaled path-duality circle and a single preset output replace a prescribed pulse profile. |
+| Measurable distinction | [Design](LocalExchange/earlyfringe-protocol.md) and [simulations](LocalExchange/earlyfringe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A continuous primary reading cannot have the entire extremal family. Metering the second store changes the target.
+**Current limit.** A cap fixed at the mean pulse energy fails for intermittent sources. The finite test still assumes a hard energy ceiling.
 
 ## Progress
 
@@ -2276,8 +2276,9 @@
 | [90O](LocalExchange/sameheating.md) | Can the same mean heat come in different amounts? | Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
 | [90P](LocalExchange/beforetheend.md) | What has already entered before a pulse ends? | Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
 | [90Q](LocalExchange/unannounced.md) | Can the largest spreads share a common past? | The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
-| [90R](#from-a-wave-to-a-detector-record) | Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence. | Next |
-| [90S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90R](LocalExchange/earlyfringe.md) | Can interference replace a fixed pulse profile? | Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy. |
+| [90S](#from-a-wave-to-a-detector-record) | Can bounded readings remove the incident ceiling and still give an exact test when the receiver saturates? | Next |
+| [90T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8774,7 +8775,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90Q.** A common quantile and an energy ledger replace any need to consult a future boundary.
 
-**Next assignment, 90R.** Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence.
+**Decision 1635, 2 January 2027.** [90R](LocalExchange/earlyfringe.md) Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy. A cap fixed at the mean pulse energy fails for intermittent sources. The finite test still assumes a hard energy ceiling.
+
+**Simplicity check after 90R.** A rescaled path-duality circle and a single preset output replace a prescribed pulse profile.
+
+**Next assignment, 90S.** Can bounded readings remove the incident ceiling and still give an exact test when the receiver saturates?
 
 ## Define what light could minimize
 
@@ -12247,6 +12252,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90P · What has already entered before a pulse ends?](LocalExchange/beforetheend.md)** Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture.
 
 **[90Q · One past for every stopping point](LocalExchange/unannounced.md)** The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2.
+
+**[90R · How much energy could have arrived early?](LocalExchange/earlyfringe.md)** Two-path interference sharply bounds the mean early excess. Even perfect contrast after balancing can hide arbitrarily large fluctuations in total energy.
 
 ## Decide what survives
 
