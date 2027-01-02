@@ -70,7 +70,7 @@ For $0.92\le E\le\log3$ this implies
 $$
  \frac A D\le E-\frac{E-2/3}{1.08(2/3)-(E-2/3)/2}<1/2 .
 $$
-The final expression decreases over this interval and is below $0.493$ at 0.92. The decimals are convenient sufficient cutoffs. Together the estimates give convexity, including at $F=2/3$. At level zero the set is just zero.
+The final expression decreases over this interval and is below $0.494$ at 0.92. The decimals are convenient sufficient cutoffs. Together the estimates give convexity, including at $F=2/3$. At level zero the set is just zero.
 
 ## The separated-flash obstruction
 
