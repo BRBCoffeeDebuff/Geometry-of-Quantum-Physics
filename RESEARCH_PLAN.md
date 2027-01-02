@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85V.** Derive the sensitivity from the original finite sweep and express the floor directly in terms of measured deposits, including the central remainder.
+**Current assignment — Note 85W.** Seek a separate many-port argument for the same measurable obstruction without assuming a two-way tie.
 
 ## Current assessment
 
@@ -474,14 +474,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85U |
+| Criterion | Assessment after 85V |
 |---|---|
-| Proof | [85U](LocalExchange/twoturns.md) At 70% dark on a half turn, one common shift with sensitivity at most four per ray radian must give at least 11.39% dark on a full turn. Two opposite caps joined by a linear angular ramp attain the sharp floor. |
-| Simplicity | One geometric construction handles atoms, folds and arbitrary dependence on the relative phase. It replaces the density cap by a sensitivity bound. |
-| Measurable distinction | [Design](LocalExchange/twoturns-protocol.md) and [simulations](LocalExchange/twoturns-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85V](LocalExchange/turnmeters.md) A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing. |
+| Simplicity | The phase readings reduce to arithmetic on the existing meters. Disconnecting one port shows why the central correction is essential. |
+| Measurable distinction | [Design](LocalExchange/turnmeters-protocol.md) and [simulations](LocalExchange/turnmeters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An extra random bit invalidates this constraint. The sensitivity bound needs a physical derivation.
+**Current limit.** The sensitivity proof uses the known dependence of the detuning on one uniform residual ray. It can be conservative.
 
 ## Progress
 
@@ -2045,8 +2045,9 @@
 | [85S](LocalExchange/whenturn.md) | Can any finite set of shorter phase probes establish that the hidden shift is discrete? | Any finite menu below one turn per test admits an exact smooth continuous fit to a fully populated integer ladder. One calibrated full turn can force integer support at zero dark probability. |
 | [85T](LocalExchange/broadshift.md) | How dark can a continuous shift look under a density cap and a mean budget? | For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor. |
 | [85U](LocalExchange/twoturns.md) | Can two pointer settings directly bound the sensitivity of the original residual model? | At 70% dark on a half turn, one common shift with sensitivity at most four per ray radian must give at least 11.39% dark on a full turn. Two opposite caps joined by a linear angular ramp attain the sharp floor. |
-| [85V](#from-a-wave-to-a-detector-record) | Derive the sensitivity from the original finite sweep and express the floor directly in terms of measured deposits, including the central remainder. | Next |
-| [85W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85V](LocalExchange/turnmeters.md) | Does the finite sweep itself constrain two ordinary deposit moments? | A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing. |
+| [85W](#from-a-wave-to-a-detector-record) | Seek a separate many-port argument for the same measurable obstruction without assuming a two-way tie. | Next |
+| [85X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8039,7 +8040,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85U.** One geometric construction handles atoms, folds and arbitrary dependence on the relative phase. It replaces the density cap by a sensitivity bound.
 
-**Next assignment, 85V.** Derive the sensitivity from the original finite sweep and express the floor directly in terms of measured deposits, including the central remainder.
+**Decision 1509, 2 January 2027.** [85V](LocalExchange/turnmeters.md) A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing. The sensitivity proof uses the known dependence of the detuning on one uniform residual ray. It can be conservative.
+
+**Simplicity check after 85V.** The phase readings reduce to arithmetic on the existing meters. Disconnecting one port shows why the central correction is essential.
+
+**Next assignment, 85W.** Seek a separate many-port argument for the same measurable obstruction without assuming a two-way tie.
 
 ## Define what light could minimize
 
@@ -11260,6 +11265,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85T · How much darkness can a broad shift fake?](LocalExchange/broadshift.md)** For a nonnegative shift with mean at most four and density at most .25, a full-turn probe must report at least 15.59% dark outcomes. A rational bound verifies the floor.
 
 **[85U · Two turns test one residual wave](LocalExchange/twoturns.md)** At 70% dark on a half turn, one common shift with sensitivity at most four per ray radian must give at least 11.39% dark on a full turn. Two opposite caps joined by a linear angular ramp attain the sharp floor.
+
+**[85V · Two ordinary products test a finite sweep](LocalExchange/turnmeters.md)** A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing.
 
 ## Decide what survives
 
