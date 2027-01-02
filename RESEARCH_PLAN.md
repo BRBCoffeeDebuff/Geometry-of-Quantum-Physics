@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85D.** Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature.
+**Current assignment — Note 85E.** Test whether the trace estimate also gives the thermal entropy identity for translated local pulses.
 
 ## Current assessment
 
@@ -465,14 +465,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85C |
+| Criterion | Assessment after 85D |
 |---|---|
-| Proof | [85C](LocalExchange/oneflip.md) For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. |
-| Simplicity | Conditioning on the other spins removes distant likelihood correlations exactly. |
-| Measurable distinction | [Design](LocalExchange/oneflip-protocol.md) and [simulations](LocalExchange/oneflip-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85D](LocalExchange/warmkick.md) At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed. |
+| Simplicity | Real-time propagation bounds replace exact spatial cancellation, which fails on four quantum spins. |
+| Measurable distinction | [Design](LocalExchange/warmkick-protocol.md) and [simulations](LocalExchange/warmkick-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A prepared blank, a prior copy or a lasting signal changes this test.
+**Current limit.** This concerns an incoherent address mixture. A prepared memory, an outgoing reference or a coherent signal changes the problem.
 
 ## Progress
 
@@ -2018,8 +2018,9 @@
 | [85A](LocalExchange/allzeros.md) | Can a single rotation let every eligible mode go dark on its own schedule? | One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion. |
 | [85B](LocalExchange/aftermark.md) | After the first mark, can one independent yes-or-no probe read the remaining wave? | The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. |
 | [85C](LocalExchange/oneflip.md) | Can a warm detector notice a single local change anywhere on a large surface? | For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. |
-| [85D](#from-a-wave-to-a-detector-record) | Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature. | Next |
-| [85E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85D](LocalExchange/warmkick.md) | Does a quantum equilibrium array keep visible evidence of a single unknown local pulse? | At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed. |
+| [85E](#from-a-wave-to-a-detector-record) | Test whether the trace estimate also gives the thermal entropy identity for translated local pulses. | Next |
+| [85F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7940,7 +7941,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85C.** Conditioning on the other spins removes distant likelihood correlations exactly.
 
-**Next assignment, 85D.** Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature.
+**Decision 1491, 2 January 2027.** [85D](LocalExchange/warmkick.md) At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed. This concerns an incoherent address mixture. A prepared memory, an outgoing reference or a coherent signal changes the problem.
+
+**Simplicity check after 85D.** Real-time propagation bounds replace exact spatial cancellation, which fails on four quantum spins.
+
+**Next assignment, 85E.** Test whether the trace estimate also gives the thermal entropy identity for translated local pulses.
 
 ## Define what light could minimize
 
@@ -11125,6 +11130,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85B · One later probe is enough](LocalExchange/aftermark.md)** The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate.
 
 **[85C · One unannounced flip in a warm array](LocalExchange/oneflip.md)** For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity.
+
+**[85D · Losing the address on a quantum lattice](LocalExchange/warmkick.md)** At any fixed positive temperature, an unknown local unitary pulse in a bounded finite-range spin lattice loses all single-shot contrast as its effective number of possible centers diverges. No gap or thermal clustering assumption is needed.
 
 ## Decide what survives
 
