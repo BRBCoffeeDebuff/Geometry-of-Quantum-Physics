@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89A.** Test whether independently measured time evolution of the returned signal can replace a trusted hidden energy gap. Try a degenerate conserved label and a near-stationary continuous sector before claiming completeness.
+**Current assignment — Note 89B.** Screen the shortest possible delay window for a two-order optical comparison. Determine exactly what survives with a calibrated finite occupation bound and a finite menu.
 
 ## Current assessment
 
@@ -537,14 +537,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88Z |
+| Criterion | Assessment after 89A |
 |---|---|
-| Proof | [88Z](LocalExchange/quietspace.md) A known visible purity and a hidden energy budget give a sharp full purity bound for any finite spectrum. Degenerate zero-energy labels can hide a variable deposit even when the visible wave is pure. |
-| Simplicity | A ground-state test suffices for a conservative guarantee. A correlated probability table attains the exact spectral limit. |
-| Measurable distinction | [Design](LocalExchange/quietspace-protocol.md) and [simulations](LocalExchange/quietspace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89A](LocalExchange/delaylift.md) Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation. |
+| Simplicity | Comparing both orders gives the simpler rate of one half on occupied sectors under an additional integer shift law. |
+| Measurable distinction | [Design](LocalExchange/delaylift-protocol.md) and [simulations](LocalExchange/delaylift-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This controls information about the amount, not the conversion of a wave frequency to energy or the origin of a mark.
+**Current limit.** The converter must reach all the occupied modes and preserve coherent control. The timing test leaves the source and action unit unexplained.
 
 ## Progress
 
@@ -2191,8 +2191,9 @@
 | [88X](LocalExchange/smoothsplit.md) | Can one smooth sum exclude splits without exact zero readings or any tagged response law? | One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. |
 | [88Y](LocalExchange/passedwave.md) | Can identical outgoing waves and a second independent reading force a common amount? | If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats. |
 | [88Z](LocalExchange/quietspace.md) | How accurately can we bound the missing information from the hidden signal’s energy? | A known visible purity and a hidden energy budget give a sharp full purity bound for any finite spectrum. Degenerate zero-energy labels can hide a variable deposit even when the visible wave is pure. |
-| [89A](#from-a-wave-to-a-detector-record) | Test whether independently measured time evolution of the returned signal can replace a trusted hidden energy gap. Try a degenerate conserved label and a near-stationary continuous sector before claiming completeness. | Next |
-| [89B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89A](LocalExchange/delaylift.md) | Can a delay and a frequency lift certify an empty channel without an energy gap? | Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation. |
+| [89B](#from-a-wave-to-a-detector-record) | Screen the shortest possible delay window for a two-order optical comparison. Determine exactly what survives with a calibrated finite occupation bound and a finite menu. | Next |
+| [89C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8517,7 +8518,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88Z.** A ground-state test suffices for a conservative guarantee. A correlated probability table attains the exact spectral limit.
 
-**Next assignment, 89A.** Test whether independently measured time evolution of the returned signal can replace a trusted hidden energy gap. Try a degenerate conserved label and a near-stationary continuous sector before claiming completeness.
+**Decision 1592, 2 January 2027.** [89A](LocalExchange/delaylift.md) Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation. The converter must reach all the occupied modes and preserve coherent control. The timing test leaves the source and action unit unexplained.
+
+**Simplicity check after 89A.** Comparing both orders gives the simpler rate of one half on occupied sectors under an additional integer shift law.
+
+**Next assignment, 89B.** Screen the shortest possible delay window for a two-order optical comparison. Determine exactly what survives with a calibrated finite occupation bound and a finite menu.
 
 ## Define what light could minimize
 
@@ -11904,6 +11909,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88Y · How much can the returned wave tell a second reader?](LocalExchange/passedwave.md)** If two independent returned waves have unit purity and a fresh reader can repeat the amount exactly, the first report must be constant. A bound covers overlapping tolerances and failed repeats.
 
 **[88Z · What an unseen energy level can hide](LocalExchange/quietspace.md)** A known visible purity and a hidden energy budget give a sharp full purity bound for any finite spectrum. Degenerate zero-energy labels can hide a variable deposit even when the visible wave is pure.
+
+**[89A · A short wait and an upward frequency shift](LocalExchange/delaylift.md)** Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation.
 
 ## Decide what survives
 
