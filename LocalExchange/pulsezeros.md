@@ -51,7 +51,7 @@ $$
 F'_A F_*=(A/A_*) F_A F'_* .
 $$
 
-At any zero the orders of vanishing obey $m_A=(A/A_*)m_*$ by comparing leading terms. Each transform is strictly positive on the positive real axis and so is not identically zero. In particular zeros coincide there in the complex half-plane for all positive sizes in the sense that their locations agree. This multiplicity obstruction is [prior mathematics](pulsezeros-protocol.md), used also for a bounded transform in [35R](../OutcomeGeometry/retap-proof.md).
+At any zero the orders of vanishing obey $m_A=(A/A_*)m_*$ by comparing leading terms. Each transform is strictly positive on the positive real axis and so is not identically zero. All positive sizes have the same zeros in the open right half-plane. This multiplicity obstruction is [prior mathematics](pulsezeros-protocol.md), used also for a bounded transform in [35R](../OutcomeGeometry/retap-proof.md).
 
 Consequently if the reference winds **once**, $A/A_*$ must be an integer. Since all multiples exist by pooling, $S=A_*\mathbb N_0$. This also identifies the entire energy distribution at each multiple by uniqueness of Laplace transforms. More generally a measured turn $m>0$ forces $m A/A_*$ to be integral. A positive winding contradicts the premise that the same family of independent, interchangeable pulses exists at every continuous amplitude. It does not by itself force nature to discard amplitude rescaling. The pooling rule, ordering, or the proposed family may be wrong.
 
