@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85C.** Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output.
+**Current assignment — Note 85D.** Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature.
 
 ## Current assessment
 
@@ -465,14 +465,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85B |
+| Criterion | Assessment after 85C |
 |---|---|
-| Proof | [85B](LocalExchange/aftermark.md) The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. |
-| Simplicity | A squared sine averaged over two angles is enough. The fixed quantum comparison takes one trace. |
-| Measurable distinction | [Design](LocalExchange/aftermark-protocol.md) and [simulations](LocalExchange/aftermark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85C](LocalExchange/oneflip.md) For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. |
+| Simplicity | Conditioning on the other spins removes distant likelihood correlations exactly. |
+| Measurable distinction | [Design](LocalExchange/oneflip-protocol.md) and [simulations](LocalExchange/oneflip-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This excludes a readable residual with all the stated appointments, not private mathematical variables. It supplies no new photon physics.
+**Current limit.** A prepared blank, a prior copy or a lasting signal changes this test.
 
 ## Progress
 
@@ -2017,8 +2017,9 @@
 | [84Z](LocalExchange/fastface.md) | What is the fastest common clock for first extinction at bounded wave speed? | Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law. |
 | [85A](LocalExchange/allzeros.md) | Can a single rotation let every eligible mode go dark on its own schedule? | One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion. |
 | [85B](LocalExchange/aftermark.md) | After the first mark, can one independent yes-or-no probe read the remaining wave? | The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. |
-| [85C](#from-a-wave-to-a-detector-record) | Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output. | Next |
-| [85D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85C](LocalExchange/oneflip.md) | Can a warm detector notice a single local change anywhere on a large surface? | For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. |
+| [85D](#from-a-wave-to-a-detector-record) | Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature. | Next |
+| [85E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7935,7 +7936,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85B.** A squared sine averaged over two angles is enough. The fixed quantum comparison takes one trace.
 
-**Next assignment, 85C.** Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output.
+**Decision 1490, 2 January 2027.** [85C](LocalExchange/oneflip.md) For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity. A prepared blank, a prior copy or a lasting signal changes this test.
+
+**Simplicity check after 85C.** Conditioning on the other spins removes distant likelihood correlations exactly.
+
+**Next assignment, 85D.** Test a local pulse at an unknown site of a noncommuting quantum Gibbs array at fixed positive temperature.
 
 ## Define what light could minimize
 
@@ -11118,6 +11123,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85A · Every eligible mode can go dark on schedule](LocalExchange/allzeros.md)** One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion.
 
 **[85B · One later probe is enough](LocalExchange/aftermark.md)** The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate.
+
+**[85C · One unannounced flip in a warm array](LocalExchange/oneflip.md)** For a bounded-work kick on an unknown site of a classical Gibbs array, even an unrestricted later amplifier loses contrast as the effective number of sites grows at bounded degree. At 1% false alarms the 1,024-site ring reached 1.43% sensitivity.
 
 ## Decide what survives
 
