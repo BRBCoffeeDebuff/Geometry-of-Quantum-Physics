@@ -1,0 +1,8 @@
+test,draws,mean_gap,resolved_rate,independent_table_error
+blank,1,0,0,0
+exclusive,1,0,0,0
+half,1,0.1548181217462,1,0
+thirds,1,0.2182855094501,0,2.775557561563e-17
+unbounded scale,1,2,1,0
+unresolved,1,6.321205447968e-09,0,7.192383402624e-17
+heavy tail,4096,1.288849891943,0.912109375,6.661338147751e-16

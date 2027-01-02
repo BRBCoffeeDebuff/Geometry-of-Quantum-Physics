@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88X.** Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test.
+**Current assignment — Note 88Y.** Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first.
 
 ## Current assessment
 
@@ -534,14 +534,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88W |
+| Criterion | Assessment after 88X |
 |---|---|
-| Proof | [88W](LocalExchange/positivemarks.md) With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. |
-| Simplicity | One count identity permits losses. At equal spreading a 36% split fraction can hide in unchanged individual port rates. |
-| Measurable distinction | [Design](LocalExchange/positivemarks-protocol.md) and [simulations](LocalExchange/positivemarks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88X](LocalExchange/smoothsplit.md) One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. |
+| Simplicity | Two kinds of optical controls replace all tagged response laws for exclusivity. The direct score is cheaper to measure. |
+| Measurable distinction | [Design](LocalExchange/smoothsplit-protocol.md) and [simulations](LocalExchange/smoothsplit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An arbitrary continuous positive amount survives. A finite threshold can miss a second deposit.
+**Current limit.** The total score must also be controlled. Any common size distribution is still allowed.
 
 ## Progress
 
@@ -2185,8 +2185,9 @@
 | [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
 | [88V](LocalExchange/unusedpair.md) | Which changes on the other two paths suffice to enforce projection symmetry? | Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
 | [88W](LocalExchange/positivemarks.md) | Can geometry force one analog deposit while leaving its size entirely free? | With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. |
-| [88X](#from-a-wave-to-a-detector-record) | Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test. | Next |
-| [88Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88X](LocalExchange/smoothsplit.md) | Can one smooth sum exclude splits without exact zero readings or any tagged response law? | One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. |
+| [88Y](#from-a-wave-to-a-detector-record) | Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first. | Next |
+| [88Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8499,7 +8500,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88W.** One count identity permits losses. At equal spreading a 36% split fraction can hide in unchanged individual port rates.
 
-**Next assignment, 88X.** Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test.
+**Decision 1589, 2 January 2027.** [88X](LocalExchange/smoothsplit.md) One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances. The total score must also be controlled. Any common size distribution is still allowed.
+
+**Simplicity check after 88X.** Two kinds of optical controls replace all tagged response laws for exclusivity. The direct score is cheaper to measure.
+
+**Next assignment, 88Y.** Ask whether the same optical phase symmetries can constrain the amount when a single input is followed by two independently operated absorbers. Screen what ordinary optics already implies first.
 
 ## Define what light could minimize
 
@@ -11880,6 +11885,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88V · Two controls on the unused paths](LocalExchange/unusedpair.md)** Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals.
 
 **[88W · Blank launches and single-port transfer](LocalExchange/positivemarks.md)** With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits.
+
+**[88X · A smooth test of sharing with one reference wave](LocalExchange/smoothsplit.md)** One bounded score detects sharing above a chosen resolution. Path phases and a tunable phase on the uniform mode suffice to carry its aligned mean sum to any three-port analyzer under the specified invariances.
 
 ## Decide what survives
 
