@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84T.** Test a powered symmetric amplifier started directly from the early deposits, including its action scale and its behavior at ties.
+**Current assignment — Note 84U.** Derive the distribution of long decision times under the supplied shares, retaining multiple ties and finite observation windows.
 
 ## Current assessment
 
@@ -459,14 +459,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84S |
+| Criterion | Assessment after 84T |
 |---|---|
-| Proof | [84S](LocalExchange/earlyorder.md) A short pulse below the leaf frequencies orders every pair of ideal readings by pitch, with explicit positive slope bounds even after feedback. |
-| Simplicity | A constant drive suffices for the label. Most action can stay central. |
-| Measurable distinction | [Design](LocalExchange/earlyorder-protocol.md) and [simulations](LocalExchange/earlyorder-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84T](LocalExchange/powered.md) Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it. |
+| Simplicity | The square roots of normalized activities move on a sphere. The pump and saturation scale are additional physics. |
+| Measurable distinction | [Design](LocalExchange/powered-protocol.md) and [simulations](LocalExchange/powered-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The ordering still requires equal links and a calibrated frequency law. Arbitrarily small leads and continuous deposits remain.
+**Current limit.** The limiting height is chosen by the receiver. A 2% growth bias can reverse the result, and exact exclusivity takes infinite time.
 
 ## Progress
 
@@ -2002,8 +2002,9 @@
 | [84Q](LocalExchange/onesource.md) | Can the same uncertain source calibrate the repeated-setting score without supplying pure reference photons? | A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. |
 | [84R](LocalExchange/threeclocks.md) | Could the sharing curves at different sweep durations be successive stages of one neutral process that selects a single record? | The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both. |
 | [84S](LocalExchange/earlyorder.md) | Is the eventual winner visible in the analog deposits before the sweep crosses even the lowest frequency? | A short pulse below the leaf frequencies orders every pair of ideal readings by pitch, with explicit positive slope bounds even after feedback. |
-| [84T](#from-a-wave-to-a-detector-record) | Test a powered symmetric amplifier started directly from the early deposits, including its action scale and its behavior at ties. | Next |
-| [84U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84T](LocalExchange/powered.md) | Can equal powered channels turn the early lead into a single saturated output? | Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it. |
+| [84U](#from-a-wave-to-a-detector-record) | Derive the distribution of long decision times under the supplied shares, retaining multiple ties and finite observation windows. | Next |
+| [84V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7884,7 +7885,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84S.** A constant drive suffices for the label. Most action can stay central.
 
-**Next assignment, 84T.** Test a powered symmetric amplifier started directly from the early deposits, including its action scale and its behavior at ties.
+**Decision 1481, 2 January 2027.** [84T](LocalExchange/powered.md) Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it. The limiting height is chosen by the receiver. A 2% growth bias can reverse the result, and exact exclusivity takes infinite time.
+
+**Simplicity check after 84T.** The square roots of normalized activities move on a sphere. The pump and saturation scale are additional physics.
+
+**Next assignment, 84U.** Derive the distribution of long decision times under the supplied shares, retaining multiple ties and finite observation windows.
 
 ## Define what light could minimize
 
@@ -11049,6 +11054,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84R · A common selection clock fails](LocalExchange/threeclocks.md)** The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both.
 
 **[84S · The largest signal is already visible early](LocalExchange/earlyorder.md)** A short pulse below the leaf frequencies orders every pair of ideal readings by pitch, with explicit positive slope bounds even after feedback.
+
+**[84T · What sets the brightness of the winning lamp?](LocalExchange/powered.md)** Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it.
 
 ## Decide what survives
 
