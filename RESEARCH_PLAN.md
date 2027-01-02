@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87E.** Bound the saving when only a finite message about the setting can reach the apparatus after each reading.
+**Current assignment — Note 87F.** Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence.
 
 ## Current assessment
 
@@ -501,14 +501,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87D |
+| Criterion | Assessment after 87E |
 |---|---|
-| Proof | [87D](LocalExchange/clickalone.md) A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available. |
-| Simplicity | Each subtraction fixes the same click in both terms. This remains valid even when the click substantially changes the wave. |
-| Measurable distinction | [Design](LocalExchange/clickalone-protocol.md) and [simulations](LocalExchange/clickalone-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87E](LocalExchange/wiresize.md) At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. |
+| Simplicity | The number of messages does not measure the precision required to generate them. |
+| Measurable distinction | [Design](LocalExchange/wiresize-protocol.md) and [simulations](LocalExchange/wiresize-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Even a small analog setting leak can break the inference. Product quantum predictions remain shorter.
+**Current limit.** Encoding may require resolving every adjacent pair. The decoder is an assumed classical controller.
 
 ## Progress
 
@@ -2107,8 +2107,9 @@
 | [87B](LocalExchange/feedbackcost.md) | How much does gain feedback save for two launches? | Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. |
 | [87C](LocalExchange/stillwheel.md) | Can a reversible stationary wheel keep the saving? | Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16. |
 | [87D](LocalExchange/clickalone.md) | Can feedback from the click alone replace any starting randomness? | A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available. |
-| [87E](#from-a-wave-to-a-detector-record) | Bound the saving when only a finite message about the setting can reach the apparatus after each reading. | Next |
-| [87F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87E](LocalExchange/wiresize.md) | How many setting signals does the memory need? | At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. |
+| [87F](#from-a-wave-to-a-detector-record) | Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence. | Next |
+| [87G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8241,7 +8242,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87D.** Each subtraction fixes the same click in both terms. This remains valid even when the click substantially changes the wave.
 
-**Next assignment, 87E.** Bound the saving when only a finite message about the setting can reach the apparatus after each reading.
+**Decision 1544, 2 January 2027.** [87E](LocalExchange/wiresize.md) At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. Encoding may require resolving every adjacent pair. The decoder is an assumed classical controller.
+
+**Simplicity check after 87E.** The number of messages does not measure the precision required to generate them.
+
+**Next assignment, 87F.** Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence.
 
 ## Define what light could minimize
 
@@ -11532,6 +11537,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87C · A stationary wheel can still remember](LocalExchange/stillwheel.md)** Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16.
 
 **[87D · The click alone cannot save a seed](LocalExchange/clickalone.md)** A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available.
+
+**[87E · One wire, two different costs](LocalExchange/wiresize.md)** At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders.
 
 ## Decide what survives
 
