@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92L.** Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector.
+**Current assignment — Note 92M.** Can several candidate destinations replace the phase randomizer entirely, and is the gain worth the number of gates and switch losses?
 
 ## Current assessment
 
@@ -597,14 +597,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92K |
+| Criterion | Assessment after 92L |
 |---|---|
-| Proof | [92K](LocalExchange/freshplus.md) A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
-| Simplicity | The exchange converts an angle inequality into a sum of two error rates. |
-| Measurable distinction | [Design](LocalExchange/freshplus-protocol.md) and [simulations](LocalExchange/freshplus-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92L](LocalExchange/plussort.md) A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. |
+| Simplicity | Only vacuum overlaps between two orthogonal destinations. The rest of the calculation is a convex curve and a tangent. |
+| Measurable distinction | [Design](LocalExchange/plussort-protocol.md) and [simulations](LocalExchange/plussort-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The calibration assumes a matched replacement in an exact two-path single-photon space.
+**Current limit.** A calibrated dark-free second counter gives a simpler bound. Exact phase averaging can be costly at high photon numbers.
 
 ## Progress
 
@@ -2340,8 +2340,9 @@
 | [92I](LocalExchange/singleblock.md) | Which part of the pulse can answer the phase question? | The two rates force sign information in the single-photon sector of pulse and memory together. A correlated bit can leave the pulse alone completely incoherent between paths. |
 | [92J](LocalExchange/pathmirror.md) | Will an exchange of the paths locate the phase? | Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. |
 | [92K](LocalExchange/freshplus.md) | Can a replacement calibrate a reader that remembers? | A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
-| [92L](#from-a-wave-to-a-detector-record) | Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector. | Next |
-| [92M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92L](LocalExchange/plussort.md) | Can a filtered pulse take the place of a calibration photon? | A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. |
+| [92M](#from-a-wave-to-a-detector-record) | Can several candidate destinations replace the phase randomizer entirely, and is the gain worth the number of gates and switch losses? | Next |
+| [92N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9022,7 +9023,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92K.** The exchange converts an angle inequality into a sum of two error rates.
 
-**Next assignment, 92L.** Can the pulse provide its own plus calibration without a second trusted single-photon source? Allow unknown internal modes and bound what survives outside the single sector.
+**Decision 1681, 2 January 2027.** [92L](LocalExchange/plussort.md) A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. A calibrated dark-free second counter gives a simpler bound. Exact phase averaging can be costly at high photon numbers.
+
+**Simplicity check after 92L.** Only vacuum overlaps between two orthogonal destinations. The rest of the calculation is a convex curve and a tangent.
+
+**Next assignment, 92M.** Can several candidate destinations replace the phase randomizer entirely, and is the gain worth the number of gates and switch losses?
 
 ## Define what light could minimize
 
@@ -12587,6 +12592,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92J · Why even every mixer can miss the tag](LocalExchange/pathmirror.md)** Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy.
 
 **[92K · Add the two error rates](LocalExchange/freshplus.md)** A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012.
+
+**[92L · Ask which way the bright output went](LocalExchange/plussort.md)** A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others.
 
 ## Decide what survives
 
