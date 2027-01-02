@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87W.** Test whether the entire set of relative phases uniquely determines the shares despite the center changing with the preparation.
+**Current assignment — Note 87X.** Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts.
 
 ## Current assessment
 
@@ -513,14 +513,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87V |
+| Criterion | Assessment after 87W |
 |---|---|
-| Proof | [87V](LocalExchange/phaseorder.md) For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores. |
-| Simplicity | One common Fourier curve explains the order for any number of branches. |
-| Measurable distinction | [Design](LocalExchange/phaseorder-protocol.md) and [simulations](LocalExchange/phaseorder-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87W](LocalExchange/readangles.md) For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
+| Simplicity | Bounding two passages through the links controls the change of the center without fitting its history. |
+| Measurable distinction | [Design](LocalExchange/readangles-protocol.md) and [simulations](LocalExchange/readangles-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The mixer needs calibrated relative phases and adequate resolution. Longer sweeps can reverse the comparison.
+**Current limit.** Unknown independent offsets can hide the entire effect. Relative angles are additional data beyond the deposits.
 
 ## Progress
 
@@ -2137,8 +2137,9 @@
 | [87T](LocalExchange/sameall.md) | Can two different strict winners give identical readings at every port and the center? | Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse. |
 | [87U](LocalExchange/noisypair.md) | How often must a noisy intensity decoder miss the winner? | Under specified independent Gaussian noise no intensity decoder can always identify the hidden winner. A paired assignment gives a quantitative floor. |
 | [87V](LocalExchange/phaseorder.md) | Does a single relative-phase measurement order branches that power cannot distinguish? | For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores. |
-| [87W](#from-a-wave-to-a-detector-record) | Test whether the entire set of relative phases uniquely determines the shares despite the center changing with the preparation. | Next |
-| [87X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87W](LocalExchange/readangles.md) | Do relative phases alone give a globally stable inverse of all shares? | For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. |
+| [87X](#from-a-wave-to-a-detector-record) | Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts. | Next |
+| [87Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8343,7 +8344,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87V.** One common Fourier curve explains the order for any number of branches.
 
-**Next assignment, 87W.** Test whether the entire set of relative phases uniquely determines the shares despite the center changing with the preparation.
+**Decision 1562, 2 January 2027.** [87W](LocalExchange/readangles.md) For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound. Unknown independent offsets can hide the entire effect. Relative angles are additional data beyond the deposits.
+
+**Simplicity check after 87W.** Bounding two passages through the links controls the change of the center without fitting its history.
+
+**Next assignment, 87X.** Build and test a convergent reconstruction from calibrated phase differences alone. Check feasible normalization, noise, boundaries and independent starts.
 
 ## Define what light could minimize
 
@@ -11670,6 +11675,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87U · Even the easier decision has an error floor](LocalExchange/noisypair.md)** Under specified independent Gaussian noise no intensity decoder can always identify the hidden winner. A paired assignment gives a quantitative floor.
 
 **[87V · A quarter-turn reveals the order](LocalExchange/phaseorder.md)** For every prescribed sweep through duration 4, a corrected pair of leaf waves interferes with a sign that exactly orders their scores.
+
+**[87W · Relative angles identify the whole preparation](LocalExchange/readangles.md)** For the prescribed sweep through duration 4, relative leaf phases alone determine every normalized share with an explicit frequency stability bound.
 
 ## Decide what survives
 
