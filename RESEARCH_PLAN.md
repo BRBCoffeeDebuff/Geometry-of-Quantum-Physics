@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92G.** Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice?
+**Current assignment — Note 92H.** Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92F |
+| Criterion | Assessment after 92G |
 |---|---|
-| Proof | [92F](LocalExchange/wholeturn.md) A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
-| Simplicity | The vacuum shares a block with multiples of the menu size. This accounts for the gap. |
-| Measurable distinction | [Design](LocalExchange/wholeturn-protocol.md) and [simulations](LocalExchange/wholeturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92G](LocalExchange/uneventurn.md) Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. |
+| Simplicity | A recurrence of the relative angles lets a bright component stand in for the vacuum phase. |
+| Measurable distinction | [Design](LocalExchange/uneventurn-protocol.md) and [simulations](LocalExchange/uneventurn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The worst source can change with the menu. Detector coverage and timing remain assumptions.
+**Current limit.** The source can depend on the list and may be arbitrarily bright. A laboratory preparation was not established.
 
 ## Progress
 
@@ -2332,8 +2332,9 @@
 | [92D](LocalExchange/phasesign.md) | Can one threshold count and a sign guess exclude a mixture of laser pulses? | With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
 | [92E](LocalExchange/oddcount.md) | How many of the odd inputs must contain just one photon? | One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
 | [92F](LocalExchange/wholeturn.md) | How much of the whole pulse contains one excitation? | A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
-| [92G](#from-a-wave-to-a-detector-record) | Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice? | Next |
-| [92H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92G](LocalExchange/uneventurn.md) | Can any finite set of phase rotations equal the uniform circle? | Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. |
+| [92H](#from-a-wave-to-a-detector-record) | Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components? | Next |
+| [92I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8994,7 +8995,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92F.** The vacuum shares a block with multiples of the menu size. This accounts for the gap.
 
-**Next assignment, 92G.** Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice?
+**Decision 1676, 2 January 2027.** [92G](LocalExchange/uneventurn.md) Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. The source can depend on the list and may be arbitrarily bright. A laboratory preparation was not established.
+
+**Simplicity check after 92G.** A recurrence of the relative angles lets a bright component stand in for the vacuum phase.
+
+**Next assignment, 92H.** Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components?
 
 ## Define what light could minimize
 
@@ -12549,6 +12554,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92E · When a weaker monitor reveals more](LocalExchange/oddcount.md)** One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff.
 
 **[92F · Turn both paths and monitor the entire pulse](LocalExchange/wholeturn.md)** A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%.
+
+**[92G · Why uneven spacing cannot close the gap](LocalExchange/uneventurn.md)** Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction.
 
 ## Decide what survives
 
