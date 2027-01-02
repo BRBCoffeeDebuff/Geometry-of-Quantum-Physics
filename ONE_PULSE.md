@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[A dial and a sphere](LocalExchange/a-dial-and-a-sphere.md) [A finite phase menu](LocalExchange/fineclock.md) and [six turns of a polarization](LocalExchange/sixturns.md) differ even with unlimited detector resolution. [Another mode](LocalExchange/keepthephase.md) can undo the gain.
+
 [Could two counters share a clock?](LocalExchange/could-two-counters-share-a-clock.md) [Four full splits](LocalExchange/fourcuts.md) and [three partial ones](LocalExchange/nextsplit.md) probe how much shared information could hide a divided wave.
 
 [How much was in one pulse?](LocalExchange/how-much-was-in-one-pulse.md) An [optimal timing test](LocalExchange/beststop.md) depends on information a [complete optical intensity movie cannot supply](LocalExchange/checktherate.md).
