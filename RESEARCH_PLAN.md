@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92E.** Can the two measured rates force a positive probability of exactly one photon in the shifted arm without any cutoff or source specification?
+**Current assignment — Note 92F.** Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92D |
+| Criterion | Assessment after 92E |
 |---|---|
-| Proof | [92D](LocalExchange/phasesign.md) With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
-| Simplicity | Mean parity connects a known phase-space inequality to the angle between two possible waves. |
-| Measurable distinction | [Design](LocalExchange/phasesign-protocol.md) and [simulations](LocalExchange/phasesign-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92E](LocalExchange/oddcount.md) One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
+| Simplicity | One and three both change sign. They survive attenuation with different probabilities. |
+| Measurable distinction | [Design](LocalExchange/oddcount-protocol.md) and [simulations](LocalExchange/oddcount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** At the simulated 43% split, success exceeds the coherent ceiling by 1.35 percentage points. Incorrect efficiency can imitate the excess.
+**Current limit.** The simulation certifies 30.85% before statistical allowances. Other arms may hold any number of excitations.
 
 ## Progress
 
@@ -2330,8 +2330,9 @@
 | [92B](LocalExchange/lastsign.md) | Can choosing the sign late remove the single-photon premise? | A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
 | [92C](LocalExchange/latemonitor.md) | How much can a last input change an answer with a retained memory? | One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
 | [92D](LocalExchange/phasesign.md) | Can one threshold count and a sign guess exclude a mixture of laser pulses? | With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
-| [92E](#from-a-wave-to-a-detector-record) | Can the two measured rates force a positive probability of exactly one photon in the shifted arm without any cutoff or source specification? | Next |
-| [92F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92E](LocalExchange/oddcount.md) | How many of the odd inputs must contain just one photon? | One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
+| [92F](#from-a-wave-to-a-detector-record) | Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice? | Next |
+| [92G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8984,7 +8985,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92D.** Mean parity connects a known phase-space inequality to the angle between two possible waves.
 
-**Next assignment, 92E.** Can the two measured rates force a positive probability of exactly one photon in the shifted arm without any cutoff or source specification?
+**Decision 1674, 2 January 2027.** [92E](LocalExchange/oddcount.md) One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. The simulation certifies 30.85% before statistical allowances. Other arms may hold any number of excitations.
+
+**Simplicity check after 92E.** One and three both change sign. They survive attenuation with different probabilities.
+
+**Next assignment, 92F.** Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice?
 
 ## Define what light could minimize
 
@@ -12535,6 +12540,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92C · Close the shutter and keep the memory](LocalExchange/latemonitor.md)** One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement.
 
 **[92D · A laser limit from one count and one sign](LocalExchange/phasesign.md)** With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference.
+
+**[92E · When a weaker monitor reveals more](LocalExchange/oddcount.md)** One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff.
 
 ## Decide what survives
 
