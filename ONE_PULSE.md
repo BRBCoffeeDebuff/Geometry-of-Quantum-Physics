@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[The brighter port and the photon](LocalExchange/the-brighter-port.md) explains why identifying the brighter output can still leave a [biased count rate](LocalExchange/twodrifts.md).
+
 [Count the visits and the photons](LocalExchange/count-the-visits.md) [Waiting for more copies](LocalExchange/zzwaiting.md) and [visiting the interaction again](LocalExchange/zzpasses.md) have different costs. A [saved record](LocalExchange/zzstores.md) can survive a loss.
 
 [One speed at a crossing](LocalExchange/one-speed-at-a-crossing.md) A [calibrated reference](LocalExchange/zerotrace.md) orders the output probabilities. [One speed](LocalExchange/zzlimit.md) controls how hard it is to infer a hidden winner from repeated photon records.

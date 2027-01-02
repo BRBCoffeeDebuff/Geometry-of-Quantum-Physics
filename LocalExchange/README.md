@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Count the visits and the photons](count-the-visits.md)**
+**[New guide · The brighter port and the photon](the-brighter-port.md)**
+
+[88I](zzsilent.md) and [88J](zzthin.md) count the cost of a silent history. [88K](twodrifts.md) through [88M](twinphase.md) separate ordering from the average count and test the cost of phase visits.
+
+**[Previous guide · Count the visits and the photons](count-the-visits.md)**
 
 [88E](zzwaiting.md) counts fresh photons. [88F](zzpasses.md) counts visits. [88G](zzrescue.md) and [88H](zzstores.md) bound the cost of erasures and a limited supply.
 
@@ -621,6 +625,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 88N** · Seek a bound in total interaction time for arbitrary unequal waits and controls. Check when an uninterrupted drift is optimal.
 
 ## Replay
+
+**2 January 2027 check through 88M.** From the [88H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d46623fe5cd650716758bc223245588c03b75da5) through [88M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6227913e7f726108e6dbe828fc9a3436cc7c25f2), isolated replays reproduced all 16 new tables and 5 figures byte for byte. The first compared 28 tables and 9 figures covering 88I–88L and five dependencies. The second checked 88L and 88M together. [Guide](the-brighter-port.md).
 
 **2 January 2027 check through 88H.** From the [88D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/66ae498f5ff925999bec929f288d87204219ab37) through [88H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/3e2aed63187d9942a22d87b9f29786acefc7af26), an isolated replay reproduced 21 tables and 7 figures byte for byte, including 11 new tables, 4 new figures and the 87V, 88B and 88C dependencies. [Guide](count-the-visits.md).
 
