@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 88U | What would advance the explanation |
+| Link in the argument | What survived through 88Y | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -139,14 +139,17 @@
 | Turning phase into counts | [A destructive receiver](LocalExchange/zzsilent.md) pays for every silent stage. [Two equal waits](LocalExchange/twinphase.md) improve the phase comparator but leave 12.98 points of worst bias. | Compare arbitrary controls at fixed total duration. Identify what information an independent boundary record would add. |
 | Who can know the gain | [Exact rates](LocalExchange/honestcounts.md) at one copy force independence of the share. [Imperfect calibration](LocalExchange/hiddenbudget.md) can hide agreement, especially with a known phase. | Test two independent receivers with the same share without observing its numerical value. |
 | A third path and two bases | [One phase](LocalExchange/threerays.md) forces additive tagged probabilities under projection symmetry. [Two mixtures](LocalExchange/spliterrors.md) bound a selected joint error. | Identify which physical operations would enforce the symmetry of the six tagged responses. |
+| One port and one amount | [Complementary controls](LocalExchange/unusedpair.md) test the probability symmetry. A stable [blank rate](LocalExchange/positivemarks.md) or [smooth total](LocalExchange/smoothsplit.md) can rule out sharing. | A [second reader](LocalExchange/passedwave.md) needs an isolated and independently calibrated signal. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 88U.** A [shared threshold](LocalExchange/tworecords.md) that can be inferred from a local record [fails remote consistency](LocalExchange/masksteer.md) under the stated transfer rule. Keep the [three-path derivation](LocalExchange/threerays.md) and [finite comparison](LocalExchange/spliterrors.md). Challenge the single-projection premise directly.
+**Decision after 88Y.** Keep the [blank comparison](LocalExchange/positivemarks.md) and the [smooth test](LocalExchange/smoothsplit.md) for exclusivity. [Repeating the amount](LocalExchange/passedwave.md) adds a separate physical premise. A fixed reading does not establish a universal action.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).
 
 [Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.
 

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).
+
 [Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.
 
 [Who knows the gain?](LocalExchange/who-knows-the-gain.md) shows why [42% disagreement](LocalExchange/honestcounts.md) can survive two perfect 70/30 histograms, even when the detector receives the random share.

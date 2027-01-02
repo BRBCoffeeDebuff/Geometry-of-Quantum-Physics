@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Why a third path matters](why-a-third-path-matters.md)**
+**[New guide · One port and one amount](one-port-and-one-amount.md)**
+
+[88V](unusedpair.md) tests the symmetry. [88W](positivemarks.md) and [88X](smoothsplit.md) test sharing. [88Y](passedwave.md) asks what keeps the size fixed.
+
+**[Previous guide · Why a third path matters](why-a-third-path-matters.md)**
 
 [88R](tworecords.md) and [88S](masksteer.md) reject a signalling extension. [88T](threerays.md) and [88U](spliterrors.md) recover the probability law and a sharp finite bound using three paths.
 
@@ -633,6 +637,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 88Z** · Test whether an uncontrolled continuous action can evade the return test through a physically conserved degree of freedom. Identify a minimal independent calibration or a counterexample before further reconstruction.
 
 ## Replay
+
+**2 January 2027 check through 88Y.** From the [88U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/34a635441201b505c0f623948493cd2ee545b01d) through [88Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6c1f0b74d9f1e133983e573eb842b0f451583c1d), a separate replay reproduced all 12 tables and four figures byte for byte. [Guide](one-port-and-one-amount.md).
 
 **2 January 2027 check through 88U.** From the [88Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/abf0fc6877d747836d56418d7e1551ed4b8ab9cf) through [88U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e21d109167b117139471bfd62b08483f17b3e061), a separate replay reproduced all 13 tables and 4 figures byte for byte. [Guide](why-a-third-path-matters.md).
 
