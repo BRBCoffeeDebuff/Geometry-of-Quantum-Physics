@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91S.** If the receiver can commit a continuous amount before identifying the signal, what is the least possible error in that amount and how does it constrain later payments?
+**Current assignment — Note 91T.** What is the exact two-reading error tradeoff if the final signal label must still be identifiable?
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91R |
+| Criterion | Assessment after 91S |
 |---|---|
-| Proof | [91R](LocalExchange/futurepart.md) For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged. |
-| Simplicity | The same distance can be computed from the received pieces alone. |
-| Measurable distinction | [Design](LocalExchange/futurepart-protocol.md) and [simulations](LocalExchange/futurepart-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91S](LocalExchange/firstamount.md) For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. |
+| Simplicity | One overlap and the received fraction separate estimating, retaining a label and paying an amount. |
+| Measurable distinction | [Design](LocalExchange/firstamount-protocol.md) and [simulations](LocalExchange/firstamount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result presumes the measurement rule. A label-dependent later operation can invalidate orthogonality.
+**Current limit.** Both target levels and a work supply are given. The intermediate lower curve ignores a disturbance cost.
 
 ## Progress
 
@@ -2315,8 +2315,9 @@
 | [91P](LocalExchange/unusedwave.md) | Can a single unused waveform account for all early answers? | With one spare waveform the last stretch it can cancel sets each first eligible time. One scalar inequality then controls all early answers. |
 | [91Q](LocalExchange/fastestorder.md) | Which ordered signals minimize mean wait with one spare pattern? | Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots. |
 | [91R](LocalExchange/futurepart.md) | Does an unreceived ending determine an earlier record? | For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged. |
-| [91S](#from-a-wave-to-a-detector-record) | If the receiver can commit a continuous amount before identifying the signal, what is the least possible error in that amount and how does it constrain later payments? | Next |
-| [91T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91S](LocalExchange/firstamount.md) | How accurate can a deposit be before the rest of the signal arrives? | For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. |
+| [91T](#from-a-wave-to-a-detector-record) | What is the exact two-reading error tradeoff if the final signal label must still be identifiable? | Next |
+| [91U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8921,7 +8922,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91R.** The same distance can be computed from the received pieces alone.
 
-**Next assignment, 91S.** If the receiver can commit a continuous amount before identifying the signal, what is the least possible error in that amount and how does it constrain later payments?
+**Decision 1662, 2 January 2027.** [91S](LocalExchange/firstamount.md) For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. Both target levels and a work supply are given. The intermediate lower curve ignores a disturbance cost.
+
+**Simplicity check after 91S.** One overlap and the received fraction separate estimating, retaining a label and paying an amount.
+
+**Next assignment, 91T.** What is the exact two-reading error tradeoff if the final signal label must still be identifiable?
 
 ## Define what light could minimize
 
@@ -12448,6 +12453,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91Q · The best order of the same eight slots](LocalExchange/fastestorder.md)** Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots.
 
 **[91R · The future ending and the early record](LocalExchange/futurepart.md)** For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged.
+
+**[91S · What an early deposit costs](LocalExchange/firstamount.md)** For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone.
 
 ## Decide what survives
 
