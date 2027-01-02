@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84A.** Determine what refinement of the randomized energy test implies for individual records and for the quiet response.
+**Current assignment — Note 84B.** Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ.
 
 ## Current assessment
 
@@ -444,14 +444,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83Z |
+| Criterion | Assessment after 84A |
 |---|---|
-| Proof | [83Z](LocalExchange/randomexits.md) One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law. |
-| Simplicity | Four analog totals replace spectral energy readouts for all individual cells and any classification of exact silence. |
-| Measurable distinction | [Design](LocalExchange/randomexits-protocol.md) and [simulations](LocalExchange/randomexits-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84A](LocalExchange/finerquiet.md) A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
+| Simplicity | One integral handles diffuse and concentrated energy without symmetry of the input cells. At finite resolution a tolerance gives a quantitative error bound. |
+| Measurable distinction | [Design](LocalExchange/finerquiet-protocol.md) and [simulations](LocalExchange/finerquiet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Whole-cell switches must act independently. Collisions in one cell can make ordinary photons fail and a smooth wave can pass at one resolution.
+**Current limit.** Arbitrarily faint extra cells destroy the inference for exact silence. The route comparison applies to randomized switches.
 
 ## Progress
 
@@ -1968,8 +1968,9 @@
 | [83X](LocalExchange/oneenergymean.md) | Can just the mean energy after a delay filter force individual action amounts? | For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. |
 | [83Y](LocalExchange/shiftedcolors.md) | Can an unknown color dependence in the quiet response imitate every filtered energy mean? | With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity. |
 | [83Z](LocalExchange/randomexits.md) | Can four randomized energy totals test one action across colors without a model of detector silence? | One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law. |
-| [84A](#from-a-wave-to-a-detector-record) | Determine what refinement of the randomized energy test implies for individual records and for the quiet response. | Next |
-| [84B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84A](LocalExchange/finerquiet.md) | Does a vanishing four-meter score imply whole contributions and the quiet law as resolution improves? | A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
+| [84B](#from-a-wave-to-a-detector-record) | Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ. | Next |
+| [84C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7774,7 +7775,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83Z.** Four analog totals replace spectral energy readouts for all individual cells and any classification of exact silence.
 
-**Next assignment, 84A.** Determine what refinement of the randomized energy test implies for individual records and for the quiet response.
+**Decision 1462, 2 January 2027.** [84A](LocalExchange/finerquiet.md) A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. Arbitrarily faint extra cells destroy the inference for exact silence. The route comparison applies to randomized switches.
+
+**Simplicity check after 84A.** One integral handles diffuse and concentrated energy without symmetry of the input cells. At finite resolution a tolerance gives a quantitative error bound.
+
+**Next assignment, 84B.** Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ.
 
 ## Define what light could minimize
 
@@ -10901,6 +10906,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83Y · A hidden background can match every accepted energy](LocalExchange/shiftedcolors.md)** With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity.
 
 **[83Z · Four randomized energy totals test action across colors](LocalExchange/randomexits.md)** One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law.
+
+**[84A · What a finer grid of energy readings can prove](LocalExchange/finerquiet.md)** A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit.
 
 ## Decide what survives
 
