@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86Y.** Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility.
+**Current assignment — Note 86Z.** Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations.
 
 ## Current assessment
 
@@ -495,14 +495,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86X |
+| Criterion | Assessment after 86Y |
 |---|---|
-| Proof | [86X](LocalExchange/keeptheresidual.md) With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
-| Simplicity | A three-reading test separates stationarity from independence without access to the residual. |
-| Measurable distinction | [Design](LocalExchange/keeptheresidual-protocol.md) and [simulations](LocalExchange/keeptheresidual-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86Y](LocalExchange/allthepairs.md) Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
+| Simplicity | Projection from a polar cap proves necessity. A rotating meridian gives the failure case without fitting any parameters. |
+| Measurable distinction | [Design](LocalExchange/allthepairs-protocol.md) and [simulations](LocalExchange/allthepairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This tests an undisturbed retained state and a specified reversible update. An ordinary wave computer gives the same correlation.
+**Current limit.** This is a conditional classical update. Reversibility plus all same-gain two-step tests would suffice.
 
 ## Progress
 
@@ -2095,8 +2095,9 @@
 | [86V](LocalExchange/mixpairs.md) | Can a finite menu of two-mode transformations reach all the information in a multimode wave? | Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates. |
 | [86W](LocalExchange/stirtherace.md) | Can repeated pair mixing explain the original residual shares, and how soon does the minimum rule see them? | The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point. |
 | [86X](LocalExchange/keeptheresidual.md) | Can an equilibrium residual be reused between trials without leaving a trace in the labels? | With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
-| [86Y](#from-a-wave-to-a-detector-record) | Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility. | Next |
-| [86Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86Y](LocalExchange/allthepairs.md) | Does agreement at every pair of consecutive gain settings establish independent outcomes? | Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
+| [86Z](#from-a-wave-to-a-detector-record) | Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations. | Next |
+| [87A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8205,7 +8206,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86X.** A three-reading test separates stationarity from independence without access to the residual.
 
-**Next assignment, 86Y.** Vary the two gains independently and classify when retained rotations imitate fresh labels without assuming reversibility.
+**Decision 1538, 2 January 2027.** [86Y](LocalExchange/allthepairs.md) Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. This is a conditional classical update. Reversibility plus all same-gain two-step tests would suffice.
+
+**Simplicity check after 86Y.** Projection from a polar cap proves necessity. A rotating meridian gives the failure case without fitting any parameters.
+
+**Next assignment, 86Z.** Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations.
 
 ## Define what light could minimize
 
@@ -11484,6 +11489,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86W · Stir the original minimum race](LocalExchange/stirtherace.md)** The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point.
 
 **[86X · A perfectly fair sequence can remember](LocalExchange/keeptheresidual.md)** With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory.
+
+**[86Y · Every consecutive split can pass](LocalExchange/allthepairs.md)** Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains.
 
 ## Decide what survives
 
