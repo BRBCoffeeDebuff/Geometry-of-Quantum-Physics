@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Which connection fed the detector?](which-link-fed-the-pad.md)**
+**[New guide · What happens if we send the pulse back?](send-the-pulse-back.md)**
+
+[86E](realarrival.md) tests one real output. [86F](widearrival.md) covers unknown target rank. [86G](switchends.md) bounds both directions and [86H](earlytrace.md) fixes a time trace at equality.
+
+**[Previous guide · Which connection fed the detector?](which-link-fed-the-pad.md)**
 
 [86A](lastlink.md) separates net supply from final delivery. [86B](loopbudget.md) bounds loop currents. [86C](fastsupply.md) finds a hidden swap at top speed. [86D](weakdirect.md) bounds incomplete arrival with an empty target.
 
@@ -565,6 +569,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 86I** · Determine what the arrival evidence means for the action transferred per launch. Compare equal mean fields, equal arrival fractions and different counting statistics at one energy scale.
 
 ## Replay
+
+**2 January 2027 check through 86H.** From the [86D guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/29626f882c2c210cc47ead2ad0a5f457d693d65b) through [86H](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b45d15a3b171dacd2d68b9beddb3b6d6e5740f4e), an isolated replay reproduced the ten new tables and four figures byte for byte. [Guide](send-the-pulse-back.md).
 
 **2 January 2027 check through 86D.** From the [85Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/599c2294ec69c349deea0045a33a972fb1352ec4) through [86D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e733b625a15d37192ed49df4a1176c745e73143e), an isolated replay reproduced all ten new tables and four figures byte for byte. [Guide](which-link-fed-the-pad.md).
 

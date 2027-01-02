@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How far can one arrival predict?](LocalExchange/earlytrace.md) At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
+
 [Which connection fed the detector?](LocalExchange/which-link-fed-the-pad.md) A shortest path leaves the route ambiguous. Starting with an empty store gives a sharp [clock test](LocalExchange/weakdirect.md).
 
 [What can one fixed meter rule out?](LocalExchange/what-one-meter-can-rule-out.md) [The many-port test](LocalExchange/manymeters.md) reduces to a [one-meter rule](LocalExchange/onefraction.md) under specified preparation and calibration. [Memory can defeat it](LocalExchange/memorymeter.md).

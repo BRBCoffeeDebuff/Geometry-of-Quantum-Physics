@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 86D | What would advance the explanation |
+| Link in the argument | What survived through 86H | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -122,14 +122,17 @@
 | One turn and the action ladder | [Shorter menus](LocalExchange/whenturn.md) admit continuous fits. [Two observed rates](LocalExchange/twoturns.md) test a common smooth residual. [Existing meters](LocalExchange/turnmeters.md) suffice for a finite sweep. | Establish what physical quantity turns the pointer and calibrate its scale. |
 | One meter in a large array | [Two groups](LocalExchange/twogroups.md) can estimate sharing. [One fixed meter](LocalExchange/onefraction.md) can reject a continuous law even with [limited memory](LocalExchange/memorymeter.md). | Separate incoming action from internally supplied output and calibrate the detector. |
 | How fast energy reaches a detector | [Energy balance](LocalExchange/lastlink.md), [cycles](LocalExchange/loopbudget.md) and a [fastest swap](LocalExchange/fastsupply.md) | [A sharp clock test for an empty target](LocalExchange/weakdirect.md) |
+| Forward and reverse transfer | [Resolved](LocalExchange/realarrival.md) and [grouped](LocalExchange/widearrival.md) real outputs have different ceilings | [Directional test](LocalExchange/switchends.md) and [prediction interval](LocalExchange/earlytrace.md) |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 86D.** A [fastest wave history](LocalExchange/fastsupply.md) leaves room for different energy routes. With an empty receiver an [early arrival](LocalExchange/weakdirect.md) does bound the direct coupling. Neither result requires a new physical time direction.
+**Decision after 86H.** A strong early arrival [constrains the opposite direction](LocalExchange/switchends.md). At the [exact maximum](LocalExchange/earlytrace.md) the whole two-port time trace is determined. This is a result on normalized amplitudes. Return to individual deposits.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
 
 [Which connection fed the detector?](LocalExchange/which-link-fed-the-pad.md) A shortest path leaves the route ambiguous. Starting with an empty store gives a sharp [clock test](LocalExchange/weakdirect.md).
 

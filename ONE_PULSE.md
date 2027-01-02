@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
+
 [Which connection fed the detector?](LocalExchange/which-link-fed-the-pad.md) A shortest path leaves the route ambiguous. Starting with an empty store gives a sharp [clock test](LocalExchange/weakdirect.md).
 
 [What can one fixed meter rule out?](LocalExchange/what-one-meter-can-rule-out.md) [The many-port test](LocalExchange/manymeters.md) reduces to a [one-meter rule](LocalExchange/onefraction.md) under specified preparation and calibration. [Memory can defeat it](LocalExchange/memorymeter.md).
