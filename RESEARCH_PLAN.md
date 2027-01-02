@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90F.** Can a common physical mode filter or a weaker, testable condition on pulse shapes close the time-bin counterexample? Seek a finite-error guarantee without assuming a discontinuous threshold is smooth.
+**Current assignment — Note 90G.** Can port thresholds on arbitrary filtered waveforms give a comparison without any restriction on pulse shape? Test three phases around the full circle.
 
 ## Current assessment
 
@@ -573,14 +573,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90E |
+| Criterion | Assessment after 90F |
 |---|---|
-| Proof | [90E](LocalExchange/dimroute.md) The two-path coherence ball gives a sharp 42.68% transmission ceiling for the four-angle comparison. The proposed 40% direct gate works without changing polarization. |
-| Simplicity | One programmable two-path mixer and two on/off counters suffice under the gated-energy premise. |
-| Measurable distinction | [Design](LocalExchange/dimroute-protocol.md) and [simulations](LocalExchange/dimroute-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90F](LocalExchange/pulsearcs.md) A phase coverage bound handles sharp counters with separate time windows. A nearly ideal filter can still give a full false excess. |
+| Simplicity | Counting phase intervals replaces an assumption about smooth counter response. |
+| Measurable distinction | [Design](LocalExchange/pulsearcs-protocol.md) and [simulations](LocalExchange/pulsearcs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A counter monotone in two separate time bins can defeat the test. No departure from quantum mechanics is predicted.
+**Current limit.** The bound requires known bin structure or per-pulse phase control. The seven-setting example loses sensitivity at 1% mismatch.
 
 ## Progress
 
@@ -2258,8 +2258,9 @@
 | [90C](LocalExchange/quarterflags.md) | Can classical phase fluctuations and two counters reproduce the records? | Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
 | [90D](LocalExchange/taggedcontrol.md) | Can a dimmer comparison expose even coordinated counter thresholds? | Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation. |
 | [90E](LocalExchange/dimroute.md) | Can the two paths supply the comparison without a polarization label? | The two-path coherence ball gives a sharp 42.68% transmission ceiling for the four-angle comparison. The proposed 40% direct gate works without changing polarization. |
-| [90F](#from-a-wave-to-a-detector-record) | Can a common physical mode filter or a weaker, testable condition on pulse shapes close the time-bin counterexample? Seek a finite-error guarantee without assuming a discontinuous threshold is smooth. | Next |
-| [90G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90F](LocalExchange/pulsearcs.md) | How much of a pulse history may the counter keep? | A phase coverage bound handles sharp counters with separate time windows. A nearly ideal filter can still give a full false excess. |
+| [90G](#from-a-wave-to-a-detector-record) | Can port thresholds on arbitrary filtered waveforms give a comparison without any restriction on pulse shape? Test three phases around the full circle. | Next |
+| [90H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8708,7 +8709,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90E.** One programmable two-path mixer and two on/off counters suffice under the gated-energy premise.
 
-**Next assignment, 90F.** Can a common physical mode filter or a weaker, testable condition on pulse shapes close the time-bin counterexample? Seek a finite-error guarantee without assuming a discontinuous threshold is smooth.
+**Decision 1623, 2 January 2027.** [90F](LocalExchange/pulsearcs.md) A phase coverage bound handles sharp counters with separate time windows. A nearly ideal filter can still give a full false excess. The bound requires known bin structure or per-pulse phase control. The seven-setting example loses sensitivity at 1% mismatch.
+
+**Simplicity check after 90F.** Counting phase intervals replaces an assumption about smooth counter response.
+
+**Next assignment, 90G.** Can port thresholds on arbitrary filtered waveforms give a comparison without any restriction on pulse shape? Test three phases around the full circle.
 
 ## Define what light could minimize
 
@@ -12157,6 +12162,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90D · The dimmer pair can give more double clicks](LocalExchange/taggedcontrol.md)** Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation.
 
 **[90E · A dim straight path and four balanced mixtures](LocalExchange/dimroute.md)** The two-path coherence ball gives a sharp 42.68% transmission ceiling for the four-angle comparison. The proposed 40% direct gate works without changing polarization.
+
+**[90F · How much can a faint part of the pulse change?](LocalExchange/pulsearcs.md)** A phase coverage bound handles sharp counters with separate time windows. A nearly ideal filter can still give a full false excess.
 
 ## Decide what survives
 
