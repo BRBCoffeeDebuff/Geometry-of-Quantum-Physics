@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
+
 [How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.
 
 [One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).

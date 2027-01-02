@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [When do short waits establish integer spacing?](LocalExchange/shortangles.md) With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Does the dial see steps?](LocalExchange/does-the-dial-see-steps.md) A warning of occupancy and evidence for integer spacing require different experiments.
+
 [How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.
 
 [One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).

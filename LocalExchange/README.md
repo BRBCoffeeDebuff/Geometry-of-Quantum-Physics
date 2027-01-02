@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How to test an empty channel](how-to-test-an-empty-channel.md)**
+**[New guide · Does the dial see steps?](does-the-dial-see-steps.md)**
+
+[89B](finitewait.md) counts delay settings and [89C](shortangles.md) tests whether they can establish integer spacing.
+
+**[Previous guide · How to test an empty channel](how-to-test-an-empty-channel.md)**
 
 [88Z](quietspace.md) gives the strongest full purity guarantee at a known hidden energy budget. [89A](delaylift.md) tests an optical channel without a known gap.
 
@@ -641,6 +645,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89D** · Test whether coherent probes with freely varying coupling axes and the same total phase width can beat the short-wait comparison. Distinguish access to a signed phase from the cosine-only case.
 
 ## Replay
+
+**2 January 2027 check through 89C.** From the [89A guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/518e52a6c16c558021a59b55feb69a88d365f5df) through [89C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8f6a7b5dab0b0b0e49f961a4e1206983d97bfd99), a separate replay reproduced all ten tables and both figures byte for byte. [Guide](does-the-dial-see-steps.md).
 
 **2 January 2027 check through 89A.** From the [88Y guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d6788ef46dbfeaa6b711c44f807f57953e1bd378) through [89A](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/87007e8f8e1fccbd27f37ad05aabc7afc6711e3b), a separate replay reproduced all eight tables and two figures byte for byte. [Guide](how-to-test-an-empty-channel.md).
 
