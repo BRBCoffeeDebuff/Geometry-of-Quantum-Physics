@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89P | What would advance the explanation |
+| Link in the argument | What survived through 89S | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -148,14 +148,17 @@
 | Common slope | [Two exchange tests](LocalExchange/what-fixes-the-slope.md) isolate how a shared energy scale can follow from access to equal-total pairs. | Determine which dynamics generate enough of these exchanges and at what cost. |
 | Access to frequency exchanges | [A one-step interaction](LocalExchange/one-step-per-exchange.md) tests the common slope with one clock and both energy readings. | Can a two-to-one conversion constrain the amount per independent excitation? |
 | A phase clock and an energy scale | [Three tones](LocalExchange/three-tones-one-clock.md) compare a common time displacement with a separate energy addition law. | Can a single time average of a boundary waveform certify its phase organization? |
+| A boundary pulse and a timing reference | [One nonlinear reading](LocalExchange/how-bright-is-close.md) can tightly bound the distance from an aligned pulse up to two phase freedoms. | Which one-photon preparations and references can test the same geometry? |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89P.** [Running a converter backwards](LocalExchange/joinpair.md) constrains a bounded mismatch. [Fresh readings](LocalExchange/sametone.md) test one energy line through zero. [Wrapped phase triples](LocalExchange/wraptime.md) force proximity to a common shift without unwrapping. Identifying that shift with a mechanical energy still needs independent physics.
+**Decision after 89S.** [One signed average](LocalExchange/signedcube.md) fails in a narrow high band. [Mean squared intensity](LocalExchange/intensityfit.md) works across carrier shifts on complete flat bands. [The finite guarantee](LocalExchange/brightlimit.md) controls the distance between wave histories with a sharp limiting coefficient. These scale-free comparisons supply neither an action unit nor a one-photon readout.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How bright is close?](LocalExchange/how-bright-is-close.md) A squared-intensity average can bound the distance between pulse histories. A single missing tone can erase the test.
 
 [Three tones and one clock](LocalExchange/three-tones-one-clock.md) A common time shift can be tested without counting full turns. A separate three-reading test constrains energy variation, provided the reference is fresh.
 

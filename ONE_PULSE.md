@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How bright is close?](LocalExchange/how-bright-is-close.md) A squared-intensity average can bound the distance between pulse histories. A single missing tone can erase the test.
+
 [Three tones and one clock](LocalExchange/three-tones-one-clock.md) A common time shift can be tested without counting full turns. A separate three-reading test constrains energy variation, provided the reference is fresh.
 
 [One step per exchange](LocalExchange/one-step-per-exchange.md) One coupling and a clock can expose energy curvature. A separate proof shows why [the starting position](LocalExchange/laterow.md) changes the guarantee at late times.

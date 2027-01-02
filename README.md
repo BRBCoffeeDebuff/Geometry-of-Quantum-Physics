@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How much timing information survives a bright peak?](LocalExchange/brightlimit.md) Within 0.32% of the maximum mean squared intensity, the best relative squared waveform error is at most 0.68 times the fractional deficit. The limiting uniform slope is two thirds. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How bright is close?](LocalExchange/how-bright-is-close.md) A squared-intensity average can bound the distance between pulse histories. A single missing tone can erase the test.
+
 [Three tones and one clock](LocalExchange/three-tones-one-clock.md) A common time shift can be tested without counting full turns. A separate three-reading test constrains energy variation, provided the reference is fresh.
 
 [One step per exchange](LocalExchange/one-step-per-exchange.md) One coupling and a clock can expose energy curvature. A separate proof shows why [the starting position](LocalExchange/laterow.md) changes the guarantee at late times.
