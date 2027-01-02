@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91F.** Can measured reserve moments and random stops replace the assumed unit available at the mark, even when energy can be stored and released later?
+**Current assignment — Note 91G.** Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it?
 
 ## Current assessment
 
@@ -582,14 +582,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91E |
+| Criterion | Assessment after 91F |
 |---|---|
-| Proof | [91E](LocalExchange/binclock.md) Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. |
-| Simplicity | The robust bound needs a cumulative energy budget and the largest bin width. It drops both the uniform clock and the continuous uptake rate. |
-| Measurable distinction | [Design](LocalExchange/binclock-protocol.md) and [simulations](LocalExchange/binclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91F](LocalExchange/initialstock.md) Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
+| Simplicity | A cumulative energy ceiling replaces instantaneous uptake limits. One reserve moment suffices without matching a stored balance to a particular response. |
+| Measurable distinction | [Design](LocalExchange/initialstock-protocol.md) and [simulations](LocalExchange/initialstock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The energy available at the first mark is still capped by a calibrated unit.
+**Current limit.** The incident energy per realization and irreversible accounting are essential. The reference energy is still external.
 
 ## Progress
 
@@ -2293,8 +2293,9 @@
 | [91C](LocalExchange/latebudget.md) | What does a measured limit on late heat buy? | At a half-unit initial floor and .04 mean late uptake, the exact maximum variance is .05917. A simpler estimate gives .060. |
 | [91D](LocalExchange/lagarea.md) | Can final heat reveal how long energy kept arriving? | A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. |
 | [91E](LocalExchange/binclock.md) | What can a clock with just a few bins hide? | Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. |
-| [91F](#from-a-wave-to-a-detector-record) | Can measured reserve moments and random stops replace the assumed unit available at the mark, even when energy can be stored and released later? | Next |
-| [91G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91F](LocalExchange/initialstock.md) | Can we measure the starting reserve instead of assuming what is on hand at the mark? | Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
+| [91G](#from-a-wave-to-a-detector-record) | Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it? | Next |
+| [91H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8847,7 +8848,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91E.** The robust bound needs a cumulative energy budget and the largest bin width. It drops both the uniform clock and the continuous uptake rate.
 
-**Next assignment, 91F.** Can measured reserve moments and random stops replace the assumed unit available at the mark, even when energy can be stored and released later?
+**Decision 1649, 2 January 2027.** [91F](LocalExchange/initialstock.md) Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. The incident energy per realization and irreversible accounting are essential. The reference energy is still external.
+
+**Simplicity check after 91F.** A cumulative energy ceiling replaces instantaneous uptake limits. One reserve moment suffices without matching a stored balance to a particular response.
+
+**Next assignment, 91G.** Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it?
 
 ## Define what light could minimize
 
@@ -12348,6 +12353,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91D · How the tag time reveals late heat](LocalExchange/lagarea.md)** A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit.
 
 **[91E · How much variation fits between two clock ticks?](LocalExchange/binclock.md)** Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage.
+
+**[91F · A triangle measures the unavoidable wait](LocalExchange/initialstock.md)** Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction.
 
 ## Decide what survives
 

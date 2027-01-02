@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [How much variation fits between two clock ticks?](LocalExchange/binclock.md) Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A triangle measures the unavoidable wait](LocalExchange/initialstock.md) Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What a little loss reveals](LocalExchange/what-a-little-loss-reveals.md) [Divert one eighth](LocalExchange/missingstep.md) to expose a reversed response. [Random loss](LocalExchange/hiddenreversal.md) bounds average errors, while [two energy measurements](LocalExchange/dimexit.md) test the funding premise.
 
@@ -1924,6 +1924,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [91C · What does a measured limit on late heat buy?](LocalExchange/latebudget.md) | At a half-unit initial floor and .04 mean late uptake, the exact maximum variance is .05917. A simpler estimate gives .060. |
 | [91D · Can final heat reveal how long energy kept arriving?](LocalExchange/lagarea.md) | A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. |
 | [91E · What can a clock with just a few bins hide?](LocalExchange/binclock.md) | Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. |
+| [91F · Can we measure the starting reserve instead of assuming what is on hand at the mark?](LocalExchange/initialstock.md) | Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
