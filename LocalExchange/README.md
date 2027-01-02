@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What the colors carry](what-the-colors-carry.md)**
+**[New guide · Where did the light go?](where-the-dark-port-went.md)**
+
+[83Y](shiftedcolors.md) identifies hidden energy. [83Z](randomexits.md) and [84A](finerquiet.md) test equal action under subdivision. [84B](shutterpair.md) and [84C](halffield.md) compare switches, interference and mode collection.
+
+**[Previous guide · What the colors carry](what-the-colors-carry.md)**
 
 [83V](pulsezeros.md) tests subdivision, [83W](carrysizes.md) changes the spectrum and [83X](oneenergymean.md) tests which colors carried the energy.
 
@@ -513,6 +517,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 84D** · Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive.
 
 ## Replay
+
+**2 January 2027 check through 84C.** From the [83X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/084c6fd4f1894fe424e83c86e849f84e27e49c87) through [84C](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a2c4c76dfeab176a27694024bbd855df9c549d13), isolated replays of 22 tables and 5 figures agreed byte for byte. [Guide](where-the-dark-port-went.md).
 
 **2 January 2027 check through 83X.** From the [83U guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9c799e9ce3eaa79dba733ce620b93ab0e5670a7c) through [83X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/37018d12d6515a240b79cff0e1ad2c5bed78fa61), isolated replays of 16 tables and 3 figures agreed byte for byte. [Guide](what-the-colors-carry.md).
 

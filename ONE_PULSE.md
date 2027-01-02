@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Where did the light go?](LocalExchange/where-the-dark-port-went.md) A [binary screen](LocalExchange/halffield.md) can put a tenth of the light into modes the receiver misses. A [four-meter comparison](LocalExchange/randomexits.md) tests action without assuming what an empty display means.
+
 [What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.
 
 [Move one counter](LocalExchange/move-one-counter.md) [Two limits](LocalExchange/twoceilings.md) distinguish source entanglement from the possibility of a common device. [One conditional coincidence](LocalExchange/splitreference.md) tests both with a weak signal counter.

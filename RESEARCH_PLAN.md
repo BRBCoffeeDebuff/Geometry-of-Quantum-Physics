@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 83X | What would advance the explanation |
+| Link in the argument | What survived through 84C | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -109,14 +109,17 @@
 | Why sample the bright beam | [Two threshold settings](LocalExchange/vacuumtap.md) test purity. [One label](LocalExchange/pairlabel.md) suffices for a weaker question without signal-detector calibration. | Find the exact limits imposed by the same observations on separable and compatible models. |
 | Move one counter | [A geometric split](LocalExchange/splitreference.md) bounds the rate of one coincidence even with no trusted gain on the signal detector. | Explain why powers of a single transmission should represent a discrete physical quantity. |
 | What the colors carry | [The two edge colors](LocalExchange/oneenergymean.md) pin down a previously variable total. The depth-only comparison fails. | Test whether the quiet response can have an unknown dependence on color. |
+| Where did the light go? | [A clear reference](LocalExchange/halffield.md) shows that a fixed tenth of the input can escape all finitely many monitored modes. | Replace the assumed collection floor by a physical resource bound or show that the proposed resource cannot provide it. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 83X.** [One turn](LocalExchange/pulsezeros.md) tests subdivision of preparations. [Filtering](LocalExchange/carrysizes.md) can transport their sizes under additional conditions. [One mean per setting](LocalExchange/oneenergymean.md) forces whole individual amounts under a calibrated response. No universal scale follows yet.
+**Decision after 84C.** [A background](LocalExchange/shiftedcolors.md) can hide in every accepted energy. [Four readings](LocalExchange/randomexits.md) test common action in cells and [refinement](LocalExchange/finerquiet.md) gives the quiet law for independent switches. [Shutters](LocalExchange/shutterpair.md) and [a reference path](LocalExchange/halffield.md) locate a remaining ambiguity in the uncollected modes.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Where did the light go?](LocalExchange/where-the-dark-port-went.md) A [binary screen](LocalExchange/halffield.md) can put a tenth of the light into modes the receiver misses. A [four-meter comparison](LocalExchange/randomexits.md) tests action without assuming what an empty display means.
 
 [What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.
 
