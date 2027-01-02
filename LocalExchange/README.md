@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Which wave reached the detector?](which-wave-reached-the-detector.md)**
+**[New guide · When can one station know?](when-can-one-station-know.md)**
+
+[Three messages per site](threemessages.md) work with finite reference beams. [One station](oneplace.md) has a deadline and [an early answer](earlyink.md) has a cost.
+
+**[Previous guide · Which wave reached the detector?](which-wave-reached-the-detector.md)**
 
 [Thermal kicks](warmkick.md) lose contrast. [Coherent light](warmfront.md) can retain it, even with [local measurements](localsum.md).
 
@@ -545,6 +549,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 85N** · Determine the full thermal tradeoff for a partially informative early record and test the simple weak probe against optimized alternatives.
 
 ## Replay
+
+**2 January 2027 check through 85M.** From the [85G guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/25a3b37f3018a0892114c9d7f2c01b29aed7b897) through [85M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f0b89401faa2ad643a8b37b5680abe183805aad0), isolated replays of six programs reproduced 19 tables and six figures byte for byte. [Guide](when-can-one-station-know.md).
 
 **2 January 2027 check through 85G.** From the [85B guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/db8626b242cdc822a45a39dee1d6a9934a843d60) through [85G](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d524540a125572af15a198f94f0d74517e23c92c), isolated replays of five programs reproduced 15 tables and five figures byte for byte. [Guide](which-wave-reached-the-detector.md).
 

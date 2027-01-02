@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 85G | What would advance the explanation |
+| Link in the argument | What survived through 85M | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -117,14 +117,17 @@
 | What the clock gives away | [A single bit](LocalExchange/latebit.md) excludes the powered clock on two equal mixtures. [A sphere](LocalExchange/powered.md) describes the competition. | Derive a stable record with a valid timing law and an independently paid action. |
 | How fast a wave can go dark | [A quarter turn](LocalExchange/fastface.md) sets the fastest law for the specified contact. The [rotation](LocalExchange/allzeros.md) achieves it without sorting the scores. | Explain how the detector pays for and stores one outcome without leaking the residual information. |
 | Which wave reached the detector | [Sorting modes](LocalExchange/warmfront.md) or [adding calibrated local readings](LocalExchange/localsum.md) can retain contrast on a large surface. | Account for the reference and the physical selection of an outcome. |
+| When one station can know | The [arrived part of the pattern](LocalExchange/oneplace.md) gives sharp contrasts. An [early record](LocalExchange/earlyink.md) can remove the interference a later test needs. | Explain the physical origin of a record and the action supplied to it. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 85G.** A [local disturbance at an unknown address](LocalExchange/warmkick.md) fades into thermal noise. The [entropy balance](LocalExchange/forgottenwork.md) survives for bounded local kicks. Keep a [coherent wave](LocalExchange/warmfront.md) distinct from a lottery of sites until a physical record selects one.
+**Decision after 85M.** [Travel time](LocalExchange/reachcost.md) and [finite reference light](LocalExchange/threemessages.md) control the ability to compare a wave across an array. Keep the [deadline bound](LocalExchange/oneplace.md) separate from the [cost of keeping an early answer](LocalExchange/earlyink.md). Optimizing a new receiver for every time overstates what one record can achieve.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When can one station know?](LocalExchange/when-can-one-station-know.md) [Travel time and reference light](LocalExchange/reachcost.md) set a resource tradeoff. [An early answer](LocalExchange/earlyink.md) can limit later interference.
 
 [Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.
 

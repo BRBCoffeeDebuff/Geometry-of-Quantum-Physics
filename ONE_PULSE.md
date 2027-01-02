@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When can one station know?](LocalExchange/when-can-one-station-know.md) [Travel time and reference light](LocalExchange/reachcost.md) set a resource tradeoff. [An early answer](LocalExchange/earlyink.md) can limit later interference.
+
 [Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.
 
 [How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
