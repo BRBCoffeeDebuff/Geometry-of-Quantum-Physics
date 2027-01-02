@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85Q.** Ask what phase range a probe coupled linearly to photon number needs to implement the early response.
+**Current assignment — Note 85R.** Keep the coupling axis fixed and ask whether a transverse drive with finite integrated squared strength can still attain one turn.
 
 ## Current assessment
 
@@ -474,14 +474,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85P |
+| Criterion | Assessment after 85Q |
 |---|---|
-| Proof | [85P](LocalExchange/saturation.md) For 49.5% through 50.5% of the early contrast, the best phase receiver always answers yes from two photons up. A coordinated change provably beats that rule at 25%. |
-| Simplicity | One free probability suffices on the certified interval. Testing one occupation at a time missed the counterexample. |
-| Measurable distinction | [Design](LocalExchange/saturation-protocol.md) and [simulations](LocalExchange/saturation-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85Q](LocalExchange/numberturn.md) An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely. |
+| Simplicity | One controlled qubit can implement any binary occupation response in the measurable-control model. Eleven pushes hide a large error at twelve photons. |
+| Measurable distinction | [Design](LocalExchange/numberturn-protocol.md) and [simulations](LocalExchange/numberturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The constrained receiver assumes a coherent occupation-dependent coupling and ideal later processing.
+**Current limit.** The ladder and outcome law are inputs. A measurable coupling need not be a fixed physical interaction with a regular drive.
 
 ## Progress
 
@@ -2040,8 +2040,9 @@
 | [85N](LocalExchange/softalarm.md) | How much late information can survive any chosen early alarm contrast? | One alarm probability per early occupation suffices for the full two-deadline optimization. At half the best early contrast the later phase contrast rises from .36166 to .38457 at background .25. |
 | [85O](LocalExchange/threeangles.md) | Do three rotation angles suffice, and could any two levels match them? | At half early contrast and background .25, three early rotation angles come within .000000027 of the unrestricted phase optimum. Any two effective yes probabilities fall short by more than .017. A rational checker verifies the bounds. |
 | [85P](LocalExchange/saturation.md) | When can all higher occupations give exactly the same early answer? | For 49.5% through 50.5% of the early contrast, the best phase receiver always answers yes from two photons up. A coordinated change provably beats that rule at 25%. |
-| [85Q](#from-a-wave-to-a-detector-record) | Ask what phase range a probe coupled linearly to photon number needs to implement the early response. | Next |
-| [85R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85Q](LocalExchange/numberturn.md) | How much linear phase coupling is needed for the optimal early response? | An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely. |
+| [85R](#from-a-wave-to-a-detector-record) | Keep the coupling axis fixed and ask whether a transverse drive with finite integrated squared strength can still attain one turn. | Next |
+| [85S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8014,7 +8015,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85P.** One free probability suffices on the certified interval. Testing one occupation at a time missed the counterexample.
 
-**Next assignment, 85Q.** Ask what phase range a probe coupled linearly to photon number needs to implement the early response.
+**Decision 1504, 2 January 2027.** [85Q](LocalExchange/numberturn.md) An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely. The ladder and outcome law are inputs. A measurable coupling need not be a fixed physical interaction with a regular drive.
+
+**Simplicity check after 85Q.** One controlled qubit can implement any binary occupation response in the measurable-control model. Eleven pushes hide a large error at twelve photons.
+
+**Next assignment, 85R.** Keep the coupling axis fixed and ask whether a transverse drive with finite integrated squared strength can still attain one turn.
 
 ## Define what light could minimize
 
@@ -11225,6 +11230,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85O · Three angles and one recorded bit](LocalExchange/threeangles.md)** At half early contrast and background .25, three early rotation angles come within .000000027 of the unrestricted phase optimum. Any two effective yes probabilities fall short by more than .017. A rational checker verifies the bounds.
 
 **[85P · When three early responses suffice](LocalExchange/saturation.md)** For 49.5% through 50.5% of the early contrast, the best phase receiver always answers yes from two photons up. A coordinated change provably beats that rule at 25%.
+
+**[85Q · One turn suffices on the photon ladder](LocalExchange/numberturn.md)** An integrated phase spread of 2π per photon is necessary and sufficient for the optimal grouped response with freely varied coupling axes. Any finite train of pure occupation pushes repeats arbitrarily closely.
 
 ## Decide what survives
 
