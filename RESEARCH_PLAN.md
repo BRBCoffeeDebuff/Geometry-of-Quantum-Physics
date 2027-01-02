@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83X.** Test whether a scalar mean energy after filtering can constrain the spectral action carried on each trial.
+**Current assignment — Note 83Y.** Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration.
 
 ## Current assessment
 
@@ -441,14 +441,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83W |
+| Criterion | Assessment after 83X |
 |---|---|
-| Proof | [83W](LocalExchange/carrysizes.md) Conditional preservation through real two-path filters and closure give identical size sets for spectra with the same null sets. |
-| Simplicity | Delayed copies replace independently chosen masks. The proof keeps track of hard gaps and the cost of rare successful branches. |
-| Measurable distinction | [Design](LocalExchange/carrysizes-protocol.md) and [simulations](LocalExchange/carrysizes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83X](LocalExchange/oneenergymean.md) For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. |
+| Simplicity | One energy average per delay cascade replaces full spectral statistics. Two edge colors fix the total even when it was allowed to vary. |
+| Measurable distinction | [Design](LocalExchange/oneenergymean-protocol.md) and [simulations](LocalExchange/oneenergymean-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The retained size is a physical premise. Coherent light loses mean action even when the rejected ports are quiet.
+**Current limit.** The quiet rule and its common action scale are inputs. Depth attenuation alone fails even with the correct energy histogram and mean spectrum.
 
 ## Progress
 
@@ -1962,8 +1962,9 @@
 | [83U](LocalExchange/splitreference.md) | Can a second reference counter replace the tap and test even a weak binary signal? | A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. |
 | [83V](LocalExchange/pulsezeros.md) | Can the delay curve of a continuous energy reading reveal a discrete set of additive preparation sizes? | A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds. |
 | [83W](LocalExchange/carrysizes.md) | Can the allowed action sizes of one pulse carry over to other spectra using ordinary delays? | Conditional preservation through real two-path filters and closure give identical size sets for spectra with the same null sets. |
-| [83X](#from-a-wave-to-a-detector-record) | Test whether a scalar mean energy after filtering can constrain the spectral action carried on each trial. | Next |
-| [83Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83X](LocalExchange/oneenergymean.md) | Can just the mean energy after a delay filter force individual action amounts? | For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. |
+| [83Y](#from-a-wave-to-a-detector-record) | Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration. | Next |
+| [83Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7756,7 +7757,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83W.** Delayed copies replace independently chosen masks. The proof keeps track of hard gaps and the cost of rare successful branches.
 
-**Next assignment, 83X.** Test whether a scalar mean energy after filtering can constrain the spectral action carried on each trial.
+**Decision 1459, 2 January 2027.** [83X](LocalExchange/oneenergymean.md) For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws. The quiet rule and its common action scale are inputs. Depth attenuation alone fails even with the correct energy histogram and mean spectrum.
+
+**Simplicity check after 83X.** One energy average per delay cascade replaces full spectral statistics. Two edge colors fix the total even when it was allowed to vary.
+
+**Next assignment, 83Y.** Find whether a common response scale across colors is forced by the energy comparisons or supplied by calibration.
 
 ## Define what light could minimize
 
@@ -10877,6 +10882,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83V · A turn in the delay plane tests subdivision](LocalExchange/pulsezeros.md)** A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds.
 
 **[83W · Which sizes survive a change of color?](LocalExchange/carrysizes.md)** Conditional preservation through real two-path filters and closure give identical size sets for spectra with the same null sets.
+
+**[83X · One energy mean per filter can force whole action](LocalExchange/oneenergymean.md)** For a finite positive band with two or more colors, a calibrated conditional quiet rule and the filtered mean energy force fixed integer total action in calibration units and independent frequency draws.
 
 ## Decide what survives
 
