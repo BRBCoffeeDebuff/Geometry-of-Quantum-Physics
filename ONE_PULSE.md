@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What fixes the slope?](LocalExchange/what-fixes-the-slope.md) Two ways of changing tone settings can test a common energy scale. Even perfectly straight lines leave the size of the action unit open.
+
 [What paid for the shift?](LocalExchange/what-paid-for-the-shift.md) A full phase scan can hide half steps. Randomizing the starting time or accounting for an independent stationary energy supply restores the connection to sequential measurements.
 
 [A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.

@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Split a sum twice](LocalExchange/resplit.md) Randomly redistributing a fixed total frequency tests a common energy slope without assuming order. The mean squared imbalance lies between 4/3 and 2 times the summed mean squared fit error, sharply on any equal grid with at least three points and on the continuous band. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What fixes the slope?](LocalExchange/what-fixes-the-slope.md) Two ways of changing tone settings can test a common energy scale. Even perfectly straight lines leave the size of the action unit open.
+
 [What paid for the shift?](LocalExchange/what-paid-for-the-shift.md) A full phase scan can hide half steps. Randomizing the starting time or accounting for an independent stationary energy supply restores the connection to sequential measurements.
 
 [A triangle during the wait](LocalExchange/a-triangle-during-the-wait.md) A constant drive can do better than any fixed set of parallel paths between two dark settings. The guide also compares the five tests through 89F.

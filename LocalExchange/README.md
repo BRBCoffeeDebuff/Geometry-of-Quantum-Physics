@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What paid for the shift?](what-paid-for-the-shift.md)**
+**[New guide · What fixes the slope?](what-fixes-the-slope.md)**
+
+[89J](twoshifts.md) uses two calibrated shifts and order. [89K](resplit.md) uses random pairs and removes the order assumption.
+
+**[Previous guide · What paid for the shift?](what-paid-for-the-shift.md)**
 
 [89G](threedark.md) adds a third zero. [89H](delaywork.md) compares phase and work. [89I](supplygrid.md) includes a finite energy supply.
 
@@ -657,6 +661,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89L** · Determine whether a single, local, energy-audited interaction can replace the programmed random split and retain a useful bound as the band grows.
 
 ## Replay
+
+**2 January 2027 check through 89K.** From the [89I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/8445750c6355e193992538ea1f9211a616f3dbf3) through [89K](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4c635feca448dcb88ce7e527deb60497a2e0c2a6), a separate replay reproduced all 11 tables and two figures byte for byte. [Guide](what-fixes-the-slope.md).
 
 **2 January 2027 check through 89I.** From the [89F guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4166e5a6ab36604e86cec24bd224a7512544e040) through [89I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4f5dca5e54e1a5a48d14b5cde85ba4642d514693), a separate replay reproduced all 16 tables and three figures byte for byte. [Guide](what-paid-for-the-shift.md).
 
