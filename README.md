@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A short wait and an upward frequency shift](LocalExchange/delaylift.md) Randomly comparing either a delay or an upward shift against a reference gives at least 19.0983% warnings for occupied optical modes in the ideal model. No fixed finite menu retains a uniform guarantee at unrestricted occupation. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.
+
 [One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).
 
 [Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.

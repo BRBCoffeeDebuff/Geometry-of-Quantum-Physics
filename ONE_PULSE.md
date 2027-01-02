@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.
+
 [One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).
 
 [Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.

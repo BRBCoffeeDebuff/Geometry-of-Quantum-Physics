@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 88Y | What would advance the explanation |
+| Link in the argument | What survived through 89A | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -140,14 +140,17 @@
 | Who can know the gain | [Exact rates](LocalExchange/honestcounts.md) at one copy force independence of the share. [Imperfect calibration](LocalExchange/hiddenbudget.md) can hide agreement, especially with a known phase. | Test two independent receivers with the same share without observing its numerical value. |
 | A third path and two bases | [One phase](LocalExchange/threerays.md) forces additive tagged probabilities under projection symmetry. [Two mixtures](LocalExchange/spliterrors.md) bound a selected joint error. | Identify which physical operations would enforce the symmetry of the six tagged responses. |
 | One port and one amount | [Complementary controls](LocalExchange/unusedpair.md) test the probability symmetry. A stable [blank rate](LocalExchange/positivemarks.md) or [smooth total](LocalExchange/smoothsplit.md) can rule out sharing. | A [second reader](LocalExchange/passedwave.md) needs an isolated and independently calibrated signal. |
+| What reaches the second reader | [Known energy levels](LocalExchange/quietspace.md) bound the unseen signal. [Random delays and a shift](LocalExchange/delaylift.md) can detect gapless light. | Prove coverage of the modes and check the duration and sampling assumptions for a real instrument. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 88Y.** Keep the [blank comparison](LocalExchange/positivemarks.md) and the [smooth test](LocalExchange/smoothsplit.md) for exclusivity. [Repeating the amount](LocalExchange/passedwave.md) adds a separate physical premise. A fixed reading does not establish a universal action.
+**Decision after 89A.** [A hidden label](LocalExchange/quietspace.md) can make two readers agree without a fixed payment. A measured gap and [a frequency shift with a randomized delay](LocalExchange/delaylift.md) provide separate checks under different control assumptions.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[How to test an empty channel](LocalExchange/how-to-test-an-empty-channel.md) explains how [an invisible label](LocalExchange/quietspace.md) can fool two readers and why [a short wait](LocalExchange/delaylift.md) needs a second control.
 
 [One port and one amount](LocalExchange/one-port-and-one-amount.md) separates the [blank-rate test](LocalExchange/positivemarks.md) from the [wave carrying a second reading](LocalExchange/passedwave.md).
 
