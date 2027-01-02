@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83L.** Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device.
+**Current assignment — Note 83M.** Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap.
 
 ## Current assessment
 
@@ -429,14 +429,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83K |
+| Criterion | Assessment after 83L |
 |---|---|
-| Proof | [83K](LocalExchange/ladderlaw.md) With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
-| Simplicity | Counting residual photons after selecting a pair gives a short answer for one probability. The bound on all probabilities is experimentally demanding. |
-| Measurable distinction | [Design](LocalExchange/ladderlaw-protocol.md) and [simulations](LocalExchange/ladderlaw-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83L](LocalExchange/darkprobe.md) For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. |
+| Simplicity | A projection and the overlap of square roots of probabilities replace a long list of ideal number tests for this comparison. |
+| Measurable distinction | [Design](LocalExchange/darkprobe-protocol.md) and [simulations](LocalExchange/darkprobe-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Finite samples do not establish exact mean saturation. The count scale and number algebra are assumptions.
+**Current limit.** This uses a trusted two-mode squeezed input and isolated reference. Finite darkness gives a quantitative test of one statistic, not complete tomography.
 
 ## Progress
 
@@ -1938,8 +1938,9 @@
 | [83I](LocalExchange/turnnoise.md) | Does one prescribed turn of the mean field require one photon? | The least mean emission under a prescribed orthogonal response is the sum of the frequency crossing singular values. Two waveforms with one turn and equal integrated squared speed can require 1 and 1.72 photons on average. |
 | [83J](LocalExchange/secondprobe.md) | How close to one certain photon can an exact mean conjugator get? | An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3. |
 | [83K](LocalExchange/ladderlaw.md) | How well can a finite number of ideal probes certify the entire count law? | With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response. |
-| [83L](#from-a-wave-to-a-detector-record) | Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device. | Next |
-| [83M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83L](LocalExchange/darkprobe.md) | Can one dark output certify the entire conjugator or exclude near-certain single photons? | For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. |
+| [83M](#from-a-wave-to-a-detector-record) | Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap. | Next |
+| [83N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7684,7 +7685,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83K.** Counting residual photons after selecting a pair gives a short answer for one probability. The bound on all probabilities is experimentally demanding.
 
-**Next assignment, 83L.** Screen a single interference test using an entangled reference to couple many number levels. Determine what exact darkness or a finite no-click rate forces about the unknown device.
+**Decision 1447, 2 January 2027.** [83L](LocalExchange/darkprobe.md) For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting. This uses a trusted two-mode squeezed input and isolated reference. Finite darkness gives a quantitative test of one statistic, not complete tomography.
+
+**Simplicity check after 83L.** A projection and the overlap of square roots of probabilities replace a long list of ideal number tests for this comparison.
+
+**Next assignment, 83M.** Screen whether a separable probe plus an arbitrary local device can mimic the dark port if reference and input resources are calibrated separately. Seek a finite witness with no output energy cap.
 
 ## Define what light could minimize
 
@@ -10781,6 +10786,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83J · A two-photon probe bounds single-photon certainty](LocalExchange/secondprobe.md)** An exact mean conjugator emitting one photon on average on vacuum has single-photon probability at most one minus 2/(1+H), where H is its mean output on two photons. The bound is attained for every H ≥ 3.
 
 **[83K · How many probes certify a count law?](LocalExchange/ladderlaw.md)** With 63 ideal number calibrations and a cap on the next mean, a computable bound places the whole vacuum count law within 0.00925 of thermal in total variation. The exact two-level comparison has a supremum a full conjugator can approach but cannot attain at the smallest second response.
+
+**[83L · A quiet port tests an entire response](LocalExchange/darkprobe.md)** For a trusted squeezed probe, perfect darkness in a known benchmark identifies the entire conjugator. A device giving a single photon on at least 98% of blocked inputs must light the test port on at least 0.7058% of launches at the selected setting.
 
 ## Decide what survives
 
