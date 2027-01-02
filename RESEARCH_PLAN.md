@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84D.** Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive.
+**Current assignment — Note 84E.** Test which field a gate acts on using one observable comparison that also works when no sideband crosses zero.
 
 ## Current assessment
 
@@ -447,14 +447,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84C |
+| Criterion | Assessment after 84D |
 |---|---|
-| Proof | [84C](LocalExchange/halffield.md) A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. |
-| Simplicity | One field subtraction and a collection bound replace timing assumptions. The same geometry explains a binary hologram and a blind detector. |
-| Measurable distinction | [Design](LocalExchange/halffield-protocol.md) and [simulations](LocalExchange/halffield-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84D](LocalExchange/workwindow.md) For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal. |
+| Simplicity | The argument uses two sidebands and one absolute frequency moment. No individual high harmonic has to be measured. |
+| Measurable distinction | [Design](LocalExchange/workwindow-protocol.md) and [simulations](LocalExchange/workwindow-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Finite mode access or a compact detector can miss the entire discrepancy. An all-mode efficiency guarantee is a physical input.
+**Current limit.** A switch on the raw field can cost zero wave work and hide all the light. The physical realization of the multiplier is a premise.
 
 ## Progress
 
@@ -1974,8 +1974,9 @@
 | [84A](LocalExchange/finerquiet.md) | Does a vanishing four-meter score imply whole contributions and the quiet law as resolution improves? | A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
 | [84B](LocalExchange/shutterpair.md) | Can correlated whole-path switches imitate coherent filtering in both interference and coincidences? | Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. |
 | [84C](LocalExchange/halffield.md) | Can a reference beam distinguish arbitrarily fine binary gates from uniform attenuation? | A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation. |
-| [84D](#from-a-wave-to-a-detector-record) | Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive. | Next |
-| [84E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84D](LocalExchange/workwindow.md) | Can a drive budget force a visible signal in a narrow receiver? | For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal. |
+| [84E](#from-a-wave-to-a-detector-record) | Test which field a gate acts on using one observable comparison that also works when no sideband crosses zero. | Next |
+| [84F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7792,7 +7793,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84C.** One field subtraction and a collection bound replace timing assumptions. The same geometry explains a binary hologram and a blind detector.
 
-**Next assignment, 84D.** Seek a physically testable bound on escaping modes from a finite control or energy budget, allowing the gate to exchange energy with a drive.
+**Decision 1465, 2 January 2027.** [84D](LocalExchange/workwindow.md) For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal. A switch on the raw field can cost zero wave work and hide all the light. The physical realization of the multiplier is a premise.
+
+**Simplicity check after 84D.** The argument uses two sidebands and one absolute frequency moment. No individual high harmonic has to be measured.
+
+**Next assignment, 84E.** Test which field a gate acts on using one observable comparison that also works when no sideband crosses zero.
 
 ## Define what light could minimize
 
@@ -10925,6 +10930,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84B · Can coordinated shutters look like coherent loss?](LocalExchange/shutterpair.md)** Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser.
 
 **[84C · A dark exit can hide a tenth of the light](LocalExchange/halffield.md)** A clear reference leaves at least 10% of the input at the difference exit for every binary gate. Any fixed finite set of input and output modes can still agree exactly with half-amplitude attenuation.
+
+**[84D · Two work readings bound a dark port](LocalExchange/workwindow.md)** For one fixed real action-preserving multiplier, the drop in added energy across two calibration tones gives the tail of its modulation spectrum. A narrow receiver then has a guaranteed minimum signal.
 
 ## Decide what survives
 
