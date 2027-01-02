@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91A.** Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold?
+**Current assignment — Note 91B.** Does an irreversible accumulating load with no refunds still allow a large hidden spread? Find the sharpest bound under explicit supply rates.
 
 ## Current assessment
 
@@ -582,14 +582,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90Z |
+| Criterion | Assessment after 91A |
 |---|---|
-| Proof | [90Z](LocalExchange/firstbill.md) Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third. |
-| Simplicity | A second-moment identity identifies the missing information without assuming fixed payments. |
-| Measurable distinction | [Design](LocalExchange/firstbill-protocol.md) and [simulations](LocalExchange/firstbill-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91A](LocalExchange/threeaverages.md) A reserve moment, full mean payment and randomized shutter average bound the individual mean squared error. The bound is exact when the device spends everything at the mark. |
+| Simplicity | An elementary product of two nonnegative factors replaces the full curve and a uniform threshold assumption. |
+| Measurable distinction | [Design](LocalExchange/threeaverages-protocol.md) and [simulations](LocalExchange/threeaverages-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** It presumes a single mark, matching prefixes, a one-pulse spare budget and immediate commitment of the amount. Delayed payment defeats it.
+**Current limit.** Delaying the choice of amount preserves all three averages while changing the individual payments.
 
 ## Progress
 
@@ -2288,8 +2288,9 @@
 | [90X](LocalExchange/hiddenreversal.md) | How close are the hidden answers to a single threshold? | Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals. |
 | [90Y](LocalExchange/readybalance.md) | Does the starting energy tell us who can pay? | The sole-payment probability plus twice the rate of wrong sole predictions cannot exceed the mean clipped reserve. Near minimum supply, the same hidden cutoff tracks the two starting balances. |
 | [90Z](LocalExchange/firstbill.md) | Can a linear mean payment force a fixed amount at first response? | Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third. |
-| [91A](#from-a-wave-to-a-detector-record) | Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold? | Next |
-| [91B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91A](LocalExchange/threeaverages.md) | How much can three averages tell us about individual deposits? | A reserve moment, full mean payment and randomized shutter average bound the individual mean squared error. The bound is exact when the device spends everything at the mark. |
+| [91B](#from-a-wave-to-a-detector-record) | Does an irreversible accumulating load with no refunds still allow a large hidden spread? Find the sharpest bound under explicit supply rates. | Next |
+| [91C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8822,7 +8823,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90Z.** A second-moment identity identifies the missing information without assuming fixed payments.
 
-**Next assignment, 91A.** Can a few integrated measurements guarantee concentrated payments without assuming a full linear curve or a perfectly uniform threshold?
+**Decision 1644, 2 January 2027.** [91A](LocalExchange/threeaverages.md) A reserve moment, full mean payment and randomized shutter average bound the individual mean squared error. The bound is exact when the device spends everything at the mark. Delaying the choice of amount preserves all three averages while changing the individual payments.
+
+**Simplicity check after 91A.** An elementary product of two nonnegative factors replaces the full curve and a uniform threshold assumption.
+
+**Next assignment, 91B.** Does an irreversible accumulating load with no refunds still allow a large hidden spread? Find the sharpest bound under explicit supply rates.
 
 ## Define what light could minimize
 
@@ -12313,6 +12318,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90Y · When the energy predicts the answer](LocalExchange/readybalance.md)** The sole-payment probability plus twice the rate of wrong sole predictions cannot exceed the mean clipped reserve. Near minimum supply, the same hidden cutoff tracks the two starting balances.
 
 **[90Z · One mean and a continuum of individual payments](LocalExchange/firstbill.md)** Linear count and uptake curves coexist with payment variance from zero to one sixth. For immediate settlement the variance equals the reserve second moment minus one third.
+
+**[91A · Three averages for one payment](LocalExchange/threeaverages.md)** A reserve moment, full mean payment and randomized shutter average bound the individual mean squared error. The bound is exact when the device spends everything at the mark.
 
 ## Decide what survives
 
