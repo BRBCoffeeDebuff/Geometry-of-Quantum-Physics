@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A return trip removes the cable phase](LocalExchange/returnlines.md) A reversed amplitude ratio and a five-factor phase separate a raw switch and both half-order orientations through unknown reciprocal lines. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What does the gate switch?](LocalExchange/what-does-the-gate-switch.md) The [work comparison](LocalExchange/workwindow.md) depends on the field the gate multiplies. A [return path](LocalExchange/returnlines.md) tests that choice.
+
 [Where did the light go?](LocalExchange/where-the-dark-port-went.md) A [binary screen](LocalExchange/halffield.md) can put a tenth of the light into modes the receiver misses. A [four-meter comparison](LocalExchange/randomexits.md) tests action without assuming what an empty display means.
 
 [What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.

@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What does the gate switch?](LocalExchange/what-does-the-gate-switch.md) The [work comparison](LocalExchange/workwindow.md) depends on the field the gate multiplies. A [return path](LocalExchange/returnlines.md) tests that choice.
+
 [Where did the light go?](LocalExchange/where-the-dark-port-went.md) A [binary screen](LocalExchange/halffield.md) can put a tenth of the light into modes the receiver misses. A [four-meter comparison](LocalExchange/randomexits.md) tests action without assuming what an empty display means.
 
 [What the colors carry](LocalExchange/what-the-colors-carry.md) A [delay](LocalExchange/oneenergymean.md) can separate two pictures with identical energy histograms. Find where whole amounts enter the argument.
