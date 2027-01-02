@@ -54,3 +54,16 @@ site:arxiv.org limiting KS entropy measure preserving smooth systems iid observa
 "entropy rate" "random number generation" Hart Roy photonics equation 2017 doi gigabit assessment
 site:arxiv.org "universal cycles" de Bruijn definition sequence order n over k symbols novel theorem
 ~~~
+
+## Supplemental screen before the checks
+
+2 January 2027 UTC. After the initial screen, specialize the feedback control to eight states with two gain-controlled permutations. [Li, p. 2](https://arxiv.org/pdf/2006.07955#page=2), [IEEE TIT](https://doi.org/10.1109/TIT.2021.3076986), describes common generators as a coupling problem. Here the states are ordered before each threshold and the next threshold is unavailable at the update. Check minimality for the two cuts with these causal restrictions. Include a permutation search without the proposed permutation as input.
+
+~~~text
+site:arxiv.org deterministic decision process minimum support hidden initial states threshold adaptive randomization ternary Bernoulli coupling counterfactual two step memory
+site:arxiv.org contextuality sequential simulation minimal shared randomness two settings monotone response binary rank ordered eight state automaton permutations
+site:arxiv.org deterministic strategies probabilistic automata minimal support adaptive common random number Bernoulli trials varying probabilities stochastic action
+site:arxiv.org "minimum entropy coupling" adaptive sampling "randomness" multiple distributions sequential conditional fixed resource maximal coupling monotonicity
+site:arxiv.org sequential exogenous randomness counterfactual response types distribution hidden cardinality threshold causal models mediation
+site:arxiv.org "exogenous" "minimum" response functions cardinality independent instruments threshold binary noise counterfactual varying interventions
+~~~
