@@ -9,7 +9,7 @@ In [89E](darkdial.md) a single parallel exposure with any paths is dark at zero 
 ## Prior work and possible overlap
 
 * [Van Damme et al., §2](https://arxiv.org/pdf/1810.07134#page=3), [PRA](https://doi.org/10.1103/PhysRevA.98.043421), optimize selective inversion and excitation of two spins under field restrictions. [Ansel, Glaser and Sugny, Prop. 1](https://arxiv.org/pdf/2010.12454#page=6) derive constant singular controls for two offsets. The rectangular driven spin solution is standard. Compare demanding a chosen state or gate at selected offsets with imposing two event zeros and bounding every intermediate probability at a fixed accumulated width.
-* [Thakur, Thm. 1, Eq. (7)](https://arxiv.org/pdf/1007.5134#page=6), [J. Fourier Anal. Appl. or journal link](https://doi.org/10.1016/j.jfa.2010.10.015), gives critical sine-type interpolation with one extra sample, including the contour method. [Sharp Remez inequality, Thm. 1.1](https://arxiv.org/pdf/1809.09726#page=2) controls growth with an exceptional length. [Bernstein's sharp difference bound](https://arxiv.org/pdf/1003.3982#page=17) uses no prescribed zeros. Check whether the two exact zeros permit comparison with every steered quantum amplitude by interpolating at alternating peaks of the simplest drive.
+* [Thakur, Thm. 1, Eq. (7)](https://arxiv.org/pdf/1007.5134#page=6), [J. Functional Analysis 260 (2011), 2283–2299](https://doi.org/10.1016/j.jfa.2010.10.015), gives critical sine-type interpolation with one extra sample, including the contour method. [Sharp Remez inequality, Thm. 1.1](https://arxiv.org/pdf/1809.09726#page=2) controls growth with an exceptional length. [Bernstein's sharp difference bound](https://arxiv.org/pdf/1003.3982#page=17) uses no prescribed zeros. Check whether the two exact zeros permit comparison with every steered quantum amplitude by interpolating at alternating peaks of the simplest drive.
 * Searches covered selective pulses, oracle and Hamiltonian discrimination, bandlimited interpolation, extremal entire functions and related polynomial comparisons. Preprints used where no full journal text was available. The exact optimality statement may be known in another form. No claim of priority.
 
 ## Checks before solving
@@ -54,4 +54,15 @@ site:arxiv.org "quantum signal processing" "continuous" minimum time optimal fil
 site:arxiv.org "Hamiltonian" "unambiguous" metrology angle superposition channel comparison promise one qubit phase discrimination tests
 site:arxiv.org phase channel polynomial achieves bounded norm trigonometric polynomial phase detection product filters zeros quantum query optimal tests QSP Fejer Riesz
 site:arxiv.org quantum measurement probe parity detuning phase filters Bernstein maximum likelihood quantum phase estimation finite observation duration signal processing control
+~~~
+
+## Stability comparison
+
+Try to saturate a common endpoint amplitude tolerance $\eta$ up to $\cos(W/4)$ with the same pulse family. Test at a quarter of the permitted tolerance as well as zero. For a launch budget compare a parallel apparatus allowed endpoint probabilities up to $10^{-4}$ with the ideal continuously mixed design at the registered setting. Include a detector bias allowance and the need for independent endpoint calibration.
+
+~~~text
+site:arxiv.org extremal functions interpolation two boundary values entire functions type nonnegative bounded cosine Bessel function sinc type maximum two endpoints interpolation theorem
+site:arxiv.org "sine-type" norm "Bernstein space" interpolation extremal maximal recovery value constrained samples bounded by epsilon
+site:arxiv.org minimax band-limited entire function worst case sample interpolation norm noise bound cardinal sine prescribed two samples bounded time
+site:arxiv.org "selective" spin pulse profile equiripple minimax optimal control robust fidelity detuning time duration Dolph Chebyshev passband NMR
 ~~~
