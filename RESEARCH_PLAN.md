@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90A.** Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require?
+**Current assignment — Note 90B.** Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses.
 
 ## Current assessment
 
@@ -570,14 +570,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89Z |
+| Criterion | Assessment after 90A |
 |---|---|
-| Proof | [89Z](LocalExchange/cappedpairs.md) For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
-| Simplicity | A single change of endpoints in the three-arm average settles the cap question. |
-| Measurable distinction | [Design](LocalExchange/cappedpairs-protocol.md) and [simulations](LocalExchange/cappedpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90A](LocalExchange/pairdrain.md) A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
+| Simplicity | The open receiver removes separate timing choices by adding an absorbing channel. |
+| Measurable distinction | [Design](LocalExchange/pairdrain-protocol.md) and [simulations](LocalExchange/pairdrain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unequal bands defeat this guarantee. An ideal coherent pair measurement is still assumed.
+**Current limit.** A small frequency mismatch can eventually make every direction pass. The counter and photon energies remain assumptions.
 
 ## Progress
 
@@ -2250,8 +2250,9 @@
 | [89X](LocalExchange/oneomitted.md) | How much can small errors on every smaller sample hide, even with the correct total parity? | For binary lines the sharp amplification of small erasure errors grows at most as the square root of the photon count and attains this order on even counts. Perfect parity does not remove the instability. |
 | [89Y](LocalExchange/overlapclock.md) | Do overlapping checks and a complete frequency total control a whole run on many lines? | A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
 | [89Z](LocalExchange/cappedpairs.md) | Does the upper frequency limit weaken a random pair test? | For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
-| [90A](#from-a-wave-to-a-detector-record) | Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require? | Next |
-| [90B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90A](LocalExchange/pairdrain.md) | Can one receiver test all frequency sums? | A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
+| [90B](#from-a-wave-to-a-detector-record) | Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses. | Next |
+| [90C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8680,7 +8681,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89Z.** A single change of endpoints in the three-arm average settles the cap question.
 
-**Next assignment, 90A.** Can a single time-independent sum-frequency receiver implement the pair projection without tuning each total, and which outcome and action assumptions does it require?
+**Decision 1618, 2 January 2027.** [90A](LocalExchange/pairdrain.md) A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. A small frequency mismatch can eventually make every direction pass. The counter and photon energies remain assumptions.
+
+**Simplicity check after 90A.** The open receiver removes separate timing choices by adding an absorbing channel.
+
+**Next assignment, 90B.** Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses.
 
 ## Define what light could minimize
 
@@ -12119,6 +12124,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89Y · How a pair check can constrain an entire run](LocalExchange/overlapclock.md)** A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error.
 
 **[89Z · The sharp price of checking one pair](LocalExchange/cappedpairs.md)** For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case.
+
+**[90A · One receiver for many frequency sums](LocalExchange/pairdrain.md)** A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens.
 
 ## Decide what survives
 
