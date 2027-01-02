@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Ask which way the bright output went](LocalExchange/plussort.md) A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [How many destinations can replace a phase dial?](LocalExchange/manyroutes.md) Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 
@@ -1967,6 +1967,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [92J · Will an exchange of the paths locate the phase?](LocalExchange/pathmirror.md) | Every unital qubit test admits a description with a completely mixed traveling path. One extra classical bit suffices to mirror an existing strategy. |
 | [92K · Can a replacement calibrate a reader that remembers?](LocalExchange/freshplus.md) | A hidden exchange and known replacement sharply bound the traveling qubit’s real coherence with arbitrary receiver memory. At the simulated rates the floor rises from .82535 to .9012. |
 | [92L · Can a filtered pulse take the place of a calibration photon?](LocalExchange/plussort.md) | A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. |
+| [92M · Can the destinations replace a phase dial?](LocalExchange/manyroutes.md) | Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
