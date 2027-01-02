@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One photon from an unknown launch](LocalExchange/unknownchoice.md) For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What can one photon reveal?](LocalExchange/one-photon-and-two-answers.md) [One known pair](LocalExchange/onecopy.md) and [a random launch](LocalExchange/unknownchoice.md) separate an analog phase record from a single photon decision.
+
 [What do the angles reveal?](LocalExchange/what-the-angles-reveal.md) [A quarter-turn](LocalExchange/phaseorder.md) restores the order. [Relative angles](LocalExchange/solveangles.md) even recover the initial shares in the calibrated short sweep.
 
 [Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.

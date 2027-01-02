@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 87X | What would advance the explanation |
+| Link in the argument | What survived through 87Z | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -133,14 +133,17 @@
 | Reuse of the intermediary | [A common half-turn](LocalExchange/twomirrors.md) makes the first total determine every later total. [Long trials](LocalExchange/twoorders.md) can reveal a transfer from one detector to the other. | Test the role of exact transfer at fixed duration and the effect of noise or losses on the long mean. |
 | Reading the hidden shares | [Any m−1 branch readings](LocalExchange/resolveall.md) can resolve nearby preparations almost everywhere. [Different winners](LocalExchange/sameall.md) can have the same complete intensity vector. | Bound the error under finite resolution and determine whether phase information removes the ambiguity. |
 | Phase at the turn | [A balanced mixer](LocalExchange/phaseorder.md) can resolve equal powers. [The relative phases](LocalExchange/readangles.md) determine the entire share vector for the specified short sweeps. | Compare the analog reconstruction with actual single-quantum readout. Keep all missed events. |
+| One quantum at the turn | [Two candidate launches](LocalExchange/onecopy.md) give an ideal ceiling of 58.36% for one photon. [Fresh draws](LocalExchange/unknownchoice.md) lead to a different optimal receiver. | Derive a reference without fitted moments and test whether the readout adds independent physics. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 87X.** The [quarter-turn comparison](LocalExchange/phaseorder.md) exactly orders the assigned detunings through duration 4. [All relative angles](LocalExchange/readangles.md) identify the shares, and [a convergent inverse](LocalExchange/solveangles.md) recovers them. This requires coherent observations and supplies no universal detector increment.
+**Decision after 87Z.** [One photon](LocalExchange/onecopy.md) reveals far less than an entire analog waveform. [Permutation symmetry](LocalExchange/unknownchoice.md) reduces the optimal one-photon problem for equal gains to a scalar maximization. The click law is still a separate physical input.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What can one photon reveal?](LocalExchange/one-photon-and-two-answers.md) [One known pair](LocalExchange/onecopy.md) and [a random launch](LocalExchange/unknownchoice.md) separate an analog phase record from a single photon decision.
 
 [What do the angles reveal?](LocalExchange/what-the-angles-reveal.md) [A quarter-turn](LocalExchange/phaseorder.md) restores the order. [Relative angles](LocalExchange/solveangles.md) even recover the initial shares in the calibrated short sweep.
 
