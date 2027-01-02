@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87N.** Test whether a common half-turn predicts every later total from the first alone, including reversals and unequal links.
+**Current assignment — Note 87O.** Determine what extra data predict each meter separately when all offsets follow the same command.
 
 ## Current assessment
 
@@ -507,14 +507,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87M |
+| Criterion | Assessment after 87N |
 |---|---|
-| Proof | [87M](LocalExchange/sweepagain.md) A reused wave can take action back. Nine pairs of signed changes obey a spectral recurrence without observing the shares. |
-| Simplicity | One four by four matrix tests both meters without fitting the propagator. |
-| Measurable distinction | [Design](LocalExchange/sweepagain-protocol.md) and [simulations](LocalExchange/sweepagain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87N](LocalExchange/twomirrors.md) At a common half-turn the next signed total is 5q − 20q² + 16q³. The first reading q fixes the entire sequence. |
+| Simplicity | Two reflections reduce arbitrarily many branches to one observed angle. |
+| Measurable distinction | [Design](LocalExchange/twomirrors-protocol.md) and [simulations](LocalExchange/twomirrors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test is necessary only and conventional coherent evolution satisfies it.
+**Current limit.** The result applies to a central launch and undisturbed reuse. It is standard coherent evolution.
 
 ## Progress
 
@@ -2122,8 +2122,9 @@
 | [87K](LocalExchange/yearafteryear.md) | What must a stationary wave supply per independent answer? | In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. |
 | [87L](LocalExchange/nearstart.md) | Can a one-step calibration rule out twelve fresh clicks? | At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%. |
 | [87M](LocalExchange/sweepagain.md) | What do two action meters report when we repeat the finite sweep? | A reused wave can take action back. Nine pairs of signed changes obey a spectral recurrence without observing the shares. |
-| [87N](#from-a-wave-to-a-detector-record) | Test whether a common half-turn predicts every later total from the first alone, including reversals and unequal links. | Next |
-| [87O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87N](LocalExchange/twomirrors.md) | Can one total predict every subsequent signed total? | At a common half-turn the next signed total is 5q − 20q² + 16q³. The first reading q fixes the entire sequence. |
+| [87O](#from-a-wave-to-a-detector-record) | Determine what extra data predict each meter separately when all offsets follow the same command. | Next |
+| [87P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8292,7 +8293,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87M.** One four by four matrix tests both meters without fitting the propagator.
 
-**Next assignment, 87N.** Test whether a common half-turn predicts every later total from the first alone, including reversals and unequal links.
+**Decision 1553, 2 January 2027.** [87N](LocalExchange/twomirrors.md) At a common half-turn the next signed total is 5q − 20q² + 16q³. The first reading q fixes the entire sequence. The result applies to a central launch and undisturbed reuse. It is standard coherent evolution.
+
+**Simplicity check after 87N.** Two reflections reduce arbitrarily many branches to one observed angle.
+
+**Next assignment, 87O.** Determine what extra data predict each meter separately when all offsets follow the same command.
 
 ## Define what light could minimize
 
@@ -11601,6 +11606,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87L · One nearby pair constrains a long record](LocalExchange/nearstart.md)** At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%.
 
 **[87M · When the dials run backwards](LocalExchange/sweepagain.md)** A reused wave can take action back. Nine pairs of signed changes obey a spectral recurrence without observing the shares.
+
+**[87N · Two mirrors and a reversal](LocalExchange/twomirrors.md)** At a common half-turn the next signed total is 5q − 20q² + 16q³. The first reading q fixes the entire sequence.
 
 ## Decide what survives
 
