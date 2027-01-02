@@ -104,3 +104,22 @@ site:arxiv.org Helstrom distinguishability pure states subnormalized fidelity in
 site:cs.uwaterloo.ca Watrous Theorem 3.33 Fuchs van de Graaf inequalities pure states trace norm equation 1.184
 site:arxiv.org Fuchs van de Graaf fidelity pure states upper bound generalized trace distance trace norm positive operators Watrous 2018
 ~~~
+
+## Scope extension after the modular control passed
+
+Ask whether the modular examples exhaust the possible **time-averaged** states of $N\ge3$ labeled photons matching the common-clock predictions on every $(N-1)$-arm reduction. Compare [Aloy, Fadel and Tura, New J. Phys., Theorem 1 and §III](https://arxiv.org/pdf/2001.04440#page=3), [DOI](https://doi.org/10.1088/1367-2630/abe15e), which give general reduced-matrix compatibility conditions for global symmetric states, and the Walck–Lyons pure qubit precedent. Search also covered diagonal symmetric, locally undetermined and high-order independent classical distributions. Test the dimension of the linear constraints and the largest possible trace distance from the clock model. Use fresh sizes including $d=5,N=8$. Keep exact and noisy conclusions distinct.
+
+~~~text
+site:arxiv.org quantum marginal problem permutation invariant Dicke diagonal states (N-1) marginals GHZ characterization states full support symmetric mixed weight Hellinger finite hidden parity
+site:arxiv.org diagonal symmetric states marginal problem Dicke basis partial trace unique (n-1) marginals phase twirled GHZ binomial distribution alternate parity uniqueness
+site:arxiv.org quantum secret sharing states identical marginals arbitrary dimension extremal Fourier total charge modulo d symmetric subspace quantum marginal GHZ qudits characterization
+site:arxiv.org permutation symmetric qudit states classification same reduced density matrices all pure mixed locally undetermined GHZ orthogonal partitions marginal problem
+site:arxiv.org "symmetric" "Dicke" (N-1)-body diagonal marginal extension symmetric trace conditions polynomials hypergeometric binomial parity bosonic extension
+site:arxiv.org finite exchangeability N-1 wise independent exchangeable uniform coordinates residue mod d parity powers binomial conditional on sums classification
+site:arxiv.org finite "n-1" wise independent symmetric variables uniform sums modular k-wise independent distributions support extremal
+site:arxiv.org quantum state determination all marginal optimal maximum trace distance compatible density matrices maximally mixed GHZ phases diagonal symmetric states Dicke qubit
+site:arxiv.org frustration free nearest-neighbor model uniform superposition strings of same total number truncated boson particles ground space rank one fixed sum Hamiltonian Motzkin
+site:arxiv.org "Dicke" "same energy" equal superposition qudits all configurations fixed total charge frustration free Hamiltonian unweighted symmetric spin coherent phase
+site:arxiv.org "spin" "Motzkin" pair flipping moves conserve sum uniform ground state boundary constrained particle number local hopping spin finite degeneracy
+site:arxiv.org "quantum marginal" classical fixed sum modular full symmetric number distribution quantum GHZ states (n-1) party reduced state extension 2026
+~~~
