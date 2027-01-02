@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84O.** Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration.
+**Current assignment — Note 84P.** Check whether independent physical port permutations can separate optical correlations from an arbitrary reader with memory.
 
 ## Current assessment
 
@@ -456,14 +456,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84N |
+| Criterion | Assessment after 84O |
 |---|---|
-| Proof | [84N](LocalExchange/unthresholded.md) Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. |
-| Simplicity | An integrable bound at every ordered gap removes the hard threshold for all products. |
-| Measurable distinction | [Design](LocalExchange/unthresholded-protocol.md) and [simulations](LocalExchange/unthresholded-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84O](LocalExchange/repeatgate.md) For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast. |
+| Simplicity | The contrast is the trace of an ordinary covariance of conditional pattern probabilities. |
+| Measurable distinction | [Design](LocalExchange/repeatgate-protocol.md) and [simulations](LocalExchange/repeatgate-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Redrawing the configuration gives completely different repeated-label statistics. The original hidden wave has no established repetition law.
+**Current limit.** All records are conventional predictions. A hidden configuration in nature has no demonstrated repetition rule.
 
 ## Progress
 
@@ -1994,8 +1994,9 @@
 | [84L](LocalExchange/threemeters.md) | How rare are simultaneous deposits above a fixed threshold at any number of meters? | For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
 | [84M](LocalExchange/metervariance.md) | Why can the mean be accurate while so many individual signals split? | Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. |
 | [84N](LocalExchange/unthresholded.md) | Can tiny deposits at widely separated frequencies spoil the product law for repeated measurements? | Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. |
-| [84O](#from-a-wave-to-a-detector-record) | Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration. | Next |
-| [84P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84O](LocalExchange/repeatgate.md) | Can two separate launches reveal repeated use of a common transfer when every click pattern is retained? | For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast. |
+| [84P](#from-a-wave-to-a-detector-record) | Check whether independent physical port permutations can separate optical correlations from an arbitrary reader with memory. | Next |
+| [84Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7856,7 +7857,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84N.** An integrable bound at every ordered gap removes the hard threshold for all products.
 
-**Next assignment, 84O.** Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration.
+**Decision 1476, 2 January 2027.** [84O](LocalExchange/repeatgate.md) For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast. All records are conventional predictions. A hidden configuration in nature has no demonstrated repetition rule.
+
+**Simplicity check after 84O.** The contrast is the trace of an ordinary covariance of conditional pattern probabilities.
+
+**Next assignment, 84P.** Check whether independent physical port permutations can separate optical correlations from an arbitrary reader with memory.
 
 ## Define what light could minimize
 
@@ -11011,6 +11016,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84M · What an average hides](LocalExchange/metervariance.md)** Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff.
 
 **[84N · Three launches with one setting](LocalExchange/unthresholded.md)** Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions.
+
+**[84O · Two launches and every click pattern](LocalExchange/repeatgate.md)** For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast.
 
 ## Decide what survives
 
