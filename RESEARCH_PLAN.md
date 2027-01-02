@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88D.** Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem.
+**Current assignment — Note 88E.** Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error.
 
 ## Current assessment
 
@@ -519,14 +519,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88C |
+| Criterion | Assessment after 88D |
 |---|---|
-| Proof | [88C](LocalExchange/zzcopies.md) For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
-| Simplicity | The local speed of the ray controls both asymptotic bounds. |
-| Measurable distinction | [Design](LocalExchange/zzcopies-protocol.md) and [simulations](LocalExchange/zzcopies-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88D](LocalExchange/zzlimit.md) The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
+| Simplicity | The waveform enters the leading error through one geometric derivative. A separate uniform test prevents confusion away from the crossing. |
+| Measurable distinction | [Design](LocalExchange/zzlimit-protocol.md) and [simulations](LocalExchange/zzlimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison assumes independent copies of one hidden launch and conventional photon probabilities.
+**Current limit.** The theorem uses the conventional probability rule, identical copies and unrestricted quantum measurements.
 
 ## Progress
 
@@ -2150,8 +2150,9 @@
 | [88A](LocalExchange/waveanchor.md) | Can the pulse supply its own reference for identifying a winner? | Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations. |
 | [88B](LocalExchange/zerotrace.md) | Can one phase make every pair of answer probabilities rank correctly? | One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
 | [88C](LocalExchange/zzcopies.md) | How many identical photons does a reliable decision need? | For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
-| [88D](#from-a-wave-to-a-detector-record) | Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem. | Next |
-| [88E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88D](LocalExchange/zzlimit.md) | Does one geometric speed determine the exact leading error? | The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
+| [88E](#from-a-wave-to-a-detector-record) | Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error. | Next |
+| [88F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8384,7 +8385,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88C.** The local speed of the ray controls both asymptotic bounds.
 
-**Next assignment, 88D.** Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem.
+**Decision 1569, 2 January 2027.** [88D](LocalExchange/zzlimit.md) The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. The theorem uses the conventional probability rule, identical copies and unrestricted quantum measurements.
+
+**Simplicity check after 88D.** The waveform enters the leading error through one geometric derivative. A separate uniform test prevents confusion away from the crossing.
+
+**Next assignment, 88E.** Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error.
 
 ## Define what light could minimize
 
@@ -11725,6 +11730,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88B · One reference ranks all branches](LocalExchange/zerotrace.md)** One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair.
 
 **[88C · The price of a nearly tied answer](LocalExchange/zzcopies.md)** For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies.
+
+**[88D · One speed fixes the leading error](LocalExchange/zzlimit.md)** The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324.
 
 ## Decide what survives
 
