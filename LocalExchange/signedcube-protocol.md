@@ -69,3 +69,11 @@ site:arxiv.org "third moments" "Elgar" harmonic process skewness asymmetry bispe
 site:arxiv.org "Dou" "Fan" "Zhou" bispectrum stability transitive recovery circular shift 2026 average squared error
 site:arxiv.org "Waveform Optimization" "Clerckx" phase optimization amplitude fourth order rectifier phase control 2025 wireless power transmission
 ~~~
+
+## Primary comparison before computing
+
+At $d=16$ test a stable flat source against the claim $F\ge0.04$ by a lower confidence limit on $C$ exceeding $1-0.04(17)/(5\cdot15)$. Take 400 independent period records for a fixed waveform, independently bounded normalized systematic error 0.002 and sub-Gaussian noise proxy 0.02 per record. Use one-sided level 0.005, reserving a second 0.005 for the envelope comparison. This tests phase consistency in the calibrated analogue. All other settings are diagnostics.
+
+~~~text
+
+~~~
