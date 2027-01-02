@@ -37,4 +37,13 @@ two copies independent collisions estimating purity classical discrete distribut
 "Bounds for eigenvalues using traces" Wolkowicz Styan theorem 2.1 largest eigenvalue formula doi
 "Saumard" "Log-concavity and strong log-concavity" DOI statistics surveys 2014 theorem 2.3
 site:arxiv.org "bounds for eigenvalues using traces" "largest" inequality Theorem Wolkowicz trace matrix upper
+"Alon" "Matias" "Szegedy" random signs second moment streaming 4-wise independent estimator theorem sketch L2
+"random signs" "inner products" unbiased sketch AMS inner product estimation random projections binary signs probability estimators
+site:arxiv.org random projections "inner product" Rademacher variance random signs unbiased dot product AMS Johnson Lindenstrauss
+site:arxiv.org random pixel masks two bucket detector purity classical optics random binary patterns second moment total intensity single pixel
+site:arxiv.org randomized measurements purity quantum classical collision probability random binary measurements two-outcome estimators
+"The Space Complexity of Approximating the Frequency Moments" theorem 2 F2 random variables algorithm Alon Matias Szegedy pdf
+"Feature Hashing for Large Scale Multitask Learning" lemma 2 hashing inner product unbiased theorem random signs
+"Rademacher" "inner product" random projections Li Hastie Church 2006 expectation variance random projection equations
+site:arxiv.org "XOR" randomized measurement photon number intensity correlations ghost imaging complementary Hadamard patterns two buckets
 ~~~
