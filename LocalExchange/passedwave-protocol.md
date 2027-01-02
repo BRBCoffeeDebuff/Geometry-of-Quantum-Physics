@@ -10,7 +10,7 @@
 
 * [Montanaro, IEEE ITW 2008](https://doi.org/10.1109/ITW.2008.4578690), [Theorem 1](https://arxiv.org/pdf/0711.2012#page=1), gives $P_{\rm err}\ge\sum_{i>j}p_i p_j F(\rho_i,\rho_j)$ for exact discrete decoding with squared fidelity. This already implies a purity bound with error coefficient two in the discrete exact case. The target here includes tolerances that make some pairs of answers compatible, continuous first reports, a finite error correction and the directly testable optimum for a table. [Later discrimination work](https://arxiv.org/abs/1908.08312) and [quantum estimation bounds](https://doi.org/10.1109/TIT.2014.2365174) concern related distinguishability questions. Compare the earlier [73N](routecopy.md) on observed overlaps with a **known reference**.
 * [Intrinsic unsharpness and approximate repeatability, §§2–3](https://arxiv.org/pdf/quant-ph/0611286#page=2), [J. Phys. A](https://doi.org/10.1088/1751-8113/40/6/008), treats repeatability and resolution. [Frenkel and Weiner](https://doi.org/10.1007/s00220-015-2463-0) and [Almost qudits](https://doi.org/10.1103/PhysRevLett.129.250504) provide dimension comparisons. Here the dimension need not be bounded.
-* [Zhang et al., Eq. (3) and surrounding purity discussion](https://arxiv.org/pdf/0811.2739#page=2), [PRA](https://doi.org/10.1103/PhysRevA.79.013824), and [Mosley et al.](https://doi.org/10.1103/PhysRevLett.100.133601) connect interference with the purity of independent photons. Use the swap expectation $\mathrm{Tr}(\rho^2)$, not the ordinary trace of a tensor product. [Detecting an itinerant optical photon twice, Fig. 1](https://arxiv.org/pdf/2105.14354#page=1), [PRL](https://doi.org/10.1103/PhysRevLett.126.253603), uses two cavity devices. It does not measure an arbitrary analog energy twice.
+* [Sun and Wong, Eq. (3) and surrounding purity discussion](https://arxiv.org/pdf/0811.2739#page=2), [PRA](https://doi.org/10.1103/PhysRevA.79.013824), and [Mosley et al.](https://doi.org/10.1103/PhysRevLett.100.133601) connect interference with the purity of independent photons. Use the swap expectation $\mathrm{Tr}(\rho^2)$, not the ordinary trace of a tensor product. [Detecting an itinerant optical photon twice, Fig. 1](https://arxiv.org/pdf/2105.14354#page=1), [PRL](https://doi.org/10.1103/PhysRevLett.126.253603), uses two cavity devices. It does not measure an arbitrary analog energy twice.
 * Searches covered repeatability, communication with dimensional or energy restrictions, guessing with error bars, discrimination bounds, conditional distributions and two-photon visibility. Checked selected backward and forward connections, no exhaustive priority or novelty claim. Distinguish algebra conditional on the calibrated quantum channel from derivation of that channel.
 
 ## Checks
@@ -68,4 +68,24 @@ site:arxiv.org generalized Fano inequality distortion continuous probability con
 site:arxiv.org "Montanaro" state discrimination list decoding "fidelities" grouping weighted errors overlapping classes 2025 2026
 site:arxiv.org preparing coherent superposition conditional probabilities optimal unobserved purity square root embedding classical channel fidelity overlap
 site:arxiv.org Bayesian state identification square-root embedding Schmidt rank channel probability matrix classical distribution quantum memory purity overlap positive states
+~~~
+
+## Additional overlap screen
+
+[Optimal stochastic modelling with unitary quantum dynamics, Eq. (10) and discussion below](https://arxiv.org/pdf/1810.09668#page=3), [PRA](https://doi.org/10.1103/PhysRevA.99.062110), already uses the fact that overlap magnitudes are maximal at zero phases in the specified stochastic simulator. See also [Loomis and Crutchfield](https://doi.org/10.1007/s10955-019-02344-x) on different entropy objectives. The positive square-root embedding and the comparison of classical and quantum fidelities are established techniques. The item to check is the conversion from an actual analog tolerance test to a bound with independent copies, including simultaneous attainability for a table when the signals can be chosen. Corrected the author names of the independent photon reference above after inspecting page one.
+
+~~~text
+site:arxiv.org optimal quantum model simulation classical channel purity "Rényi" square roots probabilities minimal memory collision entropy Bhattacharyya coefficient causal states
+site:arxiv.org optimal quantum model classical channels purity entropy nonnegative square root phase stochastic maps maximum purity quantum simulator encoding classical distributions fidelity Gmeiner
+site:arxiv.org "purity" "quantum models" stochastic process Rényi 2 entropy nonnegative matrix memory quantum simulation phase optimal square root
+site:arxiv.org quantum embedding classical channel Bhattacharyya maxima purity phases positive amplitudes entropy Renyi q-sample quantum signal states
+site:arxiv.org "Rényi" minimal quantum communication purity memory statistical complexity quantum simulation phase optimized square root amplitudes model entropy 2
+site:arxiv.org "purity" "Bhattacharyya" quantum computational mechanics minimal memory compression square root output distributions fidelity upper Rényi
+site:arxiv.org entropy order 2 quantum simulation classical stochastic processes optimal quantum models phase fidelity square root conditional probabilities 2026
+quantum stochastic modelling phaseless quantum models Renyi entropy collision optimal Loomis Crutchfield Gu phase enhanced quantum models memory dimension
+"quantum models" stochastic processes "Rényi" phase positive 2-memory stochastic square roots Markov chains optimal quantum entropy causal states
+quantum stochastic process quantum models causal states memory "purity" algorithm input output quantum transducer square root Gu Elliott optimal proof
+site:arxiv.org square-root factorization stochastic matrices quantum advantage entropies q-sample information complexity entropy "quantum models" phase-enhanced
+site:arxiv.org quantum communication classical channels fidelity factorization overlap output distributions quantum signals Bhattacharyya coefficient optimality stochastic mapping
+site:arxiv.org fully black-box classical channel "quantum" encoding entropy "factorization" Monras Winter minimal memory optimal fidelity nonnegative amplitudes
 ~~~
