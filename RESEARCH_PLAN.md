@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91Q.** Which phase patterns minimize the mean waiting time with one spare waveform? Can any beat the sign patterns?
+**Current assignment — Note 91R.** Does the dependence of an early answer on the unreceived ending survive a causal change of the future or a small phase error?
 
 ## Current assessment
 
@@ -588,14 +588,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91P |
+| Criterion | Assessment after 91Q |
 |---|---|
-| Proof | [91P](LocalExchange/unusedwave.md) With one spare waveform the last stretch it can cancel sets each first eligible time. One scalar inequality then controls all early answers. |
-| Simplicity | Lengths of canceled endings replace a matrix test at every deadline for equal-brightness signals. |
-| Measurable distinction | [Design](LocalExchange/unusedwave-protocol.md) and [simulations](LocalExchange/unusedwave-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91Q](LocalExchange/fastestorder.md) Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots. |
+| Simplicity | Just the longest matching endings control the advantage from changing the order. |
+| Measurable distinction | [Design](LocalExchange/fastestorder-protocol.md) and [simulations](LocalExchange/fastestorder-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Two unused columns already break the scalar rule.
+**Current limit.** Above 239 slots a small gap remains for general phase families. Switch speed was free.
 
 ## Progress
 
@@ -2310,8 +2310,9 @@
 | [91N](LocalExchange/silenceprice.md) | How many answers must be missed or wrong? | With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. |
 | [91O](LocalExchange/twochances.md) | Can one reader be earliest at all deadlines for three signals? | With three phase signals in four slots, taking every safe early answer raises the shortest mean wait from 3.6381 to 3.6667 slots. |
 | [91P](LocalExchange/unusedwave.md) | Can a single unused waveform account for all early answers? | With one spare waveform the last stretch it can cancel sets each first eligible time. One scalar inequality then controls all early answers. |
-| [91Q](#from-a-wave-to-a-detector-record) | Which phase patterns minimize the mean waiting time with one spare waveform? Can any beat the sign patterns? | Next |
-| [91R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91Q](LocalExchange/fastestorder.md) | Which ordered signals minimize mean wait with one spare pattern? | Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots. |
+| [91R](#from-a-wave-to-a-detector-record) | Does the dependence of an early answer on the unreceived ending survive a causal change of the future or a small phase error? | Next |
+| [91S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8908,7 +8909,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91P.** Lengths of canceled endings replace a matrix test at every deadline for equal-brightness signals.
 
-**Next assignment, 91Q.** Which phase patterns minimize the mean waiting time with one spare waveform? Can any beat the sign patterns?
+**Decision 1660, 2 January 2027.** [91Q](LocalExchange/fastestorder.md) Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots. Above 239 slots a small gap remains for general phase families. Switch speed was free.
+
+**Simplicity check after 91Q.** Just the longest matching endings control the advantage from changing the order.
+
+**Next assignment, 91R.** Does the dependence of an early answer on the unreceived ending survive a causal change of the future or a small phase error?
 
 ## Define what light could minimize
 
@@ -12431,6 +12436,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91O · One reader cannot win at both deadlines](LocalExchange/twochances.md)** With three phase signals in four slots, taking every safe early answer raises the shortest mean wait from 3.6381 to 3.6667 slots.
 
 **[91P · One unused waveform and all the deadlines](LocalExchange/unusedwave.md)** With one spare waveform the last stretch it can cancel sets each first eligible time. One scalar inequality then controls all early answers.
+
+**[91Q · The best order of the same eight slots](LocalExchange/fastestorder.md)** Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots.
 
 ## Decide what survives
 
