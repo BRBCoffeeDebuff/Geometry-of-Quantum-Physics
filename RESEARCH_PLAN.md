@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88W.** Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model.
+**Current assignment — Note 88X.** Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test.
 
 ## Current assessment
 
@@ -534,14 +534,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88V |
+| Criterion | Assessment after 88W |
 |---|---|
-| Proof | [88V](LocalExchange/unusedpair.md) Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
-| Simplicity | Two mixers suffice and are sometimes needed. This gives the symmetry a physical test while keeping its full logical strength. |
-| Measurable distinction | [Design](LocalExchange/unusedpair-protocol.md) and [simulations](LocalExchange/unusedpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88W](LocalExchange/positivemarks.md) With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. |
+| Simplicity | One count identity permits losses. At equal spreading a 36% split fraction can hide in unchanged individual port rates. |
+| Measurable distinction | [Design](LocalExchange/positivemarks-protocol.md) and [simulations](LocalExchange/positivemarks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The apparatus could respond to the implementation, and finite scans cannot establish a universal symmetry.
+**Current limit.** An arbitrary continuous positive amount survives. A finite threshold can miss a second deposit.
 
 ## Progress
 
@@ -2184,8 +2184,9 @@
 | [88T](LocalExchange/threerays.md) | Can two distant bases fix the whole probability law on just three paths? | Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
 | [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
 | [88V](LocalExchange/unusedpair.md) | Which changes on the other two paths suffice to enforce projection symmetry? | Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals. |
-| [88W](#from-a-wave-to-a-detector-record) | Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model. | Next |
-| [88X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88W](LocalExchange/positivemarks.md) | Can geometry force one analog deposit while leaving its size entirely free? | With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. |
+| [88X](#from-a-wave-to-a-detector-record) | Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test. | Next |
+| [88Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8494,7 +8495,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88V.** Two mixers suffice and are sometimes needed. This gives the symmetry a physical test while keeping its full logical strength.
 
-**Next assignment, 88W.** Test whether the same two-frame geometry fixes the distribution of analog deposits and can exclude actual splits without putting a discrete readout into the model.
+**Decision 1588, 2 January 2027.** [88W](LocalExchange/positivemarks.md) With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits. An arbitrary continuous positive amount survives. A finite threshold can miss a second deposit.
+
+**Simplicity check after 88W.** One count identity permits losses. At equal spreading a 36% split fraction can hide in unchanged individual port rates.
+
+**Next assignment, 88X.** Test whether a bounded smooth response can certify exclusivity at finite sensitivity with weaker phase assumptions and no sharp zero test.
 
 ## Define what light could minimize
 
@@ -11873,6 +11878,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88U · A sharp finite probability test](LocalExchange/spliterrors.md)** For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total.
 
 **[88V · Two controls on the unused paths](LocalExchange/unusedpair.md)** Independent phase delays and a fixed balanced mixer enforce angle dependence if implementations agree. Removing either permits explicit alternatives with the same local totals.
+
+**[88W · Blank launches and single-port transfer](LocalExchange/positivemarks.md)** With dark orthogonal paths and angle-only positive responses, the extra blank probability equals the double rate plus twice the triple rate. Stable blanks force exclusive deposits.
 
 ## Decide what survives
 
