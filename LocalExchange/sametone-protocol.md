@@ -45,3 +45,38 @@ site:arxiv.org spectral gap functional inequality fragmentation coagulation entr
 site:arxiv.org "overlapping" "Cauchy" stability testing homomorphism intervals additive semigroup Kac
 site:arxiv.org "Cauchy-Pexider" additive equation "almost" Christ Young approximation linear functions restricted
 ~~~
+
+## Supplemental originality checkpoint
+
+An exploratory direct eigensolve after the first checkpoint gave integer eigenvalues. Looking for the equivalent phase-reconstruction matrix located **the same finite design and a prior proof of its stability**. [Dou, Fan and Zhou, arXiv v2 Lemma 4.7 and proof on pp. 28–29](https://arxiv.org/pdf/2205.01847#page=10), [Ann. Statist. 52, 261–284 (2024)](https://doi.org/10.1214/23-AOS2346), use exactly the signed rows here, up to a global minus sign. Their proof obtains the same diagonal minus reflected triangle, integer spectrum in $[d+1,2d+1]$ off the linear null vector and the argument starting at the outside entries. Credit the finite bounds to this paper. Interpreting phase errors as energy residuals changes units and observables only.
+
+Continue with explicit multiplicities via the endpoint recursion, the continuous interval and the **random** same-family three-reading experiment. Check whether the contribution of independent within-tone scatter changes the sharp constants. Add equal distributions with correlated reference values as a broken control. For neighboring work compare [Bendory et al., §II](https://arxiv.org/pdf/1705.00641#page=4) on the circular bispectrum and [26M](../Fields/energy-proof.md) on comparisons of energy laws without independent joint readings. Searches include later references to Dou, Fan and Zhou. No claim of priority for any of these consequences.
+
+~~~text
+"eigenvalues" "additivity" matrix Cauchy equation sums additive triples eigenvalue integral triangular Hankel i+j linear stability additive quadratic form
+"integer eigenvalues" "Hankel" triangular matrix diagonal arithmetic progression antiregular graph threshold sums discrete spectrum
+"integral spectrum" "threshold graph" generalized Laplacian diagonal adjacency twice multiple antiregular spectrum Hankel
+"integer eigenvalues" "anti-regular" "Laplacian" generalized difference adjacency degree threshold graph matrix diagonal
+site:arxiv.org threshold graphs "generalized Laplacian" antiregular "integer" eigenvalues A_alpha D - 2A  matrices
+site:arxiv.org "integer eigenvalues" triangular hankel adjacency diagonal integer matrix anti-diagonal ones staircase
+site:arxiv.org spectral gap additive equations discrete Cauchy translation Hessian Fourier phase retrieval bispectrum Laplacian i+j=k
+site:arxiv.org bispectrum inversion angular synchronization frequency addition Hessian integer eigenvalues trigonometric invariants phase retrieval triple correlations i+j=k
+site:arxiv.org stability Fourier phase bispectrum least squares singular values frequency marching matrix nullspace additive finite noncircular
+site:arxiv.org normal matrix "bispectrum" phase eigenvalues bicoherence closure phase triple phases frequency reconstruction weighted least squares variance
+site:arxiv.org sum complex topology eigenvalues generalized Cayley simplicial complexes Laplacian additive constraints Schur triples spectrum
+site:arxiv.org "coagulation" exact eigenvalues uniform fragmentation spectral gap cutoffs kernels triangular linearized Hessian finite
+"bispectrum" "singular values" phase recovery matrix phase closure integer matrix least squares nonredundant one-dimensional recursive inversion
+"bispectrum" "eigenvalues" closure phase reconstruction variance matrix phase errors Knox spectroscopic interferometry least squares bispectral phases noise
+"phase retrieval" "bispectral" "least squares" normal equations linear algebra phase reconstruction bispectrum "rank" pseudoinverse noise sensitivity
+"bispectral phase" "condition number" phase matrix least-squares reconstruction speckle imaging triangular bispectrum
+site:arxiv.org orbit recovery SO(2) bispectrum Fourier frequency matrix i+j phase estimation singular values minimax rate recovery uniform frequencies
+site:arxiv.org continuous multi reference alignment Fourier series bispectrum singular values lower bound phases harmonic k+l sample complexity orbit
+site:arxiv.org "bispectrum" "phase" "Fourier series" rotation SO(2) frequency triple phase differences stability estimation lower bound 2026
+"Rates of estimation for high-dimensional multi-reference alignment" Fan Dou Zhou journal DOI Annals lemma 4.7
+"rates of estimation" "Lemma 4.7" bispectrum phase matrix continuous version Dou Fan Zhou harmonic phases eigenvalue stability
+site:arxiv.org bispectrum inversion "Dou" "Lemma 4.7" eigenvalues harmonics stability rates continuous phases
+site:arxiv.org "bispectrum" "Dou" "Fan" harmonic linear combinations gap eigenvalues rectangular continuous interval added frequencies robustness partial observations MRA
+site:arxiv.org "bispectrum" phase recovery stability interval high dimensional "Dou" partial observations weighted entries Fourier estimation 2026
+site:arxiv.org "matrix" "bispectrum" "Harrison Zhou" estimates stability non-zero eigenvalues intervals continuous high dimensional linear dependence
+"Rates of estimation for high-dimensional multi-reference alignment" "10.1214" high-dimensional 2024 Dou Zhou Fan Annals 52 1
+~~~
