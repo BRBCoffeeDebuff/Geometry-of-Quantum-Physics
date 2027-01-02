@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86S.** Determine what finite phase calibration can certify when the local response can vary arbitrarily fast.
+**Current assignment — Note 86T.** Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff.
 
 ## Current assessment
 
@@ -492,14 +492,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86R |
+| Criterion | Assessment after 86S |
 |---|---|
-| Proof | [86R](LocalExchange/shakethehand.md) Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
-| Simplicity | A known circle inequality replaces the finite-label assumption by one specified noisy phase channel. |
-| Measurable distinction | [Design](LocalExchange/shakethehand-protocol.md) and [simulations](LocalExchange/shakethehand-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86S](LocalExchange/fineclock.md) Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
+| Simplicity | One fast hand explains all three failures. A six-bit digit gives an explicit statistical counterexample. |
+| Measurable distinction | [Design](LocalExchange/fineclock-protocol.md) and [simulations](LocalExchange/fineclock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An equally spaced digital shift can be ignored by a fast periodic response, and a second shared input also defeats the inference.
+**Current limit.** The counterexamples use unrestricted angular resolution. They do not contradict a known physical continuous channel.
 
 ## Progress
 
@@ -2086,8 +2086,9 @@
 | [86P](LocalExchange/fourcuts.md) | What is the smallest splitter menu that can exclude four shared instructions? | The smallest common label count for exact exclusion equals one plus a disjoint interval count. Four calibrated splits suffice to test four labels at 95% efficiency. |
 | [86Q](LocalExchange/nextsplit.md) | Can a few attenuated settings remove the assumption of an ordered hidden response? | Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. |
 | [86R](LocalExchange/shakethehand.md) | How well can a continuous shared phase coordinate two counters after a private phase shift? | Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals. |
-| [86S](#from-a-wave-to-a-detector-record) | Determine what finite phase calibration can certify when the local response can vary arbitrarily fast. | Next |
-| [86T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86S](LocalExchange/fineclock.md) | Can a finite phase calibration certify the continuous shift test against unlimited angular resolution? | Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
+| [86T](#from-a-wave-to-a-detector-record) | Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff. | Next |
+| [86U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8172,7 +8173,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86R.** A known circle inequality replaces the finite-label assumption by one specified noisy phase channel.
 
-**Next assignment, 86S.** Determine what finite phase calibration can certify when the local response can vary arbitrarily fast.
+**Decision 1532, 2 January 2027.** [86S](LocalExchange/fineclock.md) Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. The counterexamples use unrestricted angular resolution. They do not contradict a known physical continuous channel.
+
+**Simplicity check after 86S.** One fast hand explains all three failures. A six-bit digit gives an explicit statistical counterexample.
+
+**Next assignment, 86T.** Compare private rotations about distinct axes on a shared polarization sphere. Test whether a finite set suffices without a resolution cutoff.
 
 ## Define what light could minimize
 
@@ -11439,6 +11444,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86Q · Three checks for a reversing detector](LocalExchange/nextsplit.md)** Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation.
 
 **[86R · A private nudge of one clock hand](LocalExchange/shakethehand.md)** Opposite arcs give the best exclusion when communication of shared information to one detector passes through a perturbed uniform phase. A uniform shift up to .10 turn gives a 2.8125% floor at the target marginals.
+
+**[86S · The digit a phase meter missed](LocalExchange/fineclock.md)** Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples.
 
 ## Decide what survives
 
