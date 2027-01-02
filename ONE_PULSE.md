@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.
+
 [What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
 
 [When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.

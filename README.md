@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three movements leave uncovered readings](LocalExchange/threepatches.md) For a first cut of 1/64, three unknown bounded motions can cover the good early-positive angles with three intervals. A 20,000-start analog test has conditional power over 99.97% against fresh ranks. [Limits and next step](LocalExchange/README.md#research-record)
 
+[One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.
+
 [What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
 
 [When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
