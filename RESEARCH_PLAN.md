@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 83V.** Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale.
+**Current assignment — Note 83W.** Find what, if anything, transfers the preparation spacing to other frequency shapes without assuming a common photon unit.
 
 ## Current assessment
 
@@ -441,14 +441,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 83U |
+| Criterion | Assessment after 83V |
 |---|---|
-| Proof | [83U](LocalExchange/splitreference.md) A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. |
-| Simplicity | The square-root overlap becomes a parabola and a single bounded count. Pairing direct records adds new information. |
-| Measurable distinction | [Design](LocalExchange/splitreference-protocol.md) and [simulations](LocalExchange/splitreference-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [83V](LocalExchange/pulsezeros.md) A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds. |
+| Simplicity | A single winding test uses bounded functions of one histogram and a blank. It needs no photon bins or finite energy moments. |
+| Measurable distinction | [Design](LocalExchange/pulsezeros-protocol.md) and [simulations](LocalExchange/pulsezeros-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A miscalibrated split defeats the argument. The test requires an isolated reference and stable optical interference and imports quantum counting.
+**Current limit.** The ladder belongs to a preparation family. A random classical source can turn once, while the same coherent waveform can be continuously divisible.
 
 ## Progress
 
@@ -1960,8 +1960,9 @@
 | [83S](LocalExchange/twoceilings.md) | Do the same quiet-port data have different limits for separable sources and compatible devices? | At exact cancellation a smooth classical curve limits separable preparations. A polygon joining number states gives the exact limit for a common label and returned beam. A 14% example separates these conclusions. |
 | [83T](LocalExchange/halfsample.md) | Can a finite experiment reject separable sources while a compatible quantum explanation still exists? | At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design. |
 | [83U](LocalExchange/splitreference.md) | Can a second reference counter replace the tap and test even a weak binary signal? | A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting. |
-| [83V](#from-a-wave-to-a-detector-record) | Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale. | Next |
-| [83W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [83V](LocalExchange/pulsezeros.md) | Can the delay curve of a continuous energy reading reveal a discrete set of additive preparation sizes? | A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds. |
+| [83W](#from-a-wave-to-a-detector-record) | Find what, if anything, transfers the preparation spacing to other frequency shapes without assuming a common photon unit. | Next |
+| [83X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7746,7 +7747,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 83U.** The square-root overlap becomes a parabola and a single bounded count. Pairing direct records adds new information.
 
-**Next assignment, 83V.** Ask what structure gives the power of a one-photon overlap for all pulse sizes. Test whether wave geometry actually supplies a discrete action scale.
+**Decision 1457, 2 January 2027.** [83V](LocalExchange/pulsezeros.md) A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds. The ladder belongs to a preparation family. A random classical source can turn once, while the same coherent waveform can be continuously divisible.
+
+**Simplicity check after 83V.** A single winding test uses bounded functions of one histogram and a blank. It needs no photon bins or finite energy moments.
+
+**Next assignment, 83W.** Find what, if anything, transfers the preparation spacing to other frequency shapes without assuming a common photon unit.
 
 ## Define what light could minimize
 
@@ -10863,6 +10868,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83T · When the bright sample sees half as much](LocalExchange/halfsample.md)** At a half-strength tap, a separable ceiling survives nonzero dark counts. The 14% example admits joint realization and can still reject separability in a finite design.
 
 **[83U · A single coincidence and the quarter bound](LocalExchange/splitreference.md)** A slightly unequal reference split limits one conditional pattern to a quarter at ideal cancellation for any joint apparatus. A finite test predicts 99.95% power with the 14% signal counter at 75,000 attempts per setting.
+
+**[83V · A turn in the delay plane tests subdivision](LocalExchange/pulsezeros.md)** A bounded transform of continuous energy data can exclude every identical independent subdivision. A certified single turn also fixes a preparation lattice if ordered pooling holds.
 
 ## Decide what survives
 
