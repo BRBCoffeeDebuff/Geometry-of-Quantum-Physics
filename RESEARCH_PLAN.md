@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91G.** Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it?
+**Current assignment — Note 91H.** How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit?
 
 ## Current assessment
 
@@ -585,14 +585,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91F |
+| Criterion | Assessment after 91G |
 |---|---|
-| Proof | [91F](LocalExchange/initialstock.md) Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
-| Simplicity | A cumulative energy ceiling replaces instantaneous uptake limits. One reserve moment suffices without matching a stored balance to a particular response. |
-| Measurable distinction | [Design](LocalExchange/initialstock-protocol.md) and [simulations](LocalExchange/initialstock-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91G](LocalExchange/sparecolor.md) One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
+| Simplicity | A threshold on two measured balances replaces prior knowledge of the hidden store. |
+| Measurable distinction | [Design](LocalExchange/sparecolor-protocol.md) and [simulations](LocalExchange/sparecolor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The incident energy per realization and irreversible accounting are essential. The reference energy is still external.
+**Current limit.** The construction supplies the energy law and requires timely access to the color.
 
 ## Progress
 
@@ -2297,8 +2297,9 @@
 | [91D](LocalExchange/lagarea.md) | Can final heat reveal how long energy kept arriving? | A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. |
 | [91E](LocalExchange/binclock.md) | What can a clock with just a few bins hide? | Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage. |
 | [91F](LocalExchange/initialstock.md) | Can we measure the starting reserve instead of assuming what is on hand at the mark? | Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction. |
-| [91G](#from-a-wave-to-a-detector-record) | Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it? | Next |
-| [91H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91G](LocalExchange/sparecolor.md) | What must be left after the lower color rings? | One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
+| [91H](#from-a-wave-to-a-detector-record) | How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit? | Next |
+| [91I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8855,7 +8856,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91F.** A cumulative energy ceiling replaces instantaneous uptake limits. One reserve moment suffices without matching a stored balance to a particular response.
 
-**Next assignment, 91G.** Can one receiver prepared before a fresh choice of carrier account for prompt payments proportional to frequency, and which reserve or leftover readings test it?
+**Decision 1650, 2 January 2027.** [91G](LocalExchange/sparecolor.md) One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. The construction supplies the energy law and requires timely access to the color.
+
+**Simplicity check after 91G.** A threshold on two measured balances replaces prior knowledge of the hidden store.
+
+**Next assignment, 91H.** How early can two phase-coded colors yield an error-free energy label, and can one causal receiver attain every prefix limit?
 
 ## Define what light could minimize
 
@@ -12358,6 +12363,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91E · How much variation fits between two clock ticks?](LocalExchange/binclock.md)** Eight equal bins with zero measured crossing heat bound the variance by .0625 at a half-unit floor and unit supply, even with storage.
 
 **[91F · A triangle measures the unavoidable wait](LocalExchange/initialstock.md)** Four aggregate readings bound mean squared payment error without knowing the amount on hand at the mark. A triangle of unpaid energy gives the sharp universal correction.
+
+**[91G · What the lower color must leave behind](LocalExchange/sparecolor.md)** One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable.
 
 ## Decide what survives
 
