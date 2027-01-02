@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90D.** Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory.
+**Current assignment — Note 90E.** Can a dim bypass test the same power ordering using only a rotation of the two path amplitudes, with no polarization tag? Determine the exact allowed transmission and sensitivity.
 
 ## Current assessment
 
@@ -570,14 +570,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90C |
+| Criterion | Assessment after 90D |
 |---|---|
-| Proof | [90C](LocalExchange/quarterflags.md) Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
-| Simplicity | The same quarter-turn controls two complementary intensities and yields an exact bound for Poisson counters. |
-| Measurable distinction | [Design](LocalExchange/quarterflags-protocol.md) and [simulations](LocalExchange/quarterflags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90D](LocalExchange/taggedcontrol.md) Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation. |
+| Simplicity | An ordering of two powers replaces an assumed counting formula for the classical comparison. |
+| Measurable distinction | [Design](LocalExchange/taggedcontrol-protocol.md) and [simulations](LocalExchange/taggedcontrol-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Matching mean efficiencies cannot establish a matched conditional response. A stored threshold pair can evade the test.
+**Current limit.** A receiver sensitive to the polarization tag or a source told the setting can evade the bound.
 
 ## Progress
 
@@ -2253,8 +2253,9 @@
 | [90A](LocalExchange/pairdrain.md) | Can one receiver test all frequency sums? | A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
 | [90B](LocalExchange/shiftflags.md) | Can two detected frequencies flag a failure without a nonlinear receiver? | A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
 | [90C](LocalExchange/quarterflags.md) | Can classical phase fluctuations and two counters reproduce the records? | Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly. |
-| [90D](#from-a-wave-to-a-detector-record) | Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory. | Next |
-| [90E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90D](LocalExchange/taggedcontrol.md) | Can a dimmer comparison expose even coordinated counter thresholds? | Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation. |
+| [90E](#from-a-wave-to-a-detector-record) | Can a dim bypass test the same power ordering using only a rotation of the two path amplitudes, with no polarization tag? Determine the exact allowed transmission and sensitivity. | Next |
+| [90F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8695,7 +8696,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90C.** The same quarter-turn controls two complementary intensities and yields an exact bound for Poisson counters.
 
-**Next assignment, 90D.** Can deliberately distinguishing the dim photons close the correlated-threshold loophole with a direct coincidence comparison? Check power ordering, phase errors and detector memory.
+**Decision 1621, 2 January 2027.** [90D](LocalExchange/taggedcontrol.md) Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation. A receiver sensitive to the polarization tag or a source told the setting can evade the bound.
+
+**Simplicity check after 90D.** An ordering of two powers replaces an assumed counting formula for the classical comparison.
+
+**Next assignment, 90E.** Can a dim bypass test the same power ordering using only a rotation of the two path amplitudes, with no polarization tag? Determine the exact allowed transmission and sensitivity.
 
 ## Define what light could minimize
 
@@ -12140,6 +12145,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90B · Which coincidences expose a hidden phase error?](LocalExchange/shiftflags.md)** A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator.
 
 **[90C · A quarter turn and two counters](LocalExchange/quarterflags.md)** Two phases and a dimmer bound coincidence rates for classical waves with monotone detectors. Correlated threshold fluctuations can reproduce both full tables exactly.
+
+**[90D · The dimmer pair can give more double clicks](LocalExchange/taggedcontrol.md)** Four phase settings and one dim, distinguishable control test even correlated monotone counter responses with memory. Quantum optics predicts a large violation.
 
 ## Decide what survives
 
