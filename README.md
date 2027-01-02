@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [One fixed rule can reproduce every count table](LocalExchange/everytable.md) Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [When pulse shape stops choosing the record](LocalExchange/mixhistory.md) Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. [Limits and next step](LocalExchange/README.md#research-record)
 
 [When dimmer light gives more double clicks](LocalExchange/when-dimmer-gives-more.md) [Four phase choices](LocalExchange/dimroute.md) put a limit on classical double clicks. [A counter with two time bins](LocalExchange/dimroute-bins.csv) exposes a boundary of the argument.
 
@@ -1897,6 +1897,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [90H · Can independent output phases cover phase-sensitive counters?](LocalExchange/twodials.md) | Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control. |
 | [90I · Can interval counting rescue imperfect phase dials?](LocalExchange/silentgaps.md) | Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
 | [90J · Can one fixed counter rule reproduce every count table?](LocalExchange/everytable.md) | Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
+| [90K · Can random changes of pulse shape protect the test?](LocalExchange/mixhistory.md) | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90K.** Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched.
+**Current assignment — Note 90L.** Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction.
 
 ## Current assessment
 
@@ -573,14 +573,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90J |
+| Criterion | Assessment after 90K |
 |---|---|
-| Proof | [90J](LocalExchange/everytable.md) Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
-| Simplicity | An exact cancellation in one window per desired miss explains why fitting every count is possible. |
-| Measurable distinction | [Design](LocalExchange/everytable-protocol.md) and [simulations](LocalExchange/everytable-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90K](LocalExchange/mixhistory.md) Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
+| Simplicity | A uniform direction at fixed energy replaces the need to know the shape of each pulse. |
+| Measurable distinction | [Design](LocalExchange/mixhistory-protocol.md) and [simulations](LocalExchange/mixhistory-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The construction fits the source distribution and uses jointly controlled fields. It does not explain the probabilities or cover remote choices.
+**Current limit.** The proposed ten-mode test needs tight calibration. Forecast power drops to 30% if net efficiency falls to 40%.
 
 ## Progress
 
@@ -2263,8 +2263,9 @@
 | [90H](LocalExchange/twodials.md) | Can independent output phases cover phase-sensitive counters? | Independent rotations allow real convex silent regions. Turning both outputs together can fail by half a double per trial of the direct control. |
 | [90I](LocalExchange/silentgaps.md) | Can interval counting rescue imperfect phase dials? | Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors. |
 | [90J](LocalExchange/everytable.md) | Can one fixed counter rule reproduce every count table? | Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix. |
-| [90K](#from-a-wave-to-a-detector-record) | Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched. | Next |
-| [90L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90K](LocalExchange/mixhistory.md) | Can random changes of pulse shape protect the test? | Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. |
+| [90L](#from-a-wave-to-a-detector-record) | Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction. | Next |
+| [90M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8733,7 +8734,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90J.** An exact cancellation in one window per desired miss explains why fitting every count is possible.
 
-**Next assignment, 90K.** Can independent random mixing of the temporal modes after the path mixer erase this ambiguity? Check the cost of incomplete mixing and of leaving one mode untouched.
+**Decision 1628, 2 January 2027.** [90K](LocalExchange/mixhistory.md) Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it. The proposed ten-mode test needs tight calibration. Forecast power drops to 30% if net efficiency falls to 40%.
+
+**Simplicity check after 90K.** A uniform direction at fixed energy replaces the need to know the shape of each pulse.
+
+**Next assignment, 90L.** Does a physical model of energy absorption and recovery force the counter response needed for a count test? Start from a passive linear absorber and test the smallest nonlinear departure against the window construction.
 
 ## Define what light could minimize
 
@@ -12192,6 +12197,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90I · The gaps between silent angles](LocalExchange/silentgaps.md)** Counting whole gaps restores matched forecast power above 99.99% for two independent 72-position dials with specified errors.
 
 **[90J · One fixed rule can reproduce every count table](LocalExchange/everytable.md)** Ten time windows and one monotone counter rule realize every four-setting count table at any fixed positive-definite two-input coherence matrix.
+
+**[90K · When pulse shape stops choosing the record](LocalExchange/mixhistory.md)** Fresh independent mixing of all temporal modes restores a classical count bound even for the ten-window receiver. A single untouched mode can break it.
 
 ## Decide what survives
 
