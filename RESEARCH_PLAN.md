@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89J.** Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified.
+**Current assignment — Note 89K.** Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families.
 
 ## Current assessment
 
@@ -552,14 +552,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89I |
+| Criterion | Assessment after 89J |
 |---|---|
-| Proof | [89I](LocalExchange/supplygrid.md) A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. |
-| Simplicity | Conditional probabilities within each total-energy sector give the answer. The binary expression coincides with an established telescopy objective. |
-| Measurable distinction | [Design](LocalExchange/supplygrid-protocol.md) and [simulations](LocalExchange/supplygrid-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89J](LocalExchange/twoshifts.md) Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. |
+| Simplicity | Following one rotation replaces an unknown curve by a shortest path bound and explains why the choice of frequencies matters. |
+| Measurable distinction | [Design](LocalExchange/twoshifts-protocol.md) and [simulations](LocalExchange/twoshifts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The apparatus assumes an action scale and access to half-step levels. Coherence and independence affect the inference even under exact energy conservation.
+**Current limit.** A smooth unordered curve can hide a 20% deviation. The action scale, energy offset and preparation remain inputs.
 
 ## Progress
 
@@ -2215,8 +2215,9 @@
 | [89G](LocalExchange/threedark.md) | Does a two-state probe still suffice for the best response between three exact zeros? | One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
 | [89H](LocalExchange/delaywork.md) | Does a whole-step phase scan certify whole energy changes? | A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
 | [89I](LocalExchange/supplygrid.md) | How much can a finite energy supply hide in a whole-step phase scan? | A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. |
-| [89J](#from-a-wave-to-a-detector-record) | Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified. | Next |
-| [89K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89J](LocalExchange/twoshifts.md) | Can two physical shifts calibrate energy without assuming a linear ruler? | Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. |
+| [89K](#from-a-wave-to-a-detector-record) | Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families. | Next |
+| [89L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8577,7 +8578,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89I.** Conditional probabilities within each total-energy sector give the answer. The binary expression coincides with an established telescopy objective.
 
-**Next assignment, 89J.** Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified.
+**Decision 1601, 2 January 2027.** [89J](LocalExchange/twoshifts.md) Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%. A smooth unordered curve can hide a 20% deviation. The action scale, energy offset and preparation remain inputs.
+
+**Simplicity check after 89J.** Following one rotation replaces an unknown curve by a shortest path bound and explains why the choice of frequencies matters.
+
+**Next assignment, 89K.** Remove order and fixed exchange prices. Test whether random redistributions at fixed total frequency can certify a common energy slope for two different families.
 
 ## Define what light could minimize
 
@@ -11982,6 +11987,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89H · A whole-step scan can conceal fractional changes](LocalExchange/delaywork.md)** A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution.
 
 **[89I · A supply can conceal half steps while conserving energy](LocalExchange/supplygrid.md)** A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations.
+
+**[89J · Two shifts and a ruler](LocalExchange/twoshifts.md)** Two repeatable exchanges constrain an ordered energy curve. At 0.1% balance tolerance, 62 selected comparisons give a sharp 4.43% band bound. A quarter-band choice allows 25.2%.
 
 ## Decide what survives
 
