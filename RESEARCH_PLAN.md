@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87J.** Ask whether an invertible area-preserving switch among finitely many rotations can replace the meridian construction. Account for the geometry of its switching sets.
+**Current assignment — Note 87K.** Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget.
 
 ## Current assessment
 
@@ -504,14 +504,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87I |
+| Criterion | Assessment after 87J |
 |---|---|
-| Proof | [87I](LocalExchange/turnentropy.md) After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it. |
-| Simplicity | Power measurements alone cannot tell a fresh command from phase control. An initial quadrature gives a separate test. |
-| Measurable distinction | [Design](LocalExchange/turnentropy-protocol.md) and [simulations](LocalExchange/turnentropy-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87J](LocalExchange/cutthecap.md) A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. |
+| Simplicity | A square-coordinate exchange explains how the old answer can survive in phase while the next power appears fresh. |
+| Measurable distinction | [Design](LocalExchange/cutthecap-protocol.md) and [simulations](LocalExchange/cutthecap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This construction erases azimuth within each sector. It grants a precise switching rule and an initial uniform state.
+**Current limit.** The measurable switches are an existence proof. A perfect finite grid fails between its centers.
 
 ## Progress
 
@@ -2115,8 +2115,9 @@
 | [87G](LocalExchange/firstcap.md) | Can two delayed settings expose a wave that cannot spread far enough? | The first gain 1/8 and late gains 1/8 or 7/8 force one absent joint event for a repeatable two-mode update with bounded stretch. Fresh inputs give 1/64 for each. |
 | [87H](LocalExchange/threepatches.md) | Can the unknown motion switch among three possibilities? | For a first cut of 1/64, three unknown bounded motions can cover the good early-positive angles with three intervals. A 20,000-start analog test has conditional power over 99.97% against fresh ranks. |
 | [87I](LocalExchange/turnentropy.md) | How many bits of motion are needed after a rare answer? | After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it. |
-| [87J](#from-a-wave-to-a-detector-record) | Ask whether an invertible area-preserving switch among finitely many rotations can replace the meridian construction. Account for the geometry of its switching sets. | Next |
-| [87K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87J](LocalExchange/cutthecap.md) | Can reversible switching turn a cap into a longitude sector? | A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. |
+| [87K](#from-a-wave-to-a-detector-record) | Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget. | Next |
+| [87L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8269,7 +8270,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87I.** Power measurements alone cannot tell a fresh command from phase control. An initial quadrature gives a separate test.
 
-**Next assignment, 87J.** Ask whether an invertible area-preserving switch among finitely many rotations can replace the meridian construction. Account for the geometry of its switching sets.
+**Decision 1549, 2 January 2027.** [87J](LocalExchange/cutthecap.md) A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. The measurable switches are an existence proof. A perfect finite grid fails between its centers.
+
+**Simplicity check after 87J.** A square-coordinate exchange explains how the old answer can survive in phase while the next power appears fresh.
+
+**Next assignment, 87K.** Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget.
 
 ## Define what light could minimize
 
@@ -11570,6 +11575,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87H · Three movements leave uncovered readings](LocalExchange/threepatches.md)** For a first cut of 1/64, three unknown bounded motions can cover the good early-positive angles with three intervals. A 20,000-start analog test has conditional power over 99.97% against fresh ranks.
 
 **[87I · Many commands need no new random draw](LocalExchange/turnentropy.md)** After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it.
+
+**[87J · Cutting a cap into a longitude sector](LocalExchange/cutthecap.md)** A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter.
 
 ## Decide what survives
 
