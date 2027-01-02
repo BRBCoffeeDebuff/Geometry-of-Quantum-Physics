@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88R.** Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations.
+**Current assignment — Note 88S.** Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition.
 
 ## Current assessment
 
@@ -531,14 +531,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88Q |
+| Criterion | Assessment after 88R |
 |---|---|
-| Proof | [88Q](LocalExchange/hiddenbudget.md) At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
-| Simplicity | Two effects suffice for this calculation. A hidden phase removes a square-root sensitivity to errors in the calibration. |
-| Measurable distinction | [Design](LocalExchange/hiddenbudget-protocol.md) and [simulations](LocalExchange/hiddenbudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88R](LocalExchange/tworecords.md) Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
+| Simplicity | The same joint density matrix fixes every quantum pattern. Independent signs and a single photon in each input are essential. |
+| Measurable distinction | [Design](LocalExchange/tworecords-protocol.md) and [simulations](LocalExchange/tworecords-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The test assumes an ordinary quantum receiver and an independently recorded share. Additional calibration conditions could increase the floors.
+**Current limit.** Reusing a threshold is an extra assumption. Common phase, extra photons or preparation leakage can produce an ordinary contrast.
 
 ## Progress
 
@@ -2176,8 +2176,9 @@
 | [88O](LocalExchange/phasecopies.md) | Can the source wave itself program the difference phase? | For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. |
 | [88P](LocalExchange/honestcounts.md) | Can an exactly calibrated count follow the hidden comparison? | One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. |
 | [88Q](LocalExchange/hiddenbudget.md) | How much apparent winner tracking can a calibration error buy? | At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
-| [88R](#from-a-wave-to-a-detector-record) | Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations. | Next |
-| [88S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88R](LocalExchange/tworecords.md) | Can two records expose a shared threshold without observing it? | Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
+| [88S](#from-a-wave-to-a-detector-record) | Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition. | Next |
+| [88T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8466,7 +8467,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88Q.** Two effects suffice for this calculation. A hidden phase removes a square-root sensitivity to errors in the calibration.
 
-**Next assignment, 88R.** Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations.
+**Decision 1583, 2 January 2027.** [88R](LocalExchange/tworecords.md) Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. Reusing a threshold is an extra assumption. Common phase, extra photons or preparation leakage can produce an ordinary contrast.
+
+**Simplicity check after 88R.** The same joint density matrix fixes every quantum pattern. Independent signs and a single photon in each input are essential.
+
+**Next assignment, 88S.** Test whether applying the comparison to remotely prepared ensembles permits signalling in the full joint record and identify the exact independence condition.
 
 ## Define what light could minimize
 
@@ -11835,6 +11840,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88P · Exact rates and the hidden winner](LocalExchange/honestcounts.md)** One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule.
 
 **[88Q · What finite calibration can conceal](LocalExchange/hiddenbudget.md)** At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase.
+
+**[88R · Two records without a visible threshold](LocalExchange/tworecords.md)** Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies.
 
 ## Decide what survives
 
