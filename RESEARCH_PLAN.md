@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86N.** Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first.
+**Current assignment — Note 86O.** Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error.
 
 ## Current assessment
 
@@ -489,14 +489,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86M |
+| Criterion | Assessment after 86N |
 |---|---|
-| Proof | [86M](LocalExchange/checktherate.md) Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. |
-| Simplicity | Retire first-order calibration of collective speed. Use an autocorrelation benchmark for the narrower source question. |
-| Measurable distinction | [Design](LocalExchange/checktherate-protocol.md) and [simulations](LocalExchange/checktherate-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86N](LocalExchange/fewthresholds.md) A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. |
+| Simplicity | A partition of one interval attains both bounds. The photon calculation is shorter given its input. |
+| Measurable distinction | [Design](LocalExchange/fewthresholds-protocol.md) and [simulations](LocalExchange/fewthresholds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unitary optical evolution with a calibrated photon counter assumes the number statistics readout. It cannot derive an action spacing or an irreversible mark.
+**Current limit.** Exact linear marginals and independence conditional on the shared label are substantial premises.
 
 ## Progress
 
@@ -2078,8 +2078,9 @@
 | [86K](LocalExchange/midfront.md) | How much halfway interference fits a measured halfway population if all pulses contain zero or at least two excitations? | The sharp interference envelope at a measured halfway population gives a single tilted output with a 13.91 percentage point gap, versus 4.07 points for a balanced splitter. |
 | [86L](LocalExchange/beststop.md) | Which one linear analyzer and stop time give the greatest gap between single and multiple occupations? | The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output. |
 | [86M](LocalExchange/checktherate.md) | Can ordinary optical data establish the collective speed budget, and is there a simpler count test? | Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input. |
-| [86N](#from-a-wave-to-a-detector-record) | Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first. | Next |
-| [86O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86N](LocalExchange/fewthresholds.md) | How many shared settings do two monotone threshold detectors need to hide a split wave? | A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. |
+| [86O](#from-a-wave-to-a-detector-record) | Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error. | Next |
+| [86P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8144,7 +8145,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86M.** Retire first-order calibration of collective speed. Use an autocorrelation benchmark for the narrower source question.
 
-**Next assignment, 86N.** Test a proposed continuous wave and local threshold receiver against the same unconditional two-counter records, including changes of splitter ratio and independent detector calibration. Check earlier exclusions first.
+**Decision 1527, 2 January 2027.** [86N](LocalExchange/fewthresholds.md) A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible. Exact linear marginals and independence conditional on the shared label are substantial premises.
+
+**Simplicity check after 86N.** A partition of one interval attains both bounds. The photon calculation is shorter given its input.
+
+**Next assignment, 86O.** Replace the entire calibration curve by a finite set of observed margins and bound the effect of statistical error.
 
 ## Define what light could minimize
 
@@ -11401,6 +11406,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86L · The best stop and splitter for one mean reading](LocalExchange/beststop.md)** The exact largest gap between single and multiple ceilings is 14.38 points. Stop at 45.73% of the earliest full-transfer time and admit 12.35% of source power to the chosen output.
 
 **[86M · What a perfect optical movie cannot calibrate](LocalExchange/checktherate.md)** Every passive first-order record can hide arbitrarily large occupied many-body bandwidth. Two ordinary clicks give a simpler conditional test of single probability, with a verified empty spare input.
+
+**[86N · How much must two counters share?](LocalExchange/fewthresholds.md)** A finite shared instruction leaves a sharp average and peak double rate. Four labels at 95% efficiency force 2.2456% on average. At 75% perfect exclusion is possible.
 
 ## Decide what survives
 

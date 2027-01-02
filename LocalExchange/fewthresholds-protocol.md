@@ -49,3 +49,16 @@ site:arxiv.org "ordered" "low-rank optimal transport" "monotone" one dimension o
 site:arxiv.org "one-dimensional" "transport rank" cost extreme points ordered supports quantiles Forrow
 site:arxiv.org optimal piecewise constant couplings low rank transport wasserstein nonnegative quantile partitions principal curves
 ~~~
+
+### Extension of the loss comparison
+
+Also check the least average and worst-setting double rates at intermediate loss for fixed label weights. The reflected threshold marginals are displaced, so the identical-marginal argument from Proposition 9 alone does not settle this. A supplementary search on the displaced problem, 2 January 2027 UTC, yielded related transport and clustering results, without a verified matching formula.
+
+~~~text
+"low-rank optimal transport" uniform shifted measures "absolute" transportation one dimensional self bias finite label sharp lower rank
+"low-rank" coupling shifted uniform distributions one-dimensional positive part Wasserstein distances exact bounds monotone rank
+"nonnegative rank" "optimal transport" Wasserstein 1D uniform measures shifted quantiles factored coupling approximation explicit formula
+site:arxiv.org "low-rank" "optimal transport" closed form solution uniform translation absolute value shifted distributions
+site:arxiv.org joint mixability uniform thresholds fixed marginals low-rank mixture independence Frechet bounds one sided optimal coupling finite mixtures
+site:arxiv.org rank constrained Wasserstein explicit one-dimensional optimum uniform distribution L1 monotonicity shifted intervals absolute loss finite mixtures
+~~~
