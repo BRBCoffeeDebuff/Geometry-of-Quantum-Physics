@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88Q.** Replace exact one-copy calibration by finite endpoint error bars and bound the possible agreement with the hidden winner.
+**Current assignment — Note 88R.** Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations.
 
 ## Current assessment
 
@@ -528,14 +528,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88P |
+| Criterion | Assessment after 88Q |
 |---|---|
-| Proof | [88P](LocalExchange/honestcounts.md) One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. |
-| Simplicity | Comparing observed fractions gives the exact average. The best tie rule can be implemented by leaving out one share copy. |
-| Measurable distinction | [Design](LocalExchange/honestcounts-protocol.md) and [simulations](LocalExchange/honestcounts-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88Q](LocalExchange/hiddenbudget.md) At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
+| Simplicity | Two effects suffice for this calculation. A hidden phase removes a square-root sensitivity to errors in the calibration. |
+| Measurable distinction | [Design](LocalExchange/hiddenbudget-protocol.md) and [simulations](LocalExchange/hiddenbudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This assumes ordinary measurements on supplied copies. A referee can score the winner only with controlled shares.
+**Current limit.** The test assumes an ordinary quantum receiver and an independently recorded share. Additional calibration conditions could increase the floors.
 
 ## Progress
 
@@ -2172,8 +2172,9 @@
 | [88N](LocalExchange/driftlimit.md) | How long is one uninterrupted drift optimal against arbitrary subdivisions? | A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
 | [88O](LocalExchange/phasecopies.md) | Can the source wave itself program the difference phase? | For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. |
 | [88P](LocalExchange/honestcounts.md) | Can an exactly calibrated count follow the hidden comparison? | One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule. |
-| [88Q](#from-a-wave-to-a-detector-record) | Replace exact one-copy calibration by finite endpoint error bars and bound the possible agreement with the hidden winner. | Next |
-| [88R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88Q](LocalExchange/hiddenbudget.md) | How much apparent winner tracking can a calibration error buy? | At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. |
+| [88R](#from-a-wave-to-a-detector-record) | Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations. | Next |
+| [88S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8458,7 +8459,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88P.** Comparing observed fractions gives the exact average. The best tie rule can be implemented by leaving out one share copy.
 
-**Next assignment, 88Q.** Replace exact one-copy calibration by finite endpoint error bars and bound the possible agreement with the hidden winner.
+**Decision 1582, 2 January 2027.** [88Q](LocalExchange/hiddenbudget.md) At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase. The test assumes an ordinary quantum receiver and an independently recorded share. Additional calibration conditions could increase the floors.
+
+**Simplicity check after 88Q.** Two effects suffice for this calculation. A hidden phase removes a square-root sensitivity to errors in the calibration.
+
+**Next assignment, 88R.** Ask whether a common unobserved share can be tested through the disagreement of independent receivers, controlling for shared noise and source correlations.
 
 ## Define what light could minimize
 
@@ -11825,6 +11830,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88O · The price of programming a phase with source copies](LocalExchange/phasecopies.md)** For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n.
 
 **[88P · Exact rates and the hidden winner](LocalExchange/honestcounts.md)** One exactly calibrated source qubit cannot use an independent share to improve its guesses. More copies admit an optimal comparison with an explicit tie rule.
+
+**[88Q · What finite calibration can conceal](LocalExchange/hiddenbudget.md)** At 70/30 with 1% mean error on the two basis inputs, disagreement with the prescribed winner is at least 33.01% with known phase or 40.60% with private phase.
 
 ## Decide what survives
 
