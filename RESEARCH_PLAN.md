@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84Q.** Determine whether the reference needs pure single photons or can use the same uncertain source without losing the control.
+**Current assignment — Note 84R.** Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit.
 
 ## Current assessment
 
@@ -456,14 +456,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84P |
+| Criterion | Assessment after 84Q |
 |---|---|
-| Proof | [84P](LocalExchange/rewired.md) Two independent physical permutations reduce a fixed, blind two-window reader to one coefficient for a centered score, even with memory between hits. Copying the first mask gives zero coefficient. |
-| Simplicity | One matched reference replaces a joint detector-response table for this comparison. |
-| Measurable distinction | [Design](LocalExchange/rewired-protocol.md) and [simulations](LocalExchange/rewired-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84Q](LocalExchange/onesource.md) A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. |
+| Simplicity | Use a matched bypass instead of specifying the probability of an ideal reference pair. |
+| Measurable distinction | [Design](LocalExchange/onesource-protocol.md) and [simulations](LocalExchange/onesource-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The coefficient can vanish. The reader must have no side information about the routing or experiment arm.
+**Current limit.** The argument presumes the optical one-photon probabilities and independent hidden wiring. It tests the device and leaves the origin of individual records open.
 
 ## Progress
 
@@ -1996,8 +1996,9 @@
 | [84N](LocalExchange/unthresholded.md) | Can tiny deposits at widely separated frequencies spoil the product law for repeated measurements? | Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. |
 | [84O](LocalExchange/repeatgate.md) | Can two separate launches reveal repeated use of a common transfer when every click pattern is retained? | For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast. |
 | [84P](LocalExchange/rewired.md) | Can one calibration handle reader memory without assuming independent detection windows? | Two independent physical permutations reduce a fixed, blind two-window reader to one coefficient for a centered score, even with memory between hits. Copying the first mask gives zero coefficient. |
-| [84Q](#from-a-wave-to-a-detector-record) | Determine whether the reference needs pure single photons or can use the same uncertain source without losing the control. | Next |
-| [84R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84Q](LocalExchange/onesource.md) | Can the same uncertain source calibrate the repeated-setting score without supplying pure reference photons? | A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. |
+| [84R](#from-a-wave-to-a-detector-record) | Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit. | Next |
+| [84S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7866,7 +7867,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84P.** One matched reference replaces a joint detector-response table for this comparison.
 
-**Next assignment, 84Q.** Determine whether the reference needs pure single photons or can use the same uncertain source without losing the control.
+**Decision 1478, 2 January 2027.** [84Q](LocalExchange/onesource.md) A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. The argument presumes the optical one-photon probabilities and independent hidden wiring. It tests the device and leaves the origin of individual records open.
+
+**Simplicity check after 84Q.** Use a matched bypass instead of specifying the probability of an ideal reference pair.
+
+**Next assignment, 84R.** Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit.
 
 ## Define what light could minimize
 
@@ -11025,6 +11030,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84O · Two launches and every click pattern](LocalExchange/repeatgate.md)** For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast.
 
 **[84P · Rewire the detector between launches](LocalExchange/rewired.md)** Two independent physical permutations reduce a fixed, blind two-window reader to one coefficient for a centered score, even with memory between hits. Copying the first mask gives zero coefficient.
+
+**[84Q · One source can serve as its own reference](LocalExchange/onesource.md)** A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely.
 
 ## Decide what survives
 
