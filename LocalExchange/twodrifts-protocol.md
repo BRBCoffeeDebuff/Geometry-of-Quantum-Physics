@@ -39,3 +39,14 @@ site:arxiv.org Ramsey signal average over random detuning uniform sinc lineshape
 site:arxiv.org "interferometric binary phase estimations" 2026 query complexity subsequent work
 site:arxiv.org cross Kerr single photons "Phase-noise limitations" subsequent work 2026 quantum phase gate cavity
 ~~~
+
+## Supplemental screen before the checks
+
+Extend the one-pass check to every input and binary measurement on a two-eigenvalue phase shift with fixed controls. The endpoint test corresponds to distinguishing two mixtures as in [88C's score-operator comparison](zzcopies.md). The extra search included unknown phase and channel discrimination. [Sacchi's Pauli-channel comparison](https://arxiv.org/abs/quant-ph/0506072) concerns a Pauli mixture. Our simple harmonic bound can be checked without diagonalizing any channel. Exclude any additional disclosure of the gain or share to the receiver.
+
+~~~text
+minimum error phase discrimination uniform phase interval semicircle qubit binary measurement Helstrom sine cosine phase estimation single use
+site:arxiv.org discriminating two phase shifts uniform random offset phase diffusion noisy interferometer qubit optimal Helstrom random phase
+site:arxiv.org discrimination random unitary qubit dephasing channels prior phase estimation minimum error one query ancilla Pauli
+site:arxiv.org "optimal" quantum discrimination phase shift channels binary classification unknown reference interval phase families common noisy qubit
+~~~
