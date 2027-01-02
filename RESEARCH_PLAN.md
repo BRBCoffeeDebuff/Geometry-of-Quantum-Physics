@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86V.** Mix different optical modes and determine what common information survives a finite sequence of two-mode operations.
+**Current assignment — Note 86W.** Derive or refute the uniform routing ensemble from stationary pair mixing. Separate finite-duration selection statistics and arbitrary receiver access.
 
 ## Current assessment
 
@@ -495,14 +495,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86U |
+| Criterion | Assessment after 86V |
 |---|---|
-| Proof | [86U](LocalExchange/keepthephase.md) Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. |
-| Simplicity | Squaring a matrix element cancels unmeasured scalar phases. The price is a weaker bound and a second private choice. |
-| Measurable distinction | [Design](LocalExchange/keepthephase-protocol.md) and [simulations](LocalExchange/keepthephase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86V](LocalExchange/mixpairs.md) Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates. |
+| Simplicity | The known uniform energy exchange gap and the two-mode estimate suffice for arbitrary mode counts. |
+| Measurable distinction | [Design](LocalExchange/mixpairs-protocol.md) and [simulations](LocalExchange/mixpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Uniform input on a single fixed-norm mode pair and no bypass are physical assumptions. Conditional pulse shape can carry a surviving phase.
+**Current limit.** The ensemble is assumed uniform. Twelve stages at 98% transmission per stage reduce the floor to 0.52%.
 
 ## Progress
 
@@ -2092,8 +2092,9 @@
 | [86S](LocalExchange/fineclock.md) | Can a finite phase calibration certify the continuous shift test against unlimited angular resolution? | Any finite list of shifts permits arbitrarily good exclusion. Even continuous alternative shift densities defeat uniform certification from finitely many joint shift and count samples. |
 | [86T](LocalExchange/sixturns.md) | Can six private polarization rotations frustrate a detector with unlimited angular resolution? | A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter. |
 | [86U](LocalExchange/keepthephase.md) | Does access to the full optical phase defeat the six-turn argument? | Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double. |
-| [86V](#from-a-wave-to-a-detector-record) | Mix different optical modes and determine what common information survives a finite sequence of two-mode operations. | Next |
-| [86W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86V](LocalExchange/mixpairs.md) | Can a finite menu of two-mode transformations reach all the information in a multimode wave? | Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates. |
+| [86W](#from-a-wave-to-a-detector-record) | Derive or refute the uniform routing ensemble from stationary pair mixing. Separate finite-duration selection statistics and arbitrary receiver access. | Next |
+| [86X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8190,7 +8191,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86U.** Squaring a matrix element cancels unmeasured scalar phases. The price is a weaker bound and a second private choice.
 
-**Next assignment, 86V.** Mix different optical modes and determine what common information survives a finite sequence of two-mode operations.
+**Decision 1535, 2 January 2027.** [86V](LocalExchange/mixpairs.md) Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates. The ensemble is assumed uniform. Twelve stages at 98% transmission per stage reduce the floor to 0.52%.
+
+**Simplicity check after 86V.** The known uniform energy exchange gap and the two-mode estimate suffice for arbitrary mode counts.
+
+**Next assignment, 86W.** Derive or refute the uniform routing ensemble from stationary pair mixing. Separate finite-duration selection statistics and arbitrary receiver access.
 
 ## Define what light could minimize
 
@@ -11463,6 +11468,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86T · Six private turns of a polarization](LocalExchange/sixturns.md)** A published spectral bound on six rotations forces at least 3.975% doubles at the target rates for a uniform shared direction as the sole common input to one counter.
 
 **[86U · Keep the optical phase](LocalExchange/keepthephase.md)** Two private rotations force at least 2.3876% doubles at the target rates even for a full complex pair with unknown scalar phase shifts. Two jointly rotated modes can hide every double.
+
+**[86V · Mix different pairs of modes](LocalExchange/mixpairs.md)** Uniform complex amplitudes and private pair mixing limit every binary response. Four modes and twelve ideal stages force 4.81% doubles at the target rates.
 
 ## Decide what survives
 
