@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89V.** Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra.
+**Current assignment — Note 89W.** Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference.
 
 ## Current assessment
 
@@ -564,14 +564,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89U |
+| Criterion | Assessment after 89V |
 |---|---|
-| Proof | [89U](LocalExchange/samepulse.md) For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. |
-| Simplicity | One conditional average separates phase bends from records left in the source. |
-| Measurable distinction | [Design](LocalExchange/samepulse-protocol.md) and [simulations](LocalExchange/samepulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89V](LocalExchange/onecentroid.md) In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. |
+| Simplicity | Uniformly redistributing a frequency sum links the mean to the whole spectrum. The leading squared-mean coefficient one quarter is necessary. |
+| Measurable distinction | [Design](LocalExchange/onecentroid-protocol.md) and [simulations](LocalExchange/onecentroid-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The joint measurement needs separate calibration for every sum. Either correlated sources or unequal line strengths can defeat the inference.
+**Current limit.** The joint detector still needs all its modes. Correlated pairs defeat both tests, and the illustrative precision budget requires 120 million trials.
 
 ## Progress
 
@@ -2239,8 +2239,9 @@
 | [89S](LocalExchange/brightlimit.md) | Can a high squared-intensity reading bound the waveform error almost one for one? | Within 0.32% of the maximum mean squared intensity, the best relative squared waveform error is at most 0.68 times the fractional deficit. The limiting uniform slope is two thirds. |
 | [89T](LocalExchange/pairarrival.md) | What can two one-photon arrivals tell us without a launch clock? | Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights. |
 | [89U](LocalExchange/samepulse.md) | Does passing the sum projection force two independent mixed photons close to a common pulse? | For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. |
-| [89V](#from-a-wave-to-a-detector-record) | Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra. | Next |
-| [89W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89V](LocalExchange/onecentroid.md) | Can one measured spectral mean replace every line-strength calibration? | In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. |
+| [89W](#from-a-wave-to-a-detector-record) | Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference. | Next |
+| [89X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8649,7 +8650,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89U.** One conditional average separates phase bends from records left in the source.
 
-**Next assignment, 89V.** Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra.
+**Decision 1613, 2 January 2027.** [89V](LocalExchange/onecentroid.md) In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed. The joint detector still needs all its modes. Correlated pairs defeat both tests, and the illustrative precision budget requires 120 million trials.
+
+**Simplicity check after 89V.** Uniformly redistributing a frequency sum links the mean to the whole spectrum. The leading squared-mean coefficient one quarter is necessary.
+
+**Next assignment, 89W.** Find what a shared clock or source correlation can fake. Test if permutation symmetry and additional emissions suffice to recover any single-pulse inference.
 
 ## Define what light could minimize
 
@@ -12078,6 +12083,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89T · What two arrivals remember](LocalExchange/pairarrival.md)** Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights.
 
 **[89U · Do the sources send the same pulse?](LocalExchange/samepulse.md)** For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs.
+
+**[89V · One mean frequency instead of every line strength](LocalExchange/onecentroid.md)** In the small-error regime a pooled frequency mean plus rejection by the normalized sum projection bounds the mismatch of two independent photons to one common pulse. Even empty input lines are allowed.
 
 ## Decide what survives
 

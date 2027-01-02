@@ -1,0 +1,5 @@
+d,pairs,worst_W_over_bound,worst_replacement,flat_check_passed
+3,225,1,0.6666666666667,1
+4,1225,1,0.75,1
+5,4900,1,0.8,1
+2,25,1,0.5,1
