@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Close the shutter and keep the memory](LocalExchange/latemonitor.md) One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A laser limit from one count and one sign](LocalExchange/phasesign.md) With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
 
@@ -1956,6 +1956,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [92A · Can two counters certify the entire input of the payment test?](LocalExchange/twocounters.md) | Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
 | [92B · Can choosing the sign late remove the single-photon premise?](LocalExchange/lastsign.md) | A late sign and three unconditional rates give a sharp common-payment bound for arbitrary optical input and memory. |
 | [92C · How much can a last input change an answer with a retained memory?](LocalExchange/latemonitor.md) | One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
+| [92D · Can one threshold count and a sign guess exclude a mixture of laser pulses?](LocalExchange/phasesign.md) | With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
