@@ -87,3 +87,18 @@ site:arxiv.org bandlimited function real zeros integers nonuniform interpolation
 site:arxiv.org Hermite trigonometric sampling density arbitrary frequencies positive certificates Fourier phase characteristic functions integer values Chebyshev systems
 site:arxiv.org "positive" "nonuniform Fourier" samples gridded sparsity positivity arbitrary frequencies unique super-resolution positive sources phase transition Nguyen
 ~~~
+
+## Follow-up registered after the first run
+
+The initial continuous fit with bump half-width .10 failed. At .05 it passed. The first program includes both, plus the registered path and precision checks and a conservative Pinsker bound. Follow-up question for the separated pair alone — can every allowed delay be simulated by randomized processing of one half-cycle bit? Use [the Blackwell comparison by garbling, p. 5](https://arxiv.org/pdf/1906.02838#page=5) and compare [Nitinawarat, Atia and Veeravalli, Prop. 1 and Remark 2](https://arxiv.org/pdf/1205.0858#page=4) on optimal asymptotic exponents for controlled binary sensing. Versions checked on arXiv. Look for an explicit finite-experiment kernel, check it against the stored phase grid to $10^{-12}$ and outside the permitted window. Compare the resulting data processing bound with the earlier one. No new experimental observations.
+
+~~~text
+Blackwell comparison binary experiments classical postprocessing Bernoulli dominance garbling likelihood ratio Blackwell theorem 1953 pdf
+site:arxiv.org Blackwell dominance dichotomies binary experiments stochastic processing binary hypothesis testing ROC curves dominance
+site:arxiv.org controlled sensing binary hypothesis testing optimal non adaptive Chernoff adaptive finite sample Blackwell ordering
+site:arxiv.org quantum spectroscopy Ramsey phases Blackwell optimality binary signals interferometer binary hypothesis adaptive design
+site:arxiv.org Ramsey clocks sampling times optimal delay two hypotheses adaptive maximal wait controlled inference cos theta Blackwell
+site:arxiv.org "Blackwell" "adaptive" sequential experiment optimal adaptive hypothesis testing single dominating action binary signals
+site:arxiv.org conditional distributions binomial parity matched moments Blackwell dominance quantum binomial codes statistical inference
+site:arxiv.org quantum sensor dephasing discrimination two distributions characteristic function frequency noise optimum time equal prior Chernoff bound
+~~~
