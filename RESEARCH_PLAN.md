@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89H.** Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them.
+**Current assignment — Note 89I.** Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source.
 
 ## Current assessment
 
@@ -549,14 +549,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89G |
+| Criterion | Assessment after 89H |
 |---|---|
-| Proof | [89G](LocalExchange/threedark.md) One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
-| Simplicity | The state stays simple. The control becomes harder to realize and ordinary coherent waves give the same normalized signals. |
-| Measurable distinction | [Design](LocalExchange/threedark-protocol.md) and [simulations](LocalExchange/threedark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89H](LocalExchange/delaywork.md) A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
+| Simplicity | One randomized wait removes the need to infer a classical shift from coherent amplitudes. The ordinary distinction between coherent and energy-resolved input already explains the effect. |
+| Measurable distinction | [Design](LocalExchange/delaywork-protocol.md) and [simulations](LocalExchange/delaywork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact optimizer permits measurable controls and counts phase width. A signal from a gap still supplies no calibration of the transferred action.
+**Current limit.** This compares two different measurement protocols with a driven converter and an assumed energy scale. It gives no distribution of unmeasured work histories.
 
 ## Progress
 
@@ -2210,8 +2210,9 @@
 | [89E](LocalExchange/darkdial.md) | How well can a fixed interferometer reject every whole step? | At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
 | [89F](LocalExchange/mixeddial.md) | Can mixing during a wait improve the best dark output? | A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
 | [89G](LocalExchange/threedark.md) | Does a two-state probe still suffice for the best response between three exact zeros? | One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
-| [89H](#from-a-wave-to-a-detector-record) | Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them. | Next |
-| [89I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89H](LocalExchange/delaywork.md) | Does a whole-step phase scan certify whole energy changes? | A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
+| [89I](#from-a-wave-to-a-detector-record) | Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source. | Next |
+| [89J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8564,7 +8565,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89G.** The state stays simple. The control becomes harder to realize and ordinary coherent waves give the same normalized signals.
 
-**Next assignment, 89H.** Compare a phase shift with actual converter work on coherent input. Check whether even a perfect integer test can hide fractional energy transfers and what independent observation would uncover them.
+**Decision 1599, 2 January 2027.** [89H](LocalExchange/delaywork.md) A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. This compares two different measurement protocols with a driven converter and an assumed energy scale. It gives no distribution of unmeasured work histories.
+
+**Simplicity check after 89H.** One randomized wait removes the need to infer a classical shift from coherent amplitudes. The ordinary distinction between coherent and energy-resolved input already explains the effect.
+
+**Next assignment, 89I.** Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source.
 
 ## Define what light could minimize
 
@@ -11965,6 +11970,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89F · A constant coupling attains the best response between two zeros](LocalExchange/mixeddial.md)** A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%.
 
 **[89G · Two gaps need changing control](LocalExchange/threedark.md)** One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count.
+
+**[89H · A whole-step scan can conceal fractional changes](LocalExchange/delaywork.md)** A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution.
 
 ## Decide what survives
 
