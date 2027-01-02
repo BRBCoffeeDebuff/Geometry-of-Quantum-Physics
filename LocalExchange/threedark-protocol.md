@@ -57,3 +57,17 @@ site:arxiv.org continuous time quantum query complexity limit polynomials phases
 site:arxiv.org nonperiodic quantum signal processing entire functions Hamiltonian phase probe bandwidth arbitrary spectral response design inverse scattering quantum ensemble
 site:arxiv.org spin ensemble control inverse scattering unitary matrix functions compactly supported pulse entire functions pulse design SU2 time support
 ~~~
+
+## Single-drive discrimination
+
+Ask for the stronger failure of **any** constant affine two-state generator attaining the simultaneous envelope, allowing an arbitrary input and output event. Use standard Bloch rotations (compare [selective pulses, §2](https://arxiv.org/pdf/1810.07134#page=3)) and the sharp finite difference inequality [Bernstein, as quoted in Eq. (5.2)](https://arxiv.org/pdf/1003.3982#page=17) to check that at least two saturated responses survive a limit. A proof for a simultaneous optimizer would leave optimization at a single point separate.
+
+~~~text
+site:arxiv.org real trigonometric Bernstein Szego inequality cos n theta pointwise bound sharper f'(t)^2 sharp derivative polynomial sin
+site:arxiv.org "Bernstein-Szego" inequality trigonometric polynomial exact derivative pointwise Duffin Schaeffer
+site:arxiv.org constant control two-level ensemble different detunings exact same rotation time simultaneous reachability three spins offset Bloch selective rotation axis
+site:arxiv.org spin ensemble resonant inversion at distinct offsets constant pulse frequency selective excitation analytic no go Bloch projection arbitrary 3 offsets controls
+site:arxiv.org qubit single rotation multi frequency selection constant drive exact discriminate offsets simultaneous zeros integer pulse optimal unitary channel
+site:arxiv.org "three" "detunings" rectangular pulse Rabi transition selectivity optimal unitary SU(2)
+site:arxiv.org constant Hamiltonian affine parameter qubit simultaneous control exact orthogonality inversion frequency selectivity single pulse broadband
+~~~
