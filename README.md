@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A third meter costs another near tie](LocalExchange/threemeters.md) For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. [Limits and next step](LocalExchange/README.md#research-record)
 
+[How many meters share the wave?](LocalExchange/how-many-meters.md) In the [original sweep](PhaseRouting/README.md), the [6 to 2 to 1 pair rule](LocalExchange/sharingpair.md) and the [three-meter rate](LocalExchange/threemeters.md) follow from how many ties are needed.
+
 [Testing the square root](LocalExchange/testing-the-square-root.md) [Fixed ratios](LocalExchange/threecalibrations.md) can miss a 22% excursion. [Two lengths](LocalExchange/shortlong.md) test the sampled tones with controlled error.
 
 [What does the gate switch?](LocalExchange/what-does-the-gate-switch.md) The [work comparison](LocalExchange/workwindow.md) depends on the field the gate multiplies. A [return path](LocalExchange/returnlines.md) tests that choice.

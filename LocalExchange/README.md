@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Testing the square root](testing-the-square-root.md)**
+**[New guide · How many meters share the wave?](how-many-meters.md)**
+
+The [input geometry](twolow.md) and [full evolution](sharingpair.md) give observable pair frequencies. [Three-way sharing](threemeters.md) falls faster.
+
+**[Previous guide · Testing the square root](testing-the-square-root.md)**
 
 A [fixed sweep](threecalibrations.md) can pass despite a large error. [Moving an endpoint](bendtest.md) and [checking short intervals](shortlong.md) give a finite test.
 
@@ -525,6 +529,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 84M** · Explain why the mean deposits can be much closer to the target than individual transfers and find an observable sensitive to the difference.
 
 ## Replay
+
+**2 January 2027 check through 84L.** From the [84I guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e2077e0cafb29253ce98deda8ccaaf84c2785a09) through [84L](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6800b14cb96bdf80c3f382108b38928ae347abbb), an isolated replay reproduced all 10 new tables and 3 figures byte for byte. [Guide](how-many-meters.md).
 
 **2 January 2027 check through 84I.** From the [84F guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6b347010f4f1a8a0060cdf08aa4c0e4b015cd3c4) through [84I](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/33e9560531cbb1e04c79cc910283778f4a699b5e), separate replays of the three programs reproduced 11 tables and 3 figures byte for byte. [Guide](testing-the-square-root.md).
 
