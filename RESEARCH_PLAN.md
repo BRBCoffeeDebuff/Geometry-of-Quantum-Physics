@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86Z.** Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations.
+**Current assignment — Note 87A.** Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost.
 
 ## Current assessment
 
@@ -495,14 +495,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86Y |
+| Criterion | Assessment after 86Z |
 |---|---|
-| Proof | [86Y](LocalExchange/allthepairs.md) Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
-| Simplicity | Projection from a polar cap proves necessity. A rotating meridian gives the failure case without fitting any parameters. |
-| Measurable distinction | [Design](LocalExchange/allthepairs-protocol.md) and [simulations](LocalExchange/allthepairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86Z](LocalExchange/beyondpairs.md) Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
+| Simplicity | The three-reading calculation is elementary once the rotation density is supplied. An independent draw remains simpler. |
+| Measurable distinction | [Design](LocalExchange/beyondpairs-protocol.md) and [simulations](LocalExchange/beyondpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This is a conditional classical update. Reversibility plus all same-gain two-step tests would suffice.
+**Current limit.** The example is a designed classical dynamics. Nothing establishes that actual detectors implement it.
 
 ## Progress
 
@@ -2096,8 +2096,9 @@
 | [86W](LocalExchange/stirtherace.md) | Can repeated pair mixing explain the original residual shares, and how soon does the minimum rule see them? | The random pair mixer has a unique fixed-norm equilibrium. Its finite label error is bounded uniformly over gains and starts even though the full finite distribution stays singular from a point. |
 | [86X](LocalExchange/keeptheresidual.md) | Can an equilibrium residual be reused between trials without leaving a trace in the labels? | With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
 | [86Y](LocalExchange/allthepairs.md) | Does agreement at every pair of consecutive gain settings establish independent outcomes? | Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
-| [86Z](#from-a-wave-to-a-detector-record) | Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations. | Next |
-| [87A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86Z](LocalExchange/beyondpairs.md) | Can all pairs at all separations be independent while three optical labels remember? | Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
+| [87A](#from-a-wave-to-a-detector-record) | Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost. | Next |
+| [87B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8210,7 +8211,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86Y.** Projection from a polar cap proves necessity. A rotating meridian gives the failure case without fitting any parameters.
 
-**Next assignment, 86Z.** Without reversibility test whether agreement at every gain pair and every separation can conceal higher correlations.
+**Decision 1539, 2 January 2027.** [86Z](LocalExchange/beyondpairs.md) Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. The example is a designed classical dynamics. Nothing establishes that actual detectors implement it.
+
+**Simplicity check after 86Z.** The three-reading calculation is elementary once the rotation density is supplied. An independent draw remains simpler.
+
+**Next assignment, 87A.** Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost.
 
 ## Define what light could minimize
 
@@ -11491,6 +11496,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86X · A perfectly fair sequence can remember](LocalExchange/keeptheresidual.md)** With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory.
 
 **[86Y · Every consecutive split can pass](LocalExchange/allthepairs.md)** Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains.
+
+**[86Z · What every pair can miss](LocalExchange/beyondpairs.md)** Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it.
 
 ## Decide what survives
 
