@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89U.** Find the best quantitative error certificate for the coherent pair test, including mixed preparations and imperfectly matched inputs.
+**Current assignment — Note 89V.** Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra.
 
 ## Current assessment
 
@@ -564,14 +564,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89T |
+| Criterion | Assessment after 89U |
 |---|---|
-| Proof | [89T](LocalExchange/pairarrival.md) Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights. |
-| Simplicity | An equal label checks a fourth moment. Coherent projection on each frequency sum is optimal when aligned pulses must always pass. |
-| Measurable distinction | [Design](LocalExchange/pairarrival-protocol.md) and [simulations](LocalExchange/pairarrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89U](LocalExchange/samepulse.md) For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. |
+| Simplicity | One conditional average separates phase bends from records left in the source. |
+| Measurable distinction | [Design](LocalExchange/samepulse-protocol.md) and [simulations](LocalExchange/samepulse-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The relative phase reference and conditional product source are physical inputs. A correlated pair can exceed the entire product calibration range.
+**Current limit.** The joint measurement needs separate calibration for every sum. Either correlated sources or unequal line strengths can defeat the inference.
 
 ## Progress
 
@@ -2238,8 +2238,9 @@
 | [89R](LocalExchange/intensityfit.md) | Can one mean squared intensity certify a pulse shape in a high band? | On a complete flat band the fractional deficit in mean squared intensity bounds squared error from an aligned pulse up to delay and common phase by a factor below 67. |
 | [89S](LocalExchange/brightlimit.md) | Can a high squared-intensity reading bound the waveform error almost one for one? | Within 0.32% of the maximum mean squared intensity, the best relative squared waveform error is at most 0.68 times the fractional deficit. The limiting uniform slope is two thirds. |
 | [89T](LocalExchange/pairarrival.md) | What can two one-photon arrivals tell us without a launch clock? | Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights. |
-| [89U](#from-a-wave-to-a-detector-record) | Find the best quantitative error certificate for the coherent pair test, including mixed preparations and imperfectly matched inputs. | Next |
-| [89V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89U](LocalExchange/samepulse.md) | Does passing the sum projection force two independent mixed photons close to a common pulse? | For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. |
+| [89V](#from-a-wave-to-a-detector-record) | Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra. | Next |
+| [89W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8644,7 +8645,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89T.** An equal label checks a fourth moment. Coherent projection on each frequency sum is optimal when aligned pulses must always pass.
 
-**Next assignment, 89U.** Find the best quantitative error certificate for the coherent pair test, including mixed preparations and imperfectly matched inputs.
+**Decision 1612, 2 January 2027.** [89U](LocalExchange/samepulse.md) For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs. The joint measurement needs separate calibration for every sum. Either correlated sources or unequal line strengths can defeat the inference.
+
+**Simplicity check after 89U.** One conditional average separates phase bends from records left in the source.
+
+**Next assignment, 89V.** Test whether individual spectral calibrations can be replaced by fewer measured quantities without assuming the answer. Look first for almost invisible tilted spectra.
 
 ## Define what light could minimize
 
@@ -12071,6 +12076,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89S · How much timing information survives a bright peak?](LocalExchange/brightlimit.md)** Within 0.32% of the maximum mean squared intensity, the best relative squared waveform error is at most 0.68 times the fractional deficit. The limiting uniform slope is two thirds.
 
 **[89T · What two arrivals remember](LocalExchange/pairarrival.md)** Two synchronized one-photon preparations recover the squared-intensity test by comparing Fourier labels. Independent uniform launch times erase all shape information at fixed spectral weights.
+
+**[89U · Do the sources send the same pulse?](LocalExchange/samepulse.md)** For two independent flat-spectrum photons and rejection at most one in ten thousand, the common mode infidelity is at most 1.03 times the rejection. The sharp limiting slopes are 1 for mixed inputs and 3/4 for pure inputs.
 
 ## Decide what survives
 
