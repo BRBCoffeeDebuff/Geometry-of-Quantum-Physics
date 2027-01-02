@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How to use a blank that sometimes starts the meter](LocalExchange/blanklimit.md) For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
+
 [What the first half of a wave can tell us](LocalExchange/what-the-first-half-knows.md) A least distance calculated on the ending equals an uncertainty already present at the detector. Later changes leave the earlier records intact. [The three-signal test](LocalExchange/twochances.md) also shows why acting at the first opportunity can increase the average wait.
 
 [When the phase gives it away](LocalExchange/when-the-phase-gives-it-away.md) [One retained mode](LocalExchange/earliestcolor.md) gives the earliest reliable answer for two phase patterns. [Four signals](LocalExchange/pairedflashes.md) expose a limit that a scalar test alone misses.

@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What the first half of a wave can tell us](what-the-first-half-knows.md)**
+**[New guide · Why one payment can have many sizes](one-payment-many-sizes.md)**
+
+[91S](firstamount.md) through [91Z](blanklimit.md) separate estimation, preserving a label, delivering a payment and calibrating its size. [91W](payonce.md) proves when paying once is optimal and [91Y](commonjump.md) shows why this does not derive an action unit.
+
+**[Previous guide · What the first half of a wave can tell us](what-the-first-half-knows.md)**
 
 [A future-only control](futurepart.md) distinguishes a comparison using an ending from a need for a backward influence. [One unused mode](unusedwave.md) simplifies every deadline. [The eight-slot optimum](fastestorder.md) uses that simplification.
 
@@ -709,6 +713,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 92A** · Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage?
 
 ## Replay
+
+**2 January 2027 check through 91Z.** From the [91R guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/1b8177f1c15152831ad25db4789944495ad158d6) through [91Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b69cb56cef9dc9da2261fd08aa24aaae056b1c5d), a separate replay reproduced all 28 new tables and eight figures byte for byte. [Guide](one-payment-many-sizes.md).
 
 **2 January 2027 check through 91R.** From the [91L guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f6500df25e494686c51678811b9602626dabbb3a) through [91R](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/2f7015828781df22c2f78bc7b145c107271e0ef9), a separate replay reproduced 26 tables and six figures byte for byte. [Guide](what-the-first-half-knows.md).
 
