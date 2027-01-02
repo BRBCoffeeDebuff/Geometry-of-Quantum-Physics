@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88E.** Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error.
+**Current assignment — Note 88F.** Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass.
 
 ## Current assessment
 
@@ -522,14 +522,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88D |
+| Criterion | Assessment after 88E |
 |---|---|
-| Proof | [88D](LocalExchange/zzlimit.md) The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
-| Simplicity | The waveform enters the leading error through one geometric derivative. A separate uniform test prevents confusion away from the crossing. |
-| Measurable distinction | [Design](LocalExchange/zzlimit-protocol.md) and [simulations](LocalExchange/zzlimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88E](LocalExchange/zzwaiting.md) Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
+| Simplicity | Difficult launches account for most of the delay. The complete stopping law is measurable with a clock and repeated source. |
+| Measurable distinction | [Design](LocalExchange/zzwaiting-protocol.md) and [simulations](LocalExchange/zzwaiting-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The theorem uses the conventional probability rule, identical copies and unrestricted quantum measurements.
+**Current limit.** An analytic continuum of hidden settings forbids any finite conclusive error-free answer even with quantum storage.
 
 ## Progress
 
@@ -2154,8 +2154,9 @@
 | [88B](LocalExchange/zerotrace.md) | Can one phase make every pair of answer probabilities rank correctly? | One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
 | [88C](LocalExchange/zzcopies.md) | How many identical photons does a reliable decision need? | For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
 | [88D](LocalExchange/zzlimit.md) | Does one geometric speed determine the exact leading error? | The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
-| [88E](#from-a-wave-to-a-detector-record) | Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error. | Next |
-| [88F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88E](LocalExchange/zzwaiting.md) | Can a receiver save photons by waiting only on difficult launches? | Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
+| [88F](#from-a-wave-to-a-detector-record) | Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass. | Next |
+| [88G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8392,7 +8393,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88D.** The waveform enters the leading error through one geometric derivative. A separate uniform test prevents confusion away from the crossing.
 
-**Next assignment, 88E.** Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error.
+**Decision 1570, 2 January 2027.** [88E](LocalExchange/zzwaiting.md) Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. An analytic continuum of hidden settings forbids any finite conclusive error-free answer even with quantum storage.
+
+**Simplicity check after 88E.** Difficult launches account for most of the delay. The complete stopping law is measurable with a clock and repeated source.
+
+**Next assignment, 88F.** Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass.
 
 ## Define what light could minimize
 
@@ -11735,6 +11740,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88C · The price of a nearly tied answer](LocalExchange/zzcopies.md)** For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies.
 
 **[88D · One speed fixes the leading error](LocalExchange/zzlimit.md)** The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324.
+
+**[88E · The cost of waiting for a clearer answer](LocalExchange/zzwaiting.md)** Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost.
 
 ## Decide what survives
 
