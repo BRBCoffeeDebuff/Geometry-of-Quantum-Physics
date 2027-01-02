@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87K.** Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget.
+**Current assignment — Note 87L.** Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep.
 
 ## Current assessment
 
@@ -504,14 +504,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87J |
+| Criterion | Assessment after 87K |
 |---|---|
-| Proof | [87J](LocalExchange/cutthecap.md) A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. |
-| Simplicity | A square-coordinate exchange explains how the old answer can survive in phase while the next power appears fresh. |
-| Measurable distinction | [Design](LocalExchange/cutthecap-protocol.md) and [simulations](LocalExchange/cutthecap-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87K](LocalExchange/yearafteryear.md) In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. |
+| Simplicity | A label sequence can look fresh for a long time even when its eventual entropy rate vanishes. |
+| Measurable distinction | [Design](LocalExchange/yearafteryear-protocol.md) and [simulations](LocalExchange/yearafteryear-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The measurable switches are an existence proof. A perfect finite grid fails between its centers.
+**Current limit.** There is no uniform finite testing horizon with arbitrary switching complexity. Extra state, noise or stretch changes the conclusion.
 
 ## Progress
 
@@ -2116,8 +2116,9 @@
 | [87H](LocalExchange/threepatches.md) | Can the unknown motion switch among three possibilities? | For a first cut of 1/64, three unknown bounded motions can cover the good early-positive angles with three intervals. A 20,000-start analog test has conditional power over 99.97% against fresh ranks. |
 | [87I](LocalExchange/turnentropy.md) | How many bits of motion are needed after a rare answer? | After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it. |
 | [87J](LocalExchange/cutthecap.md) | Can reversible switching turn a cap into a longitude sector? | A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. |
-| [87K](#from-a-wave-to-a-detector-record) | Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget. | Next |
-| [87L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87K](LocalExchange/yearafteryear.md) | What must a stationary wave supply per independent answer? | In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. |
+| [87L](#from-a-wave-to-a-detector-record) | Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep. | Next |
+| [87M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8274,7 +8275,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87J.** A square-coordinate exchange explains how the old answer can survive in phase while the next power appears fresh.
 
-**Next assignment, 87K.** Can one fixed stationary receiver using a measurable rotation switch produce independent nontrivial labels indefinitely? Derive a quantitative entropy budget.
+**Decision 1550, 2 January 2027.** [87K](LocalExchange/yearafteryear.md) In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. There is no uniform finite testing horizon with arbitrary switching complexity. Extra state, noise or stretch changes the conclusion.
+
+**Simplicity check after 87K.** A label sequence can look fresh for a long time even when its eventual entropy rate vanishes.
+
+**Next assignment, 87L.** Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep.
 
 ## Define what light could minimize
 
@@ -11577,6 +11582,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87I · Many commands need no new random draw](LocalExchange/turnentropy.md)** After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it.
 
 **[87J · Cutting a cap into a longitude sector](LocalExchange/cutthecap.md)** A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter.
+
+**[87K · One fixed wheel cannot keep supplying fresh choices](LocalExchange/yearafteryear.md)** In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound.
 
 ## Decide what survives
 
