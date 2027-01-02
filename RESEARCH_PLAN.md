@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92A.** Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage?
+**Current assignment — Note 92B.** If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91Z |
+| Criterion | Assessment after 92A |
 |---|---|
-| Proof | [91Z](LocalExchange/blanklimit.md) For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
-| Simplicity | Measure one early probability on interleaved blanks to bound performance even when the common jump size is fitted. |
-| Measurable distinction | [Design](LocalExchange/blanklimit-protocol.md) and [simulations](LocalExchange/blanklimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92A](LocalExchange/twocounters.md) Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
+| Simplicity | One coincidence penalty covers an extra photon in the same wave or in a different mode. |
+| Measurable distinction | [Design](LocalExchange/twocounters-protocol.md) and [simulations](LocalExchange/twocounters-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The result fails for informative early modes. It assumes a single excitation and a calibrated load.
+**Current limit.** Even perfect-source simulations need roughly a billion monitor trials for high power under the chosen calibration. An unmonitored mode defeats the test.
 
 ## Progress
 
@@ -2326,8 +2326,9 @@
 | [91X](LocalExchange/onememory.md) | Can a binary receiver keep only one optical mode between any number of deadlines? | For two pure single-excitation signals, one coherent optical mode between deadlines suffices for the optimal vacuum-silent load. |
 | [91Y](LocalExchange/commonjump.md) | Can the best single payment always have the same size? | A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625. |
 | [91Z](LocalExchange/blanklimit.md) | What if an empty input sometimes starts the payment? | For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size. |
-| [92A](#from-a-wave-to-a-detector-record) | Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage? | Next |
-| [92B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92A](LocalExchange/twocounters.md) | Can two counters certify the entire input of the payment test? | Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. |
+| [92B](#from-a-wave-to-a-detector-record) | If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms? | Next |
+| [92C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8964,7 +8965,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91Z.** Measure one early probability on interleaved blanks to bound performance even when the common jump size is fitted.
 
-**Next assignment, 92A.** Can local measurements bound the single-excitation assumption in this comparison without discarding launches, including coherent contamination and mode leakage?
+**Decision 1670, 2 January 2027.** [92A](LocalExchange/twocounters.md) Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty. Even perfect-source simulations need roughly a billion monitor trials for high power under the chosen calibration. An unmonitored mode defeats the test.
+
+**Simplicity check after 92A.** One coincidence penalty covers an extra photon in the same wave or in a different mode.
+
+**Next assignment, 92B.** If the random sign is chosen on the last slot, can the timing comparison survive without certifying photon number or the individual waveforms?
 
 ## Define what light could minimize
 
@@ -12507,6 +12512,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91Y · One payment need not mean one size](LocalExchange/commonjump.md)** A freely fitted common jump costs at least .4873429352 in the nine-slot test. A variable load achieves .47265625.
 
 **[91Z · How to use a blank that sometimes starts the meter](LocalExchange/blanklimit.md)** For two waves with an identical beginning and opposite ending, an immediate random start gives the sharp correction for a specified common size.
+
+**[92A · Two counters and the shape of one photon](LocalExchange/twocounters.md)** Two calibrated counters can bound the probability of the desired single excitation with every other accessible mode empty.
 
 ## Decide what survives
 
