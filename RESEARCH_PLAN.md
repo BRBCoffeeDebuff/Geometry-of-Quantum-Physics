@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85B.** Test whether a physically independent record can retain just the allowed label and clock while hiding the additional contact data.
+**Current assignment — Note 85C.** Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output.
 
 ## Current assessment
 
@@ -462,14 +462,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85A |
+| Criterion | Assessment after 85B |
 |---|---|
-| Proof | [85A](LocalExchange/allzeros.md) One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion. |
-| Simplicity | A common quarter turn and two real normalization coefficients suffice for a programmed race. The extra-power test needs only an angle inequality. |
-| Measurable distinction | [Design](LocalExchange/allzeros-protocol.md) and [simulations](LocalExchange/allzeros-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85B](LocalExchange/aftermark.md) The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. |
+| Simplicity | A squared sine averaged over two angles is enough. The fixed quantum comparison takes one trace. |
+| Measurable distinction | [Design](LocalExchange/aftermark-protocol.md) and [simulations](LocalExchange/aftermark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The controller uses the initial phases, gains and shares. Keeping the remaining powers private does not explain the physics of writing a mark or paying for it.
+**Current limit.** This excludes a readable residual with all the stated appointments, not private mathematical variables. It supplies no new photon physics.
 
 ## Progress
 
@@ -2013,8 +2013,9 @@
 | [84Y](LocalExchange/emptyface.md) | Can the outward contact coordinates really be intensities of smooth complex waves? | The first-contact law with unchanged one-coordinate occupations forces a logarithmically divergent wave-speed cost. A regular complex flow with a volume density almost surely never hits a zero. |
 | [84Z](LocalExchange/fastface.md) | What is the fastest common clock for first extinction at bounded wave speed? | Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law. |
 | [85A](LocalExchange/allzeros.md) | Can a single rotation let every eligible mode go dark on its own schedule? | One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion. |
-| [85B](#from-a-wave-to-a-detector-record) | Test whether a physically independent record can retain just the allowed label and clock while hiding the additional contact data. | Next |
-| [85C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85B](LocalExchange/aftermark.md) | After the first mark, can one independent yes-or-no probe read the remaining wave? | The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. |
+| [85C](#from-a-wave-to-a-detector-record) | Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output. | Next |
+| [85D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7927,7 +7928,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85A.** A common quarter turn and two real normalization coefficients suffice for a programmed race. The extra-power test needs only an angle inequality.
 
-**Next assignment, 85B.** Test whether a physically independent record can retain just the allowed label and clock while hiding the additional contact data.
+**Decision 1489, 2 January 2027.** [85B](LocalExchange/aftermark.md) The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate. This excludes a readable residual with all the stated appointments, not private mathematical variables. It supplies no new photon physics.
+
+**Simplicity check after 85B.** A squared sine averaged over two angles is enough. The fixed quantum comparison takes one trace.
+
+**Next assignment, 85C.** Test whether a simpler local field interaction can write a mark without carrying the proposed residual information into any physical output.
 
 ## Define what light could minimize
 
@@ -11108,6 +11113,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84Z · A sharp quarter-turn clock](LocalExchange/fastface.md)** Bounded ray speed and a valid sharp label and time record force a deadline envelope. Planned shortest arcs attain it with the full uniform face law.
 
 **[85A · Every eligible mode can go dark on schedule](LocalExchange/allzeros.md)** One prepared rotation meets all dark times without ranking the scores. A single extra power reading then rules out the full sharp record for any such three-port motion.
+
+**[85B · One later probe is enough](LocalExchange/aftermark.md)** The scheduled zeros force different joint frequencies for two equal input mixtures even without a timestamp. A single linear-response probe gives at least 2.36 percentage points of separation at the specified efficiency and dark rate.
 
 ## Decide what survives
 
