@@ -29,3 +29,11 @@ site:arxiv.org singular vectors unitary quantum alternating amplitude amplificat
 "amplitude amplification" "relative" probabilities marked states amplified 2026 uniform conditional distribution Grover algorithm
 "pumped charge" "amplitude amplification" coherent transfer pump multiport signed differences repeated sweeps
 ~~~
+
+## Supplemental screen before the checks
+
+Reused the marked-state search below. The second-port prediction involves a squared coefficient $(3-4q)^2$ multiplying the forward gain and $-4(1-q)$ multiplying the reverse probe. Their absolute values are at most 9 and 4. Varying $q$ costs at most 28 per unit on the unit cube, so use .042 as the conservative residual limit including meter error.
+
+~~~text
+site:arxiv.org amplitude amplification relative probability distribution marked states invariant good subspace Grover arbitrary phases amplitude ratios
+~~~
