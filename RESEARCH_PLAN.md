@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90X.** Can a finite minimum adjustable loss hide nonmonotone behavior at every resolution? Derive a continuum stability test.
+**Current assignment — Note 90Y.** If a local receiver both selects and pays, do near-threshold statistics force its pre-existing energy to follow the same hidden variable, beyond 79S at exact minimal cost?
 
 ## Current assessment
 
@@ -579,14 +579,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90W |
+| Criterion | Assessment after 90X |
 |---|---|
-| Proof | [90W](LocalExchange/missingstep.md) Perfect full splits and adjacent controlled losses force one shared threshold in any local share-only model. Every interior loss check is necessary on a finite grid. |
-| Simplicity | Loss exposes a hidden reversal through an observable double, without monotonicity or an energy optimum. |
-| Measurable distinction | [Design](LocalExchange/missingstep-protocol.md) and [simulations](LocalExchange/missingstep-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90X](LocalExchange/hiddenreversal.md) Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals. |
+| Simplicity | One area inequality replaces scanning all hidden pairs. Full-split probabilities alone cannot force a threshold. |
+| Measurable distinction | [Design](LocalExchange/hiddenreversal-protocol.md) and [simulations](LocalExchange/hiddenreversal-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Identical local signals on repeated settings and prior instructions are essential. This explains no fixed action unit.
+**Current limit.** A local share-only trial model is essential. This does not supply energy or derive a universal quantum.
 
 ## Progress
 
@@ -2282,8 +2282,9 @@
 | [90U](LocalExchange/onefilter.md) | What can two on/off detectors say without a known response curve? | At 16% transmission the exact matched-counter model requires at least 3.565% difference clicks for the nominal direct table. Ordinary photon optics gives 0.174%. |
 | [90V](LocalExchange/tradeplaces.md) | Can different counters still test the two incoming fields? | Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics. |
 | [90W](LocalExchange/missingstep.md) | Does controlled loss force an ordered local response? | Perfect full splits and adjacent controlled losses force one shared threshold in any local share-only model. Every interior loss check is necessary on a finite grid. |
-| [90X](#from-a-wave-to-a-detector-record) | Can a finite minimum adjustable loss hide nonmonotone behavior at every resolution? Derive a continuum stability test. | Next |
-| [90Y onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90X](LocalExchange/hiddenreversal.md) | How close are the hidden answers to a single threshold? | Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals. |
+| [90Y](#from-a-wave-to-a-detector-record) | If a local receiver both selects and pays, do near-threshold statistics force its pre-existing energy to follow the same hidden variable, beyond 79S at exact minimal cost? | Next |
+| [90Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8804,7 +8805,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90W.** Loss exposes a hidden reversal through an observable double, without monotonicity or an energy optimum.
 
-**Next assignment, 90X.** Can a finite minimum adjustable loss hide nonmonotone behavior at every resolution? Derive a continuum stability test.
+**Decision 1641, 2 January 2027.** [90X](LocalExchange/hiddenreversal.md) Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals. A local share-only trial model is essential. This does not supply energy or derive a universal quantum.
+
+**Simplicity check after 90X.** One area inequality replaces scanning all hidden pairs. Full-split probabilities alone cannot force a threshold.
+
+**Next assignment, 90Y.** If a local receiver both selects and pays, do near-threshold statistics force its pre-existing energy to follow the same hidden variable, beyond 79S at exact minimal cost?
 
 ## Define what light could minimize
 
@@ -12289,6 +12294,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90V · When the counters differ](LocalExchange/tradeplaces.md)** Four choices suffice for distinct steady independent counters. Coordinated thresholds can copy all passive two-counter single-photon statistics.
 
 **[90W · Why deliberately lose an eighth of the pulse?](LocalExchange/missingstep.md)** Perfect full splits and adjacent controlled losses force one shared threshold in any local share-only model. Every interior loss check is necessary on a finite grid.
+
+**[90X · Reversals below the smallest loss](LocalExchange/hiddenreversal.md)** Random loss gives a sharp square-root bound on average disagreement with a common threshold. A positive minimum loss lets every hidden list contain reversals.
 
 ## Decide what survives
 
