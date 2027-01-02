@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86A.** Return to the source of the amount. Check whether an independently calibrated energy and phase response can separate an action step carried by the incoming wave from saturation powered inside the receiver.
+**Current assignment — Note 86B.** Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength.
 
 ## Current assessment
 
@@ -480,14 +480,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85Z |
+| Criterion | Assessment after 86A |
 |---|---|
-| Proof | [85Z](LocalExchange/memorymeter.md) A bound on drift from one reference permits arbitrary feedback before each fresh residual. At 45°, the larger sensitivity class can replay arbitrary binary sequences. |
-| Simplicity | One coefficient accounts for a bounded history dependence. A fixed apparatus is unnecessary if the conditional constraints are calibrated. |
-| Measurable distinction | [Design](LocalExchange/memorymeter-protocol.md) and [simulations](LocalExchange/memorymeter-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86A](LocalExchange/lastlink.md) The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two. |
+| Simplicity | Energy balance fixes the net supplier. One intervention adds information about the couplings. |
+| Measurable distinction | [Design](LocalExchange/lastlink-protocol.md) and [simulations](LocalExchange/lastlink-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Unrestricted memory can ignore the wave. Neither the action scale nor the creation of one permanent record follows from these inequalities.
+**Current limit.** Neither route explains a fixed action or an individual record.
 
 ## Progress
 
@@ -2056,8 +2056,9 @@
 | [85X](LocalExchange/twogroups.md) | Can the many-port bound use two summed detector readings and the center? | Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. |
 | [85Y](LocalExchange/onefraction.md) | Can one fixed meter test the sweep before fitting any means? | In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors. |
 | [85Z](LocalExchange/memorymeter.md) | How much memory can a fixed meter tolerate? | A bound on drift from one reference permits arbitrary feedback before each fresh residual. At 45°, the larger sensitivity class can replay arbitrary binary sequences. |
-| [86A](#from-a-wave-to-a-detector-record) | Return to the source of the amount. Check whether an independently calibrated energy and phase response can separate an action step carried by the incoming wave from saturation powered inside the receiver. | Next |
-| [86B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86A](LocalExchange/lastlink.md) | Do complete energy and phase histories identify which connection fed a detector? | The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two. |
+| [86B](#from-a-wave-to-a-detector-record) | Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength. | Next |
+| [86C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8070,7 +8071,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85Z.** One coefficient accounts for a bounded history dependence. A fixed apparatus is unnecessary if the conditional constraints are calibrated.
 
-**Next assignment, 86A.** Return to the source of the amount. Check whether an independently calibrated energy and phase response can separate an action step carried by the incoming wave from saturation powered inside the receiver.
+**Decision 1514, 2 January 2027.** [86A](LocalExchange/lastlink.md) The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two. Neither route explains a fixed action or an individual record.
+
+**Simplicity check after 86A.** Energy balance fixes the net supplier. One intervention adds information about the couplings.
+
+**Next assignment, 86B.** Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength.
 
 ## Define what light could minimize
 
@@ -11301,6 +11306,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85Y · One fixed meter can challenge the sweep](LocalExchange/onefraction.md)** In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors.
 
 **[85Z · What changes if the detector remembers?](LocalExchange/memorymeter.md)** A bound on drift from one reference permits arbitrary feedback before each fresh residual. At 45°, the larger sensitivity class can replay arbitrary binary sequences.
+
+**[86A · A full store can still feed the detector](LocalExchange/lastlink.md)** The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two.
 
 ## Decide what survives
 
