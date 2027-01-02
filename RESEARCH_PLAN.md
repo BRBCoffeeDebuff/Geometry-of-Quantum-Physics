@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89P.** Replace real addition errors by observable phase comparisons. Test whether a low average error on harmonic triples forces a single common displacement in time, allowing complete turns and isolated bad tones.
+**Current assignment — Note 89Q.** Ask whether one time-averaged reading of a real boundary waveform can certify this same geometry. Test the need for spectral and detector calibration.
 
 ## Current assessment
 
@@ -558,14 +558,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89O |
+| Criterion | Assessment after 89P |
 |---|---|
-| Proof | [89O](LocalExchange/sametone.md) Three independent readings from the same harmonic family bound the squared error from a line through zero by half their mean squared addition error. The factor is sharp including fluctuations. |
-| Simplicity | The matrix is prior work on phases. Counting how often each tone appears adds the fluctuations with no instrument model beyond independent, repeatable readings. |
-| Measurable distinction | [Design](LocalExchange/sametone-protocol.md) and [simulations](LocalExchange/sametone-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89P](LocalExchange/wraptime.md) The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes. |
+| Simplicity | Pairing complementary tones gives a proof and a constructive time alignment with no phase unwrapping. |
+| Measurable distinction | [Design](LocalExchange/wraptime-protocol.md) and [simulations](LocalExchange/wraptime-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A sum reused as the reference passes with continuous energy scatter. An independently drawn third reading is a stronger requirement than energy conservation.
+**Current limit.** The comparison needs nonzero calibrated harmonics. It fixes neither absolute time nor the energy associated with a turn.
 
 ## Progress
 
@@ -2227,8 +2227,9 @@
 | [89M](LocalExchange/laterow.md) | Does the inverse-time error for an open path hold uniformly over starting sites? | The inverse-time error for a path holds at an endpoint. An arbitrary start requires a worst-case logarithmic factor in path length. A bounded cosine of position detects the difference. |
 | [89N](LocalExchange/joinpair.md) | What can a successful two-to-one conversion tell us about energy fluctuations? | A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope. |
 | [89O](LocalExchange/sametone.md) | Can the same tones on both sides fix the energy origin stably? | Three independent readings from the same harmonic family bound the squared error from a line through zero by half their mean squared addition error. The factor is sharp including fluctuations. |
-| [89P](#from-a-wave-to-a-detector-record) | Replace real addition errors by observable phase comparisons. Test whether a low average error on harmonic triples forces a single common displacement in time, allowing complete turns and isolated bad tones. | Next |
-| [89Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89P](LocalExchange/wraptime.md) | Does small average error on phase triples imply one displacement in time? | The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes. |
+| [89Q](#from-a-wave-to-a-detector-record) | Ask whether one time-averaged reading of a real boundary waveform can certify this same geometry. Test the need for spectral and detector calibration. | Next |
+| [89R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8613,7 +8614,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89O.** The matrix is prior work on phases. Counting how often each tone appears adds the fluctuations with no instrument model beyond independent, repeatable readings.
 
-**Next assignment, 89P.** Replace real addition errors by observable phase comparisons. Test whether a low average error on harmonic triples forces a single common displacement in time, allowing complete turns and isolated bad tones.
+**Decision 1607, 2 January 2027.** [89P](LocalExchange/wraptime.md) The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes. The comparison needs nonzero calibrated harmonics. It fixes neither absolute time nor the energy associated with a turn.
+
+**Simplicity check after 89P.** Pairing complementary tones gives a proof and a constructive time alignment with no phase unwrapping.
+
+**Next assignment, 89Q.** Ask whether one time-averaged reading of a real boundary waveform can certify this same geometry. Test the need for spectral and detector calibration.
 
 ## Define what light could minimize
 
@@ -12030,6 +12035,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89N · Run the converter backwards](LocalExchange/joinpair.md)** A forward success rate and an inverse energy reading sharply limit a bounded input mismatch. With independent sources and a known energy cutoff this bounds both within-tone fluctuations and departures from a common slope.
 
 **[89O · Use each tone on both sides](LocalExchange/sametone.md)** Three independent readings from the same harmonic family bound the squared error from a line through zero by half their mean squared addition error. The factor is sharp including fluctuations.
+
+**[89P · One delay from wrapped phases](LocalExchange/wraptime.md)** The average squared mismatch of harmonic triples bounds the best squared chord error from one delay by a factor of 2.5. This works even with individual half-turn mistakes.
 
 ## Decide what survives
 
