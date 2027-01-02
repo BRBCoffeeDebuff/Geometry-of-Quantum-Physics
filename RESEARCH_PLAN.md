@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91N.** Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide?
+**Current assignment — Note 91O.** Can a single causal reader for three signals maximize the probability of an error-free answer at every deadline?
 
 ## Current assessment
 
@@ -588,14 +588,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91M |
+| Criterion | Assessment after 91N |
 |---|---|
-| Proof | [91M](LocalExchange/phaseecho.md) At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. |
-| Simplicity | The overlap of three intervals keeps each arrow moving in one direction. |
-| Measurable distinction | [Design](LocalExchange/phaseecho-protocol.md) and [simulations](LocalExchange/phaseecho-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91N](LocalExchange/silenceprice.md) With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. |
+| Simplicity | One angle and the amount of duplication among reference settings connect interference to a separate receiver. |
+| Measurable distinction | [Design](LocalExchange/silenceprice-protocol.md) and [simulations](LocalExchange/silenceprice-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proposed photon count test needs nearly lossless detection.
+**Current limit.** The two uses must share the signal states, with no extra label information.
 
 ## Progress
 
@@ -2307,8 +2307,9 @@
 | [91K](LocalExchange/phasebudget.md) | Does one harmonic clock spend phase speed efficiently? | At one relative turn per second, m orthogonal signals take at least (m−1)/2 seconds. Equality in the point-flash limit requires Hadamard signs. Four independent programs beat the fastest harmonic family. |
 | [91L](LocalExchange/pairedflashes.md) | Does finite brightness force an extra wait for independent phase programs? | With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions. |
 | [91M](LocalExchange/phaseecho.md) | Does the four-phase obstruction force a measurable excess return? | At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. |
-| [91N](#from-a-wave-to-a-detector-record) | Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide? | Next |
-| [91O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91N](LocalExchange/silenceprice.md) | How many answers must be missed or wrong? | With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. |
+| [91O](#from-a-wave-to-a-detector-record) | Can a single causal reader for three signals maximize the probability of an error-free answer at every deadline? | Next |
+| [91P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8893,7 +8894,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91M.** The overlap of three intervals keeps each arrow moving in one direction.
 
-**Next assignment, 91N.** Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide?
+**Decision 1657, 2 January 2027.** [91N](LocalExchange/silenceprice.md) With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering. The two uses must share the signal states, with no extra label information.
+
+**Simplicity check after 91N.** One angle and the amount of duplication among reference settings connect interference to a separate receiver.
+
+**Next assignment, 91O.** Can a single causal reader for three signals maximize the probability of an error-free answer at every deadline?
 
 ## Define what light could minimize
 
@@ -12410,6 +12415,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91L · Turning while the light is on](LocalExchange/pairedflashes.md)** With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions.
 
 **[91M · A forced return at four reference times](LocalExchange/phaseecho.md)** At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles.
+
+**[91N · The price of staying silent](LocalExchange/silenceprice.md)** With four labels and two orthogonal probes, 37.5% return requires at least half the answers blank for error-free reading, or 6.69% wrong if always answering.
 
 ## Decide what survives
 
