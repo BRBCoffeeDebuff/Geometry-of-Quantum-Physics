@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · What can one photon reveal?](one-photon-and-two-answers.md)**
+**[New guide · One speed at a crossing](one-speed-at-a-crossing.md)**
+
+[88A](waveanchor.md) and [88B](zerotrace.md) replace trained settings by a reference inside the pulse. [88C](zzcopies.md) and [88D](zzlimit.md) determine the leading joint error for a repeated binary launch.
+
+**[Previous guide · What can one photon reveal?](one-photon-and-two-answers.md)**
 
 [87Y](onecopy.md) compares three receivers on the two equal-power launches. [87Z](unknownchoice.md) handles fresh unknown draws with equal gains.
 
@@ -613,6 +617,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 88E** · Allow the receiver to wait for more photons near ties and derive the minimum mean cost of a prescribed error.
 
 ## Replay
+
+**2 January 2027 check through 88D.** From the [87Z guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/9dac2cc2c1fffd571c6c00590c74a62c2fd4402d) through [88D](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f98c523447cd61b30737c2b624b4017a8c0f9d11), an isolated replay reproduced 20 tables and 6 figures byte for byte, including 12 new tables, 4 new figures and the 87V and 87Z dependencies. [Guide](one-speed-at-a-crossing.md).
 
 **2 January 2027 check through 87Z.** From the [87X guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/4f5445d1c2cde283ad2ec2a90b87150a4afc5819) through [87Z](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/769172880da5093d34c971e05236bb0e64bfcad1), a separate replay of 87Y and 87Z together with their 87V solver reproduced 12 tables and three figures byte for byte. [Guide](one-photon-and-two-answers.md).
 

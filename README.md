@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One speed fixes the leading error](LocalExchange/zzlimit.md) The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. [Limits and next step](LocalExchange/README.md#research-record)
 
+[One speed at a crossing](LocalExchange/one-speed-at-a-crossing.md) A [calibrated reference](LocalExchange/zerotrace.md) orders the output probabilities. [One speed](LocalExchange/zzlimit.md) controls how hard it is to infer a hidden winner from repeated photon records.
+
 [What can one photon reveal?](LocalExchange/one-photon-and-two-answers.md) [One known pair](LocalExchange/onecopy.md) and [a random launch](LocalExchange/unknownchoice.md) separate an analog phase record from a single photon decision.
 
 [What do the angles reveal?](LocalExchange/what-the-angles-reveal.md) [A quarter-turn](LocalExchange/phaseorder.md) restores the order. [Relative angles](LocalExchange/solveangles.md) even recover the initial shares in the calibrated short sweep.
