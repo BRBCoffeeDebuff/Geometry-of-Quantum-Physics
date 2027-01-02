@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87L.** Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep.
+**Current assignment — Note 87M.** Reconnect the stored-wave test to the prescribed finite sweep. Identify a stationary preparation and an observable recurrence using the two continuous deposits before assuming any binary label.
 
 ## Current assessment
 
@@ -504,14 +504,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87K |
+| Criterion | Assessment after 87L |
 |---|---|
-| Proof | [87K](LocalExchange/yearafteryear.md) In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. |
-| Simplicity | A label sequence can look fresh for a long time even when its eventual entropy rate vanishes. |
-| Measurable distinction | [Design](LocalExchange/yearafteryear-protocol.md) and [simulations](LocalExchange/yearafteryear-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87L](LocalExchange/nearstart.md) At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%. |
+| Simplicity | A one-step calibration bounds an entire record without estimating its entropy or knowing a switch partition. |
+| Measurable distinction | [Design](LocalExchange/nearstart-protocol.md) and [simulations](LocalExchange/nearstart-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** There is no uniform finite testing horizon with arbitrary switching complexity. Extra state, noise or stretch changes the conclusion.
+**Current limit.** The two copies must have independent drives and the genuine conditional start law. A shared coin produces a false rejection.
 
 ## Progress
 
@@ -2117,8 +2117,9 @@
 | [87I](LocalExchange/turnentropy.md) | How many bits of motion are needed after a rare answer? | After a rare first answer of probability p, bounded-stretch commands need about half log₂(1/p) bits of variability up to a constant at fixed stretch. The old azimuth can supply all of it. |
 | [87J](LocalExchange/cutthecap.md) | Can reversible switching turn a cap into a longitude sector? | A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter. |
 | [87K](LocalExchange/yearafteryear.md) | What must a stationary wave supply per independent answer? | In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound. |
-| [87L](#from-a-wave-to-a-detector-record) | Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep. | Next |
-| [87M onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87L](LocalExchange/nearstart.md) | Can a one-step calibration rule out twelve fresh clicks? | At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%. |
+| [87M](#from-a-wave-to-a-detector-record) | Reconnect the stored-wave test to the prescribed finite sweep. Identify a stationary preparation and an observable recurrence using the two continuous deposits before assuming any binary label. | Next |
+| [87N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8279,7 +8280,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87K.** A label sequence can look fresh for a long time even when its eventual entropy rate vanishes.
 
-**Next assignment, 87L.** Use a measured switching resolution or reverse error to force a finite prediction for a fixed physical memory. Relate it to the cost of the programmed sweep.
+**Decision 1551, 2 January 2027.** [87L](LocalExchange/nearstart.md) At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%. The two copies must have independent drives and the genuine conditional start law. A shared coin produces a false rejection.
+
+**Simplicity check after 87L.** A one-step calibration bounds an entire record without estimating its entropy or knowing a switch partition.
+
+**Next assignment, 87M.** Reconnect the stored-wave test to the prescribed finite sweep. Identify a stationary preparation and an observable recurrence using the two continuous deposits before assuming any binary label.
 
 ## Define what light could minimize
 
@@ -11584,6 +11589,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87J · Cutting a cap into a longitude sector](LocalExchange/cutthecap.md)** A published equidecomposition theorem gives a reversible finite rotation switch for any fixed finite menu and horizon. A cap-to-sector switch at an unbalanced split needs a piece of infinite perimeter.
 
 **[87K · One fixed wheel cannot keep supplying fresh choices](LocalExchange/yearafteryear.md)** In a stationary apparatus whose complete memory moves by rotations, the label entropy rate cannot exceed the new conditional randomness supplied per step. A reversible deterministic sphere producing independent fair labels needs branch stretch at least two in the common two-way bound.
+
+**[87L · One nearby pair constrains a long record](LocalExchange/nearstart.md)** At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%.
 
 ## Decide what survives
 
