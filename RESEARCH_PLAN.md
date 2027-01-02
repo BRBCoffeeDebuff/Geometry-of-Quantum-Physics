@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84R.** Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit.
+**Current assignment — Note 84S.** Test whether a weak early signal can seed a powered detector that selects the geometrically nearest port without waiting for near-complete transfer.
 
 ## Current assessment
 
@@ -459,14 +459,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84Q |
+| Criterion | Assessment after 84R |
 |---|---|
-| Proof | [84Q](LocalExchange/onesource.md) A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. |
-| Simplicity | Use a matched bypass instead of specifying the probability of an ideal reference pair. |
-| Measurable distinction | [Design](LocalExchange/onesource-protocol.md) and [simulations](LocalExchange/onesource-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84R](LocalExchange/threeclocks.md) The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both. |
+| Simplicity | Two observable products suffice and all reduced-profile integrals cancel. |
+| Measurable distinction | [Design](LocalExchange/threeclocks-protocol.md) and [simulations](LocalExchange/threeclocks-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The argument presumes the optical one-photon probabilities and independent hidden wiring. It tests the device and leaves the origin of individual records open.
+**Current limit.** Physical modes can behave differently under grouping. The theorem rules out a common interpretation of these sweeps, without fixing an action scale or supplying a mark.
 
 ## Progress
 
@@ -2000,8 +2000,9 @@
 | [84O](LocalExchange/repeatgate.md) | Can two separate launches reveal repeated use of a common transfer when every click pattern is retained? | For a fixed list of programs the modeled excess agreement is .25159, including losses, dark events and multiphoton contamination. Reader memory alone can imitate the contrast. |
 | [84P](LocalExchange/rewired.md) | Can one calibration handle reader memory without assuming independent detection windows? | Two independent physical permutations reduce a fixed, blind two-window reader to one coefficient for a centered score, even with memory between hits. Copying the first mask gives zero coefficient. |
 | [84Q](LocalExchange/onesource.md) | Can the same uncertain source calibrate the repeated-setting score without supplying pure reference photons? | A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely. |
-| [84R](#from-a-wave-to-a-detector-record) | Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit. | Next |
-| [84S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84R](LocalExchange/threeclocks.md) | Could the sharing curves at different sweep durations be successive stages of one neutral process that selects a single record? | The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both. |
+| [84S](#from-a-wave-to-a-detector-record) | Test whether a weak early signal can seed a powered detector that selects the geometrically nearest port without waiting for near-complete transfer. | Next |
+| [84T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7874,7 +7875,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84Q.** Use a matched bypass instead of specifying the probability of an ideal reference pair.
 
-**Next assignment, 84R.** Return to individual records. Ask whether any continuous sharing law can force exclusive irreversible marks without adding a separate random readout or a supplied action unit.
+**Decision 1479, 2 January 2027.** [84R](LocalExchange/threeclocks.md) The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both. Physical modes can behave differently under grouping. The theorem rules out a common interpretation of these sweeps, without fixing an action scale or supplying a mark.
+
+**Simplicity check after 84R.** Two observable products suffice and all reduced-profile integrals cancel.
+
+**Next assignment, 84S.** Test whether a weak early signal can seed a powered detector that selects the geometrically nearest port without waiting for near-complete transfer.
 
 ## Define what light could minimize
 
@@ -11035,6 +11040,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84P · Rewire the detector between launches](LocalExchange/rewired.md)** Two independent physical permutations reduce a fixed, blind two-window reader to one coefficient for a centered score, even with memory between hits. Copying the first mask gives zero coefficient.
 
 **[84Q · One source can serve as its own reference](LocalExchange/onesource.md)** A bounded multiphoton contribution allows direct comparison with a bypass using the same source. Three-transmission extrapolation is exact under a two-photon cutoff but amplifies errors severely.
+
+**[84R · A common selection clock fails](LocalExchange/threeclocks.md)** The three- and four-port sweeps differ by a factor between 1.208468 and 1.213470 in a clock-independent product comparison. A single neutral Markov law respecting arbitrary grouping cannot fit both.
 
 ## Decide what survives
 
