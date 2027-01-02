@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How much was in one pulse?](how-much-was-in-one-pulse.md)**
+**[New guide · Could two counters share a clock?](could-two-counters-share-a-clock.md)**
+
+[86N](fewthresholds.md) counts shared instructions. [86O](ninecuts.md) handles errors. [86P](fourcuts.md) finds the fewest cuts. [86Q](nextsplit.md) allows local reversals.
+
+**[Previous guide · How much was in one pulse?](how-much-was-in-one-pulse.md)**
 
 [86I](fringecost.md) and [86J](almostfull.md) bound a halfway fringe. [86K](midfront.md) and [86L](beststop.md) optimize a single linear readout. [86M](checktherate.md) shows why ordinary mean optics cannot certify the collective speed needed to interpret it.
 
@@ -573,6 +577,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 86R** · Replace an assumed number of common labels by a physically calibrated shared phase with uncertainty. Check the strongest possible arbitrary local response.
 
 ## Replay
+
+**2 January 2027 check through 86Q.** From the [86M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/ef0df01a717323845e980bf4454b498d7f13ff6b) through [86Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/b55b60f292208055d666d518b5c84693614caf28), an isolated replay reproduced 16 tables and four figures byte for byte. [Guide](could-two-counters-share-a-clock.md).
 
 **2 January 2027 check through 86M.** From the [86H guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6a524e985f66f15dfd31844e830c55689310a78f) through [86M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/27df05da6554beeb44e484c5877225087c56d07d), an isolated replay reproduced all fourteen new tables and five figures byte for byte. [Guide](how-much-was-in-one-pulse.md).
 

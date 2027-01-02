@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 86M | What would advance the explanation |
+| Link in the argument | What survived through 86Q | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -124,14 +124,17 @@
 | How fast energy reaches a detector | [Energy balance](LocalExchange/lastlink.md), [cycles](LocalExchange/loopbudget.md) and a [fastest swap](LocalExchange/fastsupply.md) | [A sharp clock test for an empty target](LocalExchange/weakdirect.md) |
 | Forward and reverse transfer | [Resolved](LocalExchange/realarrival.md) and [grouped](LocalExchange/widearrival.md) real outputs have different ceilings | [Directional test](LocalExchange/switchends.md) and [prediction interval](LocalExchange/earlytrace.md) |
 | Amount in one pulse | [Pair ceiling](LocalExchange/fringecost.md), [fourth-root error](LocalExchange/almostfull.md) and [optimal setting](LocalExchange/beststop.md) | [Why first-order optical calibration fails](LocalExchange/checktherate.md) |
+| Instructions at two counters | [Sharp floors](LocalExchange/fewthresholds.md), [finite data](LocalExchange/ninecuts.md), [minimal cuts](LocalExchange/fourcuts.md) and [arbitrary responses](LocalExchange/nextsplit.md) | Calibrate the shared phase law and isolate the two detectors. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 86M.** The [optimal single-output timing comparison](LocalExchange/beststop.md) needs a bound on the whole generator. [Every passive mean-field and mean-intensity observation](LocalExchange/checktherate.md) can hide unbounded collective width across candidate models. Use the simpler established click benchmark for the narrower source question.
+**Decision after 86Q.** A [four-cut design](LocalExchange/fourcuts.md) expands to [seven settings](LocalExchange/nextsplit.md) when both responses can reverse. The comparison limits common instructions. A shared continuum still works, so test independently measured phase errors.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Could two counters share a clock?](LocalExchange/could-two-counters-share-a-clock.md) [Four full splits](LocalExchange/fourcuts.md) and [three partial ones](LocalExchange/nextsplit.md) probe how much shared information could hide a divided wave.
 
 [How much was in one pulse?](LocalExchange/how-much-was-in-one-pulse.md) An [optimal timing test](LocalExchange/beststop.md) depends on information a [complete optical intensity movie cannot supply](LocalExchange/checktherate.md).
 

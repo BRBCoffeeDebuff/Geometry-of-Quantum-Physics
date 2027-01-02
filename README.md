@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Three checks for a reversing detector](LocalExchange/nextsplit.md) Four full splits and three neighboring attenuations can exclude four common labels with arbitrary local responses. One omitted setting hides a concrete imitation. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Could two counters share a clock?](LocalExchange/could-two-counters-share-a-clock.md) [Four full splits](LocalExchange/fourcuts.md) and [three partial ones](LocalExchange/nextsplit.md) probe how much shared information could hide a divided wave.
+
 [How much was in one pulse?](LocalExchange/how-much-was-in-one-pulse.md) An [optimal timing test](LocalExchange/beststop.md) depends on information a [complete optical intensity movie cannot supply](LocalExchange/checktherate.md).
 
 [What happens if we send the pulse back?](LocalExchange/send-the-pulse-back.md) An early forward arrival [predicts the opposite direction](LocalExchange/earlytrace.md) under calibrated conditions. No individual action unit follows.
