@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84B.** Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ.
+**Current assignment — Note 84C.** Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time.
 
 ## Current assessment
 
@@ -444,14 +444,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84A |
+| Criterion | Assessment after 84B |
 |---|---|
-| Proof | [84A](LocalExchange/finerquiet.md) A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
-| Simplicity | One integral handles diffuse and concentrated energy without symmetry of the input cells. At finite resolution a tolerance gives a quantitative error bound. |
-| Measurable distinction | [Design](LocalExchange/finerquiet-protocol.md) and [simulations](LocalExchange/finerquiet-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84B](LocalExchange/shutterpair.md) Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. |
+| Simplicity | Only threshold clicks, coincidences and a phase flip are required. A single-photon input alone can give exact agreement. |
+| Measurable distinction | [Design](LocalExchange/shutterpair-protocol.md) and [simulations](LocalExchange/shutterpair-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Arbitrarily faint extra cells destroy the inference for exact silence. The route comparison applies to randomized switches.
+**Current limit.** Synchronous gating within a pulse reproduces the integrated records. Source-dependent opening can also defeat the test.
 
 ## Progress
 
@@ -1969,8 +1969,9 @@
 | [83Y](LocalExchange/shiftedcolors.md) | Can an unknown color dependence in the quiet response imitate every filtered energy mean? | With an unknown color response the mean comparisons force a straight energy law with a possible downward shift. An independent background of exactly compensating energy is the whole remaining ambiguity. |
 | [83Z](LocalExchange/randomexits.md) | Can four randomized energy totals test one action across colors without a model of detector silence? | One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law. |
 | [84A](LocalExchange/finerquiet.md) | Does a vanishing four-meter score imply whole contributions and the quiet law as resolution improves? | A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit. |
-| [84B](#from-a-wave-to-a-detector-record) | Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ. | Next |
-| [84C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84B](LocalExchange/shutterpair.md) | Can correlated whole-path switches imitate coherent filtering in both interference and coincidences? | Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. |
+| [84C](#from-a-wave-to-a-detector-record) | Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time. | Next |
+| [84D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7779,7 +7780,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84A.** One integral handles diffuse and concentrated energy without symmetry of the input cells. At finite resolution a tolerance gives a quantitative error bound.
 
-**Next assignment, 84B.** Compare the randomized mask directly with a coherent two-path filter and find the smallest record on which their predictions differ.
+**Decision 1463, 2 January 2027.** [84B](LocalExchange/shutterpair.md) Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser. Synchronous gating within a pulse reproduces the integrated records. Source-dependent opening can also defeat the test.
+
+**Simplicity check after 84B.** Only threshold clicks, coincidences and a phase flip are required. A single-photon input alone can give exact agreement.
+
+**Next assignment, 84C.** Look for a time or mode comparison that distinguishes coherent attenuation from arbitrarily fine binary gating without assuming a minimum switching time.
 
 ## Define what light could minimize
 
@@ -10908,6 +10913,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[83Z · Four randomized energy totals test action across colors](LocalExchange/randomexits.md)** One bounded cubic score vanishes precisely for common action in every occupied resolved cell. Conservation alone does not imply a quiet law.
 
 **[84A · What a finer grid of energy readings can prove](LocalExchange/finerquiet.md)** A vanishing limit of the four-meter score forces whole atoms under consistent refinement. Independent routing then gives the power law for a quiet exit.
+
+**[84B · Can coordinated shutters look like coherent loss?](LocalExchange/shutterpair.md)** Whole-pulse shutters satisfy a four-probability bound even when the two paths coordinate. Equal coherent attenuation violates it with two photons or a laser.
 
 ## Decide what survives
 
