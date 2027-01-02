@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88O.** Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations.
+**Current assignment — Note 88P.** Remove the phase device. Require exactly calibrated counts from source copies and test how often they can still agree with the hidden winner.
 
 ## Current assessment
 
@@ -528,14 +528,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88N |
+| Criterion | Assessment after 88O |
 |---|---|
-| Proof | [88N](LocalExchange/driftlimit.md) A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
-| Simplicity | The sign of a single sampling weight decides the transition. At short times extra controls add no predictive power. |
-| Measurable distinction | [Design](LocalExchange/driftlimit-protocol.md) and [simulations](LocalExchange/driftlimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88O](LocalExchange/phasecopies.md) For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. |
+| Simplicity | A simple count and rotation attain the leading probe accuracy. A covariance bound limits how fast an almost perfect mean phase can turn. |
+| Measurable distinction | [Design](LocalExchange/phasecopies-protocol.md) and [simulations](LocalExchange/phasecopies-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The interaction still presupposes exact coupling to the gain and share. This result covers an exposure cap, with every record counted.
+**Current limit.** The result assumes ordinary quantum channels and unknown common phase. It explains the cost of the classical gain register within that theory.
 
 ## Progress
 
@@ -2170,8 +2170,9 @@
 | [88L](LocalExchange/halffringe.md) | What is the exact best average-rate calibration after n half-turn visits? | For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points. |
 | [88M](LocalExchange/twinphase.md) | Do two visits help if their common duration can change? | Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration. |
 | [88N](LocalExchange/driftlimit.md) | How long is one uninterrupted drift optimal against arbitrary subdivisions? | A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
-| [88O](#from-a-wave-to-a-detector-record) | Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations. | Next |
-| [88P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88O](LocalExchange/phasecopies.md) | Can the source wave itself program the difference phase? | For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. |
+| [88P](#from-a-wave-to-a-detector-record) | Remove the phase device. Require exactly calibrated counts from source copies and test how often they can still agree with the hidden winner. | Next |
+| [88Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8448,7 +8449,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88N.** The sign of a single sampling weight decides the transition. At short times extra controls add no predictive power.
 
-**Next assignment, 88O.** Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations.
+**Decision 1580, 2 January 2027.** [88O](LocalExchange/phasecopies.md) For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n. The result assumes ordinary quantum channels and unknown common phase. It explains the cost of the classical gain register within that theory.
+
+**Simplicity check after 88O.** A simple count and rotation attain the leading probe accuracy. A covariance bound limits how fast an almost perfect mean phase can turn.
+
+**Next assignment, 88P.** Remove the phase device. Require exactly calibrated counts from source copies and test how often they can still agree with the hidden winner.
 
 ## Define what light could minimize
 
@@ -11811,6 +11816,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88M · The best two equal waits](LocalExchange/twinphase.md)** Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration.
 
 **[88N · When a single wait is optimal](LocalExchange/driftlimit.md)** A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait.
+
+**[88O · The price of programming a phase with source copies](LocalExchange/phasecopies.md)** For fixed scale a the optimal worst probe error is asymptotic to a²/(16n) for n unknown copies. Demanding a clean joint return changes the order to 1/√n.
 
 ## Decide what survives
 
