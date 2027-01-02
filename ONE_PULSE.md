@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).
+
 [A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
 
 [What counting erases](LocalExchange/what-counting-erases.md) One shared phase can improve a limited receiver's final accuracy. [Two possible counts](LocalExchange/twonumbers.md) · [The all-launch proof](LocalExchange/neighborchain.md)

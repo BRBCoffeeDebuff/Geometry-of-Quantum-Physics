@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · A turn and a photon](a-turn-and-a-photon.md)**
+**[New guide · What a quiet port reveals](what-a-quiet-port-reveals.md)**
+
+[83K](ladderlaw.md) bounds a count law from individual calibrations. [83L](darkprobe.md) tests the device with one correlated source. [83M](quietpurity.md) tests the earlier source with an unknown device.
+
+**[Previous guide · A turn and a photon](a-turn-and-a-photon.md)**
 
 [83F](windowturn.md) tests an additive record. [83G](turngain.md) and [83H](turnspeed.md) count energy. [83I](turnnoise.md) and [83J](secondprobe.md) separate a minimum mean from a count on each launch.
 
@@ -493,6 +497,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 83N** · Screen the least resource needed for perfect cancellation with a thermal reference. Test whether equal input and reference budgets force the initial entangled pair or allow a mixed preparation.
 
 ## Replay
+
+**2 January 2027 check through 83M.** From the [83J guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6e52c20b6d8dd0017c18f3b60dfa54c34ecff95f) through [83M](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0ce581111a6818d5257ff42bb24c19e21a417671), three isolated replays reproduced 17 tables and three figures byte for byte. [Guide](what-a-quiet-port-reveals.md).
 
 **1 January 2027 check through 83J.** From the [83E guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7efeddfc7c7b1fac29e67133152b0ecd80120a84) through [83J](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a0907a5bfb7bf6d5fef427b1b0d07159d7491537), isolated replays of all five new programs reproduced 26 tables and five figures byte for byte. [Guide](a-turn-and-a-photon.md).
 

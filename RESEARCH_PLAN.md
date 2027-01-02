@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 83J | What would advance the explanation |
+| Link in the argument | What survived through 83M | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -104,14 +104,17 @@
 | Choosing before the pulse ends | [The shifted design](LocalExchange/shiftedtarget.md) meets a [matching lower bound](LocalExchange/memoryprice.md) at leading order. The exact-threshold promise changes the answer. | Check what coherence between different counts supplies and distinguish it from a physical derivation of counting. |
 | What counting erases | [Adjacent allocations](LocalExchange/twonumbers.md) can interfere. [A complete qubit instrument](LocalExchange/neighborchain.md) beats the bound for reading early number in a restricted limit. | Derive a physical distinction between integer action and an integer difference around a hidden offset. |
 | A turn and a photon | [The waveform](LocalExchange/turngain.md) fixes a gain coefficient. [Crossing amplitudes](LocalExchange/turnnoise.md) fix minimum mean emission. [Two photons](LocalExchange/secondprobe.md) bound single-count certainty. | Justify the quantum action scale and distinguish the mean response from the probabilities of a durable record. |
+| What a quiet port reveals | [An ideal correlated input](LocalExchange/darkprobe.md) tests the channel in one setting. [Three measured rates](LocalExchange/quietpurity.md) can witness entanglement even after a local device destroys it. | Bound which original states could have produced the same cancellation with a limited signal budget. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 83J.** [One turn](LocalExchange/a-turn-and-a-photon.md) can force a mean under calibrated bosonic assumptions. Two devices can agree on all mean fields and differ sharply on individual counts. Use an independent two-photon probe to bound that ambiguity and test the missing control on high outputs.
+**Decision after 83M.** [A quiet port](LocalExchange/what-a-quiet-port-reveals.md) can test an unknown device with a known source, or earlier entanglement with an unknown device and additional purity data. Examine whether the shared assumptions can be reduced to a measured resource bound.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What a quiet port reveals](LocalExchange/what-a-quiet-port-reveals.md) A device can erase the entanglement and still leave [evidence of the original pair](LocalExchange/quietpurity.md).
 
 [A turn and a photon](LocalExchange/a-turn-and-a-photon.md) [Two devices](LocalExchange/secondprobe.md) agree on every mean field. Only one gives exactly one photon on 98% of empty launches. A two-photon input exposes the price.
 
