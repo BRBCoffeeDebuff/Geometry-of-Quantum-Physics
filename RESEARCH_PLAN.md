@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90P.** If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule.
+**Current assignment — Note 90Q.** Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90O |
+| Criterion | Assessment after 90P |
 |---|---|
-| Proof | [90O](LocalExchange/sameheating.md) Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
-| Simplicity | A known occupancy identity separates variation in the recovery times from variation in the amounts. |
-| Measurable distinction | [Design](LocalExchange/sameheating-protocol.md) and [simulations](LocalExchange/sameheating-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90P](LocalExchange/beforetheend.md) Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
+| Simplicity | One early stop and the final calorimeter record give a direct test without fitting hidden receiver dynamics. |
+| Measurable distinction | [Design](LocalExchange/beforetheend-protocol.md) and [simulations](LocalExchange/beforetheend-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Full-site uptake requires enough energy at that site on each trial. It gives no derivation of a universal quantum.
+**Current limit.** The comparison requires a bound on early energy on each launch. Average illumination cannot supply it.
 
 ## Progress
 
@@ -2271,8 +2271,9 @@
 | [90M](LocalExchange/heatcurve.md) | How low must the heat threshold be for convex silence? | For equal flat slots with instantaneous saturation, the sharp nontrivial convexity threshold is half one slot's limiting heat. |
 | [90N](LocalExchange/resetcuts.md) | What can be proved without choosing time bins? | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
 | [90O](LocalExchange/sameheating.md) | Can the same mean heat come in different amounts? | Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
-| [90P](#from-a-wave-to-a-detector-record) | If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule. | Next |
-| [90Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90P](LocalExchange/beforetheend.md) | What has already entered before a pulse ends? | Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
+| [90Q](#from-a-wave-to-a-detector-record) | Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions. | Next |
+| [90R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8761,7 +8762,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90O.** A known occupancy identity separates variation in the recovery times from variation in the amounts.
 
-**Next assignment, 90P.** If absorption obeys energy balance on every prefix of a continuous pulse, how large can its fluctuations be at fixed mean uptake? Compare ensemble calibration with a conditional restart rule.
+**Decision 1633, 2 January 2027.** [90P](LocalExchange/beforetheend.md) Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. The comparison requires a bound on early energy on each launch. Average illumination cannot supply it.
+
+**Simplicity check after 90P.** One early stop and the final calorimeter record give a direct test without fitting hidden receiver dynamics.
+
+**Next assignment, 90Q.** Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions.
 
 ## Define what light could minimize
 
@@ -12230,6 +12235,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90N · A capacity bound with no time grid](LocalExchange/resetcuts.md)** The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%.
 
 **[90O · One mean heat curve, three different kinds of release](LocalExchange/sameheating.md)** Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step.
+
+**[90P · What has already entered before a pulse ends?](LocalExchange/beforetheend.md)** Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture.
 
 ## Decide what survives
 
