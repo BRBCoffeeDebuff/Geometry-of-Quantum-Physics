@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89I.** Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source.
+**Current assignment — Note 89J.** Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified.
 
 ## Current assessment
 
@@ -549,14 +549,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89H |
+| Criterion | Assessment after 89I |
 |---|---|
-| Proof | [89H](LocalExchange/delaywork.md) A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
-| Simplicity | One randomized wait removes the need to infer a classical shift from coherent amplitudes. The ordinary distinction between coherent and energy-resolved input already explains the effect. |
-| Measurable distinction | [Design](LocalExchange/delaywork-protocol.md) and [simulations](LocalExchange/delaywork-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89I](LocalExchange/supplygrid.md) A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. |
+| Simplicity | Conditional probabilities within each total-energy sector give the answer. The binary expression coincides with an established telescopy objective. |
+| Measurable distinction | [Design](LocalExchange/supplygrid-protocol.md) and [simulations](LocalExchange/supplygrid-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This compares two different measurement protocols with a driven converter and an assumed energy scale. It gives no distribution of unmeasured work histories.
+**Current limit.** The apparatus assumes an action scale and access to half-step levels. Coherence and independence affect the inference even under exact energy conservation.
 
 ## Progress
 
@@ -2211,8 +2211,9 @@
 | [89F](LocalExchange/mixeddial.md) | Can mixing during a wait improve the best dark output? | A single continuously driven two-state probe maximizes every intermediate warning probability at fixed phase width and bounded endpoint leakage. At half a cycle with exact endpoint zeros it improves the midpoint response from 2.94% to 4.36%. |
 | [89G](LocalExchange/threedark.md) | Does a two-state probe still suffice for the best response between three exact zeros? | One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count. |
 | [89H](LocalExchange/delaywork.md) | Does a whole-step phase scan certify whole energy changes? | A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution. |
-| [89I](#from-a-wave-to-a-detector-record) | Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source. | Next |
-| [89J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89I](LocalExchange/supplygrid.md) | How much can a finite energy supply hide in a whole-step phase scan? | A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. |
+| [89J](#from-a-wave-to-a-detector-record) | Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified. | Next |
+| [89K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8569,7 +8570,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89H.** One randomized wait removes the need to infer a classical shift from coherent amplitudes. The ordinary distinction between coherent and energy-resolved input already explains the effect.
 
-**Next assignment, 89I.** Close the energy balance by including a finite supply. Determine what coherence the supply needs to hide fractional changes and which observable distinguishes it from a stationary source.
+**Decision 1600, 2 January 2027.** [89I](LocalExchange/supplygrid.md) A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations. The apparatus assumes an action scale and access to half-step levels. Coherence and independence affect the inference even under exact energy conservation.
+
+**Simplicity check after 89I.** Conditional probabilities within each total-energy sector give the answer. The binary expression coincides with an established telescopy objective.
+
+**Next assignment, 89J.** Drop the shared proportional energy ruler. Determine whether two independently conserved sums force energy to be affine in angular frequency when physically accessible conversion channels are specified.
 
 ## Define what light could minimize
 
@@ -11972,6 +11977,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89G · Two gaps need changing control](LocalExchange/threedark.md)** One two-state schedule can attain the entire best response between three exact zeros. Below a full turn no constant two-state generator can attain that whole curve. Finite pulse trains approach it with a quadratic error bound in inverse pulse count.
 
 **[89H · A whole-step scan can conceal fractional changes](LocalExchange/delaywork.md)** A positive whole-step phase scan can coexist with fractional changes on two thirds of sequential energy measurements in a three-level example. The exact missed fraction depends on the span of the starting states. Randomizing the start can recover the full sequential distribution.
+
+**[89I · A supply can conceal half steps while conserving energy](LocalExchange/supplygrid.md)** A stationary independent supply makes phase and sequential statistics agree. A coherent supply can hide exactly 25/64 of sequential changes in a four-level example. The optimum penalty has a sharp inverse-square law for arbitrary fixed input populations.
 
 ## Decide what survives
 
