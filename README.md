@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [What has already entered before a pulse ends?](LocalExchange/beforetheend.md) Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [One past for every stopping point](LocalExchange/unannounced.md) The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What one dark window can hide](LocalExchange/one-dark-window.md) [One fixed receiver](LocalExchange/everytable.md) can imitate the entire count table. [Independent mixing](LocalExchange/mixhistory.md) restores a test if it reaches every mode.
 
@@ -1905,6 +1905,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [90N · What can be proved without choosing time bins?](LocalExchange/resetcuts.md) | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
 | [90O · Can the same mean heat come in different amounts?](LocalExchange/sameheating.md) | Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
 | [90P · What has already entered before a pulse ends?](LocalExchange/beforetheend.md) | Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
+| [90Q · Can the largest spreads share a common past?](LocalExchange/unannounced.md) | The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

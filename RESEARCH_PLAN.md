@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90Q.** Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions.
+**Current assignment — Note 90R.** Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence.
 
 ## Current assessment
 
@@ -576,14 +576,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90P |
+| Criterion | Assessment after 90Q |
 |---|---|
-| Proof | [90P](LocalExchange/beforetheend.md) Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
-| Simplicity | One early stop and the final calorimeter record give a direct test without fitting hidden receiver dynamics. |
-| Measurable distinction | [Design](LocalExchange/beforetheend-protocol.md) and [simulations](LocalExchange/beforetheend-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90Q](LocalExchange/unannounced.md) The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
+| Simplicity | A common quantile and an energy ledger replace any need to consult a future boundary. |
+| Measurable distinction | [Design](LocalExchange/unannounced-protocol.md) and [simulations](LocalExchange/unannounced-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The comparison requires a bound on early energy on each launch. Average illumination cannot supply it.
+**Current limit.** A continuous primary reading cannot have the entire extremal family. Metering the second store changes the target.
 
 ## Progress
 
@@ -2272,8 +2272,9 @@
 | [90N](LocalExchange/resetcuts.md) | What can be proved without choosing time bins? | The complete captured-energy sublevel is convex up to two-thirds of layer capacity for arbitrary waveforms. Separated pulses can break it above 78.69%. |
 | [90O](LocalExchange/sameheating.md) | Can the same mean heat come in different amounts? | Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step. |
 | [90P](LocalExchange/beforetheend.md) | What has already entered before a pulse ends? | Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture. |
-| [90Q](#from-a-wave-to-a-detector-record) | Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions. | Next |
-| [90R onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90Q](LocalExchange/unannounced.md) | Can the largest spreads share a common past? | The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. |
+| [90R](#from-a-wave-to-a-detector-record) | Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence. | Next |
+| [90S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8766,7 +8767,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90P.** One early stop and the final calorimeter record give a direct test without fitting hidden receiver dynamics.
 
-**Next assignment, 90Q.** Can one passive receiver attain the sharp endpoint laws for different stopping times chosen after launch? Seek a criterion on observable marginal distributions.
+**Decision 1634, 2 January 2027.** [90Q](LocalExchange/unannounced.md) The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2. A continuous primary reading cannot have the entire extremal family. Metering the second store changes the target.
+
+**Simplicity check after 90Q.** A common quantile and an energy ledger replace any need to consult a future boundary.
+
+**Next assignment, 90R.** Can an interference measurement certify enough control of the early energy on each launch to test 90P without assuming the same waveform on every trial? Separate fluctuating total energy from imperfect temporal coherence.
 
 ## Define what light could minimize
 
@@ -12237,6 +12242,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[90O · One mean heat curve, three different kinds of release](LocalExchange/sameheating.md)** Smooth, fractional and all-or-none stores have identical mean histories on admissible flashes. Recovery changes the variance used to infer an energy step.
 
 **[90P · What has already entered before a pulse ends?](LocalExchange/beforetheend.md)** Clipping the final reading bounds the early mean. For the exponential uptake curve, the maximum final variance at one capacity of input is 0.12891 against 0.23254 for all-or-none capture.
+
+**[90Q · One past for every stopping point](LocalExchange/unannounced.md)** The broadest single-stop histograms require extra storage of 0.30676 capacity for two selected stops and 0.50676 for all stops through 1.2.
 
 ## Decide what survives
 
