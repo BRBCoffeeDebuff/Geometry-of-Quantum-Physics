@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [Which click tables fit a list of local answers?](LocalExchange/stationurn.md) With ever larger active groups and a vanishing sampling fraction, exactly the mixtures of Poisson laws fit arbitrary shared station instructions. Pairs can miss a conflict visible in triples. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [A triple score with an exact margin](LocalExchange/threeslips.md) A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
 
@@ -1971,6 +1971,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [92N · Can continuous action match every route record?](LocalExchange/capwaves.md) | A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. |
 | [92O · Can two coordinated thresholds extend to three ports?](LocalExchange/threecaps.md) | Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison. |
 | [92P · What can arbitrary shared detector instructions explain?](LocalExchange/stationurn.md) | With ever larger active groups and a vanishing sampling fraction, exactly the mixtures of Poisson laws fit arbitrary shared station instructions. Pairs can miss a conflict visible in triples. |
+| [92Q · How much would three out of six stations have to change?](LocalExchange/threeslips.md) | A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
