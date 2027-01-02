@@ -2,6 +2,8 @@
 
 [Index](README.md) · [Prior work and test design](earlyorder-protocol.md) · [Program](earlyorder.py) · [Data](earlyorder-data.csv) · [Bounds](earlyorder-bounds.csv) · [Checks](earlyorder-checks.csv) · [Precision](earlyorder-trials.csv) · [Replay](README.md#replay)
 
+**Scope correction from the repository audit.** [74P](stillcenter.md) already proved strict ordering with feedback for the constant drive up to time 1. I missed that result in the initial screen. The extension here covers a moving center, shaped nonnegative links and a longer static example. It uses a phase sign argument without conservation of a time-independent Hamiltonian. The uniform positive seed and slope bounds are useful in [84U](longdecisions.md).
+
 A tuning fork slightly closer in pitch to a driver can ring a little louder. Here the driver itself changes as the other forks ring. Surprisingly, we can still guarantee the order of **every** reading if we start below all their pitches and stop sufficiently early. That includes pitches too close for a particular meter to tell apart.
 
 For example take two branches with frequencies .01 and .99, the center at −.2 and total coupling .4 for 1.5 time units. The center keeps .71997. The two deposits are about .15920 and .12083 of the prepared action. The lower frequency comes first even though it receives less than a sixth. This information could start a separate contest in a powered receiver.
