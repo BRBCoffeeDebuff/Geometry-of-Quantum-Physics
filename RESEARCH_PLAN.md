@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88F.** Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass.
+**Current assignment — Note 88G.** Bound what any receiver can do when each coherent use can erase the interrogating photon.
 
 ## Current assessment
 
@@ -522,14 +522,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88E |
+| Criterion | Assessment after 88F |
 |---|---|
-| Proof | [88E](LocalExchange/zzwaiting.md) Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
-| Simplicity | Difficult launches account for most of the delay. The complete stopping law is measurable with a clock and repeated source. |
-| Measurable distinction | [Design](LocalExchange/zzwaiting-protocol.md) and [simulations](LocalExchange/zzwaiting-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88F](LocalExchange/zzpasses.md) Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
+| Simplicity | Two reflections convert a measured ordering into a phase. A local slope predicts the leading error of this receiver. |
+| Measurable distinction | [Design](LocalExchange/zzpasses-protocol.md) and [simulations](LocalExchange/zzpasses-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An analytic continuum of hidden settings forbids any finite conclusive error-free answer even with quantum storage.
+**Current limit.** The receiver requires the actual interaction, its inverse, coherent memory and controlled paths. The comparison grants no new fundamental law.
 
 ## Progress
 
@@ -2155,8 +2155,9 @@
 | [88C](LocalExchange/zzcopies.md) | How many identical photons does a reliable decision need? | For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
 | [88D](LocalExchange/zzlimit.md) | Does one geometric speed determine the exact leading error? | The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
 | [88E](LocalExchange/zzwaiting.md) | Can a receiver save photons by waiting only on difficult launches? | Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
-| [88F](#from-a-wave-to-a-detector-record) | Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass. | Next |
-| [88G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88F](LocalExchange/zzpasses.md) | How does access to the whole reversible interaction change the cost? | Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
+| [88G](#from-a-wave-to-a-detector-record) | Bound what any receiver can do when each coherent use can erase the interrogating photon. | Next |
+| [88H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8397,7 +8398,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88E.** Difficult launches account for most of the delay. The complete stopping law is measurable with a clock and repeated source.
 
-**Next assignment, 88F.** Compare fresh copies with coherent reuse of the actual programmed interaction and count every pass.
+**Decision 1571, 2 January 2027.** [88F](LocalExchange/zzpasses.md) Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. The receiver requires the actual interaction, its inverse, coherent memory and controlled paths. The comparison grants no new fundamental law.
+
+**Simplicity check after 88F.** Two reflections convert a measured ordering into a phase. A local slope predicts the leading error of this receiver.
+
+**Next assignment, 88G.** Bound what any receiver can do when each coherent use can erase the interrogating photon.
 
 ## Define what light could minimize
 
@@ -11742,6 +11747,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88D · One speed fixes the leading error](LocalExchange/zzlimit.md)** The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324.
 
 **[88E · The cost of waiting for a clearer answer](LocalExchange/zzwaiting.md)** Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost.
+
+**[88F · One photon and many visits](LocalExchange/zzpasses.md)** Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage.
 
 ## Decide what survives
 
