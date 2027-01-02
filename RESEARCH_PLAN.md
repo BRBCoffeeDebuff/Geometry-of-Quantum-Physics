@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88G.** Bound what any receiver can do when each coherent use can erase the interrogating photon.
+**Current assignment — Note 88H.** Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers.
 
 ## Current assessment
 
@@ -522,14 +522,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88F |
+| Criterion | Assessment after 88G |
 |---|---|
-| Proof | [88F](LocalExchange/zzpasses.md) Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
-| Simplicity | Two reflections convert a measured ordering into a phase. A local slope predicts the leading error of this receiver. |
-| Measurable distinction | [Design](LocalExchange/zzpasses-protocol.md) and [simulations](LocalExchange/zzpasses-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88G](LocalExchange/zzrescue.md) The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
+| Simplicity | A local bound on state speed and a concrete retry schedule account for the change of scaling. |
+| Measurable distinction | [Design](LocalExchange/zzrescue-protocol.md) and [simulations](LocalExchange/zzrescue-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The receiver requires the actual interaction, its inverse, coherent memory and controlled paths. The comparison grants no new fundamental law.
+**Current limit.** The bound assumes independent complete erasure of the carrier on each lost visit. The source and detector are supplied.
 
 ## Progress
 
@@ -2156,8 +2156,9 @@
 | [88D](LocalExchange/zzlimit.md) | Does one geometric speed determine the exact leading error? | The optimal average binary error is asymptotic to a universal constant divided by the local ray speed and the square root of the copy count. The constant is numerically about .324. |
 | [88E](LocalExchange/zzwaiting.md) | Can a receiver save photons by waiting only on difficult launches? | Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost. |
 | [88F](LocalExchange/zzpasses.md) | How does access to the whole reversible interaction change the cost? | Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage. |
-| [88G](#from-a-wave-to-a-detector-record) | Bound what any receiver can do when each coherent use can erase the interrogating photon. | Next |
-| [88H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88G](LocalExchange/zzrescue.md) | When do lost photons change the best possible pass law? | The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
+| [88H](#from-a-wave-to-a-detector-record) | Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers. | Next |
+| [88I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8402,7 +8403,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88F.** Two reflections convert a measured ordering into a phase. A local slope predicts the leading error of this receiver.
 
-**Next assignment, 88G.** Bound what any receiver can do when each coherent use can erase the interrogating photon.
+**Decision 1572, 2 January 2027.** [88G](LocalExchange/zzrescue.md) The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. The bound assumes independent complete erasure of the carrier on each lost visit. The source and detector are supplied.
+
+**Simplicity check after 88G.** A local bound on state speed and a concrete retry schedule account for the change of scaling.
+
+**Next assignment, 88H.** Separate the number of injected photons from the number of visits and bound the price of discarding the lost carriers.
 
 ## Define what light could minimize
 
@@ -11749,6 +11754,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88E · The cost of waiting for a clearer answer](LocalExchange/zzwaiting.md)** Adaptive stopping reduces the optimal mean copy cost to order one over average error. A uniform guarantee below half across all nontied launches has infinite mean cost.
 
 **[88F · One photon and many visits](LocalExchange/zzpasses.md)** Reversible access to the programmed sweep permits inverse-pass mean error at a fixed ideal budget. With .5% uniform loss per pass the illustrative loop loses its advantage.
+
+**[88G · A lost photon and a shorter retry](LocalExchange/zzrescue.md)** The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order.
 
 ## Decide what survives
 
