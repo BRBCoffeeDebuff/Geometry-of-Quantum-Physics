@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When a weaker monitor reveals more](LocalExchange/oddcount.md) One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [Turn both paths and monitor the entire pulse](LocalExchange/wholeturn.md) A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Why one payment can have many sizes](LocalExchange/one-payment-many-sizes.md) A [one-mode receiver](LocalExchange/onememory.md) can pay just once while [every fixed size](LocalExchange/commonjump.md) has a strictly higher cost. [Blank launches](LocalExchange/blanklimit.md) bound false starts.
 
@@ -1958,6 +1958,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [92C · How much can a last input change an answer with a retained memory?](LocalExchange/latemonitor.md) | One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
 | [92D · Can one threshold count and a sign guess exclude a mixture of laser pulses?](LocalExchange/phasesign.md) | With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
 | [92E · How many of the odd inputs must contain just one photon?](LocalExchange/oddcount.md) | One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
+| [92F · How much of the whole pulse contains one excitation?](LocalExchange/wholeturn.md) | A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|

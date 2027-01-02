@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92F.** Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice?
+**Current assignment — Note 92G.** Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92E |
+| Criterion | Assessment after 92F |
 |---|---|
-| Proof | [92E](LocalExchange/oddcount.md) One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
-| Simplicity | One and three both change sign. They survive attenuation with different probabilities. |
-| Measurable distinction | [Design](LocalExchange/oddcount-protocol.md) and [simulations](LocalExchange/oddcount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92F](LocalExchange/wholeturn.md) A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
+| Simplicity | The vacuum shares a block with multiples of the menu size. This accounts for the gap. |
+| Measurable distinction | [Design](LocalExchange/wholeturn-protocol.md) and [simulations](LocalExchange/wholeturn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The simulation certifies 30.85% before statistical allowances. Other arms may hold any number of excitations.
+**Current limit.** The worst source can change with the menu. Detector coverage and timing remain assumptions.
 
 ## Progress
 
@@ -2331,8 +2331,9 @@
 | [92C](LocalExchange/latemonitor.md) | How much can a last input change an answer with a retained memory? | One monitor click rate and the joint quiet-correct rate bound what a final input can add to a decision, even with entanglement. |
 | [92D](LocalExchange/phasesign.md) | Can one threshold count and a sign guess exclude a mixture of laser pulses? | With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference. |
 | [92E](LocalExchange/oddcount.md) | How many of the odd inputs must contain just one photon? | One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
-| [92F](#from-a-wave-to-a-detector-record) | Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice? | Next |
-| [92G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92F](LocalExchange/wholeturn.md) | How much of the whole pulse contains one excitation? | A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
+| [92G](#from-a-wave-to-a-detector-record) | Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice? | Next |
+| [92H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8989,7 +8990,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92E.** One and three both change sign. They survive attenuation with different probabilities.
 
-**Next assignment, 92F.** Can a private random common phase and a whole-pulse monitor certify exactly one excitation across the complete signal and reference? How many possible angles suffice?
+**Decision 1675, 2 January 2027.** [92F](LocalExchange/wholeturn.md) A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. The worst source can change with the menu. Detector coverage and timing remain assumptions.
+
+**Simplicity check after 92F.** The vacuum shares a block with multiples of the menu size. This accounts for the gap.
+
+**Next assignment, 92G.** Can arbitrary uneven finite angles remove the bright alternative to vacuum, or is there a quantitative obstruction for every such choice?
 
 ## Define what light could minimize
 
@@ -12542,6 +12547,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92D · A laser limit from one count and one sign](LocalExchange/phasesign.md)** With complete mode coverage, a monitor click rate bounds sign accuracy for every coherent mixture in the shifted arm, even with a quantum reference.
 
 **[92E · When a weaker monitor reveals more](LocalExchange/oddcount.md)** One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff.
+
+**[92F · Turn both paths and monitor the entire pulse](LocalExchange/wholeturn.md)** A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%.
 
 ## Decide what survives
 
