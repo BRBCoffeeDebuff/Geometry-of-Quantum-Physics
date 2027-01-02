@@ -46,6 +46,16 @@ These are different experiments. The last one tests the joint answers to repeate
 
 **Which stations were chosen.** A tiny timing or phase change might tell a detector who its partners are. It could then recover the whole pattern from a shared random seed. Equal mean intensities and matching timing histograms do not exclude that possibility. A source dispatching actual particles also need not give a station an identical local wave in every setting. This is a restricted test of local wave responses. It cannot rule out all classical models or establish a Bell violation.
 
+## What if the stations can tell who else was chosen?
+
+A detector that can resolve a tiny phase shift could learn the identity of its partners. A random offset shared with that detector can make every phase histogram at an outside meter identical. This breaks the argument from the six slips. We can ask how much the identity of the other stations would actually have to change the chance of a flash.
+
+* **Limit the change on every launch.** [92T](partnerclue.md) proves an exact allowance of 17.2673 percentage points for the ideal table. This compares the ten possible groups for a given site at fixed prior information. Its planned two-million-launch test with a 15-point allowance had inadequate precision.
+* **Allow bigger changes on some launches.** Average the range over stations and prior states and the [least average](tenpaths.md) falls to 3.90625 points. Averaging over pairs of groups gives yet another number. The constructions reproduce the full ideal pattern law. The proofs require independent fresh responses once group and prior information are given.
+* **Try measuring the difference between inputs.** [92U](tenpaths.md) splits a single calibration pulse ten ways and recombines the outputs for one site. Differences show up in the nine ports that would be dark for identical routes. A little private random light on separate measurement trials sets a resolution limit. It also produces extra marks. The forecast passes a different test with two million signal launches and **twenty million extra comparisons**, at an assumed one monitor alarm per hundred million comparisons. A route hidden from the monitor invalidates the inference.
+
+The 1.34% change earlier in this guide concerns a distribution of observed counts. The 17.27 and 3.91 points concern possible changes inside a receiver. They are different questions. None measures how much energy the detector receives when it lights.
+
 ## End-to-end assessment
 
 | Question | What the geometry simplifies | What remains assumed |
@@ -55,17 +65,17 @@ These are different experiments. The last one tests the joint answers to repeate
 | What does light minimize? | Overlaps of wave histories bound how well their destinations can be distinguished. | Nothing in these records selects a shorter path in spacetime or requires a signal from the future. |
 | Why one fixed amount? | We can separate a count of marks from a measurement of their size. | The optical forecast assumes number statistics, splitting and detector response. No calibrated action or energy appears in the slip score. |
 
-The conventional optical calculation is shorter for the four probabilities. The geometric and sampling arguments clarify which alternative explanations survive. All results here are mathematical or simulated. **There is no demonstrated departure from quantum mechanics and no end-to-end derivation of a physical action unit.** The [next assignment](../RESEARCH_PLAN.md) asks whether independent waveform checks could bound disclosure of the partner choices closely enough for a real test.
+The conventional optical calculation is shorter for the four probabilities. The geometric and sampling arguments clarify which alternative explanations survive. All results here are mathematical or simulated. **There is no demonstrated departure from quantum mechanics and no end-to-end derivation of a physical action unit.** The [next assignment](../RESEARCH_PLAN.md) asks if measuring the work to reverse a change can tell us how different two records can be.
 
-## Replay just these ten comparisons
+## Replay the twelve comparisons
 
-From the repository root in an isolated Python 3.12.14 environment, install the pinned packages with `python3 -m pip install -r LocalExchange/requirements.txt`. The following shell commands copy the ten studies into a temporary directory. The checker rebuilds their outputs separately and compares the 47 tables and ten figures byte for byte. The original files stay untouched.
+From the repository root in an isolated Python 3.12.14 environment, install the pinned packages with `python3 -m pip install -r LocalExchange/requirements.txt`. The following shell commands copy the twelve studies into a temporary directory. The checker rebuilds their outputs separately and compares the 59 tables and twelve figures byte for byte. The original files stay untouched.
 
 ~~~sh
 set -eu
 subset=$(mktemp -d)
 cp LocalExchange/common.py LocalExchange/verify.py "$subset/"
-for study in pathmirror freshplus plussort manyroutes capwaves threecaps stationurn threeslips activeshare totaldark
+for study in pathmirror freshplus plussort manyroutes capwaves threecaps stationurn threeslips activeshare totaldark partnerclue tenpaths
 do
     cp "LocalExchange/$study.py" "LocalExchange/$study.png" LocalExchange/"$study"-*.csv "$subset/"
 done

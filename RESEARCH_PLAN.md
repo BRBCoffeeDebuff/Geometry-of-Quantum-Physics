@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92T.** Can independent optical measurements bound leakage of the chosen station group through phase, delay or pulse shape tightly enough for the six-station test? Identify the smallest additional response assumption if waveform distance alone fails.
+**Current assignment — Note 92V.** Can the work required to undo a detector response after changing its input bound the change in flash probability? Start with a reversible receiver prepared at a known temperature. Test what fails if only part of the receiver is thermal or accessible.
 
 ## Current assessment
 
@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 92S | What would advance the explanation |
+| Link in the argument | What survived through 92U | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -160,15 +160,17 @@
 | Earliest records and a future boundary | [Four probes](LocalExchange/phaseecho.md) force a finite return excess. [A canceled ending](LocalExchange/what-the-first-half-knows.md) measures early confidence, also fixed by the received part alone. | Bound errors in an irreversible continuous payment before the receiver can identify the input. |
 | When and how much to pay | [One stored mode](LocalExchange/onememory.md) suffices between deadlines for two pure signals. [One jump](LocalExchange/payonce.md) can be optimal with [several possible amounts](LocalExchange/commonjump.md). | Bound contamination of the incident state, including missing modes. Derive the physical record and the load scale independently. |
 | Source, phase and memory | [A private rotation and a weak monitor](LocalExchange/faintmonitor.md) test single occupation. [One extra bit](LocalExchange/singleblock.md) can restore a missing fringe. | Separate the coherence of the pulse from information retained by the receiver. Establish the physical count law. |
-| Local waves and shared answers | [Three active stations](LocalExchange/threeslips.md) expose a conflict invisible to pairs. A [fixed noise level](LocalExchange/totaldark.md) has different consequences depending on how the background enters. | Bound disclosure of the active group through phase, pulse shape or timing. Measure actual deposits independently of the binary record. |
+| Local waves and shared answers | [Three active stations](LocalExchange/threeslips.md) expose a conflict invisible to pairs. [One simultaneous comparison](LocalExchange/tenpaths.md) measures the variance of the possible waves. | Justify private noise and identical transfers during calibration. Relate a record to measured work. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 92S.** [A hidden exchange with a known replacement](LocalExchange/freshplus.md) tests phase in a matched path qubit. [A continuous wave](LocalExchange/capwaves.md) with different calibrated gates can imitate the direct route records. [Six stations](LocalExchange/six-stations.md) expose a limitation of arbitrary shared instructions given repeated local inputs. [Sampling and loss](LocalExchange/activeshare.md) explain when that conflict disappears. Test the repeated-input assumption before proposing a physical experiment.
+**Decision after 92U.** [A hidden exchange with a known replacement](LocalExchange/freshplus.md) tests phase in a matched path qubit. [A continuous wave](LocalExchange/capwaves.md) with different calibrated gates can imitate the direct route records. [Six stations](LocalExchange/six-stations.md) expose a limitation of arbitrary shared instructions given repeated local inputs. [Sampling and loss](LocalExchange/activeshare.md) explain when that conflict disappears. The [response bound](LocalExchange/partnerclue.md) and [ten-route monitor](LocalExchange/tenpaths.md) make the calibration cost explicit. Return to the receiver and its energy budget.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[When the routes give away the setting](LocalExchange/six-stations.md#what-if-the-stations-can-tell-who-else-was-chosen) The same ten routes can be compared with one calibration pulse. A dark output limits hidden differences only if the paths and the meter are independently trusted.
 
 [Could the detectors agree in advance?](LocalExchange/six-stations.md) A source can pass every balanced pair comparison and fail for three out of six stations. The margin is small enough that a timing leak could matter.
 
@@ -600,14 +602,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92S |
+| Criterion | Assessment after 92U |
 |---|---|
-| Proof | [92S](LocalExchange/totaldark.md) For finite-support sources a polynomial positivity test decides whether finite Poisson background can restore raw list compatibility. Requiring an independent dark channel on both sides preserves the underlying restriction. |
-| Simplicity | In the fair vacuum-or-two example, one coefficient fixes the limiting background boundary at .6 event per array. |
-| Measurable distinction | [Design](LocalExchange/totaldark-protocol.md) and [simulations](LocalExchange/totaldark-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92U](LocalExchange/tenpaths.md) Interfering ten paths bounds two average changes in a local response given private noise, matched linear transfers and a trusted monitor. The ideal minimum average range is 5/128. |
+| Simplicity | The energy outside the common output is the variance of the ten waves. An unmonitored mode defeats the inference. |
+| Measurable distinction | The [first test](LocalExchange/partnerclue-power.csv) lacks precision. [Adding 20 million monitor trials](LocalExchange/tenpaths-power.csv) gives a conditional design with demanding background requirements. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The relevant independence cannot be inferred from a blank rate alone. Numerical noise removal can give false positives.
+**Current limit.** No evidence yet establishes that the control operation preserves the response or that the proposed alarm sensitivity is available.
 
 ## Progress
 
@@ -2351,8 +2353,10 @@
 | [92Q](LocalExchange/threeslips.md) | How much would three out of six stations have to change? | A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance. |
 | [92R](LocalExchange/activeshare.md) | Which fraction of stations can expose a conflict? | A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size. |
 | [92S](LocalExchange/totaldark.md) | When do accidental marks restore compatibility? | For finite-support sources a polynomial positivity test decides whether finite Poisson background can restore raw list compatibility. Requiring an independent dark channel on both sides preserves the underlying restriction. |
-| [92T](#from-a-wave-to-a-detector-record) | Can independent optical measurements bound leakage of the chosen station group through phase, delay or pulse shape tightly enough for the six-station test? Identify the smallest additional response assumption if waveform distance alone fails. | Next |
-| [92U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92T](LocalExchange/partnerclue.md) | How much must the chance of a flash depend on the chosen group? | With independent fresh responses, a 17.2673 percentage point range at fixed prior state is necessary and sufficient for the ideal six-site table. Small waveform distance alone gives no protection. |
+| [92U](LocalExchange/tenpaths.md) | Can one calibration pulse compare ten possible routes? | Interfering ten paths bounds two average changes in a local response given private noise, matched linear transfers and a trusted monitor. The ideal minimum average range is 5/128. |
+| [92V](#from-a-wave-to-a-detector-record) | Can the work required to undo a detector response after changing its input bound the change in flash probability? Start with a reversible receiver prepared at a known temperature. Test what fails if only part of the receiver is thermal or accessible. | Planned |
+| [92W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -2369,6 +2373,7 @@ This is the project's “time space” hypothesis. Its strongest form says the g
 | Direction | First claim to try to break | Required comparison |
 |---|---|---|
 | **Optical holography** | A measured boundary interference pattern determines both the field and the energy removed from it. | [27U result](WaveHistory/hologram.md). [38V](OpticalStates/fringe.md) uses two brightnesses and four reference phases to test the outgoing wave. The signed area cancels a common delay. [Hidden storage](OpticalStates/fringe-proof.md) can evade all first moments. Count the reference, retention and reset. |
+| **Comparing alternative inputs** | Can one launch say whether waves at the same station differ across partner choices? | [Ten paths](LocalExchange/tenpaths.md) make the variance an optical energy at a boundary. A hidden calibration bypass can conceal the entire difference. |
 | **Temporal boundary data** | The phase on a surface over a finite interval distinguishes a minimum-time route from a coherent sum over arrivals. | [27W proof and instrument](WaveHistory/comb.md). A cap on the length of a delay line can change the answer even with all exits observed. Use the retarded wave equation with a specified incoming field as the baseline. Define aperture, bandwidth, dispersion and boundary conditions. Seek distinct delayed histories with identical accessible data. Include destructive interference, later arrivals and loss. Compare information lost by a minimum with [the two switches](TemporalPaths/minimum.md) and [the finite-delay result](WaveHistory/range.md). |
 | **Filling a wave history** | A minimum for a prescribed time boundary gives both a comparison law and all physical predictions. | [Clock symmetry](OpticalStates/clock.md) selects the distance. [Stationary optics](OpticalStates/phase.md) permits a uniform prediction bound from one distance. [Arbitrary devices](OpticalStates/boundary.md) can evade strong finite-precision guarantees. The [deadline minimum](OpticalStates/earliest.md) gives a causal comparison. [Restricting the boundary](OpticalStates/memory-proof.md) measures what the receiver forgets. Its [universal detector interpretation](OpticalStates/blank.md) fails. A smoothing direction alone supplies no detector or gravitational bulk. |
 | **Source and meter** | The boundary history with greatest action should give the clearest reading within the gate. | [39T](OpticalStates/matched.md) disproves that ordering. [One geometric minimum](OpticalStates/matched-proof.md#4-one-curve-and-one-budget) prices two field contributions. Its boundary term still imports a quantum noise law. |
@@ -9065,7 +9070,15 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92S.** In the fair vacuum-or-two example, one coefficient fixes the limiting background boundary at .6 event per array.
 
-**Next assignment, 92T.** Can independent optical measurements bound leakage of the chosen station group through phase, delay or pulse shape tightly enough for the six-station test? Identify the smallest additional response assumption if waveform distance alone fails.
+**Decision 1689, 2 January 2027.** [92T](LocalExchange/partnerclue.md) With independent fresh responses, a 17.2673 percentage point range at fixed prior state is necessary and sufficient for the ideal six-site table. Small waveform distance alone gives no protection.
+
+**Simplicity check after 92T.** A strong station can miss while a weak one joins in. The planned two-million-launch test has inadequate precision.
+
+**Decision 1690, 2 January 2027.** [92U](LocalExchange/tenpaths.md) Interfering ten paths bounds two average changes in a local response given private noise, matched linear transfers and a trusted monitor. The ideal minimum average range is 5/128.
+
+**Simplicity check after 92U.** The energy outside the common output is the variance of the ten waves. An unmonitored mode defeats the inference.
+
+**Next assignment, 92V.** Can the work required to undo a detector response after changing its input bound the change in flash probability? Start with a reversible receiver prepared at a known temperature. Test what fails if only part of the receiver is thermal or accessible.
 
 ## Define what light could minimize
 
@@ -12646,6 +12659,10 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92R · Selection as optical loss](LocalExchange/activeshare.md)** A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size.
 
 **[92S · When accidental marks can restore agreement](LocalExchange/totaldark.md)** For finite-support sources a polynomial positivity test decides whether finite Poisson background can restore raw list compatibility. Requiring an independent dark channel on both sides preserves the underlying restriction.
+
+**[92T · How much can a partner change a detector's answer?](LocalExchange/partnerclue.md)** With independent fresh responses, a 17.2673 percentage point range at fixed prior state is necessary and sufficient for the ideal six-site table. Small waveform distance alone gives no protection.
+
+**[92U · A dark port for the difference between routes](LocalExchange/tenpaths.md)** Interfering ten paths bounds two average changes in a local response given private noise, matched linear transfers and a trusted monitor. The ideal minimum average range is 5/128.
 
 ## Decide what survives
 

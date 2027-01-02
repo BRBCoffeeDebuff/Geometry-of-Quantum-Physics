@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[When the routes give away the setting](LocalExchange/six-stations.md#what-if-the-stations-can-tell-who-else-was-chosen) The same ten routes can be compared with one calibration pulse. A dark output limits hidden differences only if the paths and the meter are independently trusted.
+
 [Could the detectors agree in advance?](LocalExchange/six-stations.md) A source can pass every balanced pair comparison and fail for three out of six stations. The margin is small enough that a timing leak could matter.
 
 [Who kept the phase?](LocalExchange/who-kept-the-phase.md) Two observable rates constrain the one-photon probability. A single classical bit at the receiver can account for a missing interference pattern.
