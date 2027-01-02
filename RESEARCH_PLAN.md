@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87F.** Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence.
+**Current assignment — Note 87G.** Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control.
 
 ## Current assessment
 
@@ -501,14 +501,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87E |
+| Criterion | Assessment after 87F |
 |---|---|
-| Proof | [87E](LocalExchange/wiresize.md) At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. |
-| Simplicity | The number of messages does not measure the precision required to generate them. |
-| Measurable distinction | [Design](LocalExchange/wiresize-protocol.md) and [simulations](LocalExchange/wiresize-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87F](LocalExchange/densecommands.md) Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n. |
+| Simplicity | One dense family of settings already forces an open box of independent ranks. |
+| Measurable distinction | [Design](LocalExchange/densecommands-protocol.md) and [simulations](LocalExchange/densecommands-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Encoding may require resolving every adjacent pair. The decoder is an assumed classical controller.
+**Current limit.** Finite tests require a calibrated stretch bound. A scalar folded often enough passes a prescribed grid.
 
 ## Progress
 
@@ -2108,8 +2108,9 @@
 | [87C](LocalExchange/stillwheel.md) | Can a reversible stationary wheel keep the saving? | Weight-preserving permutations need only order m log m positions for two readings. Four bins require exactly 14, between unrestricted feedback at 12 and fixed motion at 16. |
 | [87D](LocalExchange/clickalone.md) | Can feedback from the click alone replace any starting randomness? | A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available. |
 | [87E](LocalExchange/wiresize.md) | How many setting signals does the memory need? | At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders. |
-| [87F](#from-a-wave-to-a-detector-record) | Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence. | Next |
-| [87G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87F](LocalExchange/densecommands.md) | Can a finite control signal hide the dimension of a smooth wave? | Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n. |
+| [87G](#from-a-wave-to-a-detector-record) | Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control. | Next |
+| [87H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8246,7 +8247,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87E.** The number of messages does not measure the precision required to generate them.
 
-**Next assignment, 87F.** Can a finite setting message overcome the dimension limit of a smooth wave for continuous gains? Seek a finite-resolution consequence.
+**Decision 1545, 2 January 2027.** [87F](LocalExchange/densecommands.md) Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n. Finite tests require a calibrated stretch bound. A scalar folded often enough passes a prescribed grid.
+
+**Simplicity check after 87F.** One dense family of settings already forces an open box of independent ranks.
+
+**Next assignment, 87G.** Exploit the small first cap of a two-mode wave to seek a larger two-launch discrepancy, allowing continuous setting control.
 
 ## Define what light could minimize
 
@@ -11539,6 +11544,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87D · The click alone cannot save a seed](LocalExchange/clickalone.md)** A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available.
 
 **[87E · One wire, two different costs](LocalExchange/wiresize.md)** At eight bins a high-or-low bit about the first setting cuts the minimum from 64 to 58. An alternating bit reaches 40, optimal over all fixed binary setting encoders.
+
+**[87F · When a countable set of commands is too small](LocalExchange/densecommands.md)** Countably many seed-independent setting transcripts cannot supply n independent readings at all gains from a smooth classical seed of dimension below n.
 
 ## Decide what survives
 
