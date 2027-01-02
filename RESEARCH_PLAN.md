@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88N.** Seek a bound in total interaction time for arbitrary unequal waits and controls. Check when an uninterrupted drift is optimal.
+**Current assignment — Note 88O.** Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations.
 
 ## Current assessment
 
@@ -528,14 +528,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88M |
+| Criterion | Assessment after 88N |
 |---|---|
-| Proof | [88M](LocalExchange/twinphase.md) Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration. |
-| Simplicity | An integral of a line only needs its midpoint. The tangent at that point works only if the whole line obeys both probability bounds. |
-| Measurable distinction | [Design](LocalExchange/twinphase-protocol.md) and [simulations](LocalExchange/twinphase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88N](LocalExchange/driftlimit.md) A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
+| Simplicity | The sign of a single sampling weight decides the transition. At short times extra controls add no predictive power. |
+| Measurable distinction | [Design](LocalExchange/driftlimit-protocol.md) and [simulations](LocalExchange/driftlimit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The probe still requires a programmed phase difference, supplied photon and binary readout. The optimal pair spends 69% longer in the interaction than the best single visit.
+**Current limit.** The interaction still presupposes exact coupling to the gain and share. This result covers an exposure cap, with every record counted.
 
 ## Progress
 
@@ -2169,8 +2169,9 @@
 | [88K](LocalExchange/twodrifts.md) | Can a single differential phase replace the whole binary sweep? | A free differential phase orders two branches but the best single interaction misses the desired average somewhere by at least 13.77 percentage points. Every exact bounded difference-only rule must implement a step almost everywhere. |
 | [88L](LocalExchange/halffringe.md) | What is the exact best average-rate calibration after n half-turn visits? | For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points. |
 | [88M](LocalExchange/twinphase.md) | Do two visits help if their common duration can change? | Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration. |
-| [88N](#from-a-wave-to-a-detector-record) | Seek a bound in total interaction time for arbitrary unequal waits and controls. Check when an uninterrupted drift is optimal. | Next |
-| [88O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88N](LocalExchange/driftlimit.md) | How long is one uninterrupted drift optimal against arbitrary subdivisions? | A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. |
+| [88O](#from-a-wave-to-a-detector-record) | Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations. | Next |
+| [88P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8443,7 +8444,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88M.** An integral of a line only needs its midpoint. The tangent at that point works only if the whole line obeys both probability bounds.
 
-**Next assignment, 88N.** Seek a bound in total interaction time for arbitrary unequal waits and controls. Check when an uninterrupted drift is optimal.
+**Decision 1579, 2 January 2027.** [88N](LocalExchange/driftlimit.md) A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait. The interaction still presupposes exact coupling to the gain and share. This result covers an exposure cap, with every record counted.
+
+**Simplicity check after 88N.** The sign of a single sampling weight decides the transition. At short times extra controls add no predictive power.
+
+**Next assignment, 88O.** Test whether copies of a source with unknown gain can program the required phase, and account for disturbance and the number of fresh preparations.
 
 ## Define what light could minimize
 
@@ -11804,6 +11809,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88L · Why an extra phase visit can buy nothing](LocalExchange/halffringe.md)** For a half-turn difference encoder, Gauss–Legendre nodes give the exact best worst-case bias. Seven and eight visits both leave 6.15 percentage points.
 
 **[88M · The best two equal waits](LocalExchange/twinphase.md)** Optimizing the common phase advance lowers the best worst bias from 13.769 to 12.983 percentage points. The half-turn plateau depends on duration.
+
+**[88N · When a single wait is optimal](LocalExchange/driftlimit.md)** A single drift is optimal through total exposure 2.271445966, even with unequal subdivisions and feedback. At any larger cap a finite sequence can beat the best single wait.
 
 ## Decide what survives
 
