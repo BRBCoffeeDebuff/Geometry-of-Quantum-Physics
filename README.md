@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [One nearby pair constrains a long record](LocalExchange/nearstart.md) At proximity probability 1/256, twelve independent fair labels require at least 7.8125% one-step failures among nearby starts. One fixed rotation gives 2.654%. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
+
 [One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.
 
 [What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.

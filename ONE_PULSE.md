@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What keeps the wheel turning?](LocalExchange/what-keeps-the-wheel-turning.md) [A reversible switch](LocalExchange/cutthecap.md) can pass any prescribed finite menu and length. [One stationary switch](LocalExchange/yearafteryear.md) cannot keep producing independent clicks by deterministic turns alone.
+
 [One small patch and two late choices](LocalExchange/one-small-patch.md) [Two opposite cap tests](LocalExchange/firstcap.md) need only binary readings. [Three moving patches](LocalExchange/threepatches.md) can be tested with a final power ratio.
 
 [What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
