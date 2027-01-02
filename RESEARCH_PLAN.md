@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85I.** Construct an explicit local number-conserving receiver and test whether linear reference supply suffices.
+**Current assignment — Note 85J.** Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light.
 
 ## Current assessment
 
@@ -468,14 +468,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85H |
+| Criterion | Assessment after 85I |
 |---|---|
-| Proof | [85H](LocalExchange/occupiedrefs.md) At fixed positive thermal noise a uniform wave loses its coherent advantage under local photon-number symmetry if the mean number of occupied reference sites grows sublinearly. One shared photon approaches the vanishing upper bound. |
-| Simplicity | An exchange of one photon requires compensating reference occupancy at its endpoints. |
-| Measurable distinction | [Design](LocalExchange/occupiedrefs-protocol.md) and [simulations](LocalExchange/occupiedrefs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85I](LocalExchange/threemessages.md) For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order. |
+| Simplicity | The statistic compares the squared sum of signs to the number of signs. Replacing zero by a coin toss fails in dilute noise. |
+| Measurable distinction | [Design](LocalExchange/threemessages-protocol.md) and [simulations](LocalExchange/threemessages-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Vacuum is different. A single reference photon then retains a finite advantage. The bound concerns resources present, not energy dissipated.
+**Current limit.** The protocol presupposes the incident photon and calibrated counters, and uses later communication.
 
 ## Progress
 
@@ -2026,8 +2026,9 @@
 | [85F](LocalExchange/warmfront.md) | Does a spatially coherent photon escape the unknown address limit? | At fixed positive uniform thermal background the best alarm contrast is bounded above and below by constants times the square root of one-photon purity. For 64 paths recombination gives 38.4 percentage points versus 5.32 for separate counts. |
 | [85G](LocalExchange/localsum.md) | Must the wave paths physically meet again to keep the signal visible? | Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. |
 | [85H](LocalExchange/occupiedrefs.md) | How much independent reference light must be present to reveal coherence across a warm array? | At fixed positive thermal noise a uniform wave loses its coherent advantage under local photon-number symmetry if the mean number of occupied reference sites grows sublinearly. One shared photon approaches the vanishing upper bound. |
-| [85I](#from-a-wave-to-a-detector-record) | Construct an explicit local number-conserving receiver and test whether linear reference supply suffices. | Next |
-| [85J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85I](LocalExchange/threemessages.md) | Can ordinary finite reference beams attain the required scaling by local counting alone? | For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order. |
+| [85J](#from-a-wave-to-a-detector-record) | Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light. | Next |
+| [85K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7968,7 +7969,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85H.** An exchange of one photon requires compensating reference occupancy at its endpoints.
 
-**Next assignment, 85I.** Construct an explicit local number-conserving receiver and test whether linear reference supply suffices.
+**Decision 1496, 2 January 2027.** [85I](LocalExchange/threemessages.md) For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order. The protocol presupposes the incident photon and calibrated counters, and uses later communication.
+
+**Simplicity check after 85I.** The statistic compares the squared sum of signs to the number of signs. Replacing zero by a coin toss fails in dilute noise.
+
+**Next assignment, 85J.** Test the role of physical travel time by allowing finite-range passive signal mixing before local readout and accounting for independent reference light.
 
 ## Define what light could minimize
 
@@ -11163,6 +11168,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85G · A photon read by adding local measurements](LocalExchange/localsum.md)** Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count.
 
 **[85H · How many sites need reference light?](LocalExchange/occupiedrefs.md)** At fixed positive thermal noise a uniform wave loses its coherent advantage under local photon-number symmetry if the mean number of occupied reference sites grows sublinearly. One shared photon approaches the vanishing upper bound.
+
+**[85I · Three local messages suffice](LocalExchange/threemessages.md)** For bounded noise per mode, the reference supply needed for fixed wave versus random-site contrast scales with one plus the total mean background. Local splitters and three reports per site achieve this order.
 
 ## Decide what survives
 
