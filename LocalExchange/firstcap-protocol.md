@@ -35,3 +35,14 @@ site:arxiv.org two-mode ket deterministic "nonlinear" distinguishability exponen
 site:arxiv.org pure state transformations classical probability "trace distance" contraction test proper unitary rotation angular distance qubit 2025 2026 pure evolution
 site:arxiv.org random state expectation values joint distribution two observables qubit ellipse support 2025 2026 uncertainty joint numerical shadow pdf
 ~~~
+
+## Supplemental screen before the checks
+
+2 January 2027 UTC. Specialize the varying-rotation control to an exact finite mixture at the primary settings. [86Y](allthepairs.md) already concerns randomized rotations with uniform cosine for a continuum. [Zhang et al., Proposition 5](https://arxiv.org/pdf/2205.03193#page=12) suffices to compute each rotation component. Finite averaging of density matrices alone does not fix nonlinear tail indicators. Include three axial choices with probabilities 1/8, 3/4 and 1/8 and test the entire binary tables.
+
+~~~text
+site:arxiv.org "intersection of two spherical caps" independent random rotations hidden variable "finite" measurement simulation classical memory mixture spherical cap
+site:arxiv.org "rotations" "temporal correlations" convex mixtures hidden variables sampling finite sequential measurements classical shared random outcome
+site:arxiv.org "spherical" "cap" "random rotations" pairwise independent probabilities exact finite quadrature indicators design rotations reconstruction conditional kernel
+site:arxiv.org "random rotations" depolarizing one qubit random unitary channel twirling finite design axes independently depolarizing conditional qubits
+~~~
