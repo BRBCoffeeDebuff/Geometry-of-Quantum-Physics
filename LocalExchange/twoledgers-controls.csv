@@ -1,0 +1,6 @@
+case,p,energy_rms,generator_rms,energy_signed,generator_signed
+partial,0.01,0.015,0,0.0015,0
+clock_only,1,0.3,0,0.3,0
+energy_only,1,0,1,0,1
+reverse_battery,1,0,0,0,0
+zero_mean,1,0.3,0,0,0

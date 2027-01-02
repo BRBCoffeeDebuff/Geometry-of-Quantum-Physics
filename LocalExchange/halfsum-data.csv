@@ -1,0 +1,9 @@
+case,left,right,total,dimmed,success
+matched 0.60,0.6,0.6,0.84,0.51,0.4625
+matched 0.80,0.8,0.8,0.96,0.64,0.5
+matched 0.90,0.9,0.9,0.99,0.6975,0.528125
+matched 1.00,1,1,1,0.75,0.5625
+proposed with dark,0.9208,0.9208,0.996436,0.732304,0.528215
+"fixed threshold copy, ideal",1,1,1,1,0.5
+"gain error, classical threshold",1,1,1,0,0.75
+response turns down,1,1,0,1,0.75

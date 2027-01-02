@@ -1,0 +1,16 @@
+model,p,mean,band,moment
+projective,0,0,0,0
+projective,0.5,0.5,0,0
+projective,1,1,0,0
+informed,0,0,0,0
+informed,0.5,0.5,1,0.25
+informed,1,1,0,0
+two copies,0,0,0,0
+two copies,0.5,0.5,0.5,0.125
+two copies,1,1,0,0
+unbounded,0,0,0.5,-0.25
+unbounded,0.5,0.5,0.5,-0.25
+unbounded,1,1,0.5,-0.25
+asymmetric,0,0.1,0,0.09
+asymmetric,0.5,0.55,0,0.045
+asymmetric,1,1,0,0

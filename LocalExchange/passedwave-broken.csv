@@ -1,0 +1,4 @@
+test,error,first_pair_spread,swap,single_marginal_purity,apparent_violation
+separate copies,0,0.42,0.58,0.58,-1.110223024625e-16
+paired labels,0,0.42,1,0.58,0.42
+electrical bypass,0,0.42,1,1,0.42

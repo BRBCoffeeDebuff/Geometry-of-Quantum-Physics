@@ -1,0 +1,6 @@
+law,n,campaigns,rejected,exact,old_rejected
+upper,600,20000,0,6.319544255845e-11,0
+lower,600,20000,0,1.839703583445e-15,0
+adverse null,600,20000,0,7.069582430723e-09,0
+imitation,600,20000,20000,1,0
+adverse imitation,600,20000,20000,1,0

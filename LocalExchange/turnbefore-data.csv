@@ -1,0 +1,11 @@
+case,left,right,both,half,success
+unchanged peak,1,1,1,0,0.75
+unchanged narrow lobes,1,1,0,0,1
+swap only peak,1,1,1,0,0.75
+swap only narrow lobes,1,1,0,0,1
+Haar peak,0.300464630127,0.300464630127,1,0.2999839782715,0.3252363204956
+Haar narrow lobes,0.03047943115234,0.03047943115234,0.02999877929688,0.02999877929688,0.5002403259277
+Haar peak analytic,0.3,0.3,1,0.3,0.325
+Haar lobes analytic,0.03,0.03,0.03,0.03,0.5
+"24 rotations, narrow lobes",1,1,0,0,1
+"temporal peak, polarization only",1,1,1,0,0.75

@@ -1,0 +1,5 @@
+case,minimum,mean_range,off_rate
+normal,0.2,0,0.12
+bias,0.125,0.8333333333333,0.11
+asymmetric,0.2,0.25,0.12
+unused,0.1,1,0.06

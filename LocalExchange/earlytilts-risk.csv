@@ -1,0 +1,2 @@
+n,early_gate,max_losses,early_floor,qubit_lower,qubit_false,rank_false,rank_low_flag,ideal_low_flag
+1500,825,18,0.6476515690058,0.04377644882366,0.0005416711727916,1.667222923532e-05,2.821461832228e-15,7.387395163727e-33

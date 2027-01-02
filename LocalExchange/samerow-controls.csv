@@ -1,0 +1,5 @@
+case,denominator,success
+same receiver,7,6
+swap in 8,7,7
+discard blank,6,6
+exclusive basis sampler,7,7

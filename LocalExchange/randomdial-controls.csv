@@ -1,0 +1,6 @@
+control,warning
+independent,0.001013898223515
+same_reading_twice,0
+store_erased_before_difference,0
+whole_gain_error,0.0007684100789604
+fixed_setting_1,9.331838647674e-34

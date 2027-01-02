@@ -1,0 +1,7 @@
+case,direct_supply,original,reversed,uniform_pass,balanced_game
+"two shapes, exact meters",0.5,8,0,0.5,0.6
+"six labels, allowed underread",0.5000008,6,6,0.75,0.8
+"six label field, exact readings",0.5000008,0,0,0,0.2
+one setting absorbed,0.5,4,4,0.5,0.6
+both absorbed,0.5,8,8,1,1
+ideal equal wave,0.125,8,8,1,0.8

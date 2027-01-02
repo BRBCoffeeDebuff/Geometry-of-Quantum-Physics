@@ -1,0 +1,2 @@
+n,bias,lam,alpha,worst_moment,miss_bound
+512,0.005,0.7,0.01,0.9848683660796,0.00407035545055

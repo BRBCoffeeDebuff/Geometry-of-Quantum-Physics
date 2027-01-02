@@ -1,0 +1,12 @@
+control,estimate,reference
+"independent targets, joint early",0.2493,0.25
+"independent increments, joint early",0.3738833333333,0.375
+first 4 ps interval,0.004158333333333,0.004
+common_only cost,0,0
+independent cost,0.1423476190476,0.1428571428571
+grid cost,0,0
+disclosed cost,0,0
+spectral_tag cost,0,0
+envelope fidelity 0.004,0.9984012793176,0.9984012793176
+envelope fidelity 0.05,0.7788007830714,0.7788007830714
+envelope fidelity 0.25,0.001930454136228,0.001930454136228

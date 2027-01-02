@@ -1,0 +1,11 @@
+case,i,energy,low,middle,high,memory_error
+swap,0,0,0.5,0.5,0,0
+swap,1,0,0.5,0.5,0,0
+swap,2,1,0.5,0.5,0,0
+swap,3,1,0.5,0.5,0,0
+swap,4,2,0.5,0.5,0,0
+hidden,0,0,0.5,0.5,0,0
+hidden,1,0,0.5,0.5,0,0
+hidden,2,1,0.5,0.5,0,1
+hidden,3,1,0.5,0.5,0,0
+hidden,4,2,0.5,0.5,0,0

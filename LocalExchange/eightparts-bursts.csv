@@ -1,0 +1,2 @@
+profiles,bins,min_mean_per_bin,max_mean_per_bin,bright_max,residual_min,pass_count
+6400,80,0.025,0.025,0.5,1.5,0

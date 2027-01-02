@@ -1,0 +1,4 @@
+model,blocks,failures,marks,extra_per_gate
+photon,1000,825,31894,
+raw,1000,842,32037,0.0176953125
+paid,1000,0,30285,

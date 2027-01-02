@@ -1,0 +1,6 @@
+case,n,p,observed,cut,reject,reject_probability
+common,2000,0.001,5,22,1,1
+binary_floor,2000,0.018,45,22,0,0.008011247066367
+binary_collected,2000,0.1,214,22,0,1.144915404819e-61
+binary_restricted,2000,0.001,0,22,1,1
+phase_drift,2000,0.01678780119942,36,22,0,0.0217189138155

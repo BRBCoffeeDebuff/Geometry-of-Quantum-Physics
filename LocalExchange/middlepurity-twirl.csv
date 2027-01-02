@@ -1,0 +1,11 @@
+q,preparation,minimum_pt,joint_purity,visible
+0,coherent,-1.034526047708e-16,1,1
+0,averaged,0,0.5,1
+0.25,coherent,-0.25,1,0.875
+0.25,averaged,0.03349364905389,0.4375,0.875
+0.5,coherent,-0.3535533905933,1,0.75
+0.5,averaged,0.07322330470336,0.375,0.75
+0.75,coherent,-0.4330127018922,1,0.625
+0.75,averaged,0.125,0.3125,0.625
+1,coherent,-0.5,1,0.5
+1,averaged,0.25,0.25,0.5

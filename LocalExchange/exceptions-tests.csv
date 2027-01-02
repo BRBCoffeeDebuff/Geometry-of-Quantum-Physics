@@ -1,0 +1,7 @@
+test,n,passed_order
+vertices,64,25
+mixed ordered,200,200
+mixed arbitrary,500,0
+single bad side,1,0
+"nonnegative blocks, Bob open always",1,0
+relabel A,1,0

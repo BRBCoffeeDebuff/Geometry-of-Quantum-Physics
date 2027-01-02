@@ -1,0 +1,10 @@
+case,n,moment,click,fixed,required,valid
+vacuum,0,0,0,0,0,1
+early,1,0,0.4,0.8,0.4,1
+middle,1,1,0.2,0,0.2,1
+late,1,2.1,0,0,0,1
+two,2,1.55,0.394,0.8,0.09,1
+together,2,1,0.36,0,0.2,1
+many,4,3.21,0.4796,0.96,0,1
+informed,1,0.51,0,0,0.298,0
+missed,1,0.1,0,0,0.38,0

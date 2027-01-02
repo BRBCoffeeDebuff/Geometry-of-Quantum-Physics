@@ -1,0 +1,8 @@
+case,total,weight2,signal,switched,common
+fixed,2,1,0.5,0.09175170953614,0.1464466094067
+measured_orders,2,1,0.5,0.5,0.5
+same_marginals,2,0.4609375,0.5,0.5,0.5
+product,2,0.4609375,0.5,0.25,0.2834936490539
+twirl,2,0.4609375,0.5,0.25,0.2834936490539
+signal_cap_removed,2,1,1,0.02859547920897,0.09175170953614
+phase_label,0,0,0,0,0

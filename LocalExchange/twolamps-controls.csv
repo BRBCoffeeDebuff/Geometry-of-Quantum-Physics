@@ -1,0 +1,6 @@
+case,marginal,run
+independent emissions,0.9166666666667,0.0001718728652413
+one vacuum per block,0.9166666666667,0
+independent at .95,0.95,0.000263847699054
+one vacuum in 60% of blocks,0.95,0.0001953125
+reject the last matching hit,0.9999593098958,0

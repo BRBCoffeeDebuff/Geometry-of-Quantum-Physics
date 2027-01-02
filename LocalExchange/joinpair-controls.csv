@@ -1,0 +1,8 @@
+case,size,value,count
+mixed,2,0.05854854791275,250
+mixed,3,0.07273434490542,250
+mixed,5,0.1475450808819,250
+mixed,8,0.1864032959093,250
+hidden_output_records,5,1,25
+correlated_pulses,2,0,2
+same_marginals_independent,2,0.5,4

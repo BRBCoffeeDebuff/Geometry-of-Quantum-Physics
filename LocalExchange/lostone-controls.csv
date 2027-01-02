@@ -1,0 +1,5 @@
+case,value,metric
+uniform matchings,0.07142857142857,largest ray error
+discard blanks,1,conditional success
+miss one occurrence of 25,0.07142857142857,inconsistent ray marginal
+registered deck,0.8571428571429,unconditional success

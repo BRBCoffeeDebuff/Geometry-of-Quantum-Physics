@@ -1,0 +1,67 @@
+# 78Z · When a calibrated clock gives the setting away
+
+[Index](README.md) · [Prior work and test design](finitemeter-protocol.md) · [Program](finitemeter.py) · [Data](finitemeter-data.csv) · [Fit](finitemeter-fit.csv) · [Peaks](finitemeter-peaks.csv) · [Gap](finitemeter-gap.csv) · [Controls](finitemeter-controls.csv) · [Trials](finitemeter-trials.csv) · [Replay](README.md#replay)
+
+**Even perfect agreement on a finite list of clock averages can leave the route fully visible.** Take the clock from [78Y](delaymenu.md). In each of eight time bins measure how often the clock lands there, its mean time within that bin and its mean squared time there. A second clock with 32 smooth, narrow peaks can match all 24 answers. On the second clock a fast reader can tell which of the two paths it is seeing on every launch.
+
+![The two clocks have matching masses in all eight bins. A closer look shows how a shift moves a narrow peak to a disjoint set of times.](finitemeter.png)
+
+That information is enough for isolated classical readers, with shared instructions written before the setting choice, to copy the single-photon **spatial flags and blanks** of this comparison. At zero added readout error the simulation gave 5.013 errors per hundred launches, all blanks. The proposed classical floor of 13.77 relied on a stronger assumption about the physical timing distribution. There is no contradiction with [the bound for that distribution](delaymenu.md).
+
+## A concrete clock
+
+The reference timing adjustment is Gaussian of scale 8 ps truncated to $[-40,40]$ ps. A separate uniform choice adds one of 100 delays spaced 10 ps apart. Create an even density by placing four peaks inside each 10 ps bin. Their centers lie on the grid $1.25+2.5k$ ps. Each has radius .025 ps. Its profile in units of this radius is proportional to $\exp[-1/(1-x^2)]$ for $|x|<1$ and zero outside. It is infinitely differentiable including the edges.
+
+Let $v$ be the variance of one peak. A peak with center $a$ contributes the moment vector $(1,a,a^2+v)$ per unit probability. The calculation finds positive weights in each bin to match the reference integrals of $1,t,t^2$. The [fit](finitemeter-fit.csv) uses time from each bin's left endpoint, then reflects to negative times. The smallest conditional weight exceeds .036. A separate integration in original time coordinates gives discrepancies below $1.5\times10^{-12}$ for the 24 quantities. This is numerical evidence for the displayed fit. The existence result below is independent of this computation.
+
+For each of the ten named paths use the [78Y offsets](delaymenu-photon.csv). The difference between appearances is one of $.4,.8,\ldots,4$ ps. The smallest distance of any such difference to a multiple of 2.5 ps is .1 ps. Two shifted peak sets are therefore separated by at least $.1-2(.025)=.05$ ps, even after adding any delay from the menu. A reader with absolute time error **strictly below .025 ps** can tell them apart. This is a sufficient resolution for this particular construction. It would require exceptional timing precision.
+
+## The calibration obstruction
+
+Here is the precise general statement. In each of two groups take a displacement supported on a bounded interval with a density positive almost everywhere inside it. The displacements are independent. Allow any fixed finite list of exact expectations of bounded measurable real functions of these two displacements on **one launch**. This includes finite histograms, moments, bounded optical probe readings averaged over independent noises, or a finite list of joint bin probabilities. A known finite delay menu with step $h$ may be averaged into the functions. Suppose the finite set of repeated-path differences $\Delta$ contains no multiple of $h$.
+
+There exist independent replacements with nonnegative, infinitely differentiable densities compactly supported inside the respective intervals such that
+
+1. all the listed expectations are exactly unchanged,
+2. for every listed path in a group, the two sets of possible times after adding the menu and the two offsets have a strictly positive gap.
+
+The replacement densities may have holes. For symmetric intervals and even target densities we can also require even replacements. The two replacement laws can differ. For separate single-group calibrations of identical targets we can use **the same** replacement for both groups by taking the combined list. The example above does that.
+
+### Proof
+
+First consider a single displacement. Let $F$ be the vector of calibration functions and $b$ its target mean. The following argument specializes [positive quadrature and smooth moment representation](finitemeter-protocol.md). We need the extra condition on distances between the supports.
+
+* Restrict to interior Lebesgue points of all components of $F$ where their values belong to the essential range. This is a full-measure set. Write $K$ for the closed convex hull of that range. It is compact. In its affine span, $b$ is in its relative interior. Otherwise a supporting linear functional would have a nonnegative difference from its value at $b$ everywhere on $K$, strictly positive on some relatively open part of the essential range. The positive target density would give strictly positive mean difference, which contradicts the definition of $b$.
+* In positive affine dimension choose a small cross-polytope around $b$ inside $K$, for example $b$ plus or minus a small multiple of each orthonormal coordinate vector in the affine span. Approximate its vertices arbitrarily closely by finite convex combinations of essential values. The convex hull of the combined finite list still contains a relative ball about $b$ if the errors are smaller than half the original inradius. Indeed its maximum projection in each unit direction about $b$ has decreased by at most that error. This property survives sufficiently small perturbations of the list inside the affine span. In dimension zero one point suffices.
+* For each listed value choose a Lebesgue point where $F$ is sufficiently close to it. Each choice has positive measure available. Avoid all differences of previously chosen centers by any forbidden displacement $\pm\Delta+kh$ with integer $k$. Only finitely many are relevant in a bounded interval. Also keep centers distinct. The exclusions remove only finitely many individual points at each stage. A center cannot conflict with itself because $\Delta$ is never a multiple of $h$.
+* Replace each center by a unit-mass smooth peak of sufficiently small common radius. All peaks stay inside the interval and all forbidden translates have positive separation. At a Lebesgue point the peak average of $F$ approaches its point value as the radius shrinks. For example the deviation is bounded by a constant times the mean absolute deviation on the shrinking interval. The averages remain in the affine span. By the ball property their convex hull contains $b$ **exactly**. The convex weights now give a smooth probability density matching every requested expectation.
+
+For evenness, work on the positive half with $(F(t)+F(-t))/2$ and place a reflected pair for each center. Exclude both signs of each earlier center, and exclude $2t$ equal to a forbidden displacement. Again the excluded sets are finite. For two independent displacements, first average the list over the second target law and apply the single-variable construction to the first. Next average over this new first law and apply the construction to the second. Boundedness and product integration ensure that the final independent pair preserves every original expectation. This proves the statement.
+
+Even strict positivity on the interval, by itself, offers little quantitative protection. Mix a small fraction of the original law into each alternative. For one variable the calibrated means remain exact. For two variables do this during each successive replacement while holding the other fixed. The chance that either variable used the added component is at most the sum of their mixture fractions. On all remaining launches the gap argument is unchanged. This variant inherits the original density's interior regularity.
+
+### What the theorem excludes
+
+* A displacement of one menu step allows the same input at neighboring choices, for any jitter law. The held-out 10 ps shift has TV at most .01 by coupling 99 common choices. The narrow-peak example gives .01. Exact path equality is an even stronger obstruction.
+* The theorem is about a finite number of **linear expectations of a single-launch law**. Two independent draws from one *required common* law can provide nonlinear information. For example let $H$ be the target cumulative distribution, $G$ the unknown one on $[a,b]$. The single expectation of
+$$
+ \int_a^b (\mathbf1_{X\le t}-H(t))(\mathbf1_{Y\le t}-H(t))\,dt
+$$
+for independent copies $X,Y$ of that same law equals $\int_a^b (G-H)^2\,dt$. Exact zero fixes the entire distribution by right continuity. With two possibly different laws one obtains a cross term, which need not be positive. With finite precision even the squared integral need not control TV. One can refine an equal-mass histogram indefinitely while keeping each finite construction disjoint under the prescribed translates.
+* This does not address calibration of the receiver's own response under known physical perturbations, or a proven bound on how rapidly the delay density or receiver can change. A particular proposed clock can be rejected by a new check. For example the reference places about 9.948% of its adjustment times within 1 ps of zero. Our replacement puts none there. Adding this bin rules out the displayed example, while the theorem permits a different replacement fitted to the enlarged list.
+
+## How the imitation works
+
+Keep [the same seven optical mixers](threecounts.md) and the same physical destination for both uses of each named path. The classical family permits a precommitted field. A generic real input gives distinct nonzero output powers for distinct rows, since equality for two distinct real rays requires membership in one of two proper hyperplanes. The program checks the normalized input proportional to $(1,\sqrt2,\sqrt5,\sqrt7)$. Use a known finite pulse fully contained in the gate for all allowed delays, for instance a compact pulse with half-duration 20 ps. The ideal reader identifies its row by power and the time by translation of a known feature. The pulse duration is not a resolution bound on a noiseless analog reader. This model assumes unrestricted precision and no early deadline before the pulse can be read.
+
+1. Share a uniform random number on $[0,1]$ before choosing a setting. Store a separate partition of that interval for each setting, with lengths equal to the four photon flag probabilities and the blank probability. This is a fitted imitation. It does not derive those probabilities.
+2. A guard always stays silent. Each supported row identifies its own setting by which of its two allowed time sets it sees. The receiver answers precisely when the common number is in its own part of the inferred setting's partition.
+3. Every supported receiver obtains the same actual setting independently. Exactly one answers or all stay silent, with the requested probabilities including loss. The table is fixed in advance and there is no message between receivers during the trial.
+
+This copies the entire **one-launch spatial flag law** of the idealized gated photon target. It need not reproduce a continuous timestamp record, the incoming power of a separately certified preparation, a physical energy payment, or the internal state of a real photodiode. Independence from the chosen setting before launch survives. The setting is learned from the local waveform itself. This is a failure of a proposed calibration inference, not a violation of a contextuality theorem.
+
+## Independent checks and decision
+
+Run **python3 LocalExchange/delaymenu.py** and **python3 LocalExchange/finitemeter.py** in the [recorded environment](README.md#replay), seed 78026 for the second. The four-peak choice worked, so the seven-peak contingency was unused. The fit uses adaptive integration and linear programming. The check uses 144-point Gaussian quadrature, then independent rejection sampling of the peaks and direct row propagation. The [gap table](finitemeter-gap.csv) checks all ten shifts. The [simulation](finitemeter-trials.csv) keeps 100,000 launches per setting with common draws across the three error controls. With zero and with .020 ps bounded timing error no row was misidentified. The largest absolute frequency discrepancy was .00365 or less. With uniform error up to .2 ps there were 102,153 misidentified row occurrences, and 2.63% of launches gave multiple marks.
+
+**Retire the finite-calibration version of the timing test against unrestricted readers.** If only these calibration averages and spatial counts are observed, even an infinite sample does not justify [78Y's conditional decision](delaymenu.md#photon-calculation-and-checks). In particular a reader can ignore the shared number and always arrange one flag, or use it to copy the photon table. The conditional theorem for a known arrival law stands. Neither result supplies the underlying physics of a universal action scale or individual records. The next step is to ask what limits the distinguishability of two translated pulses, and whether the proposed phase geometry itself forces such a limit.

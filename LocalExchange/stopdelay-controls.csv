@@ -1,0 +1,6 @@
+control,exact_score,mean_512,valid
+no reports,0,0,1
+one timer,0.6666666666667,0.697265625,1
+two close,0.6666666666667,0.685546875,1
+three simultaneous,0,0,1
+pair known before launch,0.8673941207828,,0

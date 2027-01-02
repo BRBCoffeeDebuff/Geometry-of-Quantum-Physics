@@ -1,0 +1,49 @@
+# 77U · Can the meter hide the fuel for a close pair in a fluctuating wave?
+
+1 January 2027 UTC · [Source fcdb5d72](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/fcdb5d72cbbd287ec32bcea5f9a5fcb77d9d26b5) · [Plan](../RESEARCH_PLAN.md)
+
+## Target
+
+Replace [77T's known input on a good launch](spillpair.md). Start with an arbitrary square-integrable incoming wave, possibly correlated with all internal decisions, and no bound on individual or mean brightness. Restrict neither the aggregate rate nor dumping. Only the two unit payments, their time windows, a capacity of 1.25 and no extra supply matter. Choose after preparation and independently between a timing arm and a calibrated measurement of how much action emerges after recombining eight successive parts. Can a bit from each of these incompatible tests suffice in the statistics? Look for a wave matching both the total on every launch and the reference mean intensity with arbitrary correlations to the two timestamps.
+
+## Precedents and differences
+
+* [Khrennikov, J. Modern Optics, Eqs. 23–25 and §3](https://arxiv.org/pdf/1105.4269#page=9), [published version](https://doi.org/10.1080/09500340.2012.656718), integrates energy up to a calibrated threshold. The storage bound and independently routed pulse check here require more than thresholding. [27H Eqs. 1–3](../WaveHistory/gaps-proof.md) already allow fully correlated field fluctuations, deriving an average score from a spectral bound. Here try a binary comparison with a finite delay network, no bound on mean spectrum, and extended payments. [61C](leakage.md) emphasizes the risk of arbitrarily sensitive detectors.
+* [Bosyk et al., Lemma 1, Eq. A1](https://arxiv.org/pdf/1406.3537#page=6), [PRA 90](https://doi.org/10.1103/PhysRevA.90.052114), give the projection geometry through a Landau–Pollak uncertainty relation. See [earlier concentration screen](../WaveHistory/gaps-protocol.md). The norm and angle facts here are elementary in the equal-slot case. We ask for an inequality on an adaptively located interval of incident action and a random branch decision.
+* [50W's prior work](../OpticalStates/fourlamps-protocol.md), [Rosati et al., Eqs. 1–2](https://arxiv.org/pdf/1610.05676#page=2), [PRA 94](https://doi.org/10.1103/PhysRevA.94.062325), and [eight input slots in Fig. 1c](https://arxiv.org/pdf/2310.05889#page=3), [Nature Communications 2025](https://doi.org/10.1038/s41467-025-59107-4) establish temporal Hadamard receivers for communication. They do not imply an accurate two-channel calorimetric audit on every allowed field. [Quantum pulse gate tomography Eq. 8](https://arxiv.org/pdf/1702.03336#page=4), [PRA](https://doi.org/10.1103/PhysRevA.96.063817) and [Serino et al., abstract](https://arxiv.org/pdf/2410.03606#page=1), [Optics Express](https://doi.org/10.1364/OE.544206) address finite sets of modes. [Swordy et al., abstract](https://arxiv.org/pdf/2611.17350#page=1), preprint, reports energy resolution on optical photons. Neither small FWHM nor finite-dimensional fidelity certifies the response for arbitrary classical pulses or bounds tail events.
+* Searched development of threshold detection, projection inequalities, communication receivers and time-mode measurements. Open versions, abstracts and indexing only. The specific choice test remains an application to check. No priority claim.
+
+## Decision before calculation
+
+Flip a fresh fair coin. A timing success requires exactly two measured marks in an 8 microsecond record, both in [.12,7.88] with gap at most .76 microseconds. Physical payments occur within .12 of each record. A check success requires a valid calorimetric readout of **both** the equal sum output and all other outputs combined from an eight-slot Hadamard sorter. Use thresholds of 2.15 and .06 action units respectively. A check pass should imply true bright and residual actions at most 2.30 and .11 on good launches. Include clipping, calibration, missed modes, phase errors and timing failures in the relevant budgets. Test whether the two successes are mutually exclusive for one classical input on good launches, even for pair intervals crossing a slot edge.
+
+Reference pulse in a single flat mode over eight microseconds with exactly two photons. Use independent .79 efficiency on resolved marks, .04 recovery, arbitrary jitter at most .01 each. Allow .015 conditional harmful events per routed branch on each side of the comparison, including preparation and instrument failures, and .001 joint calibration risk. Require these directions explicitly. Use 20,000 launches with .001 upper-tail risk, .95 power target. Keep all launches. Other variants diagnostic only. Compare to a powered receiver and a source fluctuating inside the gate. No judgment about actual feasibility without calibration.
+
+Independently implement the optical transform, search short intervals on discretized fields, test the extremal geometry at and beyond one slot and a hidden burst counterexample. Compare ordered-time integration with independent uniform arrival pairs and resolution loss. Refine temporal mesh separately, verify formulas to $10^{-9}$ when exact, estimate power independently. Seed 77021.
+
+## Search log
+
+~~~text
+classical pulse threshold photodetection accumulation detector finite energy reservoir coincidence interval coherent mode leakage random sampling temporal mode pulse action bound
+semiclassical photon detection finite storage photoelectric effect coincidence interval pulses Fluctuations PCSFT thresholds energy accumulation energy conservation two photon temporal anticorrelation
+sharp projection onto interval energy and matched mode Landau Pollak inequality two projections uncertainty quantum optics Hilbert space upper bound time concentration
+arxiv temporal mode sorting quantum pulse gate projective measurement calibrated temporal modes selectivity first order coherence light complementary mode extinction
+weighted sum norm two orthogonal projections sharp inequality positive operators principal angles Choi Dudley 2 projections norm inequalities infinite dimension
+single mode matched energy complementary energy variable input first order coherence constraint pulse concentration partial coherence fluctuating source detector photon count bound Cauchy Schwarz
+site:arxiv.org Landau Pollak relation arbitrary projectors two probabilities inequality norm Bosyk generalized uncertainty
+site:arxiv.org Khrennikov model energy threshold detectors classical field signals conservation integration threshold detection continuous time clicks
+site:arxiv.org temporal mode tomography measurement quantum pulse gate Ansari cites temporal modes 2024 pulse shaper sorting
+site:arxiv.org two projectors Landau Pollak bound tight singular values principal angles weighted sum projections 2025
+finite energy storage classical threshold detectors photon temporal pairs early late arrival time energy budget classical hidden wave coherence inequality matched filter quantum optics
+site:arxiv.org coherent mode sorter dark port threshold detector energy photon budget inequality classical pulses counter timing random choice matched total energy challenge pulse area
+site:arxiv.org classical light first-order coherence detection dark port bound photon pulse energy threshold energy quantization intensity anti-correlation time energy sampling choose randomly
+site:arxiv.org 2025 uncertainty relations citations Bosyk Landau Pollak concentration two projections time frequency ambiguity extremizer
+site:arxiv.org photon detection cold calorimeter absolute thermal optical energy detector single photon fluctuation energy resolution superconducting TES 2025
+time bin qudit Fourier transform all temporal modes repeated pulses dark port passive interferometer Hadamard phase code matched projection energy spillover pulse combining temporal Talbot
+classical coherent time bin train recombine one pulse other ports dark temporal coherent pulse stacking Hadamard receiver communication Green Machine time bins
+calorimetric single photon timing wave continuous energy model temporal mode detector bounded storage pulse train orthogonal dark port threshold inequality Mach Zehnder antibunching
+site:arxiv.org time bin quantum communication green machine Hadamard receiver coherent pulse combining interferometric temporal modes Hadamard code 2025
+experimental green machine demonstration four eight time bins hadamard receivers BPSK temporal modes Guha photon efficiency collective communication 2024 2025
+site:arxiv.org passive temporal mode demultiplexing optical eight pulse Hadamard transform Green Machine Guha time bins laboratory device optical communications
+classical threshold energy anticoincidence timing inequality continuous wave detector indivisible pulses which path pulse train temporal coherence visibility detector energy reservoir loopholes
+~~~

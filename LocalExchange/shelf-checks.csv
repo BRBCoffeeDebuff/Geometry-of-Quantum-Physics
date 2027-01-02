@@ -1,0 +1,25 @@
+case,d,N,peak
+correct,0.25,8,0.25
+correct,0.25,32,0.25
+correct,0.25,128,0.25
+correct,1.25,8,0.25
+correct,1.25,32,0.25
+correct,1.25,128,0.25
+omit phase,0.25,8,0.25
+omit phase,0.25,32,0.25
+omit phase,0.25,128,0.25
+omit phase,1.25,8,0.25
+omit phase,1.25,32,0.25
+omit phase,1.25,128,0.25
+energy error,0.25,8,0.2499999979068
+energy error,0.25,32,0.2499999979068
+energy error,0.25,128,0.2499999979068
+energy error,1.25,8,0.2787498917741
+energy error,1.25,32,0.2787498917741
+energy error,1.25,128,0.2787498917741
+drive error,0.25,8,0.2501093725487
+drive error,0.25,32,0.2501093725487
+drive error,0.25,128,0.2501093725487
+drive error,1.25,8,0.2499807244124
+drive error,1.25,32,0.2500263919787
+drive error,1.25,128,0.2501236522321

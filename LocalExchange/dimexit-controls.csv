@@ -1,0 +1,5 @@
+case,unmatched,one_interval,transport,mean_lower,mean_upper,mean_measured
+interior,0.5,0.5,0.5,0.16,0.75,0.5
+separate,1,0.5,1,0.25,0.5,0.35
+saturated,0,0,0,0.3,1,0.58
+exclusive,1,1,1,0.5,1,0

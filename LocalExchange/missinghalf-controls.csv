@@ -1,0 +1,15 @@
+law,clock_rms,observed,component,total,vacuum_formula
+two inputs bunch,0,2,2,4,1.5
+two inputs cancel,0,0,2,0,0.5
+sharp law,0,0,nan,nan,0
+perturbed,0,0.1666666666667,nan,nan,0.1666666666667
+sharp law,0.22360679775,0.05,nan,nan,0
+perturbed,0.22360679775,0.21,nan,nan,0.17
+sharp law,0.5,0.25,nan,nan,0
+perturbed,0.5,0.3833333333333,nan,nan,0.1833333333333
+sharp law,0.7071067811865,0.5,nan,nan,0
+perturbed,0.7071067811865,0.6,nan,nan,0.2
+sharp law,1.224744871392,1.5,nan,nan,0
+perturbed,1.224744871392,1.466666666667,nan,nan,0.2666666666667
+sharp law,1.732050807569,3,nan,nan,0
+perturbed,1.732050807569,2.766666666667,nan,nan,0.3666666666667

@@ -1,0 +1,6 @@
+control,gap,spread,wrong
+omit last,1,1.570796326795,0
+omit first,1.25,1.256637061436,0
+omit middle,2.25,0,0
+equal intervals,1,1.570796326795,0
+same speed on unequal intervals,1.25,1.570796326795,0.1464466094067

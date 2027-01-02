@@ -1,0 +1,2 @@
+ideal,allowed,pairs,entries,trials_per_pair,total_calibration_shots,false_upper,miss_upper,floor,absorption_needed,trusted_one_input_credit,unmixed_hidden_mode_excess
+0.2060696471227,0.2087431650257,465,14415,131870240,61319661600,6.965080158534e-12,0.00132872695273,0.01954,0.4857541169295,0.03225806451613,0.29

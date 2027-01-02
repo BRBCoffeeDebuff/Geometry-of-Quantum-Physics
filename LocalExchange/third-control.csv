@@ -1,0 +1,9 @@
+p,mode,pair,triple
+0.25,independent,0.1875,0.140625
+0.25,shared,0,0
+0.25,independent jitter,0.1875,0.140625
+0.25,common jitter,0,0
+0.75,independent,0.1875,0.046875
+0.75,shared,0,0
+0.75,independent jitter,0.1875,0.046875
+0.75,common jitter,0,0

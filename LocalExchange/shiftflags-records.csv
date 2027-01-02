@@ -1,0 +1,3 @@
+state,attempts,zero,one,two_other,flags,expected_flags,standard_deviation
+aligned,100000,9002,41995,49003,0,0,0
+dephased,100000,8816,41927,39098,10159,10111.11111111,95.33501682015

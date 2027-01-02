@@ -1,0 +1,4 @@
+case,n,observed,ideal,score
+fixed_axis_prepared,260000,0.2518192307692,0.25,disagreement
+repeat_rank,260000,0.8437538461538,0.75,agreement
+repeat_redraw,260000,0.74985,0.75,agreement

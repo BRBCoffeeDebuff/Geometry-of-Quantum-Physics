@@ -1,0 +1,5 @@
+case,n_pairs,repeats,first_count,rejection
+whole,4096,20000,0,5e-05
+split,4096,20000,5,0.55425
+whole,65536,20000,3,0.00095
+split,65536,20000,65,1

@@ -1,0 +1,6 @@
+case,coarse,fine,reject
+equal coherent,0.98,0.52,1
+hidden,1,0.98,0
+fixed,0.98,1,0
+changed reverse,1,0,1
+common loss,0.63,0.345,1

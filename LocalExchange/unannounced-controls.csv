@@ -1,0 +1,4 @@
+model,min_reserve
+smooth,0
+decrease,-1
+same_mean_binary,-1

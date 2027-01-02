@@ -1,0 +1,3 @@
+case,lag,expected,measured,reject
+five narrow bands,0,0.126,0.1277345376905,0
+one band,0.9354892837886,0.06,0.0593486703089,1

@@ -1,0 +1,38 @@
+# 90D · Can a dimmer comparison expose even coordinated counter thresholds?
+
+2 January 2027 UTC · [Source 418d8e44](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/418d8e447bf482c62358da3f5ff56762cb131695) · [Plan](../RESEARCH_PLAN.md)
+
+## Smallest target
+
+Keep the two counters of [90C](quarterflags.md) but change the dim comparison. Give one dim input an orthogonal polarization after common preparation. Use polarization-insensitive counters, collect the whole gated energy and hold that change hidden from the detection electronics. For the strong inputs choose one of $m$ relative phase angles spaced by $\pi/m$. Try to prove that the dim coincidence probability cannot exceed the **sum** of the $m$ full-power coincidence probabilities for any classically mixed fields and a common, coordinatewise nondecreasing joint coincidence response. Allow arbitrary prearranged threshold pairs, field dependence and dependence on previous trials. No factorization assumption. Require fresh independent setting choice on each trial. Look for the sharp power limit and a counterexample if the tag itself is measured.
+
+## Prior comparison
+
+* [90C's literature checkpoint](quarterflags-protocol.md) covers altered phase ensembles, continuous phase-randomized classical optimization, and positive association for split light. [Sadana et al., Phys. Rev. A 100, 013839 (2019), Eq. (3) and four-angle comparison](https://doi.org/10.1103/PhysRevA.100.013839) show why phase-dependent classical dips matter. Orthogonal or delayed photons as a distinguishable comparison are standard HOM controls. Here the extra variable is calibrated **common attenuation in that control** and the test uses an ordering of both port energies. [Aragoneses et al., manuscript Eq. (6)](https://arxiv.org/pdf/1806.05012#page=2) use several intensities of coherent pulses to bound a two-photon transition with detector assumptions. The present null has arbitrary classical input powers and correlated monotone responses.
+* [Bohmann et al., Eq. (4)](https://arxiv.org/pdf/1905.12645#page=2) and [Sperling et al., Eqs. (2)–(7)](https://arxiv.org/pdf/1701.07640#page=2) give important precedents for detector-robust tests under other splitting and response assumptions. [60X](filters.md) uses order of powers with unknown response thresholds for a different four-counter experiment. An independent current choice remains crucial here.
+* [Waudby-Smith and Ramdas, Eq. (5) and preceding Ville argument](https://arxiv.org/pdf/2010.09686#page=7), [published paper](https://doi.org/10.1093/jrsssb/qkad009), and our [85Y](onefraction.md) provide the statistical method. Apply it to signed **unconditional** double events. No priority claim for the interferometer, elementary covering geometry or sequential statistics. Public texts, cited references and indexed later works only. No independent experimental data.
+
+## Fixed tests before coding
+
+Compare the same source, mixer and trigger using conventional photon amplitudes and a classical wave. For $m=2,3,4,5,8$ and a reserved 11, test the largest transmission giving the energy ordering, predicted $1-\sin(\pi/(2m))$ at zero calibration error. Check a phase halfway between grid points, unequal intensities, partial overlap, one phase, an overly bright tag setting, readout that sees polarization and an announced setting. Use complex field matrices and preassigned threshold trials, including [the seven-row control](quarterflags-imitation.csv). Compare explicit bosonic mode propagation against the known ideal HOM limits and include imperfect overlap, vacuum, extra photons and distinguishability. Phase grid refinement separately from sampling. Deterministic tolerance $10^{-9}$.
+
+Single primary design. Four full settings $0,\pi/4,\pi/2,3\pi/4$ and one orthogonally tagged setting at transmission 0.58. All five equally likely independently of every pretrial variable. Allow absolute per-phase error 0.01 radians, residual fractional interference in tagged powers at most 0.02, and additional port-power uncertainty at most 0.005 in units of half the incident energy per setting. A bound 0.0005 on the **conditional mean signed score** covers residual readout errors. One positive point for a tagged coincidence, negative one for any full coincidence, zero for every other trigger. Start at one and multiply by $(1+Y/2)/(1+0.0005/2)$ each trial. Reject at 100, reporting any crossing by 2,000 triggers. Keep the full record. Estimate fixed-end power by a binomial mixture and check by 20,000 repetitions at the primary point. Other variants are diagnostics only. Source has one photon per arm, identical incident wave packets, detector efficiency 0.70 with dark probability 0.0001 independently per counter. Simulate a shared memory law as an adverse control. Seed 90004.
+
+## Search log
+
+~~~text
+"Hong-Ou-Mandel" attenuation distinguishable photons classical threshold detectors witness power ordering monotone detection coincidence lower bound hidden variables optical phase
+"Hong-Ou-Mandel" coincidence lower bound attenuation reference distinguishable photons classical light arbitrary correlated threshold detector visibility settings phase randomization intensity comparators
+"Hong-Ou-Mandel" "classical" attenuation reference pulses thresholding loophole phase settings on off coincidence bound threshold detectors wave classical fake classical light nonlinearity
+"Hong-Ou-Mandel" attenuation weak distinguishable control stronger identical classical bounds clicks unknown detector monotone phase switching attenuator visibility nonclassical criterion intensity correlation power arbitrary classical thresholding model
+classical wave hidden variables detector threshold model Hong Ou Mandel classical mimic two photon interference monotonicity active randomization witness optical intensity correlations on off devices
+classical wave Hong Ou Mandel "threshold detectors" change polarization attenuation distinguishability randomness detector dependent coincidence inequalities
+phase randomized HOM classical imitation discrete phases polarization distinguishability clicks coincidence bound controlled distinguishable photon power single classical model untrusted detector attenuation nonlinear site:arxiv.org
+"coincidence" "Hong-Ou-Mandel" "threshold model" classical detector dark clicks detectors times independent random classical interference beam splitter quantum optics La Cour event by event photon simulation
+site:arxiv.org polarization randomized photon interference classical imitation high visibility HOM detectors fake pulses detector classical threshold polarizers coincidence after:2024-01-01
+site:arxiv.org sequential test memory loophole event probabilities Bell inequality martingale supermartingale PBR optional stopping betting evidence non iid biased choice test factors binary heralded experiments
+site:arxiv.org test supermartingale bounded random variables betting e-process Ville inequality heterogeneous memory loophole game randomized inputs Elkouss Wehner PBR Gill quantum optical inequality test
+"Hong-Ou-Mandel" "classical" 100% visibility thresholds interference distinguishable photon pairs phase shift amplitude attenuation detector nonlinear comparator testing wave theory Sadana Grangier classical field 2025 2026
+site:arxiv.org "Hong-Ou-Mandel" "classical" beam splitter visibility efficiency detection threshold classical waves bunching loophole phase dependent random choices distinguishable orthogonal comparison 2026
+site:arxiv.org classical optical waves model HOM threshold detection postselection event-based simulation La Cour classical optics Hong Ou Mandel beam splitter detector monotonicity thresholds dark pulses 2025
+~~~

@@ -1,0 +1,6 @@
+case,relative_phase,coherence,dark,total
+rank three,0,1,0,0.015625
+arm phase,1.047197551197,1,0.00390625,0.015625
+orthogonal,0,1,0.00390625,0.015625
+dephased,0,0,0.0078125,0.015625
+dephased rank three,0,0,0.0078125,0.015625
