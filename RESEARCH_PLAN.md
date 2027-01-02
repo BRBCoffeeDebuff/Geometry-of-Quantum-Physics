@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86B.** Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength.
+**Current assignment — Note 86C.** Remove time-dependent controls. Test if the fastest possible evolution under a fixed coupling matrix fixes the route of energy.
 
 ## Current assessment
 
@@ -480,14 +480,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86A |
+| Criterion | Assessment after 86B |
 |---|---|
-| Proof | [86A](LocalExchange/lastlink.md) The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two. |
-| Simplicity | Energy balance fixes the net supplier. One intervention adds information about the couplings. |
-| Measurable distinction | [Design](LocalExchange/lastlink-protocol.md) and [simulations](LocalExchange/lastlink-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86B](LocalExchange/loopbudget.md) A bridge has a unique current. On a loop the full wave admits hidden circulation. A squared coupling budget gives a sharp interval for any one integrated link. |
+| Simplicity | The proof reduces to continuity and electrical network projection. A minimum-drive rule needs its own calibrated weights. |
+| Measurable distinction | [Design](LocalExchange/loopbudget-protocol.md) and [simulations](LocalExchange/loopbudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Neither route explains a fixed action or an individual record.
+**Current limit.** Free complex couplers and an integrated budget permit more histories of the controls than a fixed device.
 
 ## Progress
 
@@ -2057,8 +2057,9 @@
 | [85Y](LocalExchange/onefraction.md) | Can one fixed meter test the sweep before fitting any means? | In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors. |
 | [85Z](LocalExchange/memorymeter.md) | How much memory can a fixed meter tolerate? | A bound on drift from one reference permits arbitrary feedback before each fresh residual. At 45°, the larger sensitivity class can replay arbitrary binary sequences. |
 | [86A](LocalExchange/lastlink.md) | Do complete energy and phase histories identify which connection fed a detector? | The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two. |
-| [86B](#from-a-wave-to-a-detector-record) | Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength. | Next |
-| [86C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86B](LocalExchange/loopbudget.md) | Does a shortest wave history or a bound on the controls fix transfer through a given link? | A bridge has a unique current. On a loop the full wave admits hidden circulation. A squared coupling budget gives a sharp interval for any one integrated link. |
+| [86C](#from-a-wave-to-a-detector-record) | Remove time-dependent controls. Test if the fastest possible evolution under a fixed coupling matrix fixes the route of energy. | Next |
+| [86D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8075,7 +8076,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86A.** Energy balance fixes the net supplier. One intervention adds information about the couplings.
 
-**Next assignment, 86B.** Check when a measured trajectory fixes link currents and how much ambiguity remains under a bound on coupling strength.
+**Decision 1515, 2 January 2027.** [86B](LocalExchange/loopbudget.md) A bridge has a unique current. On a loop the full wave admits hidden circulation. A squared coupling budget gives a sharp interval for any one integrated link. Free complex couplers and an integrated budget permit more histories of the controls than a fixed device.
+
+**Simplicity check after 86B.** The proof reduces to continuity and electrical network projection. A minimum-drive rule needs its own calibrated weights.
+
+**Next assignment, 86C.** Remove time-dependent controls. Test if the fastest possible evolution under a fixed coupling matrix fixes the route of energy.
 
 ## Define what light could minimize
 
@@ -11308,6 +11313,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85Z · What changes if the detector remembers?](LocalExchange/memorymeter.md)** A bound on drift from one reference permits arbitrary feedback before each fresh residual. At 45°, the larger sensitivity class can replay arbitrary binary sequences.
 
 **[86A · A full store can still feed the detector](LocalExchange/lastlink.md)** The same complex history, bare energies and coupling spectrum permit either direct delivery or continuous replacement of a store’s outflow. A halfway sign change separates the two.
+
+**[86B · When does geometry fix a current?](LocalExchange/loopbudget.md)** A bridge has a unique current. On a loop the full wave admits hidden circulation. A squared coupling budget gives a sharp interval for any one integrated link.
 
 ## Decide what survives
 
