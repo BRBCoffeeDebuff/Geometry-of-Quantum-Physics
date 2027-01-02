@@ -40,3 +40,13 @@ site:arxiv.org steering "Born rule" operational "no signaling" no equal probabil
 site:arxiv.org "Born rule" maximally entangled state "no signalling" derive via mutually unbiased bases all permutations 2025 symmetry Ghirardi
 site:arxiv.org uniform probabilities steering perfect correlations computational basis Fourier measurement device independent randomness generation mutually unbiased bases 2026 guessing Bob side information equal outcomes
 ~~~
+
+## Finite resolution check
+
+Measure the mean distance of the conditional threshold laws to uniform by the integral of absolute CDF error. [Vallender's one-dimensional identity](https://doi.org/10.1137/1118101), Theory of Probability and Its Applications 18 (1974), identifies this with the transportation distance for absolute cost. The CDF interpretation suffices here. Use the measured grid only. Compare a within-bin concentration with a smooth control, and test an intentionally misleading claim of exact independence between grid points.
+
+~~~text
+histogram cdf same bin masses worst case Wasserstein distance half bin width sharp arbitrary density uniform target 1D Vallender conditional distributions
+site:arxiv.org optimal transport histogram discretization Wasserstein 1 linear interpolation CDF uniform distribution conditional Kolmogorov distance EMD
+"Vallender" Wasserstein distance distribution functions 1974 formula 1D integral CDF DOI
+~~~
