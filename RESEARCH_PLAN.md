@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88J.** Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls.
+**Current assignment — Note 88K.** Test a direct phase comparison between two freely evolving branches and identify what physical assumptions it removes.
 
 ## Current assessment
 
@@ -525,14 +525,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88I |
+| Criterion | Assessment after 88J |
 |---|---|
-| Proof | [88I](LocalExchange/zzsilent.md) A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. |
-| Simplicity | A local analytic bound links the width of the silent band to the cost of early decisions. |
-| Measurable distinction | [Design](LocalExchange/zzsilent-protocol.md) and [simulations](LocalExchange/zzsilent-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88J](LocalExchange/zzthin.md) A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits. |
+| Simplicity | A common pair of eigenphases makes the surviving signal reusable. The width reduction follows from existing signal-processing theory. |
+| Measurable distinction | [Design](LocalExchange/zzthin-protocol.md) and [simulations](LocalExchange/zzthin-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The proof charges only visits. Its explicit upper construction uses a very large number of optical paths.
+**Current limit.** The filter changes the clock and loss record. Its controls, input photon and count rule remain supplied.
 
 ## Progress
 
@@ -2162,8 +2162,9 @@
 | [88G](LocalExchange/zzrescue.md) | When do lost photons change the best possible pass law? | The best binary error with complete flagged erasures is of order the larger of inverse uses and the square root of loss divided by uses. A descending list of retries attains that order. |
 | [88H](LocalExchange/zzstores.md) | Does one replacement photon change the best error law? | With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits. |
 | [88I](LocalExchange/zzsilent.md) | Can a passive single photon save a logarithm without a protected memory? | A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error. |
-| [88J](#from-a-wave-to-a-detector-record) | Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls. | Next |
-| [88K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88J](LocalExchange/zzthin.md) | Can twelve live modes replace the full tree of silent paths? | A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits. |
+| [88K](#from-a-wave-to-a-detector-record) | Test a direct phase comparison between two freely evolving branches and identify what physical assumptions it removes. | Next |
+| [88L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8420,7 +8421,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88I.** A local analytic bound links the width of the silent band to the cost of early decisions.
 
-**Next assignment, 88J.** Try to implement the passive vote rule with a bounded number of live modes and account for its actual controls.
+**Decision 1575, 2 January 2027.** [88J](LocalExchange/zzthin.md) A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits. The filter changes the clock and loss record. Its controls, input photon and count rule remain supplied.
+
+**Simplicity check after 88J.** A common pair of eigenphases makes the surviving signal reusable. The width reduction follows from existing signal-processing theory.
+
+**Next assignment, 88K.** Test a direct phase comparison between two freely evolving branches and identify what physical assumptions it removes.
 
 ## Define what light could minimize
 
@@ -11773,6 +11778,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88H · The first replacement photon](LocalExchange/zzstores.md)** With loss inverse in the visit budget, one photon pays a logarithmic error factor. Two recover inverse-pass accuracy if a protected record can be saved between visits.
 
 **[88I · The cost of keeping only silence](LocalExchange/zzsilent.md)** A passive photon with destructive exits and no surviving memory has error of order inverse cap plus loss times the squared logarithm of inverse loss. The ideal mean cost is logarithmic squared in inverse error.
+
+**[88J · Twelve live modes suffice](LocalExchange/zzthin.md)** A three-exit optical filter reproduces every ideal stage probability on twelve live modes. In six stages it uses 827 phase settings and up to 1,655 programmed visits.
 
 ## Decide what survives
 
