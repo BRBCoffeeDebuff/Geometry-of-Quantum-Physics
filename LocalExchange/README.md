@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Can the meters name the winner?](can-the-meters-name-the-winner.md)**
+**[New guide · What do the angles reveal?](what-the-angles-reveal.md)**
+
+[87U](noisypair.md) tests intensity noise. [87V](phaseorder.md) proves phase ordering. [87W](readangles.md) proves uniqueness. [87X](solveangles.md) implements the inverse.
+
+**[Previous guide · Can the meters name the winner?](can-the-meters-name-the-winner.md)**
 
 [87Q](nonzero.md) rules out almost-sure empty ports in the specified sweep. [87R](plateaufree.md) handles the total. [87S](resolveall.md) proves local recovery. [87T](sameall.md) breaks global inference.
 
@@ -605,6 +609,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 87Y** · Contrast the phase reconstruction with the best possible single-quantum decision on the two equal-power launches.
 
 ## Replay
+
+**2 January 2027 check through 87X.** From the [87T guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f0fedd088e20d41d0111da4fd8afdc17399b7ee9) through [87X](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f9ba22d089649265d65686d6f0f20917bc920699), the initial isolated check of 87U–87X exposed a missing dependency on 87S. After correcting the verifier order, a combined replay from 87Q through 87X reproduced 25 tables and eight figures byte for byte. [Guide](what-the-angles-reveal.md).
 
 **2 January 2027 check through 87T.** From the [87P guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/0eb1108213a48e99b6ef8c472d6ea8526b264222) through [87T](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/f9abfc7b456b78245c43165086061c136422d99a), an isolated replay reproduced 14 tables and four figures byte for byte. [Guide](can-the-meters-name-the-winner.md).
 

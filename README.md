@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [Recovering the shares from angles](LocalExchange/solveangles.md) One normalization and a phase correction give a globally convergent inverse through duration 4. A residual bounds the remaining uncertainty. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What do the angles reveal?](LocalExchange/what-the-angles-reveal.md) [A quarter-turn](LocalExchange/phaseorder.md) restores the order. [Relative angles](LocalExchange/solveangles.md) even recover the initial shares in the calibrated short sweep.
+
 [Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.
 
 [Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.

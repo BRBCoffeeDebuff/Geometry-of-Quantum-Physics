@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What do the angles reveal?](LocalExchange/what-the-angles-reveal.md) [A quarter-turn](LocalExchange/phaseorder.md) restores the order. [Relative angles](LocalExchange/solveangles.md) even recover the initial shares in the calibrated short sweep.
+
 [Can the meters name the winner?](LocalExchange/can-the-meters-name-the-winner.md) [Joint recovery](LocalExchange/resolveall.md) works locally. [Two distinct strict winners](LocalExchange/sameall.md) can produce identical first-turn powers.
 
 [Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
