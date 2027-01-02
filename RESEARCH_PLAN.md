@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92R.** What replaces the Poisson classification if the active group always occupies a fixed positive fraction of the array? Can a bound on optical losses make the classification exact at every size?
+**Current assignment — Note 92S.** If the expected total number of dark events stays finite as the array grows, does it merely blur the result or actually restore compatibility at a calculable level?
 
 ## Current assessment
 
@@ -597,14 +597,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92Q |
+| Criterion | Assessment after 92R |
 |---|---|
-| Proof | [92Q](LocalExchange/threeslips.md) A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance. |
-| Simplicity | A cubic on integers gives a bounded score that keeps every coincidence. At eight stations this particular score loses optimality. |
-| Measurable distinction | [Design](LocalExchange/threeslips-protocol.md) and [simulations](LocalExchange/threeslips-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92R](LocalExchange/activeshare.md) A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size. |
+| Simplicity | One thinning probability replaces an optimization over possible detector instructions. |
+| Measurable distinction | [Design](LocalExchange/activeshare-protocol.md) and [simulations](LocalExchange/activeshare-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The setting must be hidden in the conditional waveform. The integer in the proof counts stations, not action.
+**Current limit.** A fixed background per gate hides any fixed source asymptotically. Number statistics alone never determine the phase.
 
 ## Progress
 
@@ -2346,8 +2346,9 @@
 | [92O](LocalExchange/threecaps.md) | Can two coordinated thresholds extend to three ports? | Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison. |
 | [92P](LocalExchange/stationurn.md) | What can arbitrary shared detector instructions explain? | With ever larger active groups and a vanishing sampling fraction, exactly the mixtures of Poisson laws fit arbitrary shared station instructions. Pairs can miss a conflict visible in triples. |
 | [92Q](LocalExchange/threeslips.md) | How much would three out of six stations have to change? | A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance. |
-| [92R](#from-a-wave-to-a-detector-record) | What replaces the Poisson classification if the active group always occupies a fixed positive fraction of the array? Can a bound on optical losses make the classification exact at every size? | Next |
-| [92S onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92R](LocalExchange/activeshare.md) | Which fraction of stations can expose a conflict? | A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size. |
+| [92S](#from-a-wave-to-a-detector-record) | If the expected total number of dark events stays finite as the array grows, does it merely blur the result or actually restore compatibility at a calculable level? | Next |
+| [92T onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9052,7 +9053,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92Q.** A cubic on integers gives a bounded score that keeps every coincidence. At eight stations this particular score loses optimality.
 
-**Next assignment, 92R.** What replaces the Poisson classification if the active group always occupies a fixed positive fraction of the array? Can a bound on optical losses make the classification exact at every size?
+**Decision 1687, 2 January 2027.** [92R](LocalExchange/activeshare.md) A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size. A fixed background per gate hides any fixed source asymptotically. Number statistics alone never determine the phase.
+
+**Simplicity check after 92R.** One thinning probability replaces an optimization over possible detector instructions.
+
+**Next assignment, 92S.** If the expected total number of dark events stays finite as the array grows, does it merely blur the result or actually restore compatibility at a calculable level?
 
 ## Define what light could minimize
 
@@ -12629,6 +12634,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92P · Which click tables fit a list of local answers?](LocalExchange/stationurn.md)** With ever larger active groups and a vanishing sampling fraction, exactly the mixtures of Poisson laws fit arbitrary shared station instructions. Pairs can miss a conflict visible in triples.
 
 **[92Q · A triple score with an exact margin](LocalExchange/threeslips.md)** A three-out-of-six test forces a change of at least 3/224 in the ideal count distribution. An explicit shared list attains that distance.
+
+**[92R · Selection as optical loss](LocalExchange/activeshare.md)** A fixed positive sampling fraction works in the large-array limit exactly when the registered count before collisions can result from independent retention at that fraction. The construction is exact above the boundary at every size.
 
 ## Decide what survives
 
