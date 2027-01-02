@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91J.** For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history?
+**Current assignment — Note 91K.** If the largest allowed pairwise phase speed is fixed, do equally spaced harmonics still give the shortest history, or can independent phase programs beat them?
 
 ## Current assessment
 
@@ -585,14 +585,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91I |
+| Criterion | Assessment after 91J |
 |---|---|
-| Proof | [91I](LocalExchange/fastphase.md) If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. |
-| Simplicity | Projection along one middle arrow replaces a trajectory optimization. |
-| Measurable distinction | [Design](LocalExchange/fastphase-protocol.md) and [simulations](LocalExchange/fastphase-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91J](LocalExchange/manyflashes.md) For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. |
+| Simplicity | The same polynomial counts light in the favorable arcs and charges for clock pauses. |
+| Measurable distinction | [Design](LocalExchange/manyflashes-protocol.md) and [simulations](LocalExchange/manyflashes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A phase reset in darkness removes the delay. The shortest time to certainty can sacrifice earlier answers.
+**Current limit.** Higher labels use higher physical phase rates. The bound prescribes the harmonic family.
 
 ## Progress
 
@@ -2300,8 +2300,9 @@
 | [91G](LocalExchange/sparecolor.md) | What must be left after the lower color rings? | One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
 | [91H](LocalExchange/earliestcolor.md) | How soon can a pulse identify its own phase pattern? | With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
 | [91I](LocalExchange/fastphase.md) | Which phase history gives the earliest reliable answer? | If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. |
-| [91J](#from-a-wave-to-a-detector-record) | For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history? | Next |
-| [91K onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91J](LocalExchange/manyflashes.md) | How long does one phase clock need to distinguish many signals? | For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. |
+| [91K](#from-a-wave-to-a-detector-record) | If the largest allowed pairwise phase speed is fixed, do equally spaced harmonics still give the shortest history, or can independent phase programs beat them? | Next |
+| [91L onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8870,7 +8871,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91I.** Projection along one middle arrow replaces a trajectory optimization.
 
-**Next assignment, 91J.** For more than two phase patterns, can one bounded clock and a peak constraint still determine the shortest history?
+**Decision 1653, 2 January 2027.** [91J](LocalExchange/manyflashes.md) For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. Higher labels use higher physical phase rates. The bound prescribes the harmonic family.
+
+**Simplicity check after 91J.** The same polynomial counts light in the favorable arcs and charges for clock pauses.
+
+**Next assignment, 91K.** If the largest allowed pairwise phase speed is fixed, do equally spaced harmonics still give the shortest history, or can independent phase programs beat them?
 
 ## Define what light could minimize
 
@@ -12379,6 +12384,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91H · How far the phase arrows have walked](LocalExchange/earliestcolor.md)** With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin.
 
 **[91I · When darkness shortens the wait](LocalExchange/fastphase.md)** If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2.
+
+**[91J · The shortest train for many phase patterns](LocalExchange/manyflashes.md)** For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles.
 
 ## Decide what survives
 

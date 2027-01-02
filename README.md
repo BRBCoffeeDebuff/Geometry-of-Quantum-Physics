@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [When darkness shortens the wait](LocalExchange/fastphase.md) If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [The shortest train for many phase patterns](LocalExchange/manyflashes.md) For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. [Limits and next step](LocalExchange/README.md#research-record)
 
 [What the receiver had when it rang](LocalExchange/what-the-receiver-had.md) [Identical mean curves](LocalExchange/firstbill.md) conceal different payments. [A triangle of unpaid energy](LocalExchange/initialstock.md) gives a test that still works with storage.
 
@@ -1930,6 +1930,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [91G · What must be left after the lower color rings?](LocalExchange/sparecolor.md) | One preloaded receiver can pay a whole pulse at either frequency. The lower-energy inventory bounds how often an early high payment is affordable. |
 | [91H · How soon can a pulse identify its own phase pattern?](LocalExchange/earliestcolor.md) | With one photon in two possible phase patterns the earliest error-free fraction equals distance walked minus displacement. One retained optical mode attains the limit at every bin. |
 | [91I · Which phase history gives the earliest reliable answer?](LocalExchange/fastphase.md) | If a phase cycle takes at least C and the light needs at least A at peak, the shortest time to distinguish two signals perfectly is the larger of A and (C+A)/2. |
+| [91J · How long does one phase clock need to distinguish many signals?](LocalExchange/manyflashes.md) | For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
