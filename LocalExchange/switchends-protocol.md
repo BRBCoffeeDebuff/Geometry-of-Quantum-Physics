@@ -35,3 +35,14 @@ site:arxiv.org "chiral" perfect state transfer oriented edges "circulator" three
 site:arxiv.org "neutrino" "T violation" unitarity probability asymmetry bounds oscillations arbitrary energy spectrum Jarlskog product sines
 site:arxiv.org "speed limits" unitary evolution saturation stability state transfer backwards orthogonal geodesic perfect transfer time static
 ~~~
+
+## Additional method screen before simulation
+
+[Sturm & Zhang, real quadratic decomposition, slide 16 of Zhang's exposition](https://lsec.cc.ac.cn/~optim/SolvingQuadraticProgramsviaMatrixDecomposition.pdf#page=16) gives equal values of one real quadratic form on a rank-one decomposition. Treat the rank-two specialization as prior linear algebra. The comparison concerns the physical meaning of this decomposition for two reversed transitions at fixed coupling cap. Additional queries, 2 January 2027 UTC
+
+~~~text
+Sturm Zhang rank one decomposition real positive semidefinite matrices equal quadratic form trace zero theorem applications rank 2
+site:arxiv.org rank-one decomposition "Sturm" "Zhang" real symmetric positive semidefinite rank one zero quadratic Theorem
+site:arxiv.org quantum pure state ensemble same expectation value equal trace quadratic form decomposition rank two real numerical range convexity two observables
+site:arxiv.org quantum states decomposition equal expectation single observable Toth Petz minimal variance pure states rank two
+~~~

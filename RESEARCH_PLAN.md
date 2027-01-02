@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86G.** Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad.
+**Current assignment — Note 86H.** Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version.
 
 ## Current assessment
 
@@ -483,14 +483,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86F |
+| Criterion | Assessment after 86G |
 |---|---|
-| Proof | [86F](LocalExchange/widearrival.md) Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. |
-| Simplicity | Separate the cosine and sine responses. A single squared-norm bound works regardless of output count. |
-| Measurable distinction | [Design](LocalExchange/widearrival-protocol.md) and [simulations](LocalExchange/widearrival-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86G](LocalExchange/switchends.md) The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. |
+| Simplicity | One phase rotation decomposes the two-way average into two real comparisons with identical direct strength. |
+| Measurable distinction | [Design](LocalExchange/switchends-protocol.md) and [simulations](LocalExchange/switchends-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The calibrated direct strength must include all counted modes. A per-mode cap fails.
+**Current limit.** Interchange the endpoints without changing internal controls. Neither directional bias nor its absence determines dissipation.
 
 ## Progress
 
@@ -2065,8 +2065,9 @@
 | [86D](LocalExchange/weakdirect.md) | How much signal can arrive by a fixed time with a weak direct connection and an empty destination? | With no stored input, 99% arrival at the earliest two-mode time requires direct coupling at least 89.99% of the half bandwidth. A three-mode rotation attains the full arrival curve. |
 | [86E](LocalExchange/realarrival.md) | Can real couplers reach the same weak-link speed limit for a single resolved pad? | One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
 | [86F](LocalExchange/widearrival.md) | Does summing unresolved target modes remove the early arrival test for a real generator? | Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. |
-| [86G](#from-a-wave-to-a-detector-record) | Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad. | Next |
-| [86H onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86G](LocalExchange/switchends.md) | Does a high early arrival force a different reading after exchanging source and pad? | The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. |
+| [86H](#from-a-wave-to-a-detector-record) | Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version. | Next |
+| [86I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8103,7 +8104,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86F.** Separate the cosine and sine responses. A single squared-norm bound works regardless of output count.
 
-**Next assignment, 86G.** Ask whether a high early arrival forces a measurable directional difference with the same Hamiltonian. Test by switching source and pad.
+**Decision 1520, 2 January 2027.** [86G](LocalExchange/switchends.md) The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. Interchange the endpoints without changing internal controls. Neither directional bias nor its absence determines dissipation.
+
+**Simplicity check after 86G.** One phase rotation decomposes the two-way average into two real comparisons with identical direct strength.
+
+**Next assignment, 86H.** Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version.
 
 ## Define what light could minimize
 
@@ -11346,6 +11351,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86E · Real couplings lose an early arrival advantage](LocalExchange/realarrival.md)** One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap.
 
 **[86F · A receiver that adds two powers](LocalExchange/widearrival.md)** Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example.
+
+**[86G · The price of favoring one direction](LocalExchange/switchends.md)** The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back.
 
 ## Decide what survives
 
