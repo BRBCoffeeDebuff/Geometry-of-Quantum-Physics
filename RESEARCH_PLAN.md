@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92O.** Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect?
+**Current assignment — Note 92P.** Remove the threshold law entirely. If many stations can receive identical wave pieces in different groups, which number distributions permit an explanation by arbitrary local responses with shared memory?
 
 ## Current assessment
 
@@ -597,14 +597,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92N |
+| Criterion | Assessment after 92O |
 |---|---|
-| Proof | [92N](LocalExchange/capwaves.md) A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. |
-| Simplicity | One elementary density reproduces the entire one-gate curve. At arbitrarily weak transmission the required brightness variance diverges. |
-| Measurable distinction | [Design](LocalExchange/capwaves-protocol.md) and [simulations](LocalExchange/capwaves-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92O](LocalExchange/threecaps.md) Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison. |
+| Simplicity | The two results follow from lengths on a line and a concave interpolation of four scores. |
+| Measurable distinction | [Design](LocalExchange/threecaps-protocol.md) and [simulations](LocalExchange/threecaps-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** It changes the detector response. Matched independent gates disagree on coincidences. The test alone cannot force a physical action unit.
+**Current limit.** A laser violation rules out the calibrated cap response. Arbitrary shared local responses remain possible.
 
 ## Progress
 
@@ -2343,8 +2343,9 @@
 | [92L](LocalExchange/plussort.md) | Can a filtered pulse take the place of a calibration photon? | A filtered pulse and an independent whole-input monitor replace the extra calibration photon. Four secret phases give a nominal .81969 floor on one accepted photon with no others. |
 | [92M](LocalExchange/manyroutes.md) | Can the destinations replace a phase dial? | Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage. |
 | [92N](LocalExchange/capwaves.md) | Can continuous action match every route record? | A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference. |
-| [92O](#from-a-wave-to-a-detector-record) | Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect? | Next |
-| [92P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92O](LocalExchange/threecaps.md) | Can two coordinated thresholds extend to three ports? | Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison. |
+| [92P](#from-a-wave-to-a-detector-record) | Remove the threshold law entirely. If many stations can receive identical wave pieces in different groups, which number distributions permit an explanation by arbitrary local responses with shared memory? | Next |
+| [92Q onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -9037,7 +9038,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92N.** One elementary density reproduces the entire one-gate curve. At arbitrarily weak transmission the required brightness variance diverges.
 
-**Next assignment, 92O.** Can a fixed pair of coordinated thresholds match all split probabilities, and how many distinct ports are needed to defeat such a model when the pulses are imperfect?
+**Decision 1684, 2 January 2027.** [92O](LocalExchange/threecaps.md) Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison. A laser violation rules out the calibrated cap response. Arbitrary shared local responses remain possible.
+
+**Simplicity check after 92O.** The two results follow from lengths on a line and a concave interpolation of four scores.
+
+**Next assignment, 92P.** Remove the threshold law entirely. If many stations can receive identical wave pieces in different groups, which number distributions permit an explanation by arbitrary local responses with shared memory?
 
 ## Define what light could minimize
 
@@ -12608,6 +12613,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92M · How many destinations can replace a phase dial?](LocalExchange/manyroutes.md)** Sixty-four destinations with no phase randomizer certify about .756 in the simulated comparison. Even 1024 barely improve on four turns and two exits at .1% loss per stage.
 
 **[92N · An entire attenuation curve can conceal a continuous wave](LocalExchange/capwaves.md)** A bounded continuous source and a uniform-threshold gate match all recorded routes on the tested attenuation interval. Two simultaneously illuminated independent gates expose the difference.
+
+**[92O · A shared coin works for two ports](LocalExchange/threecaps.md)** Complementary thresholds reproduce every two-port click table in the stated model. An ordinary coherent laser violates the three-port cap comparison.
 
 ## Decide what survives
 
