@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87T.** Construct or rule out two preparations with different strict winners and exactly the same full vector of first deposits.
+**Current assignment — Note 87U.** Quantify how often a winner must be misidentified under finite-resolution readout. Compare phase-sensitive observations.
 
 ## Current assessment
 
@@ -510,14 +510,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87S |
+| Criterion | Assessment after 87T |
 |---|---|
-| Proof | [87S](LocalExchange/resolveall.md) Any m−1 first branch readings have a joint density and locally resolve all input shares almost everywhere. Almost every such record has finitely many possible inputs. |
-| Simplicity | A single specified pulse can resolve an entire continuous preparation locally. |
-| Measurable distinction | [Design](LocalExchange/resolveall-protocol.md) and [simulations](LocalExchange/resolveall-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87T](LocalExchange/sameall.md) Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse. |
+| Simplicity | One exchange symmetry gives an exact failure of universal winner recovery. |
+| Measurable distinction | [Design](LocalExchange/sameall-protocol.md) and [simulations](LocalExchange/sameall-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Conditioning can be poor and a distant solution may give indistinguishable readings.
+**Current limit.** A constructed pair does not imply positive error probability for ideal readings under a density.
 
 ## Progress
 
@@ -2131,8 +2131,9 @@
 | [87Q](LocalExchange/nonzero.md) | Can any finite sweep empty the center on a positive fraction of the ensemble? | At each positive finite duration the center and every active port have positive intensity almost surely. Every single leaf has a continuous distribution under a share density. |
 | [87R](LocalExchange/plateaufree.md) | Does the total transfer also have a density for every finite duration? | The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. |
 | [87S](LocalExchange/resolveall.md) | Can any m−1 leaf intensities locally resolve all m−1 share coordinates? | Any m−1 first branch readings have a joint density and locally resolve all input shares almost everywhere. Almost every such record has finitely many possible inputs. |
-| [87T](#from-a-wave-to-a-detector-record) | Construct or rule out two preparations with different strict winners and exactly the same full vector of first deposits. | Next |
-| [87U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87T](LocalExchange/sameall.md) | Can two different strict winners give identical readings at every port and the center? | Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse. |
+| [87U](#from-a-wave-to-a-detector-record) | Quantify how often a winner must be misidentified under finite-resolution readout. Compare phase-sensitive observations. | Next |
+| [87V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8325,7 +8326,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87S.** A single specified pulse can resolve an entire continuous preparation locally.
 
-**Next assignment, 87T.** Construct or rule out two preparations with different strict winners and exactly the same full vector of first deposits.
+**Decision 1559, 2 January 2027.** [87T](LocalExchange/sameall.md) Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse. A constructed pair does not imply positive error probability for ideal readings under a density.
+
+**Simplicity check after 87T.** One exchange symmetry gives an exact failure of universal winner recovery.
+
+**Next assignment, 87U.** Quantify how often a winner must be misidentified under finite-resolution readout. Compare phase-sensitive observations.
 
 ## Define what light could minimize
 
@@ -11646,6 +11651,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[87R · No plateau in the total](LocalExchange/plateaufree.md)** The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density.
 
 **[87S · How much do the meters remember?](LocalExchange/resolveall.md)** Any m−1 first branch readings have a joint density and locally resolve all input shares almost everywhere. Almost every such record has finitely many possible inputs.
+
+**[87T · Different winners, identical meters](LocalExchange/sameall.md)** Swapping two shares can change the strict minimum while preserving every labeled first deposit and the central remainder. The sign certificate uses the prescribed pulse.
 
 ## Decide what survives
 
