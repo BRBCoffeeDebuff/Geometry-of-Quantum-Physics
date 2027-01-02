@@ -44,3 +44,15 @@ site:arxiv.org "catalytic" "density matrix exponentiation" copy consumption cata
 "Optimal estimation" "expectation value" "Horibe" pure states operator observable measurement qubit 2006 Ishida optimal pure Hayashi
 "optimal" quantum average expectation values repeated copies measuring observable each copy D'Ariano Giovannetti Perinotti expectation sample average
 ~~~
+
+## Additional return comparison before testing
+
+[Yang, Renner and Chiribella, Phys. Rev. Lett. 125, 210501 (2020)](https://doi.org/10.1103/PhysRevLett.125.210501), [Supplement Eq. (A12)](https://arxiv.org/pdf/2007.10363#page=6), derive approximate joint program recovery with forward and inverse gates and square-root error. Here require one forward call and the same original source copies returned in product with its result. Seek matching orders of worst trace distance for this extra task. Compare distinguishability of two different inputs before and after the ideal map, and separately check whether individual marginals are a sufficient test. This is a channel test, beyond the ordinary fringe average.
+
+~~~text
+site:arxiv.org approximate catalytic programmable quantum processor disturbance reusability joint program returned gate simulation minimax nonorthogonal Nielsen Chuang reuse embezzling
+site:arxiv.org catalytic programmable gates "program state" returned approximate unitary learning quantum channels recycling bound square root Yang Renner Chiribella
+site:arxiv.org reusable quantum program copies catalyst Hamiltonian simulation quantum samples returning training states disturbance density matrix exponentiation no programming
+site:arxiv.org approximate quantum control catalytic coherence no broadcasting asymptotic disturbance trace distance nonorthogonal control phase reference reuse
+site:arxiv.org generalized quantum state transformation trace distance approximate two pure states CPTP pure to pure optimal fidelity state dependent cloning
+~~~
