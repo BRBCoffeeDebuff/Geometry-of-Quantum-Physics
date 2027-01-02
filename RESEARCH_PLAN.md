@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 85Y.** Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product.
+**Current assignment — Note 85Z.** Derive a test robust to a specified amount of inter-run memory or show exactly which fresh preparation is indispensable.
 
 ## Current assessment
 
@@ -477,14 +477,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 85X |
+| Criterion | Assessment after 85Y |
 |---|---|
-| Proof | [85X](LocalExchange/twogroups.md) Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. |
-| Simplicity | A chord replaces the comparison curve. Changing groups between the launches destroys the mean-overlap estimate. |
-| Measurable distinction | [Design](LocalExchange/twogroups-protocol.md) and [simulations](LocalExchange/twogroups-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [85Y](LocalExchange/onefraction.md) In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors. |
+| Simplicity | One fixed normalized action reading per independent launch suffices for a necessary condition. There is no mean fit or fixed stopping time. |
+| Measurable distinction | [Design](LocalExchange/onefraction-protocol.md) and [simulations](LocalExchange/onefraction-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** This simplification needs independent launches and intensity sums. It loses part of the lower bound.
+**Current limit.** Thresholded clicks are invalid inputs. A drifting source can pass the moment condition at each time and still cause frequent false rejection.
 
 ## Progress
 
@@ -2051,8 +2051,9 @@
 | [85V](LocalExchange/turnmeters.md) | Does the finite sweep itself constrain two ordinary deposit moments? | A measured mean enforces a minimum sum of port and center products even with unequal links. Only the excess over the center contribution guarantees actual sharing. |
 | [85W](LocalExchange/manymeters.md) | Do finite-time deposit products have a separate bound with many ports? | A projective-space comparison gives a bound on the actual pair products after subtracting center retention. Three, four and eight ports pass the numerical checks, including the zero floor with one connected link. |
 | [85X](LocalExchange/twogroups.md) | Can the many-port bound use two summed detector readings and the center? | Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means. |
-| [85Y](#from-a-wave-to-a-detector-record) | Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product. | Next |
-| [85Z onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [85Y](LocalExchange/onefraction.md) | Can one fixed meter test the sweep before fitting any means? | In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors. |
+| [85Z](#from-a-wave-to-a-detector-record) | Derive a test robust to a specified amount of inter-run memory or show exactly which fresh preparation is indispensable. | Next |
+| [86A onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8057,7 +8058,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 85X.** A chord replaces the comparison curve. Changing groups between the launches destroys the mean-overlap estimate.
 
-**Next assignment, 85Y.** Check whether a fixed grouping suffices for a direct falsification without reconstructing every pair product.
+**Decision 1512, 2 January 2027.** [85Y](LocalExchange/onefraction.md) In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors. Thresholded clicks are invalid inputs. A drifting source can pass the moment condition at each time and still cause frequent false rejection.
+
+**Simplicity check after 85Y.** One fixed normalized action reading per independent launch suffices for a necessary condition. There is no mean fit or fixed stopping time.
+
+**Next assignment, 85Z.** Derive a test robust to a specified amount of inter-run memory or show exactly which fresh preparation is indispensable.
 
 ## Define what light could minimize
 
@@ -11284,6 +11289,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[85W · A separate finite-time floor for many ports](LocalExchange/manymeters.md)** A projective-space comparison gives a bound on the actual pair products after subtracting center retention. Three, four and eight ports pass the numerical checks, including the zero floor with one connected link.
 
 **[85X · Two groups and the center can test the whole array](LocalExchange/twogroups.md)** Keeping the same random split on two independent launches recovers the array sharing score and tests a lower floor without individual means.
+
+**[85Y · One fixed meter can challenge the sweep](LocalExchange/onefraction.md)** In the specified three-port example, 28 exact zeros and 28 exact ones with no intermediate readings reject the continuous sweep at 1%. Two running products handle fractional readings and bounded errors.
 
 ## Decide what survives
 
