@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 88C.** Find the unavoidable error of naming the winner with a fixed number of identical photons near ties.
+**Current assignment — Note 88D.** Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem.
 
 ## Current assessment
 
@@ -519,14 +519,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 88B |
+| Criterion | Assessment after 88C |
 |---|---|
-| Proof | [88B](LocalExchange/zerotrace.md) One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
-| Simplicity | A single phase from the pulse shape replaces training and separate pair settings. The array uses additional modes. |
-| Measurable distinction | [Design](LocalExchange/zerotrace-protocol.md) and [simulations](LocalExchange/zerotrace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [88C](LocalExchange/zzcopies.md) For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
+| Simplicity | The local speed of the ray controls both asymptotic bounds. |
+| Measurable distinction | [Design](LocalExchange/zzcopies-protocol.md) and [simulations](LocalExchange/zzcopies-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** An individual photon samples a label and need not identify the minimum.
+**Current limit.** The comparison assumes independent copies of one hidden launch and conventional photon probabilities.
 
 ## Progress
 
@@ -2149,8 +2149,9 @@
 | [87Z](LocalExchange/unknownchoice.md) | What is the best one-photon decision when the whole launch is random? | For equal gains permutation symmetry reduces the optimal one-photon decision to one scalar maximization. A learned four-mode receiver reached 52.38% in held-out three-branch simulations. |
 | [88A](LocalExchange/waveanchor.md) | Can the pulse supply its own reference for identifying a winner? | Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations. |
 | [88B](LocalExchange/zerotrace.md) | Can one phase make every pair of answer probabilities rank correctly? | One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair. |
-| [88C](#from-a-wave-to-a-detector-record) | Find the unavoidable error of naming the winner with a fixed number of identical photons near ties. | Next |
-| [88D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [88C](LocalExchange/zzcopies.md) | How many identical photons does a reliable decision need? | For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. |
+| [88D](#from-a-wave-to-a-detector-record) | Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem. | Next |
+| [88E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8379,7 +8380,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88B.** A single phase from the pulse shape replaces training and separate pair settings. The array uses additional modes.
 
-**Next assignment, 88C.** Find the unavoidable error of naming the winner with a fixed number of identical photons near ties.
+**Decision 1568, 2 January 2027.** [88C](LocalExchange/zzcopies.md) For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies. The comparison assumes independent copies of one hidden launch and conventional photon probabilities.
+
+**Simplicity check after 88C.** The local speed of the ray controls both asymptotic bounds.
+
+**Next assignment, 88D.** Determine whether the local ray speed fixes the exact leading joint error through a universal sign problem.
 
 ## Define what light could minimize
 
@@ -11718,6 +11723,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[88A · A reference from the center](LocalExchange/waveanchor.md)** Exchanging the center and the common branch wave achieves the optimal leading short-time improvement. The rule loses accuracy at longer durations.
 
 **[88B · One reference ranks all branches](LocalExchange/zerotrace.md)** One calibrated array orders every answer probability for all positive gains and durations through 4. A simpler corrected swap can reverse a pair.
+
+**[88C · The price of a nearly tied answer](LocalExchange/zzcopies.md)** For a uniformly drawn binary setting repeated on n photons, even the optimal joint error falls only as the inverse square root of n. At 70/30 and duration 4 it is about 4.41% for 63 copies.
 
 ## Decide what survives
 
