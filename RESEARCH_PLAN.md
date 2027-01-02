@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91D.** Can a randomized time gate and final calorimetry bound late heat without a reading at the instant of the mark?
+**Current assignment — Note 91E.** What final variation can be hidden from a clock that reports just a few time bins?
 
 ## Current assessment
 
@@ -582,14 +582,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91C |
+| Criterion | Assessment after 91D |
 |---|---|
-| Proof | [91C](LocalExchange/latebudget.md) At a half-unit initial floor and .04 mean late uptake, the exact maximum variance is .05917. A simpler estimate gives .060. |
-| Simplicity | The mean positive deviation is no larger than the measured mean late energy. |
-| Measurable distinction | [Design](LocalExchange/latebudget-protocol.md) and [simulations](LocalExchange/latebudget-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91D](LocalExchange/lagarea.md) A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. |
+| Simplicity | A measured delay moment replaces a heat reading at the instant of the tag. |
+| Measurable distinction | [Design](LocalExchange/lagarea-protocol.md) and [simulations](LocalExchange/lagarea-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A timing bias can exceed the gain from using the exact law. Heat commitment at a mark needs independent calibration.
+**Current limit.** Stored energy released in a later burst defeats this inference while preserving every mean.
 
 ## Progress
 
@@ -2291,8 +2291,9 @@
 | [91A](LocalExchange/threeaverages.md) | How much can three averages tell us about individual deposits? | A reserve moment, full mean payment and randomized shutter average bound the individual mean squared error. The bound is exact when the device spends everything at the mark. |
 | [91B](LocalExchange/afterthemark.md) | How wide can irreversible payments get after the mark? | A causal receiver can match every mean curve and retain all payments while reaching variance .35808 even with a half-unit initial payment floor. |
 | [91C](LocalExchange/latebudget.md) | What does a measured limit on late heat buy? | At a half-unit initial floor and .04 mean late uptake, the exact maximum variance is .05917. A simpler estimate gives .060. |
-| [91D](#from-a-wave-to-a-detector-record) | Can a randomized time gate and final calorimetry bound late heat without a reading at the instant of the mark? | Next |
-| [91E onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91D](LocalExchange/lagarea.md) | Can final heat reveal how long energy kept arriving? | A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. |
+| [91E](#from-a-wave-to-a-detector-record) | What final variation can be hidden from a clock that reports just a few time bins? | Next |
+| [91F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8837,7 +8838,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91C.** The mean positive deviation is no larger than the measured mean late energy.
 
-**Next assignment, 91D.** Can a randomized time gate and final calorimetry bound late heat without a reading at the instant of the mark?
+**Decision 1647, 2 January 2027.** [91D](LocalExchange/lagarea.md) A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit. Stored energy released in a later burst defeats this inference while preserving every mean.
+
+**Simplicity check after 91D.** A measured delay moment replaces a heat reading at the instant of the tag.
+
+**Next assignment, 91E.** What final variation can be hidden from a clock that reports just a few time bins?
 
 ## Define what light could minimize
 
@@ -12334,6 +12339,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91B · Heat can keep arriving after the mark](LocalExchange/afterthemark.md)** A causal receiver can match every mean curve and retain all payments while reaching variance .35808 even with a half-unit initial payment floor.
 
 **[91C · The price of heat arriving late](LocalExchange/latebudget.md)** At a half-unit initial floor and .04 mean late uptake, the exact maximum variance is .05917. A simpler estimate gives .060.
+
+**[91D · How the tag time reveals late heat](LocalExchange/lagarea.md)** A random inspection and final heat totals give a sharp upper bound on late uptake under a rate limit.
 
 ## Decide what survives
 
