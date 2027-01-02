@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
+
 [When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
 
 [A dial and a sphere](LocalExchange/a-dial-and-a-sphere.md) [A finite phase menu](LocalExchange/fineclock.md) and [six turns of a polarization](LocalExchange/sixturns.md) differ even with unlimited detector resolution. [Another mode](LocalExchange/keepthephase.md) can undo the gain.

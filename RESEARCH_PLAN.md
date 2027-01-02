@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 86Z | What would advance the explanation |
+| Link in the argument | What survived through 87D | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -127,14 +127,17 @@
 | Instructions at two counters | [Sharp floors](LocalExchange/fewthresholds.md), [finite data](LocalExchange/ninecuts.md), [minimal cuts](LocalExchange/fourcuts.md) and [arbitrary responses](LocalExchange/nextsplit.md) | Calibrate the shared phase law and isolate the two detectors. |
 | Private changes to the wave | [Continuous shifts](LocalExchange/shakethehand.md), [calibration failure](LocalExchange/fineclock.md), [sphere](LocalExchange/sixturns.md) and [full Jones phase](LocalExchange/keepthephase.md) | Mix the modes and bound uncontrolled shared information. |
 | A retained wave | [Unique equilibrium](LocalExchange/stirtherace.md), [three-reading test](LocalExchange/keeptheresidual.md), [adjacent-pair classification](LocalExchange/allthepairs.md) and [all-pairs failure](LocalExchange/beyondpairs.md) | Supply the fresh choices and account for the cost of erasure or access to new inputs. |
+| Feedback to the detector | [Four bins](LocalExchange/what-comes-back.md) require 16 starting states with click feedback, 14 with invariant setting-controlled permutations and 12 with unrestricted gain control. | Determine how much gain information actually passes back. Establish a precision and entropy budget for a physical reservoir. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 86Z.** [Pair mixing](LocalExchange/mixpairs.md) gives a [conditional equilibrium and finite winner guarantee](LocalExchange/stirtherace.md). It leaves the action scale arbitrary. [Every pair of labels](LocalExchange/beyondpairs.md) can look independent while triples retain a signal. The physical origin of fresh randomness and reset is open.
+**Decision after 87D.** [Returning only the click](LocalExchange/clickalone.md) saves no seed randomness. [Returning the setting](LocalExchange/feedbackcost.md) can help even [with reversible motion](LocalExchange/stillwheel.md). This separates two physical feedback mechanisms without deriving the initial fluctuations.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
 
 [When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
 

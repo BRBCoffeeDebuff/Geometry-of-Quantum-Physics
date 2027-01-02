@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [The click alone cannot save a seed](LocalExchange/clickalone.md) A deterministic update using past labels alone still requires mⁿ starting states for n independent readings on m bins. Three launches on a smooth two-coordinate wave fail if all real cuts are available. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What comes back from a detector?](LocalExchange/what-comes-back.md) [Sending back a click](LocalExchange/clickalone.md) and [sending back the setting](LocalExchange/feedbackcost.md) have different consequences even when the next click statistics agree.
+
 [When the wave remembers](LocalExchange/when-the-wave-remembers.md) [The original residual shares](LocalExchange/stirtherace.md) follow conditionally at equilibrium. [Three labels](LocalExchange/beyondpairs.md) can reveal memory invisible in every pair.
 
 [A dial and a sphere](LocalExchange/a-dial-and-a-sphere.md) [A finite phase menu](LocalExchange/fineclock.md) and [six turns of a polarization](LocalExchange/sixturns.md) differ even with unlimited detector resolution. [Another mode](LocalExchange/keepthephase.md) can undo the gain.
