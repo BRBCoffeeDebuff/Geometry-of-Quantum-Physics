@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91M.** Can the path of four phase components force a quantitative time penalty when their measurement overlaps are small but nonzero?
+**Current assignment — Note 91N.** Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide?
 
 ## Current assessment
 
@@ -588,14 +588,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91L |
+| Criterion | Assessment after 91M |
 |---|---|
-| Proof | [91L](LocalExchange/pairedflashes.md) With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions. |
-| Simplicity | A pair of phase controls outperforms both stationary signs and harmonics. |
-| Measurable distinction | [Design](LocalExchange/pairedflashes-protocol.md) and [simulations](LocalExchange/pairedflashes-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91M](LocalExchange/phaseecho.md) At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. |
+| Simplicity | The overlap of three intervals keeps each arrow moving in one direction. |
+| Measurable distinction | [Design](LocalExchange/phaseecho-protocol.md) and [simulations](LocalExchange/phaseecho-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The exact time is open. This is a limit on distinct signals, with no derivation of their energy.
+**Current limit.** The proposed photon count test needs nearly lossless detection.
 
 ## Progress
 
@@ -2306,8 +2306,9 @@
 | [91J](LocalExchange/manyflashes.md) | How long does one phase clock need to distinguish many signals? | For m harmonics of one clock, the optimum below the delivery limit uses m equal flashes. The shortest duration is the larger of A and 1−(1−A)/m in base cycles. |
 | [91K](LocalExchange/phasebudget.md) | Does one harmonic clock spend phase speed efficiently? | At one relative turn per second, m orthogonal signals take at least (m−1)/2 seconds. Equality in the point-flash limit requires Hadamard signs. Four independent programs beat the fastest harmonic family. |
 | [91L](LocalExchange/pairedflashes.md) | Does finite brightness force an extra wait for independent phase programs? | With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions. |
-| [91M](#from-a-wave-to-a-detector-record) | Can the path of four phase components force a quantitative time penalty when their measurement overlaps are small but nonzero? | Next |
-| [91N onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91M](LocalExchange/phaseecho.md) | Does the four-phase obstruction force a measurable excess return? | At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. |
+| [91N](#from-a-wave-to-a-detector-record) | Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide? | Next |
+| [91O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8888,7 +8889,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91L.** A pair of phase controls outperforms both stationary signs and harmonics.
 
-**Next assignment, 91M.** Can the path of four phase components force a quantitative time penalty when their measurement overlaps are small but nonzero?
+**Decision 1656, 2 January 2027.** [91M](LocalExchange/phaseecho.md) At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles. The proposed photon count test needs nearly lossless detection.
+
+**Simplicity check after 91M.** The overlap of three intervals keeps each arrow moving in one direction.
+
+**Next assignment, 91N.** Can one return measurement bound missed and wrong labels for any receiver, including one that sometimes refuses to decide?
 
 ## Define what light could minimize
 
@@ -12403,6 +12408,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91K · A speed limit for independent phase programs](LocalExchange/phasebudget.md)** At one relative turn per second, m orthogonal signals take at least (m−1)/2 seconds. Equality in the point-flash limit requires Hadamard signs. Four independent programs beat the fastest harmonic family.
 
 **[91L · Turning while the light is on](LocalExchange/pairedflashes.md)** With four signals and minimum on-time .60, the shortest duration is strictly greater than 1.65 cycles and at most 1.80. Equality at 1.65 would require four orthogonal signals in two dimensions.
+
+**[91M · A forced return at four reference times](LocalExchange/phaseecho.md)** At 1.65 cycles four probes force at least 250 extra returns per million above the orthogonal value. Perfect separation requires more than 1.651 cycles.
 
 ## Decide what survives
 
