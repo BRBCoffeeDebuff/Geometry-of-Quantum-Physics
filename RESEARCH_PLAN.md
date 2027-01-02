@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84V.** Test whether the decision clock is compatible with a fixed measurement of one unknown excitation, including all missed launches and possible remote steering.
+**Current assignment — Note 84W.** Check whether a smooth receiver can resolve a tie, keep a valid minimum clock and retain a stable label without exposing additional timing information.
 
 ## Current assessment
 
@@ -459,14 +459,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84U |
+| Criterion | Assessment after 84V |
 |---|---|
-| Proof | [84U](LocalExchange/longdecisions.md) The unresolved fraction has an exponential tail. The third port changes its coefficient. In 60/30/10 the last two ports make up 21.03% of very late pairs versus 11.11% by pitch alone. |
-| Simplicity | Integrating over ordinary pair ties suffices because the singular weights of the other competitors are integrable. |
-| Measurable distinction | [Design](LocalExchange/longdecisions-protocol.md) and [simulations](LocalExchange/longdecisions-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84V](LocalExchange/latebit.md) Equal quantum mixtures give about 50.3% and 20.1% late launches under the powered rule. The gap exceeds 24 points even with the specified timing and corruption allowances. |
+| Simplicity | For a sharp label, a score clock monotone in each losing score can retain only the winner and minimum in its conditional delay law. |
+| Measurable distinction | [Design](LocalExchange/latebit-protocol.md) and [simulations](LocalExchange/latebit-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Active contrast costs finite mean time. This does not pay for a transferred quantum or establish an admissible single-photon timestamp.
+**Current limit.** The contradiction excludes the conditional single-excitation extension. A classical apparatus can be given the gains. No physical signalling was observed.
 
 ## Progress
 
@@ -2004,8 +2004,9 @@
 | [84S](LocalExchange/earlyorder.md) | Is the eventual winner visible in the analog deposits before the sweep crosses even the lowest frequency? | A short pulse below the leaf frequencies orders every pair of ideal readings by pitch, with explicit positive slope bounds even after feedback. |
 | [84T](LocalExchange/powered.md) | Can equal powered channels turn the early lead into a single saturated output? | Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it. |
 | [84U](LocalExchange/longdecisions.md) | Which launches are still undecided long after the pump starts? | The unresolved fraction has an exponential tail. The third port changes its coefficient. In 60/30/10 the last two ports make up 21.03% of very late pairs versus 11.11% by pitch alone. |
-| [84V](#from-a-wave-to-a-detector-record) | Test whether the decision clock is compatible with a fixed measurement of one unknown excitation, including all missed launches and possible remote steering. | Next |
-| [84W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84V](LocalExchange/latebit.md) | Does a single late-or-ready bit expose which preparation made the same input density matrix? | Equal quantum mixtures give about 50.3% and 20.1% late launches under the powered rule. The gap exceeds 24 points even with the specified timing and corruption allowances. |
+| [84W](#from-a-wave-to-a-detector-record) | Check whether a smooth receiver can resolve a tie, keep a valid minimum clock and retain a stable label without exposing additional timing information. | Next |
+| [84X onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7894,7 +7895,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84U.** Integrating over ordinary pair ties suffices because the singular weights of the other competitors are integrable.
 
-**Next assignment, 84V.** Test whether the decision clock is compatible with a fixed measurement of one unknown excitation, including all missed launches and possible remote steering.
+**Decision 1483, 2 January 2027.** [84V](LocalExchange/latebit.md) Equal quantum mixtures give about 50.3% and 20.1% late launches under the powered rule. The gap exceeds 24 points even with the specified timing and corruption allowances. The contradiction excludes the conditional single-excitation extension. A classical apparatus can be given the gains. No physical signalling was observed.
+
+**Simplicity check after 84V.** For a sharp label, a score clock monotone in each losing score can retain only the winner and minimum in its conditional delay law.
+
+**Next assignment, 84W.** Check whether a smooth receiver can resolve a tie, keep a valid minimum clock and retain a stable label without exposing additional timing information.
 
 ## Define what light could minimize
 
@@ -11063,6 +11068,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84T · What sets the brightness of the winning lamp?](LocalExchange/powered.md)** Symmetric competition selects the largest early seed and approaches a common height. A tie remains shared and the measured delay grows logarithmically near it.
 
 **[84U · Which pair takes longest to decide?](LocalExchange/longdecisions.md)** The unresolved fraction has an exponential tail. The third port changes its coefficient. In 60/30/10 the last two ports make up 21.03% of very late pairs versus 11.11% by pitch alone.
+
+**[84V · One late bit rules out the proposed receiver](LocalExchange/latebit.md)** Equal quantum mixtures give about 50.3% and 20.1% late launches under the powered rule. The gap exceeds 24 points even with the specified timing and corruption allowances.
 
 ## Decide what survives
 
