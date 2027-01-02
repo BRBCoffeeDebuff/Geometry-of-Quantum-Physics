@@ -19,6 +19,10 @@ Classical inputs are arbitrary correlated possibly multimode fields independent 
 
 Quantum comparison at matched single-photon efficiency 0.70, independent dark probability 0.0001 per gate at each counter, one photon in each input in the same mode. Keep all attempts. Study vacuum admixture, an extra photon, imperfect overlap, missed gates, and the conventional no-interference control. Code the optical Fock amplitudes separately from the analytic event laws. Test deterministic inequalities to $10^{-9}$ with explicit step responses, phase sweeps and random mixtures, reserve nonidentical smooth counters and a three-mode ensemble. Simulation seed 90003. For the experiment use 100,000 independent attempts at each of the two powers, fair phase choices made independently on each. Compare all three inequalities with one simultaneous confidence region at 99% using four probability estimates. Allow downward or upward bias 0.0005 per probability for calibration, drift or missed records. Treat additional simulations as diagnostics only. The null under test is the calibrated classical comparator in each case.
 
+## Follow-up after the first simulation
+
+The distribution-free Hoeffding region resolved the matched comparison but failed for the weaker distinct-counter inequality. Preserve that outcome. As a secondary sensitivity analysis, recompute all four bounds using the one-sided exact binomial inversion already used in [90B](shiftflags.md), under identically distributed independent triggers. Allocate 0.005 to each of the Hoeffding and exact families, divided by four for the latter. Verify inversion against the binomial tail. Include a full-table control using preassigned correlated counter thresholds as suggested by the [60W](response.md) sweep. This control goes beyond a single alternately blind port. These are post-simulation diagnostics. A laboratory test should specify its statistics in advance.
+
 ## Search log
 
 ~~~text
