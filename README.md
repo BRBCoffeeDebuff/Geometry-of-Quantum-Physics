@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [How a pair check can constrain an entire run](LocalExchange/overlapclock.md) A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. [Limits and next step](LocalExchange/README.md#research-record)
 
+[What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) [Any six of seven photons](LocalExchange/randompair.md) can give identical predictions while all seven distinguish the sources with success probability 5/6. [A total and a pair test](LocalExchange/overlapclock.md) control the error even with correlated photons.
+
 [Two photons and one unknown start](LocalExchange/two-photons-one-start.md) Two synchronized preparations preserve a phase comparison that disappears from each photon alone. One mean frequency constrains the remaining spectral tilt.
 
 [How bright is close?](LocalExchange/how-bright-is-close.md) A squared-intensity average can bound the distance between pulse histories. A single missing tone can erase the test.

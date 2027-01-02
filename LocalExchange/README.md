@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Two photons and one unknown start](two-photons-one-start.md)**
+**[New guide · What the whole run keeps](what-the-whole-run-keeps.md)**
+
+[89W](randompair.md) identifies a correlation invisible to every proper subset. [89X](oneomitted.md) quantifies how one lost count hides errors. [89Y](overlapclock.md) uses the whole total and a pair interference test to bound invariant probabilities.
+
+**[Previous guide · Two photons and one unknown start](two-photons-one-start.md)**
 
 [89T](pairarrival.md) compares detector labels. [89U](samepulse.md) treats mixed states. [89V](onecentroid.md) replaces calibration of every line strength by a pooled mean.
 
@@ -677,6 +681,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 89Z** · Can a random pair bound the leakage with a multiplier growing only linearly in the number of photons, uniformly in the band width? Screen collision dynamics for a sharper rate and look for a slow distortion.
 
 ## Replay
+
+**2 January 2027 check through 89Y.** From the [89V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/5c04e61909058d3cd4a817857f5a6851e377968c) through [89Y](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/98d44c3a39f63765d13532f13d2e30c00395921a), a separate replay reproduced all 18 tables and three figures byte for byte. [Guide](what-the-whole-run-keeps.md).
 
 **2 January 2027 check through 89V.** From the [89S guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/6911db41f9c933c10f6ff0a8ac3e3ca15e141200) through [89V](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/298a9066ff3cc885e0e7883a8afca3b425d463a3), an independent replay reproduced all 20 tables and three figures byte for byte. [Guide](two-photons-one-start.md).
 

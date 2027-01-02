@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 89V | What would advance the explanation |
+| Link in the argument | What survived through 89Y | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -150,14 +150,17 @@
 | A phase clock and an energy scale | [Three tones](LocalExchange/three-tones-one-clock.md) compare a common time displacement with a separate energy addition law. | Can a single time average of a boundary waveform certify its phase organization? |
 | A boundary pulse and a timing reference | [One nonlinear reading](LocalExchange/how-bright-is-close.md) can tightly bound the distance from an aligned pulse up to two phase freedoms. | Which one-photon preparations and references can test the same geometry? |
 | Photon preparations and a common origin | [Two photons](LocalExchange/two-photons-one-start.md) can preserve a phase comparison lost from the single-photon state. | Can repeated emissions distinguish unknown clock drift from other source correlations? |
+| Global correlations | [What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) identifies the missing frequency remainder and bounds errors using pairs and totals. | How much precision must the pair instrument gain as the photon number increases? |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 89V.** [Two separate Fourier analyzers](LocalExchange/pairarrival.md) recover the pulse comparison with a shared unknown start. [A joint projection](LocalExchange/samepulse.md) permits a sharper test, and [one spectral mean](LocalExchange/onecentroid.md) replaces the calibrated line strengths near the ideal response. Correlated states can still pass both checks perfectly.
+**Decision after 89Y.** [Every smaller sample](LocalExchange/randompair.md) can agree while a global count distinguishes preparations. [Small errors](LocalExchange/oneomitted.md) can conceal much more. Keep the full frequency total and use [a random pair interference check](LocalExchange/overlapclock.md) on a complete band to bound every event probability accessible without a launch clock.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[What the whole run keeps](LocalExchange/what-the-whole-run-keeps.md) [Any six of seven photons](LocalExchange/randompair.md) can give identical predictions while all seven distinguish the sources with success probability 5/6. [A total and a pair test](LocalExchange/overlapclock.md) control the error even with correlated photons.
 
 [Two photons and one unknown start](LocalExchange/two-photons-one-start.md) Two synchronized preparations preserve a phase comparison that disappears from each photon alone. One mean frequency constrains the remaining spectral tilt.
 
