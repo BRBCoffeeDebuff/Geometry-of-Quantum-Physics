@@ -6,7 +6,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **[Start here · What one signal tells us](OpticalStates/one-signal.md)** · [What the clock explains and what the detector adds](OpticalStates/chain.md) · [A clock, a wave and a detector](OpticalStates/route.md) · [A probability rule for superpositions](OpticalStates/rays.md) · [Optical states](OpticalStates/README.md) · **[The first number](OutcomeGeometry/passive.md)** · [How much arrives and where?](OutcomeGeometry/action.md) · [What the pulse shape tells us](OutcomeGeometry/route.md) · [Light and the geometry of time](RayGeometry/route.md) · [Full reader guide](ONE_PULSE.md) · **[Research plan and current assignment](RESEARCH_PLAN.md)** · [Light and records](OutcomeGeometry/README.md) · [Clock and ray geometry](RayGeometry/README.md) · [Action scale](ActionScale/README.md) · [Receivers](Receivers/README.md) · [Energy retention](Retention/README.md) · [Absorption](Absorption/README.md) · [Phase and energy](LoopPhase/README.md) · [Receiver recoil](Recoil/README.md) · [Wave histories](WaveHistory/README.md) · [Notes 18–22 and reproducible results](TemporalPaths/README.md) · [Notes 13–17](PhaseRouting/FollowUp/README.md)
 
-**Current finding** · [No plateau in the total](LocalExchange/plateaufree.md) The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. [Limits and next step](LocalExchange/README.md#research-record)
+**Current finding** · [How much do the meters remember?](LocalExchange/resolveall.md) Any m−1 first branch readings have a joint density and locally resolve all input shares almost everywhere. Almost every such record has finitely many possible inputs. [Limits and next step](LocalExchange/README.md#research-record)
 
 [Why does the meter run backwards?](LocalExchange/why-the-meter-runs-backwards.md) [Two reflections](LocalExchange/twomirrors.md) explain why a second reading can reverse. [Long records](LocalExchange/twoorders.md) expose a current between the detectors.
 
@@ -1785,6 +1785,7 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 | [87P · Does slow transfer still act like a source after many repetitions?](LocalExchange/twoorders.md) | For imperfect half-turn sweeps the long mean is half the forward minus half the reverse profile. The detectors can exchange action even with zero mean source drain. |
 | [87Q · Can any finite sweep empty the center on a positive fraction of the ensemble?](LocalExchange/nonzero.md) | At each positive finite duration the center and every active port have positive intensity almost surely. Every single leaf has a continuous distribution under a share density. |
 | [87R · Does the total transfer also have a density for every finite duration?](LocalExchange/plateaufree.md) | The central fraction and total gain have densities at every positive finite duration. Every later common half-turn total also has a density. |
+| [87S · Can any m−1 leaf intensities locally resolve all m−1 share coordinates?](LocalExchange/resolveall.md) | Any m−1 first branch readings have a joint density and locally resolve all input shares almost everywhere. Almost every such record has finitely many possible inputs. |
 
 | Read the clock and ray studies | What to look for |
 |---|---|
