@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 92H.** Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components?
+**Current assignment — Note 92I.** Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision?
 
 ## Current assessment
 
@@ -594,14 +594,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 92G |
+| Criterion | Assessment after 92H |
 |---|---|
-| Proof | [92G](LocalExchange/uneventurn.md) Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. |
-| Simplicity | A recurrence of the relative angles lets a bright component stand in for the vacuum phase. |
-| Measurable distinction | [Design](LocalExchange/uneventurn-protocol.md) and [simulations](LocalExchange/uneventurn-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [92H](LocalExchange/faintmonitor.md) A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
+| Simplicity | Only the overlap with the vacuum phase direction is needed. High occupations are bounded by how often they must trigger the monitor. |
+| Measurable distinction | [Design](LocalExchange/faintmonitor-protocol.md) and [simulations](LocalExchange/faintmonitor-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The source can depend on the list and may be arbitrarily bright. A laboratory preparation was not established.
+**Current limit.** At .1% missing records the planned .85 test has only 48.7% simulated power. Number sectors and calibrated counting are still inputs.
 
 ## Progress
 
@@ -2333,8 +2333,9 @@
 | [92E](LocalExchange/oddcount.md) | How many of the odd inputs must contain just one photon? | One calibrated attenuation and a binary phase decision sharply bound the single-photon probability of the shifted arm without a brightness cutoff. |
 | [92F](LocalExchange/wholeturn.md) | How much of the whole pulse contains one excitation? | A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%. |
 | [92G](LocalExchange/uneventurn.md) | Can any finite set of phase rotations equal the uniform circle? | Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction. |
-| [92H](#from-a-wave-to-a-detector-record) | Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components? | Next |
-| [92I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [92H](LocalExchange/faintmonitor.md) | Can sixteen imperfect phase settings certify most of the whole pulse? | A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. |
+| [92I](#from-a-wave-to-a-detector-record) | Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision? | Next |
+| [92J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8999,7 +9000,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 92G.** A recurrence of the relative angles lets a bright component stand in for the vacuum phase.
 
-**Next assignment, 92H.** Can one attenuated monitor and finitely many imperfect common angles still certify high single probability by charging for the bright components?
+**Decision 1677, 2 January 2027.** [92H](LocalExchange/faintmonitor.md) A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%. At .1% missing records the planned .85 test has only 48.7% simulated power. Number sectors and calibrated counting are still inputs.
+
+**Simplicity check after 92H.** Only the overlap with the vacuum phase direction is needed. High occupations are bounded by how often they must trigger the monitor.
+
+**Next assignment, 92I.** Do the same two rates require actual coherence between the two paths inside the one-photon sector, or can other occupations and a retained reference explain the phase decision?
 
 ## Define what light could minimize
 
@@ -12556,6 +12561,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[92F · Turn both paths and monitor the entire pulse](LocalExchange/wholeturn.md)** A private common phase and a total click rate give a sharp single-occupation test. At the simulated rates sixteen uniform angles certify 22.63%, a continuous circle 91.42%.
 
 **[92G · Why uneven spacing cannot close the gap](LocalExchange/uneventurn.md)** Over all finite phase lists the strongest no-single click floor is the limiting uniform-menu curve. Even perfect answers admit a separate finite-list construction.
+
+**[92H · Sixteen imperfect turns and one attenuated monitor](LocalExchange/faintmonitor.md)** A finite set of phase checks and one attenuated monitor bound total single occupation without a brightness cutoff. Simulated rates imply at least 89.13%.
 
 ## Decide what survives
 
