@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 89E.** Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width.
+**Current assignment — Note 89F.** Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width.
 
 ## Current assessment
 
@@ -543,14 +543,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 89D |
+| Criterion | Assessment after 89E |
 |---|---|
-| Proof | [89D](LocalExchange/phasewidth.md) A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
-| Simplicity | The phase width summarizes the cost for this contrast. Extra control can still give a rare event that a single optimal bit cannot simulate. |
-| Measurable distinction | [Design](LocalExchange/phasewidth-protocol.md) and [simulations](LocalExchange/phasewidth-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [89E](LocalExchange/darkdial.md) At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
+| Simplicity | One fixed port replaces separate rate estimates. Its sensitivity is governed by a classical approximation error and can be extremely small. |
+| Measurable distinction | [Design](LocalExchange/darkdial-protocol.md) and [simulations](LocalExchange/darkdial-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The sign and distribution of the shift remain input. A bound on one-launch contrast does not imply a sharp trial count.
+**Current limit.** The proof uses a calibrated upper bound and a single parallel exposure. The even-ceiling optimum and the value of interleaved control are open.
 
 ## Progress
 
@@ -2201,8 +2201,9 @@
 | [89B](LocalExchange/finitewait.md) | How many waits and how much time does an exact optical vacuum comparison need? | For seven possible positive counts, two waits guarantee at least half sensitivity, four give exactly half, and four different waits give the best uniform rate of four sevenths. A full half-cycle is necessary without a cap. |
 | [89C](LocalExchange/shortangles.md) | Can short waits establish integer spacing if the shift is bounded? | With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors. |
 | [89D](LocalExchange/phasewidth.md) | Can a more elaborate coherent probe beat a straight phase rotation? | A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points. |
-| [89E](#from-a-wave-to-a-detector-record) | Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width. | Next |
-| [89F onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [89E](LocalExchange/darkdial.md) | How well can a fixed interferometer reject every whole step? | At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. |
+| [89F](#from-a-wave-to-a-detector-record) | Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width. | Next |
+| [89G onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8543,7 +8544,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 89D.** The phase width summarizes the cost for this contrast. Extra control can still give a rare event that a single optimal bit cannot simulate.
 
-**Next assignment, 89E.** Ask what coherent phase paths can establish about spacing in a single fixed program. Find the minimum path count and the best sensitivity to half steps at limited width.
+**Decision 1596, 2 January 2027.** [89E](LocalExchange/darkdial.md) At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response. The proof uses a calibrated upper bound and a single parallel exposure. The even-ceiling optimum and the value of interleaved control are open.
+
+**Simplicity check after 89E.** One fixed port replaces separate rate estimates. Its sensitivity is governed by a classical approximation error and can be extremely small.
+
+**Next assignment, 89F.** Remove the single parallel exposure assumption. Determine whether coherent mixing between shorter delays can improve the guaranteed halfway response at the same width.
 
 ## Define what light could minimize
 
@@ -11938,6 +11943,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89C · When do short waits establish integer spacing?](LocalExchange/shortangles.md)** With shifts bounded by M units and all integer levels populated, any 2M distinct positive waits through half a cycle identify the integer distribution exactly. Fewer admit a smooth alternative. One seven-unit comparison still needs over 355 million launches for 5% errors.
 
 **[89D · When a straight rotation is optimal](LocalExchange/phasewidth.md)** A sharp classical inequality makes a two-state rotation optimal for one-launch contrast on two binomial comparisons. For the original seven-unit magnitudes, preserving the sign gives a 16.23 percentage point gap. A hidden fair sign limits it to .0061 percentage points.
+
+**[89E · One port dark at every whole step](LocalExchange/darkdial.md)** At a phase spread below a full turn, a single parallel interferometer needs M+2 distinct paths to reject integers zero through M while retaining any response. For odd M an optimal design detects every intermediate shift and maximizes the weakest halfway response.
 
 ## Decide what survives
 
