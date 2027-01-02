@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87A.** Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost.
+**Current assignment — Note 87B.** Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update.
 
 ## Current assessment
 
@@ -498,14 +498,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86Z |
+| Criterion | Assessment after 87A |
 |---|---|
-| Proof | [86Z](LocalExchange/beyondpairs.md) Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
-| Simplicity | The three-reading calculation is elementary once the rotation density is supplied. An independent draw remains simpler. |
-| Measurable distinction | [Design](LocalExchange/beyondpairs-protocol.md) and [simulations](LocalExchange/beyondpairs-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87A](LocalExchange/howmanyseeds.md) With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. |
+| Simplicity | Counting possible answers separates precision, stored randomness and erasure heat. |
+| Measurable distinction | [Design](LocalExchange/howmanyseeds-protocol.md) and [simulations](LocalExchange/howmanyseeds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The example is a designed classical dynamics. Nothing establishes that actual detectors implement it.
+**Current limit.** One ideal real can hold infinitely many digits. The proof gives no physical action unit.
 
 ## Progress
 
@@ -2100,8 +2100,9 @@
 | [86X](LocalExchange/keeptheresidual.md) | Can an equilibrium residual be reused between trials without leaving a trace in the labels? | With the stationary residual retained and one of six reversible rotations per gap, the first and third fair labels agree 53.6087% of the time. A simple swap control can hide the memory. |
 | [86Y](LocalExchange/allthepairs.md) | Does agreement at every pair of consecutive gain settings establish independent outcomes? | Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
 | [86Z](LocalExchange/beyondpairs.md) | Can all pairs at all separations be independent while three optical labels remember? | Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
-| [87A](#from-a-wave-to-a-detector-record) | Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost. | Next |
-| [87B onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87A](LocalExchange/howmanyseeds.md) | How long can a closed classical reservoir supply fresh detector choices? | With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. |
+| [87B](#from-a-wave-to-a-detector-record) | Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update. | Next |
+| [87C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8218,7 +8219,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86Z.** The three-reading calculation is elementary once the rotation density is supplied. An independent draw remains simpler.
 
-**Next assignment, 87A.** Test whether a physical finite reservoir can supply independent fresh choices without an external random command at every launch. Account for reset and entropy cost.
+**Decision 1540, 2 January 2027.** [87A](LocalExchange/howmanyseeds.md) With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. One ideal real can hold infinitely many digits. The proof gives no physical action unit.
+
+**Simplicity check after 87A.** Counting possible answers separates precision, stored randomness and erasure heat.
+
+**Next assignment, 87B.** Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update.
 
 ## Define what light could minimize
 
@@ -11501,6 +11506,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86Y · Every consecutive split can pass](LocalExchange/allthepairs.md)** Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains.
 
 **[86Z · What every pair can miss](LocalExchange/beyondpairs.md)** Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it.
+
+**[87A · How many choices fit in one initial state?](LocalExchange/howmanyseeds.md)** With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback.
 
 ## Decide what survives
 
