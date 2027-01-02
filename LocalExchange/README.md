@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · How fast can a wave go dark?](how-fast-can-a-wave-go-dark.md)**
+**[New guide · Which wave reached the detector?](which-wave-reached-the-detector.md)**
+
+[Thermal kicks](warmkick.md) lose contrast. [Coherent light](warmfront.md) can retain it, even with [local measurements](localsum.md).
+
+**[Previous guide · How fast can a wave go dark?](how-fast-can-a-wave-go-dark.md)**
 
 [Straight motion](outward.md) is economical for balances and [singular for waves](emptyface.md). A [quarter-turn bound](fastface.md) survives. [One later probe](aftermark.md) rules out the scheduled residual as a visible output.
 
@@ -541,6 +545,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 85H** · Determine the smallest phase reference that retains nonvanishing contrast when each site's readout conserves local photon number.
 
 ## Replay
+
+**2 January 2027 check through 85G.** From the [85B guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/db8626b242cdc822a45a39dee1d6a9934a843d60) through [85G](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/d524540a125572af15a198f94f0d74517e23c92c), isolated replays of five programs reproduced 15 tables and five figures byte for byte. [Guide](which-wave-reached-the-detector.md).
 
 **2 January 2027 check through 85B.** From the [84V guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/aeb5678bebea9cb5abecb329d2ccd75266ffc4aa) through [85B](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/7b3f7ba0e650166d07aa310abbe0794601d3071a), isolated replays of the six new scripts regenerated 20 tables and six figures byte for byte. [Guide](how-fast-can-a-wave-go-dark.md).
 

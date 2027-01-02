@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 85B | What would advance the explanation |
+| Link in the argument | What survived through 85G | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -116,14 +116,17 @@
 | What an average forgets | [Products of deposits](LocalExchange/unthresholded.md) reveal what cancels from averages. [Random physical wiring](LocalExchange/rewired.md) controls reader memory under a blindness assumption. | Explain the actual count and its action scale without assuming a single-excitation readout. |
 | What the clock gives away | [A single bit](LocalExchange/latebit.md) excludes the powered clock on two equal mixtures. [A sphere](LocalExchange/powered.md) describes the competition. | Derive a stable record with a valid timing law and an independently paid action. |
 | How fast a wave can go dark | [A quarter turn](LocalExchange/fastface.md) sets the fastest law for the specified contact. The [rotation](LocalExchange/allzeros.md) achieves it without sorting the scores. | Explain how the detector pays for and stores one outcome without leaking the residual information. |
+| Which wave reached the detector | [Sorting modes](LocalExchange/warmfront.md) or [adding calibrated local readings](LocalExchange/localsum.md) can retain contrast on a large surface. | Account for the reference and the physical selection of an outcome. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 85B.** Keep the [conditional speed bound](LocalExchange/fastface.md). The straight rule minimizes motion of [balances](LocalExchange/outward.md), but its wave cost [diverges](LocalExchange/emptyface.md). Abandon the scheduled residual as a quantum output because [one later probe](LocalExchange/aftermark.md) can distinguish equal mixtures.
+**Decision after 85G.** A [local disturbance at an unknown address](LocalExchange/warmkick.md) fades into thermal noise. The [entropy balance](LocalExchange/forgottenwork.md) survives for bounded local kicks. Keep a [coherent wave](LocalExchange/warmfront.md) distinct from a lottery of sites until a physical record selects one.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.
 
 [How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
 

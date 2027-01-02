@@ -8,6 +8,8 @@ Can a shortest-distance rule explain why quantum outcome frequencies scale with 
 
 **Current finding** · [A photon read by adding local measurements](LocalExchange/localsum.md) Known local homodyne measurements retain a 19.36-point alarm contrast for a uniform coherent photon in the thermal example at every path count. Independent unrecorded reference signs reduce this sum contrast by the path count. [Limits and next step](LocalExchange/README.md#research-record)
 
+[Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.
+
 [How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
 
 [What the clock gives away](LocalExchange/what-the-clock-gives-away.md) [One deadline](LocalExchange/latebit.md) rejects a proposed detector even though it gives the right label frequencies. [The model](LocalExchange/powered.md) predicts measurable delays in a programmed analogue.

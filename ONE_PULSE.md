@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Which wave reached the detector?](LocalExchange/which-wave-reached-the-detector.md) [One coherent photon and a random site](LocalExchange/warmfront.md) have identical local counts. [Relative phase calibration](LocalExchange/localsum.md) recovers the distinction.
+
 [How fast can a wave go dark?](LocalExchange/how-fast-can-a-wave-go-dark.md) [Bounded speed](LocalExchange/fastface.md) selects a clock. [One later probe](LocalExchange/aftermark.md) rejects a proposed physical output, even without timestamps.
 
 [What the clock gives away](LocalExchange/what-the-clock-gives-away.md) [One deadline](LocalExchange/latebit.md) rejects a proposed detector even though it gives the right label frequencies. [The model](LocalExchange/powered.md) predicts measurable delays in a programmed analogue.
