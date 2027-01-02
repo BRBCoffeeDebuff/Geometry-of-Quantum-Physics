@@ -4,6 +4,8 @@
 
 ## Recent questions
 
+[Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.
+
 [Who knows the gain?](LocalExchange/who-knows-the-gain.md) shows why [42% disagreement](LocalExchange/honestcounts.md) can survive two perfect 70/30 histograms, even when the detector receives the random share.
 
 [The brighter port and the photon](LocalExchange/the-brighter-port.md) explains why identifying the brighter output can still leave a [biased count rate](LocalExchange/twodrifts.md).

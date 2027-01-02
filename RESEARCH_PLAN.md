@@ -10,7 +10,7 @@
 
 ### What a complete explanation still owes us
 
-| Link in the argument | What survived through 88Q | What would advance the explanation |
+| Link in the argument | What survived through 88U | What would advance the explanation |
 |---|---|---|
 | Source and paths | [Selecting one arm too early](TemporalPaths/minimum.md) loses the phase needed at the mixer. [Equal distances between histories](LocalExchange/what-sliding-loses.md) can give different visible effects. | Derive the incident state and phase reference. Predict what information an apparatus keeps when the launch clock is removed. |
 | Boundary and amount | [Continuous pulse action](LocalExchange/what-one-delay-fixes.md) has a boundary description. A [local curvature bound](LocalExchange/capfield.md) can determine the interior connection. | Justify the local bound and the conversion from phase to action. [A single scalar phase](LocalExchange/twocaps.md) already requires a chosen scale. |
@@ -138,14 +138,17 @@
 | Counting visits and photons | [Shorter retries](LocalExchange/zzrescue.md) attain the order bound with loss. [A saved intermediate reading](LocalExchange/zzstores.md) changes what a fixed source can do. | Compare passive destructive receivers and account for the cost of a surviving record. |
 | Turning phase into counts | [A destructive receiver](LocalExchange/zzsilent.md) pays for every silent stage. [Two equal waits](LocalExchange/twinphase.md) improve the phase comparator but leave 12.98 points of worst bias. | Compare arbitrary controls at fixed total duration. Identify what information an independent boundary record would add. |
 | Who can know the gain | [Exact rates](LocalExchange/honestcounts.md) at one copy force independence of the share. [Imperfect calibration](LocalExchange/hiddenbudget.md) can hide agreement, especially with a known phase. | Test two independent receivers with the same share without observing its numerical value. |
+| A third path and two bases | [One phase](LocalExchange/threerays.md) forces additive tagged probabilities under projection symmetry. [Two mixtures](LocalExchange/spliterrors.md) bound a selected joint error. | Identify which physical operations would enforce the symmetry of the six tagged responses. |
 | One point and one payment | The [chord](LocalExchange/stretchdisk.md) reproduces successive sign frequencies and [funds planar payments](LocalExchange/balanceaxis.md) given a spare pulse. [Two planes](LocalExchange/unequalpads.md) can force a deficit for any division of that pulse. | Derive a payment size, physical reset and state preparation. |
 | Outcome and record | [Four pulses](LocalExchange/firstfour.md) can expose a shared quantum memory. [Eight](LocalExchange/routeguess.md) can limit access to route information. [Identical records](LocalExchange/meterenergy.md) can use different energies. | Include the energy source in the dynamics. Derive the spacing, the reset and the irreversible record. |
 
-**Decision after 88Q.** Keep the [clock limit](LocalExchange/driftlimit.md) and charge the cost of [supplying the gain](LocalExchange/phasecopies.md). A [single sharp quantum measurement](LocalExchange/honestcounts.md) cannot use an independent share to track the proposed decision. [Finite calibration](LocalExchange/hiddenbudget.md) gives a direct test when the share is controlled. Seek a comparison using only the receivers’ own records.
+**Decision after 88U.** A [shared threshold](LocalExchange/tworecords.md) that can be inferred from a local record [fails remote consistency](LocalExchange/masksteer.md) under the stated transfer rule. Keep the [three-path derivation](LocalExchange/threerays.md) and [finite comparison](LocalExchange/spliterrors.md). Challenge the single-projection premise directly.
 
 [Detailed decisions](#where-the-investigation-stands) · [Matter and fields](#extend-the-same-rules-beyond-light) · [Conventional comparison](COMPARISON.md)
 
 ### Reader guides and current results
+
+[Why a third path matters](LocalExchange/why-a-third-path-matters.md) gives a [one-angle argument](LocalExchange/threerays.md) for squared projections and the experiment that can break it.
 
 [Who knows the gain?](LocalExchange/who-knows-the-gain.md) shows why [42% disagreement](LocalExchange/honestcounts.md) can survive two perfect 70/30 histograms, even when the detector receives the random share.
 
@@ -533,7 +536,7 @@
 
 | Criterion | Assessment after 88U |
 |---|---|
-| Proof | [88U](LocalExchange/spliterrors.md) For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. |
+| Proof | [88U](LocalExchange/spliterrors.md) For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
 | Simplicity | The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions. |
 | Measurable distinction | [Design](LocalExchange/spliterrors-protocol.md) and [simulations](LocalExchange/spliterrors-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
@@ -2179,7 +2182,7 @@
 | [88R](LocalExchange/tworecords.md) | Can two records expose a shared threshold without observing it? | Matched pairs of randomized preparations give identical quantum records. At 70/30, sharing a threshold on 10% of wave trials would drop opposite isolated clicks by 2.177 percentage points at the specified efficiencies. |
 | [88S](LocalExchange/masksteer.md) | Can remote consistency determine the threshold law and its independence from a local record? | Cyclic groups force the threshold CDF to equal the tested gain even after sorting by an earlier local record. Reusing a visible share with the same conditional law on remotely prepared rays would signal. |
 | [88T](LocalExchange/threerays.md) | Can two distant bases fix the whole probability law on just three paths? | Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling. |
-| [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. |
+| [88U](LocalExchange/spliterrors.md) | Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? | For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. |
 | [88V](#from-a-wave-to-a-detector-record) | Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible. | Next |
 | [88W onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
@@ -8482,7 +8485,7 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 88T.** A single phase matches the Fourier intensities of any real split to those of an equal split. The remaining probability argument is addition.
 
-**Decision 1586, 2 January 2027.** [88U](LocalExchange/spliterrors.md) For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice. This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
+**Decision 1586, 2 January 2027.** [88U](LocalExchange/spliterrors.md) For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total. This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
 
 **Simplicity check after 88U.** The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions.
 
@@ -11862,7 +11865,7 @@ Recover ray optics, classical field transport and detector behavior in their app
 
 **[88T · One phase angle fixes a three-path probability law](LocalExchange/threerays.md)** Two remote bases on one three-path pair force all six angle-only responses to follow squared projection, including their unknown tag weights, given sharp endpoints and no signalling.
 
-**[88U · A sharp finite probability test](LocalExchange/spliterrors.md)** For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice.
+**[88U · A sharp finite probability test](LocalExchange/spliterrors.md)** For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total.
 
 ## Decide what survives
 

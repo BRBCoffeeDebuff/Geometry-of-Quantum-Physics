@@ -4,7 +4,11 @@
 
 Notes 60A–60G start from an empty receiver and a calibrated maximum step. Notes 60H–60O separate a clock from a meter and test which parts of the calibration are forced by the available contacts. The later experiments include preloaded and thermally distributed preparations. Notes 60P–60W ask which joint phases and photon occupations two laboratories can infer and test the dependence on the counter model. Notes 60X–61C test unequal filters, pulse timing and the effect of stray light. Notes 61D–61H separate locality from optical ordering and study the roles of delay, history distance and response time. Notes 61I–61O ask what the receiver remembers about older pulses and how to test interference with a restricted set of waveforms. Notes 61P–61R test the number of possible physical states behind one visible mark, including arbitrary mixed preparations. All results below concern ideal models or proposed tests. No measurements were made.
 
-**[New guide · Who knows the gain?](who-knows-the-gain.md)**
+**[New guide · Why a third path matters](why-a-third-path-matters.md)**
+
+[88R](tworecords.md) and [88S](masksteer.md) reject a signalling extension. [88T](threerays.md) and [88U](spliterrors.md) recover the probability law and a sharp finite bound using three paths.
+
+**[Previous guide · Who knows the gain?](who-knows-the-gain.md)**
 
 [88N](driftlimit.md) sets the duration at which a plain drift stops being optimal. [88O](phasecopies.md) counts the cost of supplying the gain. [88P](honestcounts.md) and [88Q](hiddenbudget.md) bound how much the individual record can tell us.
 
@@ -629,6 +633,8 @@ Notes 61S–61Z compare receivers that match in mean and differ on individual tr
 **Next assignment 88V** · Seek a minimal set of calibrated optical operations that implies the required projection symmetry, and test which context information must be inaccessible.
 
 ## Replay
+
+**2 January 2027 check through 88U.** From the [88Q guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/abf0fc6877d747836d56418d7e1551ed4b8ab9cf) through [88U](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/e21d109167b117139471bfd62b08483f17b3e061), a separate replay reproduced all 13 tables and 4 figures byte for byte. [Guide](why-a-third-path-matters.md).
 
 **2 January 2027 check through 88Q.** From the [88M guide](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/a9454e3e4939887a838a96c610f8465f9d405d8c) through [88Q](https://github.com/BRBCoffeeDebuff/Geometry-of-Quantum-Physics/commit/42c054e7bb16f3be9f5ccc26449d57eaf0e32963), an isolated replay reproduced all 12 tables and 4 figures byte for byte. [Guide](who-knows-the-gain.md).
 
@@ -8421,7 +8427,7 @@ Next step at this checkpoint — Derive finite-error guarantees for the three-pa
 
 ### [88U · A sharp finite probability test](spliterrors.md)
 
-Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? For a reduced gain k/n, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures of 22 settings suffice.
+Can a finite number of imperfect three-path comparisons certify the rate at a selected gain? For an interior gain k/n in lowest terms, the largest tagged joint error is bounded sharply by [1+(k−1)/n] times the range of the three-path totals. At 70/30 two mixtures use 22 settings in total.
 
 The difference of two observable averages isolates a single joint deviation. A cyclic sum cancels the untested response functions. This bound assumes separate projection-only functions per tag. It does not establish that symmetry for a physical receiver.
 

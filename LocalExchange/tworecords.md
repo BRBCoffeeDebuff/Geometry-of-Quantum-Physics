@@ -29,7 +29,7 @@ Any record event has probability $\operatorname{tr}(\rho E)$ for the same effect
 
 Use one prespecified gate per herald, separated by more than full recovery. Count only coincidences inside the common gate, with no retrospective pairing. For each true label take transmission and detection probability $\eta$ and independent false-alarm probability $d$ on each port in that gate. With a single photon the probabilities of a correct isolated record, wrong isolated record, empty gate and double click respectively are
 $$
- c=[\eta+(1-\eta)d](1-d),\quad w=(1-\eta)d(1-d),\quad
+ c=(\eta+(1-\eta)d)(1-d),\quad w=(1-\eta)d(1-d),\quad
  (1-\eta)(1-d)^2,\quad [\eta+(1-\eta)d]d .
 $$
 Use matched independent readouts for the numerical alternative. A pair with distinct true labels contributes $c^2+w^2$ to the event probability, and equal labels contribute $2cw$. The measurable contrast is therefore
