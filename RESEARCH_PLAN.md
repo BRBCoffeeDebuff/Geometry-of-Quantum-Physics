@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 90B.** Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses.
+**Current assignment — Note 90C.** Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration.
 
 ## Current assessment
 
@@ -570,14 +570,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 90A |
+| Criterion | Assessment after 90B |
 |---|---|
-| Proof | [90A](LocalExchange/pairdrain.md) A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
-| Simplicity | The open receiver removes separate timing choices by adding an absorbing channel. |
-| Measurable distinction | [Design](LocalExchange/pairdrain-protocol.md) and [simulations](LocalExchange/pairdrain-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [90B](LocalExchange/shiftflags.md) A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
+| Simplicity | The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record. |
+| Measurable distinction | [Design](LocalExchange/shiftflags-protocol.md) and [simulations](LocalExchange/shiftflags-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** A small frequency mismatch can eventually make every direction pass. The counter and photon energies remain assumptions.
+**Current limit.** The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
 
 ## Progress
 
@@ -2251,8 +2251,9 @@
 | [89Y](LocalExchange/overlapclock.md) | Do overlapping checks and a complete frequency total control a whole run on many lines? | A total histogram and a random pair interference test bound all event probabilities without a launch clock. A check on all but one arm tolerates more error. |
 | [89Z](LocalExchange/cappedpairs.md) | Does the upper frequency limit weaken a random pair test? | For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case. |
 | [90A](LocalExchange/pairdrain.md) | Can one receiver test all frequency sums? | A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens. |
-| [90B](#from-a-wave-to-a-detector-record) | Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses. | Next |
-| [90C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [90B](LocalExchange/shiftflags.md) | Can two detected frequencies flag a failure without a nonlinear receiver? | A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. |
+| [90C](#from-a-wave-to-a-detector-record) | Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration. | Next |
+| [90D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8685,7 +8686,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 90A.** The open receiver removes separate timing choices by adding an absorbing channel.
 
-**Next assignment, 90B.** Can a frequency shift, a balanced beam splitter and frequency-resolved counts directly flag errors without converting two photons into one? Determine the best worst-case rate and the cost of losses.
+**Decision 1619, 2 January 2027.** [90B](LocalExchange/shiftflags.md) A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator. The inverse-distance schedule is asymptotically sharp. A different schedule is exactly optimal at five lines.
+
+**Simplicity check after 90B.** The measurement needs no sum-frequency absorber. It still requires controlled translations and a frequency-resolving coincidence record.
+
+**Next assignment, 90C.** Can a phase-randomized classical field with calibrated Poisson counters mimic the same singles, misses and coincidence flags? Seek a test with a finite set of phase settings and no intensity calibration.
 
 ## Define what light could minimize
 
@@ -12126,6 +12131,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[89Z · The sharp price of checking one pair](LocalExchange/cappedpairs.md)** For equal complete frequency bands the sharp multiplier grows linearly with photon number. The finite upper limit never worsens the uncapped worst case.
 
 **[90A · One receiver for many frequency sums](LocalExchange/pairdrain.md)** A common monitored decay rate approximates the pair projector with error below 0.000017 at eight inverse coupling times. A single closed exposure loses its guarantee as the band widens.
+
+**[90B · Which coincidences expose a hidden phase error?](LocalExchange/shiftflags.md)** A balanced mixer and random frequency shifts flag every departure from the coherent directions with worst-case sensitivity asymptotic to three over four times the natural logarithm of the line count in the denominator.
 
 ## Decide what survives
 
