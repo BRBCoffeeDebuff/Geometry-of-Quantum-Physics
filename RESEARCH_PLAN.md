@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 87B.** Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update.
+**Current assignment — Note 87C.** Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives.
 
 ## Current assessment
 
@@ -498,14 +498,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 87A |
+| Criterion | Assessment after 87B |
 |---|---|
-| Proof | [87A](LocalExchange/howmanyseeds.md) With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. |
-| Simplicity | Counting possible answers separates precision, stored randomness and erasure heat. |
-| Measurable distinction | [Design](LocalExchange/howmanyseeds-protocol.md) and [simulations](LocalExchange/howmanyseeds-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [87B](LocalExchange/feedbackcost.md) Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. |
+| Simplicity | An integer packing attains the entropy and support minima together. |
+| Measurable distinction | [Design](LocalExchange/feedbackcost-protocol.md) and [simulations](LocalExchange/feedbackcost-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** One ideal real can hold infinitely many digits. The proof gives no physical action unit.
+**Current limit.** The construction permits unequal weights and merging. Equiprobable initial microstates restore the full square cost.
 
 ## Progress
 
@@ -2101,8 +2101,9 @@
 | [86Y](LocalExchange/allthepairs.md) | Does agreement at every pair of consecutive gain settings establish independent outcomes? | Uniform rotation cosine gives exact independence for every consecutive gain pair. A one-sense rotation still leaves only 25% agreement two steps apart at equal gains. |
 | [86Z](LocalExchange/beyondpairs.md) | Can all pairs at all separations be independent while three optical labels remember? | Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it. |
 | [87A](LocalExchange/howmanyseeds.md) | How long can a closed classical reservoir supply fresh detector choices? | With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback. |
-| [87B](#from-a-wave-to-a-detector-record) | Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update. | Next |
-| [87C onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [87B](LocalExchange/feedbackcost.md) | How much does gain feedback save for two launches? | Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. |
+| [87C](#from-a-wave-to-a-detector-record) | Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives. | Next |
+| [87D onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8223,7 +8224,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 87A.** Counting possible answers separates precision, stored randomness and erasure heat.
 
-**Next assignment, 87B.** Find the least initial randomness for two launches with any equally spaced menu when the first gain controls the update.
+**Decision 1541, 2 January 2027.** [87B](LocalExchange/feedbackcost.md) Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276. The construction permits unequal weights and merging. Equiprobable initial microstates restore the full square cost.
+
+**Simplicity check after 87B.** An integer packing attains the entropy and support minima together.
+
+**Next assignment, 87C.** Require each setting to act by a permutation preserving the prepared weights. Determine how much of the saving survives.
 
 ## Define what light could minimize
 
@@ -11508,6 +11513,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86Z · What every pair can miss](LocalExchange/beyondpairs.md)** Independent proper rotations can give exactly independent label pairs at every separation and all preset gains, with a nonzero three-label product. Two million simulated triples resolved it.
 
 **[87A · How many choices fit in one initial state?](LocalExchange/howmanyseeds.md)** With no gain feedback, product labels for every program of n launches on m bins require at least mⁿ initial states. Two cuts and two launches need nine states, or exactly eight with feedback.
+
+**[87B · The price of a late setting](LocalExchange/feedbackcost.md)** Two launches at equally spaced gains need exactly the sum of the rounded-up ratios of menu size to nearest edge rank. At 128 bins, gain feedback cuts the count from 16,384 to 1,276.
 
 ## Decide what survives
 
