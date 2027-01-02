@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 84N.** Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits.
+**Current assignment — Note 84O.** Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration.
 
 ## Current assessment
 
@@ -456,14 +456,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 84M |
+| Criterion | Assessment after 84N |
 |---|---|
-| Proof | [84M](LocalExchange/metervariance.md) Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. |
-| Simplicity | One integral over pairs gives the leading correction for every Lipschitz statistic of the outputs. |
-| Measurable distinction | [Design](LocalExchange/metervariance-protocol.md) and [simulations](LocalExchange/metervariance-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [84N](LocalExchange/unthresholded.md) Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. |
+| Simplicity | An integrable bound at every ordered gap removes the hard threshold for all products. |
+| Measurable distinction | [Design](LocalExchange/unthresholded-protocol.md) and [simulations](LocalExchange/unthresholded-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** The correction concerns continuous deposits. A single ideal photon count gives no simultaneous products.
+**Current limit.** Redrawing the configuration gives completely different repeated-label statistics. The original hidden wave has no established repetition law.
 
 ## Progress
 
@@ -1993,8 +1993,9 @@
 | [84K](LocalExchange/sharingpair.md) | Which two meters actually share the action, with any fixed number of competing branches? | For any fixed number of equal-link branches the leading mass of a measured split at ports i and j is proportional to the product of their gains squared individually. At 60/30/10 the limiting pair proportions are 6 to 2 to 1. |
 | [84L](LocalExchange/threemeters.md) | How rare are simultaneous deposits above a fixed threshold at any number of meters? | For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5. |
 | [84M](LocalExchange/metervariance.md) | Why can the mean be accurate while so many individual signals split? | Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff. |
-| [84N](#from-a-wave-to-a-detector-record) | Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits. | Next |
-| [84O onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [84N](LocalExchange/unthresholded.md) | Can tiny deposits at widely separated frequencies spoil the product law for repeated measurements? | Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. |
+| [84O](#from-a-wave-to-a-detector-record) | Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration. | Next |
+| [84P onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -7851,7 +7852,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 84M.** One integral over pairs gives the leading correction for every Lipschitz statistic of the outputs.
 
-**Next assignment, 84N.** Determine what repeated launches with a common configuration measure and whether rare multiport products have the same exponents as large deposits.
+**Decision 1475, 2 January 2027.** [84N](LocalExchange/unthresholded.md) Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions. Redrawing the configuration gives completely different repeated-label statistics. The original hidden wave has no established repetition law.
+
+**Simplicity check after 84N.** An integrable bound at every ordered gap removes the hard threshold for all products.
+
+**Next assignment, 84O.** Specify a finite two-launch comparison with no-click and multiple records, detector recovery and independently bounded calibration.
 
 ## Define what light could minimize
 
@@ -11004,6 +11009,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[84L · A third meter costs another near tie](LocalExchange/threemeters.md)** For k specified meters above a fixed attainable threshold, the leading mass scales as the width to power k minus one times the product of their squared-gain weights. The original three-way exponent is 8/5.
 
 **[84M · What an average hides](LocalExchange/metervariance.md)** Exchange of the first two labels cancels the leading mean error. Every fixed nonconstant linear contrast has the same relative variance loss to leading order. A product score detects sharing without a cutoff.
+
+**[84N · Three launches with one setting](LocalExchange/unthresholded.md)** Products of distinct meter readings decay with the same powers as large deposits. Repeated one-excitation shots with a shared programmed setting can measure those products under explicit independence assumptions.
 
 ## Decide what survives
 
