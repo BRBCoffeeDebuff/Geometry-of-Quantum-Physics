@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 86H.** Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version.
+**Current assignment — Note 86I.** Determine what the arrival evidence means for the action transferred per launch. Compare equal mean fields, equal arrival fractions and different counting statistics at one energy scale.
 
 ## Current assessment
 
@@ -483,14 +483,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 86G |
+| Criterion | Assessment after 86H |
 |---|---|
-| Proof | [86G](LocalExchange/switchends.md) The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. |
-| Simplicity | One phase rotation decomposes the two-way average into two real comparisons with identical direct strength. |
-| Measurable distinction | [Design](LocalExchange/switchends-protocol.md) and [simulations](LocalExchange/switchends-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [86H](LocalExchange/earlytrace.md) At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails. |
+| Simplicity | A three-frequency interpolation predicts an entire response from one extremal reading and two independently calibrated bounds. |
+| Measurable distinction | [Design](LocalExchange/earlytrace-protocol.md) and [simulations](LocalExchange/earlytrace-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Interchange the endpoints without changing internal controls. Neither directional bias nor its absence determines dissipation.
+**Current limit.** The stable estimate is local in time and conditional on a constant generator. It leaves individual action and records unexplained.
 
 ## Progress
 
@@ -2066,8 +2066,9 @@
 | [86E](LocalExchange/realarrival.md) | Can real couplers reach the same weak-link speed limit for a single resolved pad? | One resolved output can receive at most 39.02% with a real generator in the chosen test. A loop phase permits 62.21% at identical bandwidth and direct strength cap. |
 | [86F](LocalExchange/widearrival.md) | Does summing unresolved target modes remove the early arrival test for a real generator? | Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example. |
 | [86G](LocalExchange/switchends.md) | Does a high early arrival force a different reading after exchanging source and pad? | The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back. |
-| [86H](#from-a-wave-to-a-detector-record) | Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version. | Next |
-| [86I onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [86H](LocalExchange/earlytrace.md) | How much of the time trace does a single optimal forward reading fix? | At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails. |
+| [86I](#from-a-wave-to-a-detector-record) | Determine what the arrival evidence means for the action transferred per launch. Compare equal mean fields, equal arrival fractions and different counting statistics at one energy scale. | Next |
+| [86J onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8108,7 +8109,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 86G.** One phase rotation decomposes the two-way average into two real comparisons with identical direct strength.
 
-**Next assignment, 86H.** Test whether attaining the fastest forward fraction fixes the reverse fraction and the whole observed time trace. Seek a stable version.
+**Decision 1521, 2 January 2027.** [86H](LocalExchange/earlytrace.md) At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails. The stable estimate is local in time and conditional on a constant generator. It leaves individual action and records unexplained.
+
+**Simplicity check after 86H.** A three-frequency interpolation predicts an entire response from one extremal reading and two independently calibrated bounds.
+
+**Next assignment, 86I.** Determine what the arrival evidence means for the action transferred per launch. Compare equal mean fields, equal arrival fractions and different counting statistics at one energy scale.
 
 ## Define what light could minimize
 
@@ -11353,6 +11358,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[86F · A receiver that adds two powers](LocalExchange/widearrival.md)** Unresolved real outputs can exceed the one-output maximum. Exact arithmetic bounds the new optimum between 41.0109% and 41.0127%, below the 62.21% complex example.
 
 **[86G · The price of favoring one direction](LocalExchange/switchends.md)** The average arrival upon swapping two resolved ports has the same sharp ceiling as a real device, even with arbitrary phases. A 60% forward arrival in the benchmark forces less than 18.04% back.
+
+**[86H · How far can one arrival predict?](LocalExchange/earlytrace.md)** At the sharp forward limit the whole two-port response is fixed. A 62% forward fraction forces less than 4.67% back in the benchmark. Uniform prediction for all later times fails.
 
 ## Decide what survives
 
