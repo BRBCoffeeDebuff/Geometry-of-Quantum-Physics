@@ -74,3 +74,19 @@ site:arxiv.org finite de Finetti "predictive" exchangeability Diaconis bounded p
 site:arxiv.org "Wasserstein" "predictive distributions" martingale convergence exchangeable conditional variance coupling mean
 site:arxiv.org "Wasserstein" "exchangeable" one dimensional Kac martingale finite conditional independent hierarchical measure quantile
 ~~~
+
+## Additional control before implementing the pair comparison
+
+The parity control suggests keeping any one remainder class of the total modulo $d$. This is closely related to the well-known GHZ ambiguity. [Walck and Lyons, abstract and main result, Phys. Rev. A 79 (2009)](https://doi.org/10.1103/PhysRevA.79.032326), [open manuscript](https://arxiv.org/abs/0808.0859), treat uniqueness for pure qubit states given their proper reductions, including competition with mixed alternatives. The present states are time averaged with $d$ frequency levels, and the distinguishing record must survive that average. Count the GHZ marginal mechanism as prior. Check all proper reductions after common time averaging and the distinguishing success probability of a total-frequency readout.
+
+~~~text
+site:arxiv.org same marginals all proper subsystems GHZ phases locally indistinguishable quantum states preserve all reduced density matrices Fourier basis modulo d GHZ mixture generalized
+site:arxiv.org GHZ coherent superposition balanced strings parity Fourier basis mixed state proper subsets quantum marginal problem known phases
+site:arxiv.org states with the same reduced density matrices undetermined by all marginals generalized GHZ n party d pure phases mixed states qudits
+site:arxiv.org "modulo" "GHZ" Fourier transform sum zero strings quantum secret sharing uniform superposition d qudits
+site:arxiv.org locally indistinguishable macroscopic coherence energy conservation GHZ phase averaging uniform mixture coherent all proper reduced states modular sum
+site:arxiv.org time twirling clock translation GHZ indistinguishable marginal state charge sectors local phase superselection rule globally distinguishable invariant observable sum modulo
+site:arxiv.org "parity" "phase averaging" Dicke GHZ unknown phase energy translation symmetry superselection hidden coherence
+site:arxiv.org "GHZ" modular sum Fourier basis secret sharing entangled states proper subset marginalized orthonormal qudit secret sums
+site:arxiv.org "cannot be determined" reduced density matrices generalized GHZ pure mixed Walck Lyons Feng qudits
+~~~
