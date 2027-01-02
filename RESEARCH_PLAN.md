@@ -2,7 +2,7 @@
 
 [Research index](README.md) · [One pulse from source to detector](ONE_PULSE.md) · [Notes 18–22](TemporalPaths/README.md) · [Evidence and decisions for Notes 13–17](PhaseRouting/FollowUp/README.md) · [Comparison with conventional physics](COMPARISON.md)
 
-**Current assignment — Note 91T.** What is the exact two-reading error tradeoff if the final signal label must still be identifiable?
+**Current assignment — Note 91U.** Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation.
 
 ## Current assessment
 
@@ -591,14 +591,14 @@
 
 [Darkness and clicks](OpticalStates/darkness-and-clicks.md) connects the time geometry to individual and joint records. [Reproduce Notes 45B–45J](OpticalStates/README.md#replay).
 
-| Criterion | Assessment after 91S |
+| Criterion | Assessment after 91T |
 |---|---|
-| Proof | [91S](LocalExchange/firstamount.md) For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. |
-| Simplicity | One overlap and the received fraction separate estimating, retaining a label and paying an amount. |
-| Measurable distinction | [Design](LocalExchange/firstamount-protocol.md) and [simulations](LocalExchange/firstamount-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
+| Proof | [91T](LocalExchange/lastlabel.md) A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port. |
+| Simplicity | Two adjustable failure probabilities have fixed product and one determines the other. |
+| Measurable distinction | [Design](LocalExchange/lastlabel-protocol.md) and [simulations](LocalExchange/lastlabel-data.csv) with explicit detector assumptions. No departure from quantum mechanics. |
 | End-to-end explanation | Open. A conditional reconstruction of optical probabilities survives. Individual records, an action scale, matter and spacetime dynamics remain open. |
 
-**Current limit.** Both target levels and a work supply are given. The intermediate lower curve ignores a disturbance cost.
+**Current limit.** The extra requirement of a perfect eventual label could cost more than making the two payments alone.
 
 ## Progress
 
@@ -2316,8 +2316,9 @@
 | [91Q](LocalExchange/fastestorder.md) | Which ordered signals minimize mean wait with one spare pattern? | Reordering seven Fourier signals achieves the optimal mean of 7.6897753 slots. A common normalized bound holds for all phases through 239 slots. |
 | [91R](LocalExchange/futurepart.md) | Does an unreceived ending determine an earlier record? | For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged. |
 | [91S](LocalExchange/firstamount.md) | How accurate can a deposit be before the rest of the signal arrives? | For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone. |
-| [91T](#from-a-wave-to-a-detector-record) | What is the exact two-reading error tradeoff if the final signal label must still be identifiable? | Next |
-| [91U onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
+| [91T](LocalExchange/lastlabel.md) | How much can the reader pay while preserving the final label? | A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port. |
+| [91U](#from-a-wave-to-a-detector-record) | Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation. | Next |
+| [91V onward](#from-a-wave-to-a-detector-record) | What can fix the recipient and amount of an individual transfer without inserting them? | Planned |
 
 **How to continue.** Maintain this file as the active plan. Keep all documentation, working hypotheses, prior-art searches, test plans, results and negative findings in versioned Markdown in this repository. Each study should link its scripts, data, reproduction commands and source revision. Read the latest record and check the working tree before resuming. Update this table and the [project index](README.md) at each milestone with a link to the result, its limits and the next unresolved question.
 
@@ -8926,7 +8927,11 @@ For the same single occupied mode, conventional ideal counting uses its normaliz
 
 **Simplicity check after 91S.** One overlap and the received fraction separate estimating, retaining a label and paying an amount.
 
-**Next assignment, 91T.** What is the exact two-reading error tradeoff if the final signal label must still be identifiable?
+**Decision 1663, 2 January 2027.** [91T](LocalExchange/lastlabel.md) A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port. The extra requirement of a perfect eventual label could cost more than making the two payments alone.
+
+**Simplicity check after 91T.** Two adjustable failure probabilities have fixed product and one determines the other.
+
+**Next assignment, 91U.** Can a reader lower the cost by losing some information about the final label? Determine the sharp irreversible tradeoff without that obligation.
 
 ## Define what light could minimize
 
@@ -12455,6 +12460,8 @@ Recover ray optics, classical field transport and detector behavior in their app
 **[91R · The future ending and the early record](LocalExchange/futurepart.md)** For orthogonal signals the least squared mismatch on missing slots equals the confidence deficit of a named early detection. A future-only change leaves every early record unchanged.
 
 **[91S · What an early deposit costs](LocalExchange/firstamount.md)** For two orthogonal phase signals of equal early intensity, exact final payment with no withdrawals doubles the minimum early squared error compared with estimation alone.
+
+**[91T · An adjustable filter and a final label](LocalExchange/lastlabel.md)** A single retained mode gives the exact early and late squared-error boundary when the eventual label must survive. Heavy penalties shut off the early low port.
 
 ## Decide what survives
 
